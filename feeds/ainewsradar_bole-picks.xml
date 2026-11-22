@@ -4,250 +4,63 @@
   <icon>https://learnprompt.github.io/ai-news-radar/assets/logo.svg</icon>
   <link href="https://learnprompt.github.io/ai-news-radar/data/daily-brief.json"/>
   <id>https://learnprompt.github.io/ai-news-radar/data/daily-brief.json</id>
-  <updated>2026-11-20T21:49:29+00:00</updated>
+  <updated>2026-11-21T13:29:17.536000+00:00</updated>
   <author>
     <name>AI News Radar</name>
   </author>
   <entry>
-    <title>安全公告权限现已全面可用 / Security advisory permissions are now generally available</title>
-    <link href="https://github.blog/changelog/2026-11-20-security-advisory-permissions-are-now-generally-available"/>
-    <id>5f25e15330bd43e41b1acc6536f8a91a</id>
-    <published>2026-11-20T21:49:29+00:00</published>
-    <updated>2026-11-20T21:49:29+00:00</updated>
-    <summary type="text">Score: 0.841\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
-    <category term="官方更新"/>
-    <category term="official_source"/>
-    <category term="high_ai_relevance"/>
-    <category term="high_importance"/>
-    <category term="official"/>
-  </entry>
-  <entry>
-    <title>GitHub Enterprise Server 3.23 发布候选版 / GitHub Enterprise Server 3.23 release candidate</title>
-    <link href="https://github.blog/changelog/2026-11-20-github-enterprise-server-3-23-release-candidate"/>
-    <id>4944793ae3173bf878460eab63e82cbe</id>
-    <published>2026-11-20T20:41:26+00:00</published>
-    <updated>2026-11-20T20:41:26+00:00</updated>
-    <summary type="text">Score: 0.838\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
-    <category term="官方更新"/>
-    <category term="official_source"/>
-    <category term="high_ai_relevance"/>
-    <category term="high_importance"/>
-    <category term="official"/>
-  </entry>
-  <entry>
-    <title>Anthropic 巨额 IPO 后股价跳水，纳斯达克抹平 2026 年全部涨幅 / Anthropic Shares Tank After Huge IPO As the Nasdaq Erases 2026 Gains</title>
-    <link href="https://news.slashdot.org/story/26/11/20/1934244/anthropic-shares-tank-after-huge-ipo-as-the-nasdaq-erases-2026-gains"/>
-    <id>e5ca0e0f5fc733d28f2190f5491261ba</id>
-    <published>2026-11-20T17:44:01+00:00</published>
-    <updated>2026-11-20T17:44:01+00:00</updated>
-    <summary type="text">Score: 0.565\nSources: 3 (TechURLs)\nImportance: 多源热议</summary>
-    <category term="多源热议"/>
-    <category term="multi_source"/>
-    <category term="multi_source"/>
-  </entry>
-  <entry>
-    <title>谷歌员工呼吁公司不要惩罚不愿采用人工智能的学校</title>
-    <link href="https://www.motherjones.com/politics/2026/11/google-alphabet-union-school-ai-protest-gemini-workers-petition"/>
-    <id>f61923d9664a034f2cdb3a33e7b37fe6</id>
-    <published>2026-11-20T16:59:27+00:00</published>
-    <updated>2026-11-20T16:59:27+00:00</updated>
-    <summary type="text">Score: 0.562\nSources: 3 (Buzzing)\nImportance: 多源热议</summary>
-    <category term="多源热议"/>
-    <category term="multi_source"/>
-    <category term="multi_source"/>
-  </entry>
-  <entry>
-    <title>将常用仓库固定到你的仪表盘 / Pin your favorite repositories to your dashboard</title>
-    <link href="https://github.blog/changelog/2026-11-20-pin-your-favorite-repositories-to-your-dashboard"/>
-    <id>47b1e10eba9ffd304a910e084fa24117</id>
-    <published>2026-11-20T14:12:05+00:00</published>
-    <updated>2026-11-20T14:12:05+00:00</updated>
-    <summary type="text">Score: 0.822\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
-    <category term="官方更新"/>
-    <category term="official_source"/>
-    <category term="high_ai_relevance"/>
-    <category term="high_importance"/>
-    <category term="official"/>
-  </entry>
-  <entry>
-    <title>两个月新增 133 款备案，1245 款生成式 AI 服务在册</title>
-    <link href="https://www.aibase.com/news/32448"/>
-    <id>fcc0baa9dc1665497d070c22451ea2de</id>
-    <published>2026-11-20T14:00:54.386571+00:00</published>
-    <updated>2026-11-20T14:00:54.386571+00:00</updated>
-    <summary type="text">Score: 0.746\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
-    <category term="行业动态"/>
-    <category term="high_ai_relevance"/>
-    <category term="industry"/>
-  </entry>
-  <entry>
-    <title>从“问一次就走”到“接着上次聊”：谷歌搜索挂上 AI 记录侧边栏</title>
-    <link href="https://www.aibase.com/news/32447"/>
-    <id>59227f75e69d57d66bb68a7373e58202</id>
-    <published>2026-11-20T14:00:54.386571+00:00</published>
-    <updated>2026-11-20T14:00:54.386571+00:00</updated>
-    <summary type="text">Score: 0.746\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
-    <category term="行业动态"/>
-    <category term="high_ai_relevance"/>
-    <category term="industry"/>
-  </entry>
-  <entry>
-    <title>蚂蚁 inclusionAI 开源生理信号编码器 LingSante-Pulse-1.0：MIT 协议开放表征能力</title>
-    <link href="https://www.aibase.com/news/32449"/>
-    <id>60bf78879d12e34ae12100e0c9429323</id>
-    <published>2026-11-20T14:00:54.386571+00:00</published>
-    <updated>2026-11-20T14:00:54.386571+00:00</updated>
-    <summary type="text">Score: 0.746\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
-    <category term="行业动态"/>
-    <category term="high_ai_relevance"/>
-    <category term="industry"/>
-  </entry>
-  <entry>
-    <title>AI Gateway — 一站式管理公司的 AI / AI Gateway — Manage your company's AI from one place</title>
-    <link href="https://www.producthunt.com/products/ai-gateway-6"/>
-    <id>a8811d2301a6e49d8b5b40987bbd0b76</id>
-    <published>2026-11-20T13:40:13.384000+00:00</published>
-    <updated>2026-11-20T13:40:13.384000+00:00</updated>
-    <summary type="text">Score: 0.585\nSources: 2 (Product Hunt)\nImportance: 值得关注</summary>
+    <title>AI Context Flow MCP — 由你掌控的记忆，同步至每个 Agent、工具和团队 / AI Context Flow MCP — Memory you control, synced to every agent, tool and team</title>
+    <link href="https://www.producthunt.com/products/ai-context-flow"/>
+    <id>b4994a4c570f21441c23103e9158ead5</id>
+    <published>2026-11-21T13:29:17.536000+00:00</published>
+    <updated>2026-11-21T13:29:17.536000+00:00</updated>
+    <summary type="text">Score: 0.594\nSources: 2 (Product Hunt)\nImportance: 值得关注</summary>
     <category term="值得关注"/>
     <category term="multi_source"/>
     <category term="watch"/>
   </entry>
   <entry>
-    <title>Combatting adversarial distillation</title>
-    <link href="https://openai.com/index/combatting-adversarial-distillation"/>
-    <id>1d52c3182a51a5e0ce5752abc6a68a5b</id>
-    <published>2026-11-20T10:00:00+00:00</published>
-    <updated>2026-11-20T10:00:00+00:00</updated>
-    <summary type="text">Score: 0.821\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
-    <category term="官方更新"/>
-    <category term="official_source"/>
-    <category term="high_ai_relevance"/>
-    <category term="high_importance"/>
-    <category term="official"/>
+    <title>Prompt Puncher——AI CEO 格斗游戏 / Prompt Puncher — The AI CEO Fighting Game</title>
+    <link href="https://www.producthunt.com/products/prompt-puncher"/>
+    <id>2aa3048f0abd7f1b282c141c12f8aace</id>
+    <published>2026-11-21T13:29:17.536000+00:00</published>
+    <updated>2026-11-21T13:29:17.536000+00:00</updated>
+    <summary type="text">Score: 0.592\nSources: 2 (Product Hunt)\nImportance: 值得关注</summary>
+    <category term="值得关注"/>
+    <category term="multi_source"/>
+    <category term="watch"/>
   </entry>
   <entry>
-    <title>70B 权重开放前，腾讯先给 Hy4 做了次“安全体检”</title>
-    <link href="https://www.aibase.com/news/32446"/>
-    <id>02745f87b248d338420872cb17d5be99</id>
-    <published>2026-11-20T08:38:07.743811+00:00</published>
-    <updated>2026-11-20T08:38:07.743811+00:00</updated>
-    <summary type="text">Score: 0.734\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
-    <category term="行业动态"/>
-    <category term="high_ai_relevance"/>
-    <category term="industry"/>
+    <title>AlterContacts — 会提前思考、主动执行的 AI 客户关系助手 / AlterContacts — AI client relationship assistant that thinks and does ahead</title>
+    <link href="https://www.producthunt.com/products/alter-contacts-ai-client-relationships"/>
+    <id>5518f809eb9f4ca83c547c4f9b313bc9</id>
+    <published>2026-11-21T09:47:31+00:00</published>
+    <updated>2026-11-21T09:47:31+00:00</updated>
+    <summary type="text">Score: 0.594\nSources: 2 (Product Hunt)\nImportance: 值得关注</summary>
+    <category term="值得关注"/>
+    <category term="multi_source"/>
+    <category term="watch"/>
   </entry>
   <entry>
-    <title>AI短剧告别野蛮生长:微信12月起强制要求提交AI生成全流程证明视频</title>
-    <link href="https://www.aibase.com/news/32437"/>
-    <id>e567fa52111ef73dcb2a9fd954b6aeef</id>
-    <published>2026-11-20T08:38:07.743811+00:00</published>
-    <updated>2026-11-20T08:38:07.743811+00:00</updated>
-    <summary type="text">Score: 0.734\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
-    <category term="行业动态"/>
-    <category term="high_ai_relevance"/>
-    <category term="industry"/>
+    <title>ClawDOS——一款适用于DOS的人工智能编程代理</title>
+    <link href="http://ricapar.net/ClawDOS"/>
+    <id>f428f3080a9bc27b107bc5aa95ca6f15</id>
+    <published>2026-11-21T05:38:01+00:00</published>
+    <updated>2026-11-21T05:38:01+00:00</updated>
+    <summary type="text">Score: 0.549\nSources: 3 (Buzzing)\nImportance: 多源热议</summary>
+    <category term="多源热议"/>
+    <category term="multi_source"/>
+    <category term="multi_source"/>
   </entry>
   <entry>
-    <title>ChatGPT 移动端迎界面大改版，Dots 扩大测试并联动健康数据</title>
-    <link href="https://www.aibase.com/news/32443"/>
-    <id>23a5ea5d1a091791bb93bc3f890103ae</id>
-    <published>2026-11-20T08:38:07.743811+00:00</published>
-    <updated>2026-11-20T08:38:07.743811+00:00</updated>
-    <summary type="text">Score: 0.734\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
-    <category term="行业动态"/>
-    <category term="high_ai_relevance"/>
-    <category term="industry"/>
-  </entry>
-  <entry>
-    <title>GitHub Desktop 现在支持在同一主机上登录多个账户 / GitHub Desktop now supports multiple accounts per host</title>
-    <link href="https://github.blog/changelog/2026-11-19-github-desktop-now-supports-multiple-accounts-per-host"/>
-    <id>e789e53f99cb555a83fa9d076fef598d</id>
-    <published>2026-11-20T02:06:01+00:00</published>
-    <updated>2026-11-20T02:06:01+00:00</updated>
-    <summary type="text">Score: 0.797\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
-    <category term="官方更新"/>
-    <category term="official_source"/>
-    <category term="high_ai_relevance"/>
-    <category term="high_importance"/>
-    <category term="official"/>
-  </entry>
-  <entry>
-    <title>Pull Request 概览改进现已开启公开预览 / Improvements on the pull request overview in public preview</title>
-    <link href="https://github.blog/changelog/2026-11-19-improvements-on-the-pull-request-overview-in-public-preview"/>
-    <id>0a634d0ec3c29a3c6f77b620726d25a1</id>
-    <published>2026-11-20T00:02:21+00:00</published>
-    <updated>2026-11-20T00:02:21+00:00</updated>
-    <summary type="text">Score: 0.793\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
-    <category term="官方更新"/>
-    <category term="official_source"/>
-    <category term="high_ai_relevance"/>
-    <category term="high_importance"/>
-    <category term="official"/>
-  </entry>
-  <entry>
-    <title>AI能帮科学家筛选出有潜力的候选药物吗？ / Can AI help scientists identify promising drug candidates?</title>
-    <link href="https://openai.com/index/introducing-medchembench"/>
-    <id>03943f98230dee0762107da5f4f3b5ec</id>
-    <published>2026-11-20T00:00:00+00:00</published>
-    <updated>2026-11-20T00:00:00+00:00</updated>
-    <summary type="text">Score: 0.801\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
-    <category term="官方更新"/>
-    <category term="official_source"/>
-    <category term="high_ai_relevance"/>
-    <category term="high_importance"/>
-    <category term="official"/>
-  </entry>
-  <entry>
-    <title>Codex CLI 0.171.0</title>
-    <link href="https://developers.openai.com/codex/changelog"/>
-    <id>442b2136b721f4495112624e23a57287</id>
-    <published>2026-11-20T00:00:00+00:00</published>
-    <updated>2026-11-20T00:00:00+00:00</updated>
-    <summary type="text">Score: 0.815\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
-    <category term="官方更新"/>
-    <category term="official_source"/>
-    <category term="high_ai_relevance"/>
-    <category term="high_importance"/>
-    <category term="official"/>
-  </entry>
-  <entry>
-    <title>Hebbia借助GPT-6 Astra提升金融研究效果 / Hebbia sees improvements in financial research with GPT-6 Astra</title>
-    <link href="https://openai.com/business/customer-stories/hebbia"/>
-    <id>394d79fa6583779daea3cf447f711e7f</id>
-    <published>2026-11-20T00:00:00+00:00</published>
-    <updated>2026-11-20T00:00:00+00:00</updated>
-    <summary type="text">Score: 0.809\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
-    <category term="官方更新"/>
-    <category term="official_source"/>
-    <category term="high_ai_relevance"/>
-    <category term="high_importance"/>
-    <category term="official"/>
-  </entry>
-  <entry>
-    <title>推出 harness adapters：将你喜欢的模型适配到你的 harness，以提升性能和降低成本 / Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost</title>
-    <link href="https://huggingface.co/blog/harness-adapters-at-scale"/>
-    <id>917100d49f274e42e4d73c0eafad7d98</id>
-    <published>2026-11-20T00:00:00+00:00</published>
-    <updated>2026-11-20T00:00:00+00:00</updated>
-    <summary type="text">Score: 0.809\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
-    <category term="官方更新"/>
-    <category term="official_source"/>
-    <category term="high_ai_relevance"/>
-    <category term="high_importance"/>
-    <category term="official"/>
-  </entry>
-  <entry>
-    <title>欢迎 Inkling 2 Mini，为你的本地部署带来前沿性能 / Welcome Inkling 2 Mini, Cutting-edge Performance for your Local Setup</title>
-    <link href="https://huggingface.co/blog/inkling2mini"/>
-    <id>79e35cbf86498de445d1cb4f08053fc9</id>
-    <published>2026-11-20T00:00:00+00:00</published>
-    <updated>2026-11-20T00:00:00+00:00</updated>
-    <summary type="text">Score: 0.809\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
-    <category term="官方更新"/>
-    <category term="official_source"/>
-    <category term="high_ai_relevance"/>
-    <category term="high_importance"/>
-    <category term="official"/>
+    <title>饥饿管家效应：LLMs 中隐藏的商业动机 / The Hungry Butler Effect: Concealed Commercial Incentives in LLMs</title>
+    <link href="https://www.researchgate.net/publication/418143113_The_Hungry_Butler_Effect_Concealed_Commercial_Incentives_and_the_Erosion_of_Epistemic_Rigour_in_Large_Language_Models"/>
+    <id>2e377bc3a0ac804f3683baa5923236a5</id>
+    <published>2026-11-20T22:18:20+00:00</published>
+    <updated>2026-11-20T22:18:20+00:00</updated>
+    <summary type="text">Score: 0.493\nSources: 2 (Zeli)\nImportance: 值得关注</summary>
+    <category term="值得关注"/>
+    <category term="multi_source"/>
+    <category term="watch"/>
   </entry>
 </feed>
