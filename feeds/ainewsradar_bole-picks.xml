@@ -4,63 +4,122 @@
   <icon>https://learnprompt.github.io/ai-news-radar/assets/logo.svg</icon>
   <link href="https://learnprompt.github.io/ai-news-radar/data/daily-brief.json"/>
   <id>https://learnprompt.github.io/ai-news-radar/data/daily-brief.json</id>
-  <updated>2026-11-21T13:29:17.536000+00:00</updated>
+  <updated>2026-11-22T21:01:16+00:00</updated>
   <author>
     <name>AI News Radar</name>
   </author>
   <entry>
-    <title>AI Context Flow MCP — 由你掌控的记忆，同步至每个 Agent、工具和团队 / AI Context Flow MCP — Memory you control, synced to every agent, tool and team</title>
-    <link href="https://www.producthunt.com/products/ai-context-flow"/>
-    <id>b4994a4c570f21441c23103e9158ead5</id>
-    <published>2026-11-21T13:29:17.536000+00:00</published>
-    <updated>2026-11-21T13:29:17.536000+00:00</updated>
-    <summary type="text">Score: 0.594\nSources: 2 (Product Hunt)\nImportance: 值得关注</summary>
+    <title>Inkling、Qwen 与 Unsloth：本地 AI 入门指南 / A Beginner's Guide to Local AI with Inkling, Qwen, and Unsloth</title>
+    <link href="https://www.gpupartner.com/blog/beginners-guide-local-ai-inkling-qwen-unsloth"/>
+    <id>336a149ff22f0f92bf728618a31a2d38</id>
+    <published>2026-11-22T21:01:16+00:00</published>
+    <updated>2026-11-22T21:01:16+00:00</updated>
+    <summary type="text">Score: 0.542\nSources: 2 (Info Flow)\nImportance: 值得关注</summary>
     <category term="值得关注"/>
     <category term="multi_source"/>
     <category term="watch"/>
   </entry>
   <entry>
-    <title>Prompt Puncher——AI CEO 格斗游戏 / Prompt Puncher — The AI CEO Fighting Game</title>
-    <link href="https://www.producthunt.com/products/prompt-puncher"/>
-    <id>2aa3048f0abd7f1b282c141c12f8aace</id>
-    <published>2026-11-21T13:29:17.536000+00:00</published>
-    <updated>2026-11-21T13:29:17.536000+00:00</updated>
-    <summary type="text">Score: 0.592\nSources: 2 (Product Hunt)\nImportance: 值得关注</summary>
+    <title>哈佛 CS 2881R：AI 安全 / Harvard CS 2881R AI Safety</title>
+    <link href="https://boazbk.github.io/mltheoryseminar"/>
+    <id>b35817eb177800ad119db194a93b679a</id>
+    <published>2026-11-22T18:01:54+00:00</published>
+    <updated>2026-11-22T18:01:54+00:00</updated>
+    <summary type="text">Score: 0.535\nSources: 2 (Info Flow)\nImportance: 值得关注</summary>
     <category term="值得关注"/>
     <category term="multi_source"/>
     <category term="watch"/>
   </entry>
   <entry>
-    <title>AlterContacts — 会提前思考、主动执行的 AI 客户关系助手 / AlterContacts — AI client relationship assistant that thinks and does ahead</title>
-    <link href="https://www.producthunt.com/products/alter-contacts-ai-client-relationships"/>
-    <id>5518f809eb9f4ca83c547c4f9b313bc9</id>
-    <published>2026-11-21T09:47:31+00:00</published>
-    <updated>2026-11-21T09:47:31+00:00</updated>
-    <summary type="text">Score: 0.594\nSources: 2 (Product Hunt)\nImportance: 值得关注</summary>
-    <category term="值得关注"/>
-    <category term="multi_source"/>
-    <category term="watch"/>
-  </entry>
-  <entry>
-    <title>ClawDOS——一款适用于DOS的人工智能编程代理</title>
-    <link href="http://ricapar.net/ClawDOS"/>
-    <id>f428f3080a9bc27b107bc5aa95ca6f15</id>
-    <published>2026-11-21T05:38:01+00:00</published>
-    <updated>2026-11-21T05:38:01+00:00</updated>
-    <summary type="text">Score: 0.549\nSources: 3 (Buzzing)\nImportance: 多源热议</summary>
+    <title>Show HN: 我开发了一款游戏，在游戏中你将扮演一个大型语言模型（LLM）的子代理</title>
+    <link href="https://github.com/gulivan/worker755"/>
+    <id>7f6c44b2f7e893713507a95d5dfc0091</id>
+    <published>2026-11-22T13:56:58+00:00</published>
+    <updated>2026-11-22T13:56:58+00:00</updated>
+    <summary type="text">Score: 0.556\nSources: 3 (Buzzing)\nImportance: 多源热议</summary>
     <category term="多源热议"/>
     <category term="multi_source"/>
     <category term="multi_source"/>
   </entry>
   <entry>
-    <title>饥饿管家效应：LLMs 中隐藏的商业动机 / The Hungry Butler Effect: Concealed Commercial Incentives in LLMs</title>
-    <link href="https://www.researchgate.net/publication/418143113_The_Hungry_Butler_Effect_Concealed_Commercial_Incentives_and_the_Erosion_of_Epistemic_Rigour_in_Large_Language_Models"/>
-    <id>2e377bc3a0ac804f3683baa5923236a5</id>
-    <published>2026-11-20T22:18:20+00:00</published>
-    <updated>2026-11-20T22:18:20+00:00</updated>
-    <summary type="text">Score: 0.493\nSources: 2 (Zeli)\nImportance: 值得关注</summary>
+    <title>Muru – 由 mod_WSGI 作者打造的 AI 辅助 Rust 服务器，用于运行 Python 应用 / Muru – AI-assisted Rust server for Python apps by mod_WSGI's creator</title>
+    <link href="https://simonwillison.net/2026/Nov/21/muru"/>
+    <id>a163fabce20eec4dac2b8bb858af94c0</id>
+    <published>2026-11-22T09:57:01+00:00</published>
+    <updated>2026-11-22T09:57:01+00:00</updated>
+    <summary type="text">Score: 0.516\nSources: 2 (Info Flow)\nImportance: 值得关注</summary>
     <category term="值得关注"/>
     <category term="multi_source"/>
     <category term="watch"/>
+  </entry>
+  <entry>
+    <title>到2028年，Anthropic的电力将有87%来自天然气，11%来自煤炭</title>
+    <link href="https://betterdatacenterproject.com/2026/11/16/how-ai-is-powered-a-breakdown-of-byop-and-grid-power"/>
+    <id>b24e9d44fa436782a75f8484ee204e72</id>
+    <published>2026-11-22T08:57:34+00:00</published>
+    <updated>2026-11-22T08:57:34+00:00</updated>
+    <summary type="text">Score: 0.543\nSources: 3 (Buzzing)\nImportance: 多源热议</summary>
+    <category term="多源热议"/>
+    <category term="multi_source"/>
+    <category term="multi_source"/>
+  </entry>
+  <entry>
+    <title>mjmirza/app-store-compliance — Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 124 documented rejection patterns and fixes, privacy manifest and Data safety checks, 112 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.</title>
+    <link href="https://github.com/mjmirza/app-store-compliance"/>
+    <id>8289ce8a652f756afbb878938bbfe09f</id>
+    <published>2026-11-22T03:10:58.413530+00:00</published>
+    <updated>2026-11-22T03:10:58.413530+00:00</updated>
+    <summary type="text">Score: 0.572\nSources: 2 (GitHub Trending)\nImportance: 值得关注</summary>
+    <category term="值得关注"/>
+    <category term="multi_source"/>
+    <category term="watch"/>
+  </entry>
+  <entry>
+    <title>推理提供商上的数据处理事件</title>
+    <link href="https://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers"/>
+    <id>6f2d5e605e821187dd9f9333096f3e44</id>
+    <published>2026-11-22T02:14:14+00:00</published>
+    <updated>2026-11-22T02:14:14+00:00</updated>
+    <summary type="text">Score: 0.511\nSources: 2 (Buzzing)\nImportance: 值得关注</summary>
+    <category term="值得关注"/>
+    <category term="multi_source"/>
+    <category term="watch"/>
+  </entry>
+  <entry>
+    <title>“有意识的人工智能”的神话</title>
+    <link href="https://www.noemamag.com/the-mythology-of-conscious-ai"/>
+    <id>63a5802a9d28722e9bb72a43f21fdf39</id>
+    <published>2026-11-22T02:10:02+00:00</published>
+    <updated>2026-11-22T02:10:02+00:00</updated>
+    <summary type="text">Score: 0.526\nSources: 2 (Buzzing)\nImportance: 值得关注</summary>
+    <category term="值得关注"/>
+    <category term="multi_source"/>
+    <category term="watch"/>
+  </entry>
+  <entry>
+    <title>Team is already preparing another big update, but how are things since yesterday’s update to the ChatGPT/Codex desktop app? What still requires attention and is not quite there? https://t.co/1X8M5JwL77</title>
+    <link href="https://x.com/thsottiaux/status/2124322968499282388"/>
+    <id>89e4ea78fde70ff656a2dfbe8ee19549</id>
+    <published>2026-11-22T02:03:58+00:00</published>
+    <updated>2026-11-22T02:03:58+00:00</updated>
+    <summary type="text">Score: 0.649\nSources: 2 (Follow Builders)\nImportance: 值得关注</summary>
+    <category term="值得关注"/>
+    <category term="multi_source"/>
+    <category term="high_ai_relevance"/>
+    <category term="watch"/>
+  </entry>
+  <entry>
+    <title>Perplexity与智慧 / Perplexity and Intelligence</title>
+    <link href="https://openai.com/index/perplexity-and-intelligence"/>
+    <id>9a2dc7ac4f50350452baca54d076a09d</id>
+    <published>2026-11-22T00:00:00+00:00</published>
+    <updated>2026-11-22T00:00:00+00:00</updated>
+    <summary type="text">Score: 0.827\nSources: 2 (Official AI Updates)\nImportance: 官方更新</summary>
+    <category term="官方更新"/>
+    <category term="official_source"/>
+    <category term="multi_source"/>
+    <category term="high_ai_relevance"/>
+    <category term="high_importance"/>
+    <category term="official"/>
   </entry>
 </feed>
