@@ -4,10 +4,19 @@
   <icon>https://cdn.prod.website-files.com/69bc3de63d285e297507b3ef/69c2960ee70ed6776049e2fe_favicon.jpg</icon>
   <link href="https://www.resemble.ai/resources"/>
   <id>https://www.resemble.ai/resources</id>
-  <updated>2026-11-20T00:00:00+00:00</updated>
+  <updated>2026-11-23T00:00:00+00:00</updated>
   <author>
     <name>Resemble AI</name>
   </author>
+  <entry>
+    <title>AI-Powered Deepfake Detection for Fraud Prevention</title>
+    <link href="https://www.resemble.ai/resources/ai-powered-deepfake-detection-account-opening-fraud"/>
+    <id>02c4346da37bc24f860e9b64055c34d2</id>
+    <published>2026-11-23T00:00:00+00:00</published>
+    <updated>2026-11-23T00:00:00+00:00</updated>
+    <summary type="text">Learn how AI-powered deepfake detection helps prevent account opening fraud by combining identity verification, liveness checks, and synthetic media detection.</summary>
+    <category term="Blog"/>
+  </entry>
   <entry>
     <title>The Deepfake Watchlist: Week of November 13–19, 2026</title>
     <link href="https://www.resemble.ai/resources/the-deepfake-watchlist-week-of-november-13-19-2026"/>
@@ -106,14 +115,5 @@
     <updated>2026-11-03T00:00:00+00:00</updated>
     <summary type="text">Resemble AI brings real-time deepfake detection to Microsoft Teams, analyzing meeting participants’ voices and video for signs of synthetic media and impersonation. Learn how it alerts meeting organizers to potential threats, verifies participant identities, and gives security teams actionable forensic reports without adding a bot to the call.</summary>
     <category term="Video"/>
-  </entry>
-  <entry>
-    <title>How to Detect Deepfake Videos During Employee Onboarding</title>
-    <link href="https://www.resemble.ai/resources/detect-deepfake-videos-during-onboarding"/>
-    <id>527f0367e869a8820d76e83ac1b244c2</id>
-    <published>2026-11-02T00:00:00+00:00</published>
-    <updated>2026-11-02T00:00:00+00:00</updated>
-    <summary type="text">Learn how to detect deepfake videos in onboarding using AI checks, liveness tests, and layered verification to prevent identity fraud during hiring workflows.</summary>
-    <category term="Blog"/>
   </entry>
 </feed>

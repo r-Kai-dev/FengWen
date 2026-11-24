@@ -4,10 +4,19 @@
   <icon>https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/favicon_1/favicon.ico</icon>
   <link href="https://seed.bytedance.com/en/public_papers"/>
   <id>https://seed.bytedance.com/en/public_papers</id>
-  <updated>2026-10-24T16:00:00+00:00</updated>
+  <updated>2026-11-12T12:00:00+00:00</updated>
   <author>
     <name>ByteDance Seed</name>
   </author>
+  <entry>
+    <title>PhysLoop: Harnessing LLMs' Physics Awareness for Self-Improving Video Generation Models</title>
+    <link href="https://seed.bytedance.com/en/public_papers/physloop-harnessing-llms-physics-awareness-for-self-improving-video-generation-models"/>
+    <id>7db78d57d7da24681fb124c90cbdd44c</id>
+    <published>2026-11-12T12:00:00+00:00</published>
+    <updated>2026-11-12T12:00:00+00:00</updated>
+    <summary type="text">Video generation models produce visually realistic videos but still struggle with physical dynamics and causal consistency. Learning from generated videos requires fine-grained physical supervision, yet reliable quality judgments, correction pairs, and controlled variations are difficult to obtain. Large language models (LLMs) possess physical knowledge, but struggle to reliably guide video generation models in producing their training videos. We present PhysLoop, a unified harness designed to s</summary>
+    <category term="Computer Vision and Pattern Recognition"/>
+  </entry>
   <entry>
     <title>Recycler: Cost-Free Latent Reasoning via Hidden State Recycling</title>
     <link href="https://seed.bytedance.com/en/public_papers/recycler-cost-free-latent-reasoning-via-hidden-state-recycling"/>
@@ -169,14 +178,5 @@
     <updated>2026-08-12T12:00:00+00:00</updated>
     <summary type="text">When a coding agent obeys a rule, it may simply have been going to do that anyway. Existing instruction-following benchmarks cannot tell the difference: they concentrate rules in the user turn, while coding-agent benchmarks emphasize final task success. We introduce Harness-IF, which scores operational rules one at a time from execution evidence: 60 realistic multi-turn coding items drawn from a 642-rule library, 256 rules receiving verdicts, placed on the five configurable surfaces a deployed a</summary>
     <category term="Artificial Intelligence"/>
-  </entry>
-  <entry>
-    <title>GST-Bench: Can VLMs Develop Global Spatial Awareness from Video?</title>
-    <link href="https://seed.bytedance.com/en/public_papers/gst-bench-can-vlms-develop-global-spatial-awareness-from-video"/>
-    <id>857a2aa581df36f0b2c940d4feb3b23b</id>
-    <published>2026-08-06T12:00:00+00:00</published>
-    <updated>2026-08-06T12:00:00+00:00</updated>
-    <summary type="text">Spatial intelligence is fundamental to embodied agents, yet existing benchmarks focus on local spatial perception from single or few viewpoints, overlooking global spatial awareness over continuous, long-horizon visual streams. To address this limitation, we introduce the Global-Spatial-Temporal Benchmark (GST-Bench), a VQA benchmark for global spatial intelligence in video understanding, comprising human-verified questions derived from 6,790 minutes of synthetically generated video. It requires</summary>
-    <category term="Computer Vision and Pattern Recognition"/>
   </entry>
 </feed>

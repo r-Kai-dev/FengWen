@@ -4,10 +4,28 @@
   <icon>https://www.lmsys.org/images/logo-v2.png</icon>
   <link href="https://lmsys.org/blog"/>
   <id>https://lmsys.org/blog</id>
-  <updated>2026-11-19T00:00:00+00:00</updated>
+  <updated>2026-11-23T00:00:00+00:00</updated>
   <author>
     <name>LMSYS</name>
   </author>
+  <entry>
+    <title>Toward the Decode Limit: ERNIE 5.5 Flash at 1074 tokens/s on SGLang</title>
+    <link href="https://lmsys.org/blog/2026-11-23-ernie55-flash-low-latency"/>
+    <id>55724f0fd21cee4b4aaf45417b6031cb</id>
+    <published>2026-11-23T00:00:00+00:00</published>
+    <updated>2026-11-23T00:00:00+00:00</updated>
+    <summary type="text">We have added low-latency decoding support for ERNIE 5.5 Flash to SGLang and optimized it end to end. On four SM100 GPUs, BS=1, 55K input tokens and 1K output tokens, we introduced low-latency GEMM and tensor parallelism, integrated DSpark speculative decoding, iteratively tuned compute-communication fusion, multi-stream execution and PDL, and completed optimizations including MegaLLMoE, attention dataflow restructuring and One-Pass mHC.</summary>
+    <category term="blog"/>
+  </entry>
+  <entry>
+    <title>True On-Policy RL: Bit-Exact Rollout and Training with SGLang and Miles</title>
+    <link href="https://lmsys.org/blog/2026-11-23-miles-true-on-policy"/>
+    <id>413550a4c4fd7bac1f079dd9c982571b</id>
+    <published>2026-11-23T00:00:00+00:00</published>
+    <updated>2026-11-23T00:00:00+00:00</updated>
+    <summary type="text">True on-policy RL with SGLang and Miles makes the trainer reproduce rollout log-probabilities bit for bit. The article covers the design, training results, and performance costs across model families, including how exactness separates kernel mismatch from weight lag in asynchronous training.</summary>
+    <category term="technical"/>
+  </entry>
   <entry>
     <title>Optimizing DeepSeek-V4.1-Flash PD &amp; Colocate Serving on H20-3e</title>
     <link href="https://lmsys.org/blog/2026-11-19-deepseek-v41-h20"/>

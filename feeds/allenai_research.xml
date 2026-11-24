@@ -4,16 +4,23 @@
   <icon>https://allenai.org/favicon.svg</icon>
   <link href="https://allenai.org/research"/>
   <id>https://allenai.org/research</id>
-  <updated>2026-11-13T00:00:00+00:00</updated>
+  <updated>2026-11-23T00:00:00+00:00</updated>
   <author>
     <name>Ai2</name>
   </author>
   <entry>
-    <title>XYBench: Helping with the problem behind the question</title>
-    <link href="https://allenai.org/blog/xybench"/>
-    <id>5135c3b48d5e135b4495517cecdf4734</id>
-    <published>2026-11-13T00:00:00+00:00</published>
-    <updated>2026-11-13T00:00:00+00:00</updated>
+    <title>RoboTrack: Point tracking for real-world robotic manipulation</title>
+    <link href="https://allenai.org/blog/robotrack"/>
+    <id>9e420574c6ca7e6c7758d14f885c24d3</id>
+    <published>2026-11-23T00:00:00+00:00</published>
+    <updated>2026-11-23T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>ToyBlocks: A controlled world for robot learning and evaluation</title>
+    <link href="https://allenai.org/blog/toyblocks"/>
+    <id>f01ddeed37dde08f1502729999c31446</id>
+    <published>2026-11-06T00:00:00+00:00</published>
+    <updated>2026-11-06T00:00:00+00:00</updated>
   </entry>
   <entry>
     <title>StateBench: Testing how language models track state changes over long documents</title>
@@ -56,12 +63,5 @@
     <id>f14acfecf1b7fefad5d2c55fa1d4cc2e</id>
     <published>2026-10-20T00:00:00+00:00</published>
     <updated>2026-10-20T00:00:00+00:00</updated>
-  </entry>
-  <entry>
-    <title>HiRO-ACEv2: Simulating extreme weather at 3 km resolution for a fraction of the cost</title>
-    <link href="https://allenai.org/blog/hiro-acev2"/>
-    <id>4dcb8422d86dab97b570000c47d6b2b2</id>
-    <published>2026-10-14T00:00:00+00:00</published>
-    <updated>2026-10-14T00:00:00+00:00</updated>
   </entry>
 </feed>

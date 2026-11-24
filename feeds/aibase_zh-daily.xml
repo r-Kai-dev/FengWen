@@ -4,16 +4,26 @@
   <icon>https://news.aibase.com/favicon.ico</icon>
   <link href="https://news.aibase.com/zh/daily"/>
   <id>https://news.aibase.com/zh/daily</id>
-  <updated>2026-11-21T01:15:46.238258+00:00</updated>
+  <updated>2026-11-23T17:04:48.078168+00:00</updated>
   <author>
     <name>AIBase</name>
   </author>
   <entry>
+    <title>AI日报：谷歌给Gemini补上GIF生成功能；GLM-5.4悄然上线Coding Plan；MiniMax 拿内部模型开刀密码学</title>
+    <link href="https://news.aibase.com/zh/daily/32476"/>
+    <id>fc9c4bdc04473247ad6b622ec408e903</id>
+    <published>2026-11-23T17:04:48.078168+00:00</published>
+    <updated>2026-11-23T17:04:48.078168+00:00</updated>
+    <summary type="text">1、谷歌给Gemini补上GIF生成功能，Omni1.2Flash掌勺、八国免费用户先用上谷歌在生成式AI领域持续发力，GIF生成功能降低动态内容创作门槛，由Omni1.2Flash高效驱动；同期发布Gemini4Neon瞄准专业场景，灵活定价覆盖不同需求，展现多模态与推理能力并进的战略。air-VL激活参数仅5.5B，本地部署且评测领先；flash支持1M上下文与证据核验；Pulse和MedGuard补强预防与合规，落地务实。</summary>
+    <category term="AI Daily"/>
+    <category term="人工智能"/>
+  </entry>
+  <entry>
     <title>AI日报：ChatGPT上线实时听写功能；谷歌主页新增AI搜索侧边栏；微信12月起强制要求AI短剧提交生成证明</title>
     <link href="https://news.aibase.com/zh/daily/32445"/>
     <id>c61d84dc5b892b7ddd6204df48966f6b</id>
-    <published>2026-11-21T01:15:46.238258+00:00</published>
-    <updated>2026-11-21T01:15:46.238258+00:00</updated>
+    <published>2026-11-21T05:04:48.079028+00:00</published>
+    <updated>2026-11-21T05:04:48.079028+00:00</updated>
     <summary type="text">1、ChatGPT语音输入大升级：上线实时听写功能，取消10分钟限制并全平台陆续推送OpenAI为ChatGPT新增实时听写功能，实现边说边转写并支持即时修改，大幅降低语音输入等待时间；同时取消10分钟限制，提升可靠性，且覆盖全平台，显著优化了语音交互体验，值得肯定。项目处于早期，最早明年底推出，与OpenAI、Anthropic、Meta等展开竞争，市场格局进一步升温。</summary>
     <category term="AI Daily"/>
     <category term="人工智能"/>
@@ -22,8 +32,8 @@
     <title>AI日报：火山上线SeedRealtime 1.0 API；腾讯大幅削减元宝投入；OpenAI首款AI硬件或年底出货</title>
     <link href="https://news.aibase.com/zh/daily/32414"/>
     <id>110cdb61b656a2223d08da8858fcd991</id>
-    <published>2026-11-20T01:15:46.258972+00:00</published>
-    <updated>2026-11-20T01:15:46.258972+00:00</updated>
+    <published>2026-11-20T05:04:48.079681+00:00</published>
+    <updated>2026-11-20T05:04:48.079681+00:00</updated>
     <summary type="text">1、火山引擎上线豆包实时音视频通话模型SeedRealtime1.0API火山引擎正式推出豆包实时音视频通话模型SeedRealtime1.0的API服务，采用端到端统一建模，打破传统ASRVLMTTS级联瓶颈，实现边看边听边说的实时多模态交互，为智能助手、实时陪伴等场景提供更自然流畅的响应能力。8、DeepSeek调整API定价策略:服务端搜索与网页抓取正式免除单独计费该策略调整体现了大模型平台从增值服务转向基础能力整合的定价思路，有效压缩了联网智能体应用的多轮检索成本，对开发者生态具有积极激励作用。</summary>
     <category term="AI Daily"/>
     <category term="人工智能"/>
@@ -32,8 +42,8 @@
     <title>AI日报：腾讯Hy4 flash开源；微软发布图片模型MAI Image 2.7；OpenAI官宣GPT-6.2 Astra与Sol</title>
     <link href="https://news.aibase.com/zh/daily/32384"/>
     <id>b51c2509ab6b7328aac8cc90ef2df49c</id>
-    <published>2026-11-19T01:15:46.259480+00:00</published>
-    <updated>2026-11-19T01:15:46.259480+00:00</updated>
+    <published>2026-11-19T05:04:48.080366+00:00</published>
+    <updated>2026-11-19T05:04:48.080366+00:00</updated>
     <summary type="text">1、腾讯把Hy4flash开源了：224B大模型放进GitHub，人人可下载腾讯混元以“性价比”切入开源，Hy4flash224B稀疏架构仅激活12B，配合百万token上下文与更低API价格，降低应用门槛。但将“免费”等同于历史潮流，对版权与创作者权益的冲击论证不足，情绪化表达多于严谨分析。</summary>
     <category term="AI Daily"/>
     <category term="人工智能"/>
@@ -42,8 +52,8 @@
     <title>AI日报：Gemini Notebook上线网站生成功能；Anthropic将对员工实施严苛售股限制；苹果智能眼镜原型机曝光</title>
     <link href="https://news.aibase.com/zh/daily/32359"/>
     <id>8b8a6e0fc237e384986785ee928002a0</id>
-    <published>2026-11-18T01:15:46.259956+00:00</published>
-    <updated>2026-11-18T01:15:46.259956+00:00</updated>
+    <published>2026-11-18T05:04:48.080979+00:00</published>
+    <updated>2026-11-18T05:04:48.080979+00:00</updated>
     <summary type="text">本期AI日报盘点AI热点、开发者趋势与创新应用。头条为奥特曼回应黄仁勋离职，称英伟达与AI行业“不会有事”，意在稳定市场预期，强调AI需求与收入未受人事震荡影响；并结合英伟达对OpenAI数据中心千亿美元级担保，展现行业信心。</summary>
     <category term="AI Daily"/>
     <category term="人工智能"/>
@@ -52,8 +62,8 @@
     <title>AI日报：DeepSeek因算力不足限额；阿里千问发布 Qwen4-Max；腾讯混元发布Hy4flash模型；豆包 App 上线“找店”功能</title>
     <link href="https://news.aibase.com/zh/daily/32342"/>
     <id>a9f0164f850be3d4b880acaff41ca480</id>
-    <published>2026-11-17T01:15:46.265522+00:00</published>
-    <updated>2026-11-17T01:15:46.265522+00:00</updated>
+    <published>2026-11-16T00:00:00+00:00</published>
+    <updated>2026-11-16T00:00:00+00:00</updated>
     <summary type="text">AI日报每日聚焦AI热点、技术趋势与创新产品应用。本期重点：豆包App上线“找店”，商家可批量标注地图，用户在AI对话内完成找店、比价、团购下单与一键导航，形成闭环。豆包将地图图层融入AI对话，把信息获取到到店消费收拢在同一界面，缩短消费路径。</summary>
     <category term="AI Daily"/>
     <category term="人工智能"/>
@@ -195,16 +205,6 @@
     <published>2026-10-27T00:00:00+00:00</published>
     <updated>2026-10-27T00:00:00+00:00</updated>
     <summary type="text">1、即梦AI上线“短剧工作室”，一站式打通全流程AI创作即梦AI将短剧创作流程高度整合，从剧本诊断到资产管理及团队协作形成闭环。官方测试显示语音生成较原方案快35%，支持多语种与实时输出，推动本地AI向自然语音交互演进。</summary>
-    <category term="AI Daily"/>
-    <category term="人工智能"/>
-  </entry>
-  <entry>
-    <title>AI日报：Kimi就K3.1Pro限流致歉；小米发布开源硬件HachimoDock；MiniMax H3 登顶SuperCLUE总榜</title>
-    <link href="https://news.aibase.com/zh/daily/31871"/>
-    <id>64e78be9691d2377cc3cea05cd7d61d1</id>
-    <published>2026-10-26T00:00:00+00:00</published>
-    <updated>2026-10-26T00:00:00+00:00</updated>
-    <summary type="text">1、Kimi就K3.1Pro限流致歉:全系订阅会员获25%额度补偿Kimi对K3.1Pro限流问题快速响应并透明补偿，额度重置方案兼顾公平，底层精简子Agent调用与输出长度的优化切中算力浪费痛点，体现AI服务商在复杂任务调度下精细化管理与用户体验平衡的积极态度。8、英伟达开源机器人数据引擎Flora:标注成本较GPT-6Astra降至125倍英伟达开源Flora数据引擎，以三个微调Qwen3.5模型实现动作边界检测、逐步评分与成功判断，标注成本低至每小时0.72美元，较GPT-6Astra最高降125倍，日均处理20万小时视频，补足开源机器人数据管道，但纯描述准确率仍有差距。</summary>
     <category term="AI Daily"/>
     <category term="人工智能"/>
   </entry>
