@@ -4,19 +4,10 @@
   <icon>https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/favicon_1/favicon.ico</icon>
   <link href="https://seed.bytedance.com/en/public_papers"/>
   <id>https://seed.bytedance.com/en/public_papers</id>
-  <updated>2026-11-12T12:00:00+00:00</updated>
+  <updated>2026-10-24T16:00:00+00:00</updated>
   <author>
     <name>ByteDance Seed</name>
   </author>
-  <entry>
-    <title>PhysLoop: Harnessing LLMs' Physics Awareness for Self-Improving Video Generation Models</title>
-    <link href="https://seed.bytedance.com/en/public_papers/physloop-harnessing-llms-physics-awareness-for-self-improving-video-generation-models"/>
-    <id>7db78d57d7da24681fb124c90cbdd44c</id>
-    <published>2026-11-12T12:00:00+00:00</published>
-    <updated>2026-11-12T12:00:00+00:00</updated>
-    <summary type="text">Video generation models produce visually realistic videos but still struggle with physical dynamics and causal consistency. Learning from generated videos requires fine-grained physical supervision, yet reliable quality judgments, correction pairs, and controlled variations are difficult to obtain. Large language models (LLMs) possess physical knowledge, but struggle to reliably guide video generation models in producing their training videos. We present PhysLoop, a unified harness designed to s</summary>
-    <category term="Computer Vision and Pattern Recognition"/>
-  </entry>
   <entry>
     <title>Recycler: Cost-Free Latent Reasoning via Hidden State Recycling</title>
     <link href="https://seed.bytedance.com/en/public_papers/recycler-cost-free-latent-reasoning-via-hidden-state-recycling"/>
