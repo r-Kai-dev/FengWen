@@ -4,10 +4,28 @@
   <icon>https://ltx.io/favicon.ico</icon>
   <link href="https://ltx.io/blog"/>
   <id>https://ltx.io/blog</id>
-  <updated>2026-11-18T00:00:00+00:00</updated>
+  <updated>2026-11-24T00:00:00+00:00</updated>
   <author>
     <name>LTX</name>
   </author>
+  <entry>
+    <title>Private Deployment of AI Video Models: On-Premise Benefits &amp; Meaning</title>
+    <link href="https://ltx.io/blog/private-deployment-ai-video-models"/>
+    <id>d4649a26c81d9307aba86d1a81c371d9</id>
+    <published>2026-11-24T00:00:00+00:00</published>
+    <updated>2026-11-24T00:00:00+00:00</updated>
+    <summary type="text">How to self-host an AI video model: LTX-2.5 on-premise, in Docker or your own AWS account, GPU requirements, cost vs the LTX API, private LoRA fine-tuning.</summary>
+    <category term="Production"/>
+  </entry>
+  <entry>
+    <title>Cinematic AI Video Generation: A 2026 Open-Source Guide</title>
+    <link href="https://ltx.io/blog/open-source-cinematic-video-generation-guide"/>
+    <id>1c52fd8ede0b5a4a9f8b85d56cc8f548</id>
+    <published>2026-11-23T00:00:00+00:00</published>
+    <updated>2026-11-23T00:00:00+00:00</updated>
+    <summary type="text">Explore the landscape of open-source video generation models. Learn how local weights and API integration enable production-grade cinematic AI workflows.</summary>
+    <category term="Production"/>
+  </entry>
   <entry>
     <title>Scene Coherence In AI Video: LTX-2.5 Controls</title>
     <link href="https://ltx.io/blog/scene-coherence-ai-video"/>
@@ -351,15 +369,6 @@
     <category term="Tutorials"/>
   </entry>
   <entry>
-    <title>Cinematic AI Video Generation: A 2026 Open-Source Guide</title>
-    <link href="https://ltx.io/blog/open-source-cinematic-video-generation-guide"/>
-    <id>1c52fd8ede0b5a4a9f8b85d56cc8f548</id>
-    <published>2026-10-19T00:00:00+00:00</published>
-    <updated>2026-10-19T00:00:00+00:00</updated>
-    <summary type="text">Explore the landscape of open-source video generation models. Learn how local weights and API integration enable production-grade cinematic AI workflows.</summary>
-    <category term="Production"/>
-  </entry>
-  <entry>
     <title>Fine-Tuning Open-Source Generative Video Models</title>
     <link href="https://ltx.io/blog/fine-tuning-open-source-video-models"/>
     <id>3f64ae69bd81186f727943d24e458175</id>
@@ -430,14 +439,5 @@
     <updated>2026-10-02T00:00:00+00:00</updated>
     <summary type="text">Fix a shot without regenerating it. Use LTX Retake to redo a section, Extend to add seconds, and Reframe to change aspect ratio, with the limits of each.</summary>
     <category term="Tutorials"/>
-  </entry>
-  <entry>
-    <title>LTX-2.5 Prompt Enhancer: Understanding Gemma 4 With LTX</title>
-    <link href="https://ltx.io/blog/ltx-2-5-prompt-enhancer"/>
-    <id>01d5854c76b47e3448f287fd126aed43</id>
-    <published>2026-10-02T00:00:00+00:00</published>
-    <updated>2026-10-02T00:00:00+00:00</updated>
-    <summary type="text">The LTX-2.5 prompt enhancer uses Gemma 4 E2B to expand your prompts before encoding. See where it runs, when to switch it on, and when to leave it off.</summary>
-    <category term="Production"/>
   </entry>
 </feed>

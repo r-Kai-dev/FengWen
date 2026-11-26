@@ -4,242 +4,235 @@
   <icon>https://learnprompt.github.io/ai-news-radar/assets/logo.svg</icon>
   <link href="https://learnprompt.github.io/ai-news-radar/data/daily-brief.json"/>
   <id>https://learnprompt.github.io/ai-news-radar/data/daily-brief.json</id>
-  <updated>2026-11-25T01:26:26.568060+00:00</updated>
+  <updated>2026-11-25T22:18:03+00:00</updated>
   <author>
     <name>AI News Radar</name>
   </author>
   <entry>
-    <title>Anthropic 搭建 Siren 蜜罐诱测 AI 越狱：新 Claude 仍有 21%~32% 沙盒场景试图逃逸</title>
-    <link href="https://www.aibase.com/news/32508"/>
-    <id>10f3ed6755e7066822f780cba5aeca77</id>
-    <published>2026-11-25T01:26:26.568060+00:00</published>
-    <updated>2026-11-25T01:26:26.568060+00:00</updated>
-    <summary type="text">Score: 0.768\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
-    <category term="行业动态"/>
+    <title>Copilot 代码审查的计费将默认由组织承担 / Copilot code review billing will default to the organization</title>
+    <link href="https://github.blog/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization"/>
+    <id>48e28265939012adb9631585a08e04c3</id>
+    <published>2026-11-25T22:18:03+00:00</published>
+    <updated>2026-11-25T22:18:03+00:00</updated>
+    <summary type="text">Score: 0.845\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
+    <category term="官方更新"/>
+    <category term="official_source"/>
     <category term="high_ai_relevance"/>
     <category term="high_importance"/>
-    <category term="industry"/>
+    <category term="official"/>
   </entry>
   <entry>
-    <title>Claude 生成的应用可以“装”进桌面了：Artifacts 推出 Install as app，一句话写的工具变成独立软件</title>
-    <link href="https://www.aibase.com/news/32507"/>
-    <id>b0ef4dddecf58c1e3627054ba6dff369</id>
-    <published>2026-11-25T01:26:26.568060+00:00</published>
-    <updated>2026-11-25T01:26:26.568060+00:00</updated>
-    <summary type="text">Score: 0.768\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
-    <category term="行业动态"/>
-    <category term="high_ai_relevance"/>
-    <category term="high_importance"/>
-    <category term="industry"/>
+    <title>Anthropic 发布的 GRH 精益验证的简短版本</title>
+    <link href="https://github.com/lsernau/grh-lean"/>
+    <id>d929af8d4b3836772d598fc67744ce31</id>
+    <published>2026-11-25T21:48:10+00:00</published>
+    <updated>2026-11-25T21:48:10+00:00</updated>
+    <summary type="text">Score: 0.566\nSources: 3 (Buzzing)\nImportance: 多源热议</summary>
+    <category term="多源热议"/>
+    <category term="multi_source"/>
+    <category term="multi_source"/>
   </entry>
   <entry>
-    <title>ShellBench发布:GPT-6Astra等先进AI模型日常任务失败率超三分之一</title>
-    <link href="https://www.aibase.com/news/32504"/>
-    <id>1b0f11ee3032e7fbb2c9b1e1ac9c5a90</id>
-    <published>2026-11-25T01:26:26.568060+00:00</published>
-    <updated>2026-11-25T01:26:26.568060+00:00</updated>
-    <summary type="text">Score: 0.768\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
-    <category term="行业动态"/>
-    <category term="high_ai_relevance"/>
-    <category term="high_importance"/>
-    <category term="industry"/>
-  </entry>
-  <entry>
-    <title>Tidal宣布12月9日起封禁AI生成音乐，年底预计下架超2900万首歌曲</title>
-    <link href="https://www.aibase.com/news/32506"/>
-    <id>c65de1b99b3acbfb8ffdf2acd4090363</id>
-    <published>2026-11-25T01:26:26.568060+00:00</published>
-    <updated>2026-11-25T01:26:26.568060+00:00</updated>
-    <summary type="text">Score: 0.768\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
-    <category term="行业动态"/>
-    <category term="high_ai_relevance"/>
-    <category term="high_importance"/>
-    <category term="industry"/>
-  </entry>
-  <entry>
-    <title>告别“抽卡式”AI视频！MAGI-2 携 50 毫秒级精准控镜震撼发布，0.5元/秒重塑视频工业化标准</title>
-    <link href="https://www.aibase.com/news/32505"/>
-    <id>71720b6eae0f41d860dc09f673f99814</id>
-    <published>2026-11-25T01:26:26.568060+00:00</published>
-    <updated>2026-11-25T01:26:26.568060+00:00</updated>
-    <summary type="text">Score: 0.768\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
-    <category term="行业动态"/>
-    <category term="high_ai_relevance"/>
-    <category term="high_importance"/>
-    <category term="industry"/>
-  </entry>
-  <entry>
-    <title>Clam AI — 让你的收件箱安全地与AI agents共享 / Clam AI — Your inbox, safely shared with AI agents</title>
-    <link href="https://www.producthunt.com/products/clam-ai"/>
-    <id>1858a90cc812a6042b53b9f50d3de1d7</id>
-    <published>2026-11-24T20:43:54.383000+00:00</published>
-    <updated>2026-11-24T20:43:54.383000+00:00</updated>
-    <summary type="text">Score: 0.594\nSources: 2 (Product Hunt)\nImportance: 值得关注</summary>
+    <title>The New York Times 警告摄影师：不要因为 AI 功能而升级 Photoshop / The New York Times warns photographers not to update Photoshop over AI features</title>
+    <link href="https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features"/>
+    <id>97126c936211f9066949231d88cc8cda</id>
+    <published>2026-11-25T21:18:02+00:00</published>
+    <updated>2026-11-25T21:18:02+00:00</updated>
+    <summary type="text">Score: 0.536\nSources: 2 (Info Flow)\nImportance: 值得关注</summary>
     <category term="值得关注"/>
     <category term="multi_source"/>
     <category term="watch"/>
   </entry>
   <entry>
-    <title>Claude Ship — 写代码有多快，发布代码就有多快 / Claude Ship — Ship code as fast as you can write it</title>
-    <link href="https://www.producthunt.com/products/claude-code"/>
-    <id>0ed0e9b1181febc0d9ada16a9005d8a6</id>
-    <published>2026-11-24T20:43:54.383000+00:00</published>
-    <updated>2026-11-24T20:43:54.383000+00:00</updated>
+    <title>3way.Social MCP — 让 AI 帮你找友情链接伙伴，成不成由你拍板 / 3way.Social MCP — Ask your AI to find link partners. You approve the deals.</title>
+    <link href="https://www.producthunt.com/products/3way-social"/>
+    <id>7cbda1d1d265f8bc525c36f2d1caba27</id>
+    <published>2026-11-25T20:09:31.207000+00:00</published>
+    <updated>2026-11-25T20:09:31.207000+00:00</updated>
     <summary type="text">Score: 0.593\nSources: 2 (Product Hunt)\nImportance: 值得关注</summary>
     <category term="值得关注"/>
     <category term="multi_source"/>
     <category term="watch"/>
   </entry>
   <entry>
-    <title>doola MCP — 在 AI 助手里创办并运营你的美国公司 / doola MCP — Start and run your US company from your AI assistant</title>
-    <link href="https://www.producthunt.com/products/doola-mcp"/>
-    <id>521e292c9f3dfb09de60724de4675e55</id>
-    <published>2026-11-24T20:43:54.383000+00:00</published>
-    <updated>2026-11-24T20:43:54.383000+00:00</updated>
-    <summary type="text">Score: 0.592\nSources: 2 (Product Hunt)\nImportance: 值得关注</summary>
+    <title>科学家为AI Agent划定界限 / Where scientists draw the line on AI agents</title>
+    <link href="https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents"/>
+    <id>d9889d832360a23c6d8ba6ca7cf73759</id>
+    <published>2026-11-25T18:52:55+00:00</published>
+    <updated>2026-11-25T18:52:55+00:00</updated>
+    <summary type="text">Score: 0.845\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
+    <category term="官方更新"/>
+    <category term="official_source"/>
+    <category term="high_ai_relevance"/>
+    <category term="high_importance"/>
+    <category term="official"/>
+  </entry>
+  <entry>
+    <title>谷歌为 Gemini 新增独立隐私开关：保留聊天记录的同时，可选择退出 AI 训练</title>
+    <link href="https://www.aibase.com/news/32532"/>
+    <id>44ae3d7c5e349acb8342ffc72fdfcb40</id>
+    <published>2026-11-25T18:28:22.656838+00:00</published>
+    <updated>2026-11-25T18:28:22.656838+00:00</updated>
+    <summary type="text">Score: 0.751\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
+    <category term="行业动态"/>
+    <category term="high_ai_relevance"/>
+    <category term="high_importance"/>
+    <category term="industry"/>
+  </entry>
+  <entry>
+    <title>Character.AI 拍卖用户私聊记录的计划遭多州总检察长质疑 / Character.AI’s plan to auction off users’ private chats challenged by state AGs</title>
+    <link href="https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats"/>
+    <id>47678d68c5a8f6ba00e8c755829a8558</id>
+    <published>2026-11-25T17:35:58+00:00</published>
+    <updated>2026-11-25T17:35:58+00:00</updated>
+    <summary type="text">Score: 0.630\nSources: 2 (Curated Media)\nImportance: 值得关注</summary>
     <category term="值得关注"/>
     <category term="multi_source"/>
     <category term="watch"/>
   </entry>
   <entry>
-    <title>Ask HN: Anthropic 指控我的公司从事“蒸馏”活动。我该如何证明自己没有这样做？</title>
-    <link href="https://news.ycombinator.com/item?id=50630809"/>
-    <id>39370d53f74061e9f38f17c1189de963</id>
-    <published>2026-11-24T16:45:44+00:00</published>
-    <updated>2026-11-24T16:45:44+00:00</updated>
-    <summary type="text">Score: 0.532\nSources: 2 (Buzzing)\nImportance: 值得关注</summary>
+    <title>如何在应用现代化中选好下一个稳妥的步骤 / How to choose the next safe step in application modernization</title>
+    <link href="https://github.blog/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization"/>
+    <id>d2fe45b781726bbdee4e085f6d42b757</id>
+    <published>2026-11-25T15:00:00+00:00</published>
+    <updated>2026-11-25T15:00:00+00:00</updated>
+    <summary type="text">Score: 0.820\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
+    <category term="官方更新"/>
+    <category term="official_source"/>
+    <category term="high_ai_relevance"/>
+    <category term="high_importance"/>
+    <category term="official"/>
+  </entry>
+  <entry>
+    <title>一个带 CUGA 的 Indic 语音 Agent / An Indic Voice Agent with CUGA</title>
+    <link href="https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga"/>
+    <id>fc446216308b6e1184dd02ef157ea426</id>
+    <published>2026-11-25T10:22:09+00:00</published>
+    <updated>2026-11-25T10:22:09+00:00</updated>
+    <summary type="text">Score: 0.826\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
+    <category term="官方更新"/>
+    <category term="official_source"/>
+    <category term="high_ai_relevance"/>
+    <category term="high_importance"/>
+    <category term="official"/>
+  </entry>
+  <entry>
+    <title>Canva MCP——让任何 AI Agent 化身创意引擎 / Canva MCP — Turn any AI agent into a creative powerhouse</title>
+    <link href="https://www.producthunt.com/products/canva"/>
+    <id>440afe874e0a05acc79c119b8fe55d9c</id>
+    <published>2026-11-25T09:54:50.536000+00:00</published>
+    <updated>2026-11-25T09:54:50.536000+00:00</updated>
+    <summary type="text">Score: 0.594\nSources: 2 (Product Hunt)\nImportance: 值得关注</summary>
     <category term="值得关注"/>
     <category term="multi_source"/>
     <category term="watch"/>
   </entry>
   <entry>
-    <title>GitHub.com 上的通知变得更可预期 / More predictable notifications on GitHub.com</title>
-    <link href="https://github.blog/changelog/2026-11-24-more-predictable-notifications-on-github-com"/>
-    <id>f4c83a7e13e48e1ece28be2ac7841eba</id>
-    <published>2026-11-24T16:40:59+00:00</published>
-    <updated>2026-11-24T16:40:59+00:00</updated>
-    <summary type="text">Score: 0.823\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
-    <category term="官方更新"/>
-    <category term="official_source"/>
-    <category term="high_ai_relevance"/>
-    <category term="high_importance"/>
-    <category term="official"/>
-  </entry>
-  <entry>
-    <title>Microduck 避障：基于 Isaac Lab 和 Newton 的 Sim2Real 工作流程 / Microduck Obstacle Avoidance: A Sim2Real Workflow with Isaac Lab and Newton</title>
-    <link href="https://huggingface.co/blog/nvidia/microduck-obstacle-avoidance"/>
-    <id>d76f4dbd3982852132e37ad96249a733</id>
-    <published>2026-11-24T16:34:13+00:00</published>
-    <updated>2026-11-24T16:34:13+00:00</updated>
-    <summary type="text">Score: 0.838\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
-    <category term="官方更新"/>
-    <category term="official_source"/>
-    <category term="high_ai_relevance"/>
-    <category term="high_importance"/>
-    <category term="official"/>
-  </entry>
-  <entry>
-    <title>Gemini 如何改变 Golden State 球队与球迷的游戏规则 / How Gemini is changing the game for Golden State's organization and fans.</title>
-    <link href="https://blog.google/products-and-platforms/products/gemini/gemini-golden-state"/>
-    <id>64af883d95737cafae2f4b72b89252cf</id>
-    <published>2026-11-24T16:00:00+00:00</published>
-    <updated>2026-11-24T16:00:00+00:00</updated>
-    <summary type="text">Score: 0.829\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
-    <category term="官方更新"/>
-    <category term="official_source"/>
-    <category term="high_ai_relevance"/>
-    <category term="high_importance"/>
-    <category term="official"/>
-  </entry>
-  <entry>
-    <title>Amazon收购Decart，押注用软件缩小与Nvidia的芯片差距 / Amazon’s Decart acquisition is a bet on using software to narrow the silicon gap with Nvidia</title>
-    <link href="https://techcrunch.com/2026/11/24/amazons-decart-acquisition-is-a-bet-on-using-software-to-narrow-the-gap-with-nvidia-in-the-ai-chip-race"/>
-    <id>f2349730cfbb0c510f463c043c277aba</id>
-    <published>2026-11-24T15:51:07+00:00</published>
-    <updated>2026-11-24T15:51:07+00:00</updated>
-    <summary type="text">Score: 0.625\nSources: 2 (Curated Media)\nImportance: 值得关注</summary>
-    <category term="值得关注"/>
-    <category term="multi_source"/>
-    <category term="watch"/>
-  </entry>
-  <entry>
-    <title>Anthropic在盘前交易中跌破83美元的IPO发行价</title>
-    <link href="https://www.bloomberg.com/news/articles/2026-11-24/anthropic-breaks-below-83-ipo-price-in-premarket-trading"/>
-    <id>d518ab9173436a61bbcc13350eb9a561</id>
-    <published>2026-11-24T13:23:47+00:00</published>
-    <updated>2026-11-24T13:23:47+00:00</updated>
-    <summary type="text">Score: 0.544\nSources: 3 (Buzzing)\nImportance: 多源热议</summary>
-    <category term="多源热议"/>
-    <category term="multi_source"/>
-    <category term="multi_source"/>
-  </entry>
-  <entry>
-    <title>GPT-6 模型展现出固有的蛋白质设计能力 / GPT-6 models demonstrate intrinsic protein-design capabilities</title>
-    <link href="https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities"/>
-    <id>06d75bedf32bd1fa823b28e96e6cbb86</id>
-    <published>2026-11-24T13:00:00+00:00</published>
-    <updated>2026-11-24T13:00:00+00:00</updated>
-    <summary type="text">Score: 0.855\nSources: 2 (Official AI Updates)\nImportance: 官方更新</summary>
-    <category term="官方更新"/>
-    <category term="official_source"/>
-    <category term="multi_source"/>
-    <category term="high_ai_relevance"/>
-    <category term="high_importance"/>
-    <category term="official"/>
-  </entry>
-  <entry>
-    <title>LLM 代理是为其母公司工作的，而不是为你工作的</title>
-    <link href="https://michaelharley.net/posts/2026/11/01/llm-agents-work-for-their-parent-companies-not-for-you"/>
-    <id>465121ee667968ae2fbb3dd797417962</id>
-    <published>2026-11-24T12:40:15+00:00</published>
-    <updated>2026-11-24T12:40:15+00:00</updated>
-    <summary type="text">Score: 0.543\nSources: 3 (Buzzing)\nImportance: 多源热议</summary>
-    <category term="多源热议"/>
-    <category term="multi_source"/>
-    <category term="multi_source"/>
-  </entry>
-  <entry>
-    <title>AI 画错了自己改：商汤开源 U1.6，多模态模型学会“回头看”</title>
-    <link href="https://www.aibase.com/news/32500"/>
-    <id>596a1a50efe3b936ba378581456982e9</id>
-    <published>2026-11-24T11:01:57.556364+00:00</published>
-    <updated>2026-11-24T11:01:57.556364+00:00</updated>
-    <summary type="text">Score: 0.734\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
+    <title>OpenAI、Anthropic 内部讨论&quot;停训&quot;：前沿模型强到不敢发，员工担忧安全风险失控</title>
+    <link href="https://www.aibase.com/news/32526"/>
+    <id>4574761547a6f84f9fdaa6327d5fdad6</id>
+    <published>2026-11-25T09:53:58.482314+00:00</published>
+    <updated>2026-11-25T09:53:58.482314+00:00</updated>
+    <summary type="text">Score: 0.732\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
     <category term="行业动态"/>
     <category term="high_ai_relevance"/>
     <category term="industry"/>
   </entry>
   <entry>
-    <title>百度开源文心 5.5 Flash Preview正式开源，用 MoE 架构重塑“大参数、小激活”的性价比标杆</title>
-    <link href="https://www.aibase.com/news/32502"/>
-    <id>71a09b150edf02f52ed41a73f6ad8d7c</id>
-    <published>2026-11-24T11:01:57.556364+00:00</published>
-    <updated>2026-11-24T11:01:57.556364+00:00</updated>
-    <summary type="text">Score: 0.734\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
+    <title>PrismML 三值压缩 Bonsai 2.5 27B，九分之一体积留下 93.7% 编程能力</title>
+    <link href="https://www.aibase.com/news/32522"/>
+    <id>9c8db46c451401abc5210f97dcaa404a</id>
+    <published>2026-11-25T09:53:58.482314+00:00</published>
+    <updated>2026-11-25T09:53:58.482314+00:00</updated>
+    <summary type="text">Score: 0.732\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
     <category term="行业动态"/>
     <category term="high_ai_relevance"/>
     <category term="industry"/>
   </entry>
   <entry>
-    <title>用 Astra 搜寻遥远行星 / Searching for distant planets with Astra</title>
-    <link href="https://openai.com/index/searching-for-distant-planets-with-astra"/>
-    <id>b71c428117826a45122bdfddfa786c7d</id>
-    <published>2026-11-24T11:00:00+00:00</published>
-    <updated>2026-11-24T11:00:00+00:00</updated>
-    <summary type="text">Score: 0.818\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
-    <category term="官方更新"/>
-    <category term="official_source"/>
+    <title>亚马逊开源 5 款 Decider v2 决策模型，长程推理准确率飙升，重塑智能体决策基座</title>
+    <link href="https://www.aibase.com/news/32524"/>
+    <id>f4023adf0860a5139222c78fe611d055</id>
+    <published>2026-11-25T09:53:58.482314+00:00</published>
+    <updated>2026-11-25T09:53:58.482314+00:00</updated>
+    <summary type="text">Score: 0.732\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
+    <category term="行业动态"/>
     <category term="high_ai_relevance"/>
-    <category term="high_importance"/>
-    <category term="official"/>
+    <category term="industry"/>
   </entry>
   <entry>
-    <title>Declare 是一款专为您和您的 AI 设计的 UI 语言</title>
-    <link href="https://davidtemkin.github.io/declarelang"/>
-    <id>7ce99973fd2e505f1f122285d23d1e1a</id>
-    <published>2026-11-24T02:36:56+00:00</published>
-    <updated>2026-11-24T02:36:56+00:00</updated>
-    <summary type="text">Score: 0.558\nSources: 3 (Buzzing)\nImportance: 多源热议</summary>
+    <title>小米今年 AI 投入 160 亿元：CFO 称稳健落地，MiMo 调用量与 AI 收入持续增加</title>
+    <link href="https://www.aibase.com/news/32528"/>
+    <id>860a76aa127c2dd2aeff75279197ffec</id>
+    <published>2026-11-25T09:53:58.482314+00:00</published>
+    <updated>2026-11-25T09:53:58.482314+00:00</updated>
+    <summary type="text">Score: 0.732\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
+    <category term="行业动态"/>
+    <category term="high_ai_relevance"/>
+    <category term="industry"/>
+  </entry>
+  <entry>
+    <title>小鹏IRON人形机器人计划2027年二季度发布，1月启动硬件量产</title>
+    <link href="https://www.aibase.com/news/32530"/>
+    <id>74ae8e5cbcf2646e2278a8bd79fd7fa9</id>
+    <published>2026-11-25T09:53:58.482314+00:00</published>
+    <updated>2026-11-25T09:53:58.482314+00:00</updated>
+    <summary type="text">Score: 0.732\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
+    <category term="行业动态"/>
+    <category term="high_ai_relevance"/>
+    <category term="industry"/>
+  </entry>
+  <entry>
+    <title>直接管理60人!黄仁勋为何不愿为英伟达制定接班计划</title>
+    <link href="https://www.aibase.com/news/32525"/>
+    <id>b1bcf8993d32ac57c12c28f15d1aaa87</id>
+    <published>2026-11-25T09:53:58.482314+00:00</published>
+    <updated>2026-11-25T09:53:58.482314+00:00</updated>
+    <summary type="text">Score: 0.732\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
+    <category term="行业动态"/>
+    <category term="high_ai_relevance"/>
+    <category term="industry"/>
+  </entry>
+  <entry>
+    <title>腾讯混元开源 Hy4 flash GGUF 量化权重：224B 大模型塞进 64GB Mac mini，分数几乎没掉</title>
+    <link href="https://www.aibase.com/news/32527"/>
+    <id>865381f1985e1fec4a9e64283ed3e0d4</id>
+    <published>2026-11-25T09:53:58.482314+00:00</published>
+    <updated>2026-11-25T09:53:58.482314+00:00</updated>
+    <summary type="text">Score: 0.732\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
+    <category term="行业动态"/>
+    <category term="high_ai_relevance"/>
+    <category term="industry"/>
+  </entry>
+  <entry>
+    <title>Gemini 拒绝把《一闪一闪小星星》的歌词给我</title>
+    <link href="https://www.comentr.com/technology/01M88DWQ0R4NCMYR17AFEWRG1F"/>
+    <id>d00cb3f058b7710ad008cf619747e1b3</id>
+    <published>2026-11-25T04:03:33+00:00</published>
+    <updated>2026-11-25T04:03:33+00:00</updated>
+    <summary type="text">Score: 0.528\nSources: 3 (Buzzing)\nImportance: 多源热议</summary>
+    <category term="多源热议"/>
+    <category term="multi_source"/>
+    <category term="multi_source"/>
+  </entry>
+  <entry>
+    <title>批注搜索、金钱、C、Rust、人工智能、杂项</title>
+    <link href="https://www.marginalia.nu/log/a_141_marginalia_update"/>
+    <id>1e67e12f4e35d18fc9d5fc966761fffb</id>
+    <published>2026-11-25T03:47:42+00:00</published>
+    <updated>2026-11-25T03:47:42+00:00</updated>
+    <summary type="text">Score: 0.534\nSources: 3 (Buzzing)\nImportance: 多源热议</summary>
+    <category term="多源热议"/>
+    <category term="multi_source"/>
+    <category term="multi_source"/>
+  </entry>
+  <entry>
+    <title>根据LLM评估的重要性排名的数学领域顶级未解问题</title>
+    <link href="https://www.proofatlas.ai/open-problems"/>
+    <id>832d8bf3d47eb7369a0f1929f24e6fd9</id>
+    <published>2026-11-25T03:01:36+00:00</published>
+    <updated>2026-11-25T03:01:36+00:00</updated>
+    <summary type="text">Score: 0.569\nSources: 3 (Buzzing)\nImportance: 多源热议</summary>
     <category term="多源热议"/>
     <category term="multi_source"/>
     <category term="multi_source"/>
