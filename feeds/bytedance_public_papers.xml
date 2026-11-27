@@ -4,10 +4,100 @@
   <icon>https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/favicon_1/favicon.ico</icon>
   <link href="https://seed.bytedance.com/en/public_papers"/>
   <id>https://seed.bytedance.com/en/public_papers</id>
-  <updated>2026-10-24T16:00:00+00:00</updated>
+  <updated>2026-11-13T16:00:00+00:00</updated>
   <author>
     <name>ByteDance Seed</name>
   </author>
+  <entry>
+    <title>OpGuard: Bitwise Alignment for Precise and General Debugging of Production LLM Training</title>
+    <link href="https://seed.bytedance.com/en/public_papers/opguard-bitwise-alignment-for-precise-and-general-debugging-of-production-llm-training"/>
+    <id>c7cbb2f48b27e6ef5bea71ba8bbb472d</id>
+    <published>2026-11-13T16:00:00+00:00</published>
+    <updated>2026-11-13T16:00:00+00:00</updated>
+    <summary type="text">Large-scale LLM training runs on many GPUs for weeks atop rapidly evolving software stacks. Bugs or hardware glitches can silently corrupt the computation and only surface much later. Debugging becomes finding a needle in a haystack across time. Developers often use another training run and compare their loss, gradient norms, etc. But these aggregate signals are noisy and easily diluted across millions of operations, offering little guidance on why the divergence occurs. This paper introduces bi</summary>
+    <category term="Operational Systems"/>
+  </entry>
+  <entry>
+    <title>Trajectory-Regularized Distribution Distillation for One-Step Generation</title>
+    <link href="https://seed.bytedance.com/en/public_papers/trajectory-regularized-distribution-distillation-for-one-step-generation"/>
+    <id>5fae76a4a54b7d353be868062d1a8e84</id>
+    <published>2026-11-08T12:00:00+00:00</published>
+    <updated>2026-11-08T12:00:00+00:00</updated>
+    <summary type="text">Distilling flow matching models for one-step generation generally follows two paradigms. Trajectory alignment supervises the student with the teacher's probability flow ODE, but its performance degrades under very small sampling budgets. Distribution matching directly optimizes the generated distribution, but estimating its reverse Kullback-Leibler gradient typically requires a separate network to track the evolving student score. We propose trajectory-regularized distribution distillation (TRD)</summary>
+    <category term="Computer Vision and Pattern Recognition"/>
+  </entry>
+  <entry>
+    <title>Training-Free Predictive Spatio-Temporal Token Pruning for Few-Step Autoregressive Video Diffusion</title>
+    <link href="https://seed.bytedance.com/en/public_papers/training-free-predictive-spatio-temporal-token-pruning-for-few-step-autoregressive-video-diffusion"/>
+    <id>6e2ab8a04cfd83919cd406794dc34f03</id>
+    <published>2026-11-05T12:00:00+00:00</published>
+    <updated>2026-11-05T12:00:00+00:00</updated>
+    <summary type="text">Few-step autoregressive (AR) video diffusion models generate videos chunk by chunk and have made efficient video generation practical. However, further accelerating these models toward real-time generation remains challenging, as few-step distillation leaves little cross-step redundancy for existing training-free caching methods to exploit. We revisit this regime and identify two token-level redundancy patterns: cross-frame redundancy from static content shared across adjacent frames, and cross-</summary>
+    <category term="Computer Vision and Pattern Recognition"/>
+  </entry>
+  <entry>
+    <title>Split-KV: Efficient Context Parallelism for Training Diffusion Drafters</title>
+    <link href="https://seed.bytedance.com/en/public_papers/split-kv-efficient-context-parallelism-for-training-diffusion-drafters"/>
+    <id>886b302997ddafe3ce1103cffa455ae0</id>
+    <published>2026-11-04T12:00:00+00:00</published>
+    <updated>2026-11-04T12:00:00+00:00</updated>
+    <summary type="text">Diffusion drafters accelerate speculative decoding by denoising multiple draft tokens in parallel. Their training uses anchor sampling to construct compact draft queries and performs cross-attention with a block-sparse mask over a much longer context. We empirically show that acceptance length remains stable as context scales with a fixed query budget, while increasing the query budget yields diminishing quality gains, jointly establishing a practical regime with queries far shorter than the con</summary>
+    <category term="Artificial Intelligence"/>
+  </entry>
+  <entry>
+    <title>LaQX: A JAX Toolkit for Neural Quantum State Simulations of Lattice Quantum Many-Body Models</title>
+    <link href="https://seed.bytedance.com/en/public_papers/laqx-a-jax-toolkit-for-neural-quantum-state-simulations-of-lattice-quantum-many-body-models"/>
+    <id>5f1473d6667121ca1b411b3127ff2042</id>
+    <published>2026-11-03T12:00:00+00:00</published>
+    <updated>2026-11-03T12:00:00+00:00</updated>
+    <summary type="text">Neural quantum states provide accurate variational representations for interacting lattice fermions and spins. Turning a new ansatz into a reproducible calculation, however, requires coordinated implementations of the Hamiltonian, sampling, optimization, observables, and accelerator parallelism. We present LaQX (Lattice Quantum simulation based on jaX), an open-source neural quantum state library based on JAX that organizes these components through common functional interfaces. Beyond ground-sta</summary>
+    <category term="Strongly Correlated Electrons"/>
+  </entry>
+  <entry>
+    <title>Do Visual RL Gains Scale at Test Time? A Quantile View of Post-Training</title>
+    <link href="https://seed.bytedance.com/en/public_papers/do-visual-rl-gains-scale-at-test-time-a-quantile-view-of-post-training"/>
+    <id>181074ce085234cafbf26c37cf305cc4</id>
+    <published>2026-11-02T12:00:00+00:00</published>
+    <updated>2026-11-02T12:00:00+00:00</updated>
+    <summary type="text">Reinforcement learning (RL) post-training improves the single-sample quality of visual generative models, but deployment often provides additional inference compute through Best-of-N sampling. Whether RL gains transfer under such test-time scaling, particularly on difficult held-out tasks, remains poorly understood in the visual domain. Our central contribution is to systematically identify and characterize a failure mode of scaling transfer in visual RL: across multiple RL methods, model backbo</summary>
+    <category term="Machine Learning"/>
+  </entry>
+  <entry>
+    <title>Learning-to-Memorize: Dynamic Context Management for Long-Horizon Autoregressive Video Generation</title>
+    <link href="https://seed.bytedance.com/en/public_papers/learning-to-memorize-dynamic-context-management-for-long-horizon-autoregressive-video-generation"/>
+    <id>0d9821e107c2c91ec9f4318a72dfd974</id>
+    <published>2026-11-01T12:00:00+00:00</published>
+    <updated>2026-11-01T12:00:00+00:00</updated>
+    <summary type="text">Autoregressive video generation has achieved impressive results on short clips, yet generating long videos remains challenging due to error accumulation over extended horizons, where each predicted frame depends on potentially imperfect previous frames. Existing approaches typically rely on static context management strategies, such as sliding-window caches that discard early frames or fixed sink frames that permanently preserve initial content. These designs either lose critical long-range cont</summary>
+    <category term="Computer Vision and Pattern Recognition"/>
+  </entry>
+  <entry>
+    <title>Hierarchical Residuals: A Minimalist Decoupling of Residual Width from Compute Width</title>
+    <link href="https://seed.bytedance.com/en/public_papers/hierarchical-residuals-a-minimalist-decoupling-of-residual-width-from-compute-width"/>
+    <id>e03e89773920e3da690236932d367a26</id>
+    <published>2026-10-30T12:00:00+00:00</published>
+    <updated>2026-10-30T12:00:00+00:00</updated>
+    <summary type="text">Residual connections underpin Transformers, but they implicitly tie the residual width carried through depth to the compute width used inside each layer. We introduce Hierarchical Residuals (HiRes), a minimalist architectural change that decouples these dimensions, widening the residual state while keeping per-layer compute width fixed. HiRes groups layers into blocks: standard d-dimensional PreNorm layers operate inside each block, while a wider D-dimensional PostNorm outer residual connects bl</summary>
+    <category term="Machine Learning"/>
+  </entry>
+  <entry>
+    <title>Exploring Fractional Quantum Hall States with Deep Learning: From Abelian to Non-Abelian Phases</title>
+    <link href="https://seed.bytedance.com/en/public_papers/exploring-fractional-quantum-hall-states-with-deep-learning-from-abelian-to-non-abelian-phases"/>
+    <id>ac1180ace6bea6c23596ff38485b9d8b</id>
+    <published>2026-10-28T12:00:00+00:00</published>
+    <updated>2026-10-28T12:00:00+00:00</updated>
+    <summary type="text">Fractional quantum Hall systems host strongly correlated topological phases with potential applications in topological quantum computation, yet identifying their microscopic ground states remains challenging because competing phases are often nearly degenerate and Landau-level mixing is difficult to treat. Here, we introduce a symmetry-adapted neural-network wavefunction that describes Abelian and non-Abelian states while incorporating all Landau levels. The method accurately captures composite-</summary>
+    <category term="Computational Physics"/>
+  </entry>
+  <entry>
+    <title>Reinforcement Learning Done Right for Explicit Confidence Targets</title>
+    <link href="https://seed.bytedance.com/en/public_papers/reinforcement-learning-done-right-for-explicit-confidence-targets"/>
+    <id>bb1b87b58c0f5c44685581fe9c8c6ad7</id>
+    <published>2026-10-26T12:00:00+00:00</published>
+    <updated>2026-10-26T12:00:00+00:00</updated>
+    <summary type="text">Large language models (LLMs) can produce plausible but incorrect answers when they are uncertain, which can mislead users and undermine model reliability. Training models to abstain with reinforcement learning is a natural approach, but most existing methods use a fixed error penalty and therefore cannot adapt their behavior to different confidence requirements at inference time. We study \emph{explicit confidence targets}, where a user specifies a target \(p\) in the prompt and the model direct</summary>
+    <category term="Machine Learning"/>
+  </entry>
   <entry>
     <title>Recycler: Cost-Free Latent Reasoning via Hidden State Recycling</title>
     <link href="https://seed.bytedance.com/en/public_papers/recycler-cost-free-latent-reasoning-via-hidden-state-recycling"/>
@@ -16,6 +106,24 @@
     <updated>2026-10-24T16:00:00+00:00</updated>
     <summary type="text">Standard autoregressive decoding links successive steps only through sampled discrete tokens, discarding the continuous semantics encoded in previous hidden states. In contrast, recurrent multitoken prediction (MTP) heads propagate both token embeddings and hidden states across steps. Remarkably, an MTP head with only ∼ 2% of the backbone parameters achieves a loss comparable to that of a standalone model ∼ 25% its size, underscoring the value of continuous hidden state feedback. Motivated by th</summary>
     <category term="LLM"/>
+  </entry>
+  <entry>
+    <title>Neural Network Fractional Quantum Hall States with Learnable Orbital Pair Matrix Factors: Balancing Physical Priors and Flexibility</title>
+    <link href="https://seed.bytedance.com/en/public_papers/neural-network-fractional-quantum-hall-states-with-learnable-orbital-pair-matrix-factors-balancing-physical-priors-and-flexibility"/>
+    <id>35160d06ecb1472b0918a7094481c25e</id>
+    <published>2026-10-20T12:00:00+00:00</published>
+    <updated>2026-10-20T12:00:00+00:00</updated>
+    <summary type="text">Neural network fractional quantum Hall (FQH) states offer a promising alternative for capturing Landau level (LL) mixing and for understanding FQH physics, yet the incorporation of physical priors has so far been limited to the minimal exact constraints built into the ansatz. Working in spherical geometry, we show that the network's flexibility suffers both when only minimal additional physical priors are supplied and when priors such as flux attachment are imposed rigidly. In the former case, t</summary>
+    <category term="Strongly Correlated Electrons"/>
+  </entry>
+  <entry>
+    <title>TriTD: Tri-Partite Trajectory-Distribution Distillation for Real-Time Autoregressive Video Generation</title>
+    <link href="https://seed.bytedance.com/en/public_papers/tritd-tri-partite-trajectory-distribution-distillation-for-real-time-autoregressive-video-generation"/>
+    <id>4deb03ec15c9a9b60f4645f0b80bb80c</id>
+    <published>2026-10-19T12:00:00+00:00</published>
+    <updated>2026-10-19T12:00:00+00:00</updated>
+    <summary type="text">Autoregressive (AR) video diffusion has emerged as a leading paradigm for efficient video generation, yet its practical deployment remains bottlenecked by the trade-off between generation quality and inference efficiency. We attribute this bottleneck to three error sources in AR rollouts: the base model error, the train-inference distribution mismatch, and the upstream error propagation. Building on this decomposition, we derive closed-form upper bounds on the per-step and cumulative errors, pro</summary>
+    <category term="Computer Vision and Pattern Recognition"/>
   </entry>
   <entry>
     <title>Full-Duplex Interaction with Speech, Expressions and Gestures</title>
@@ -70,104 +178,5 @@
     <updated>2026-09-28T12:00:00+00:00</updated>
     <summary type="text">Chunked KV-cache compression reduces the memory and attention costs of long-context inference by compressing windows of consecutive tokens into fewer cache entries at a fixed stride. Such compression also introduces a new positional coordinate: a token's phase, or its position relative to compression-window boundaries. We uncover a systematic asymmetry in models using such compression: the same information can be easy to retrieve at one phase and difficult at another. We call this periodic varia</summary>
     <category term="Machine Learning"/>
-  </entry>
-  <entry>
-    <title>Aligning One-Step Generative Models with Reward-Weighted Transport Distillation</title>
-    <link href="https://seed.bytedance.com/en/public_papers/aligning-one-step-generative-models-with-reward-weighted-transport-distillation"/>
-    <id>b8b6341d68922814099935ba9f81abd1</id>
-    <published>2026-09-25T12:00:00+00:00</published>
-    <updated>2026-09-25T12:00:00+00:00</updated>
-    <summary type="text">One-step generators enable high-quality visual generation with a single network evaluation, but their post-training is difficult: general implicit generators provide neither tractable likelihoods nor denoising trajectories, and many rewards are non-differentiable. We introduce Reward-Weighted Transport Distillation (RWTD), a post-training method that requires only generated samples and scalar reward evaluations. Rather than aligning solely to the conventional reward-tilted reference distribution</summary>
-    <category term="Machine Learning"/>
-  </entry>
-  <entry>
-    <title>Block Sparse Attention with Log-Linear Complexity</title>
-    <link href="https://seed.bytedance.com/en/public_papers/block-sparse-attention-with-log-linear-complexity"/>
-    <id>b3d7f210ea8a89f887d9472cec52c3be</id>
-    <published>2026-09-25T12:00:00+00:00</published>
-    <updated>2026-09-25T12:00:00+00:00</updated>
-    <summary type="text">Scaling language models to long contexts is limited by the quadratic cost of self-attention. Block sparse attention offers an efficient alternative, but selecting the retained blocks remains a bottleneck. Conventional block selection requires scoring all query-block pairs and therefore remains quadratic in sequence length. To address this issue, we propose PISA, a block-sparse attention mechanism that employs a pyramid Top-$K$ selection strategy. The main idea is to gradually narrow down the can</summary>
-    <category term="Machine Learning"/>
-  </entry>
-  <entry>
-    <title>EmbodiedSWE: Coding Agents for Long Horizon Dexterous Robotics</title>
-    <link href="https://seed.bytedance.com/en/public_papers/embodiedswe-coding-agents-for-long-horizon-dexterous-robotics"/>
-    <id>fd051392f705bf3adc7442ee69ac7880</id>
-    <published>2026-09-23T12:00:00+00:00</published>
-    <updated>2026-09-23T12:00:00+00:00</updated>
-    <summary type="text">We study coding agents for long-horizon, dexterous robotics and ask whether their solutions can provide scalable supervision for learning general robot policies. To test this, we develop EMBODIEDSWE-BENCH, a simulation benchmark for coding agents spanning contact-rich manipulation, deformable objects, and long-horizon tasks requiring up to half an hour of continuous interaction. We find that frontier coding agents can solve complex long-horizon tasks and transfer prior solutions across both task</summary>
-    <category term="Robotics"/>
-  </entry>
-  <entry>
-    <title>NSP: Accelerating Variable-Length LLM Training via Nested Sequence Parallelism</title>
-    <link href="https://seed.bytedance.com/en/public_papers/nsp-accelerating-variable-length-llm-training-via-nested-sequence-parallelism"/>
-    <id>9d7a4137f2baeec7b9156a5793ff5d2e</id>
-    <published>2026-09-19T12:00:00+00:00</published>
-    <updated>2026-09-19T12:00:00+00:00</updated>
-    <summary type="text">Long-context LLM training on long-tailed corpora faces a central communication--balance tradeoff. Such sequence-length heterogeneity makes any single sequence-parallelism (SP) degree a poor fit for the workload: a small degree leaves the few long sequences badly imbalanced, while a large degree forces the many short sequences that dominate the workload to pay excessive communication. Existing dynamic-SP systems mix SP degrees within a batch, but to run several groups at once they partition the G</summary>
-    <category term="Distributed, Parallel, and Cluster Computing "/>
-  </entry>
-  <entry>
-    <title>Towards Full Pipeline FP8 Reinforcement Learning for LLMs</title>
-    <link href="https://seed.bytedance.com/en/public_papers/towards-full-pipeline-fp8-reinforcement-learning-for-llms"/>
-    <id>b1251e77814e89932d28f3aa9daeb4c9</id>
-    <published>2026-09-19T12:00:00+00:00</published>
-    <updated>2026-09-19T12:00:00+00:00</updated>
-    <summary type="text">Reinforcement learning (RL) has become a key technique for improving the reasoning and agentic abilities of large language models (LLMs). Although FP8 quantization can accelerate RL training, maintaining stability throughout an FP8 RL pipeline remains challenging. While previous works have focused on resolving train-inference mismatches using correction techniques like TIS, we reveal that full-pipeline FP8 RL still suffers from severe training instability, manifesting as anomalous mid-training e</summary>
-    <category term="Machine Learning"/>
-  </entry>
-  <entry>
-    <title>HarnessDev: Can LLMs Create and Evolve Their Own Agent Harness?</title>
-    <link href="https://seed.bytedance.com/en/public_papers/harnessdev-can-llms-create-and-evolve-their-own-agent-harness"/>
-    <id>e634a61dbac32a91331436a49a11ace4</id>
-    <published>2026-09-01T12:00:00+00:00</published>
-    <updated>2026-09-01T12:00:00+00:00</updated>
-    <summary type="text">As agents move from research prototypes to deployed tools, their capability increasingly depends on model-external execution infrastructure, commonly termed the agent harness. Changing this harness while holding model weights fixed can substantially alter task performance. Current agent evaluations typically report downstream performance under a chosen harness, leaving a model's ability to develop the harness itself comparatively underexplored. We introduce HarnessDev, a benchmark that shifts th</summary>
-    <category term="Software Engineering"/>
-  </entry>
-  <entry>
-    <title>Aspire: Can Models Self-Evolve from Vague Goals?</title>
-    <link href="https://seed.bytedance.com/en/public_papers/aspire-can-models-self-evolve-from-vague-goals"/>
-    <id>49a88d6a1493d396d4ba461be5be2719</id>
-    <published>2026-08-31T12:00:00+00:00</published>
-    <updated>2026-08-31T12:00:00+00:00</updated>
-    <summary type="text">Many important forms of human learning begin with a vague goal, such as &quot;become a better physicist&quot; or &quot;improve at research.&quot; Learners must interpret the goal, identify capability gaps, decide how to learn, and determine whether they have actually improved. In contrast, existing work on LLM self-evolution typically begins with tasks and evaluation metrics specified by humans, reducing self-evolution to optimizing an explicit objective rather than deciding what and how to learn. We introduce ASPI</summary>
-    <category term="Computation and Language"/>
-  </entry>
-  <entry>
-    <title>S³Gym: Can LLMs Turn Self-Testing and Self-Judging into Self-Improvement?</title>
-    <link href="https://seed.bytedance.com/en/public_papers/s-gym-can-llms-turn-self-testing-and-self-judging-into-self-improvement"/>
-    <id>f345fdad46e004e4d8d0aceabaa7488d</id>
-    <published>2026-08-31T12:00:00+00:00</published>
-    <updated>2026-08-31T12:00:00+00:00</updated>
-    <summary type="text">Large language models (LLMs) increasingly interact with external environments and accumulate substantial behavioral experience, yet existing agent benchmarks largely evaluate them as fixed policies. It therefore remains unclear whether an agent can actively test its behavior, judge the resulting experience, and use that experience to improve future decisions. We introduce \textbf{S\textsuperscript{3}Gym}, an interactive benchmark for evaluating LLM self-improvement through three coupled capabili</summary>
-    <category term="Computation and Language"/>
-  </entry>
-  <entry>
-    <title>Unfolding Scientific Papers into Multi-Turn Generation Trajectories for Continued Pre-Training</title>
-    <link href="https://seed.bytedance.com/en/public_papers/unfolding-scientific-papers-into-multi-turn-generation-trajectories-for-continued-pre-training"/>
-    <id>9b725289a5067801bfa5a586dce1142a</id>
-    <published>2026-08-26T12:00:00+00:00</published>
-    <updated>2026-08-26T12:00:00+00:00</updated>
-    <summary type="text">A recent line of synthetic-data work reconstructs the thinking behind existing text rather than rewriting the text itself, but it operates on short web passages, recovers only local thoughts, and leaves the structure of whole documents untouched. Scientific papers are written to a clear and largely uniform structure and make a natural substrate for lifting this paradigm to the document level. We present a pipeline that unfolds each paper into a multi-turn generation trajectory in which a teacher</summary>
-    <category term="Computation and Language"/>
-  </entry>
-  <entry>
-    <title>Chain-of-Experience for Continual LLM Improvement</title>
-    <link href="https://seed.bytedance.com/en/public_papers/chain-of-experience-for-continual-llm-improvement"/>
-    <id>c750fce0476ab90542e41a34d82b8a74</id>
-    <published>2026-08-18T12:00:00+00:00</published>
-    <updated>2026-08-18T12:00:00+00:00</updated>
-    <summary type="text">Humans continuously learn from experience, whereas conventional large language model (LLM) evaluations ignore the models' ability to improve through inference-time interaction. In this paper, we study how LLMs learn from iterative experience at test time, a setting we refer to as Chain-of-Experience (CoE), where models accumulate experiential traces through iterative interactions with self or environmental feedback to form a continual improvement loop beyond zero-shot inference. We instantiate C</summary>
-    <category term="Computation and Language"/>
-  </entry>
-  <entry>
-    <title>Harness-IF: Evaluating Instruction Following Across Instruction Surfaces in Coding Agents</title>
-    <link href="https://seed.bytedance.com/en/public_papers/harness-if-evaluating-instruction-following-across-instruction-surfaces-in-coding-agents"/>
-    <id>c37b0daada4363e6b85b83be1878fb9b</id>
-    <published>2026-08-12T12:00:00+00:00</published>
-    <updated>2026-08-12T12:00:00+00:00</updated>
-    <summary type="text">When a coding agent obeys a rule, it may simply have been going to do that anyway. Existing instruction-following benchmarks cannot tell the difference: they concentrate rules in the user turn, while coding-agent benchmarks emphasize final task success. We introduce Harness-IF, which scores operational rules one at a time from execution evidence: 60 realistic multi-turn coding items drawn from a 642-rule library, 256 rules receiving verdicts, placed on the five configurable surfaces a deployed a</summary>
-    <category term="Artificial Intelligence"/>
   </entry>
 </feed>

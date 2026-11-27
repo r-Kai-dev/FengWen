@@ -4,16 +4,26 @@
   <icon>https://news.aibase.com/favicon.ico</icon>
   <link href="https://news.aibase.com/zh/daily"/>
   <id>https://news.aibase.com/zh/daily</id>
-  <updated>2026-11-25T17:18:47.004060+00:00</updated>
+  <updated>2026-11-26T17:23:55.168794+00:00</updated>
   <author>
     <name>AIBase</name>
   </author>
   <entry>
+    <title>AI日报：蚂蚁百灵开源Ling-3.2-air；上海AI Lab开源Sage-Interaction；知乎 CEO 周源回应间接投资 DeepSeek</title>
+    <link href="https://news.aibase.com/zh/daily/32552"/>
+    <id>b780a3d51dc318ebe1528656732e3acb</id>
+    <published>2026-11-26T17:23:55.168794+00:00</published>
+    <updated>2026-11-26T17:23:55.168794+00:00</updated>
+    <summary type="text">1、蚂蚁百灵开源Ling-3.2-air，用55亿激活参数击穿复杂工作流落地瓶颈蚂蚁百灵开源的Ling-3.2-air以1240亿总参数、55亿激活的MoE架构，在代码仓库与自动化工作流基准上实现跨越式提升，兼顾性能与成本，直击多模态Agent落地痛点，是当前开源社区中极具性价比的工程化模型。谷歌开源评估框架与数据集值得肯定，但用户需警惕AI的认同可能只是自我回声。</summary>
+    <category term="AI Daily"/>
+    <category term="人工智能"/>
+  </entry>
+  <entry>
     <title>AI日报：MAGI-2携50毫秒级精准控镜震撼发布；百度开源文心5.5 Flash Preview；混元开源 Hy4 flash GGUF 量化权重</title>
     <link href="https://news.aibase.com/zh/daily/32529"/>
     <id>8c922c4a95ac8bf786afde9e75ae20ac</id>
-    <published>2026-11-25T17:18:47.004060+00:00</published>
-    <updated>2026-11-25T17:18:47.004060+00:00</updated>
+    <published>2026-11-26T03:23:55.192498+00:00</published>
+    <updated>2026-11-26T03:23:55.192498+00:00</updated>
     <summary type="text">1、告别“抽卡式”AI视频！此举降低应用开发分发门槛，推动AI生成工具向桌面软件演进，具有示范意义。</summary>
     <category term="AI Daily"/>
     <category term="人工智能"/>
@@ -22,8 +32,8 @@
     <title>AI日报：商汤开源SenseNova U1.6；GPT-6.2 Sol 全量登陆 ChatGPT；Anthropic推出Claude Ship测试版</title>
     <link href="https://news.aibase.com/zh/daily/32501"/>
     <id>7e98ab6cbe232b54b5a95d4743608a0e</id>
-    <published>2026-11-25T03:18:47.004518+00:00</published>
-    <updated>2026-11-25T03:18:47.004518+00:00</updated>
+    <published>2026-11-25T03:23:55.192913+00:00</published>
+    <updated>2026-11-25T03:23:55.192913+00:00</updated>
     <summary type="text">1、告别“抽卡式”AI绘图！其‘独立测试反哺主端’策略务实，但跨场景执行可靠性及第三方服务生态深度仍待验证。</summary>
     <category term="AI Daily"/>
     <category term="人工智能"/>
@@ -32,8 +42,8 @@
     <title>AI日报：谷歌给Gemini补上GIF生成功能；GLM-5.4悄然上线Coding Plan；MiniMax 拿内部模型开刀密码学</title>
     <link href="https://news.aibase.com/zh/daily/32476"/>
     <id>fc9c4bdc04473247ad6b622ec408e903</id>
-    <published>2026-11-24T03:18:47.025422+00:00</published>
-    <updated>2026-11-24T03:18:47.025422+00:00</updated>
+    <published>2026-11-24T03:23:55.193281+00:00</published>
+    <updated>2026-11-24T03:23:55.193281+00:00</updated>
     <summary type="text">1、谷歌给Gemini补上GIF生成功能，Omni1.2Flash掌勺、八国免费用户先用上谷歌在生成式AI领域持续发力，GIF生成功能降低动态内容创作门槛，由Omni1.2Flash高效驱动；同期发布Gemini4Neon瞄准专业场景，灵活定价覆盖不同需求，展现多模态与推理能力并进的战略。air-VL激活参数仅5.5B，本地部署且评测领先；flash支持1M上下文与证据核验；Pulse和MedGuard补强预防与合规，落地务实。</summary>
     <category term="AI Daily"/>
     <category term="人工智能"/>
@@ -42,8 +52,8 @@
     <title>AI日报：ChatGPT上线实时听写功能；谷歌主页新增AI搜索侧边栏；微信12月起强制要求AI短剧提交生成证明</title>
     <link href="https://news.aibase.com/zh/daily/32445"/>
     <id>c61d84dc5b892b7ddd6204df48966f6b</id>
-    <published>2026-11-21T03:18:47.025869+00:00</published>
-    <updated>2026-11-21T03:18:47.025869+00:00</updated>
+    <published>2026-11-21T03:23:55.193695+00:00</published>
+    <updated>2026-11-21T03:23:55.193695+00:00</updated>
     <summary type="text">1、ChatGPT语音输入大升级：上线实时听写功能，取消10分钟限制并全平台陆续推送OpenAI为ChatGPT新增实时听写功能，实现边说边转写并支持即时修改，大幅降低语音输入等待时间；同时取消10分钟限制，提升可靠性，且覆盖全平台，显著优化了语音交互体验，值得肯定。项目处于早期，最早明年底推出，与OpenAI、Anthropic、Meta等展开竞争，市场格局进一步升温。</summary>
     <category term="AI Daily"/>
     <category term="人工智能"/>
@@ -52,8 +62,8 @@
     <title>AI日报：火山上线SeedRealtime 1.0 API；腾讯大幅削减元宝投入；OpenAI首款AI硬件或年底出货</title>
     <link href="https://news.aibase.com/zh/daily/32414"/>
     <id>110cdb61b656a2223d08da8858fcd991</id>
-    <published>2026-11-20T03:18:47.026270+00:00</published>
-    <updated>2026-11-20T03:18:47.026270+00:00</updated>
+    <published>2026-11-19T00:00:00+00:00</published>
+    <updated>2026-11-19T00:00:00+00:00</updated>
     <summary type="text">1、火山引擎上线豆包实时音视频通话模型SeedRealtime1.0API火山引擎正式推出豆包实时音视频通话模型SeedRealtime1.0的API服务，采用端到端统一建模，打破传统ASRVLMTTS级联瓶颈，实现边看边听边说的实时多模态交互，为智能助手、实时陪伴等场景提供更自然流畅的响应能力。8、DeepSeek调整API定价策略:服务端搜索与网页抓取正式免除单独计费该策略调整体现了大模型平台从增值服务转向基础能力整合的定价思路，有效压缩了联网智能体应用的多轮检索成本，对开发者生态具有积极激励作用。</summary>
     <category term="AI Daily"/>
     <category term="人工智能"/>
@@ -195,16 +205,6 @@
     <published>2026-10-30T00:00:00+00:00</published>
     <updated>2026-10-30T00:00:00+00:00</updated>
     <summary type="text">1、百度升级AI搜索及搜索AIAPI，调用价格低至4.9元/千次百度将AI搜索从问答工具向任务交付与实时交互延伸，覆盖170余种场景，GUI数据规模提升5倍，显示其构建服务生态意图；API低至4.9元/千次，降低开发者门槛，有望加速B端落地。8、英伟达发布语音转录大模型Nemotron3.5Transcribe，8人同时抢话也能精准识别英伟达开源Nemotron3.5Transcribe，采用MoE架构，340亿总参数/43亿激活，支持40语种转录、31语种互译、8说话人分离，在OpenASR等评测中WER领先，为语音技术生态提供高精度基座。</summary>
-    <category term="AI Daily"/>
-    <category term="人工智能"/>
-  </entry>
-  <entry>
-    <title>AI日报：混元Hy4、Hy4flash将发布；Claude Code上线全新环境变量；智元发布具身智能原生OS灵渠1.0</title>
-    <link href="https://news.aibase.com/zh/daily/31964"/>
-    <id>e4c6909de30e08da4a0b1bf4184f1592</id>
-    <published>2026-10-29T00:00:00+00:00</published>
-    <updated>2026-10-29T00:00:00+00:00</updated>
-    <summary type="text">1、腾讯混元Hy4、Hy4flash即将发布，模型能力、思维链效率全面提升腾讯混元Hy4在长程任务、思维链效率上全面升级，并首次引入视觉理解，补足多模态能力；Hy4flash主打性价比，通过Co-Design高频迭代，显示开源与落地双线并进，后续需关注实测表现。但暂不支持解绑，积分使用细节与后续产品扩展仍需持续关注。</summary>
     <category term="AI Daily"/>
     <category term="人工智能"/>
   </entry>
