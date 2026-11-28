@@ -4,10 +4,19 @@
   <icon>https://www.lmsys.org/images/logo-v2.png</icon>
   <link href="https://lmsys.org/blog"/>
   <id>https://lmsys.org/blog</id>
-  <updated>2026-11-23T00:00:00+00:00</updated>
+  <updated>2026-11-27T00:00:00+00:00</updated>
   <author>
     <name>LMSYS</name>
   </author>
+  <entry>
+    <title>SGLang on Intel Xeon CPUs and Intel GPUs as First-Class Platforms: Execution Paths and Low-Precision Inference</title>
+    <link href="https://lmsys.org/blog/2026-11-27-sglang-intel"/>
+    <id>1e06a91cacba8fb190c3fd27e4a04a92</id>
+    <published>2026-11-27T00:00:00+00:00</published>
+    <updated>2026-11-27T00:00:00+00:00</updated>
+    <summary type="text">Architecture-specific execution paths for Intel Xeon CPUs and Intel GPUs in SGLang, including AMX, attention and MoE kernels, graph execution, and packed MXFP4 expert weights.</summary>
+    <category term="news"/>
+  </entry>
   <entry>
     <title>Toward the Decode Limit: ERNIE 5.5 Flash at 1074 tokens/s on SGLang</title>
     <link href="https://lmsys.org/blog/2026-11-23-ernie55-flash-low-latency"/>

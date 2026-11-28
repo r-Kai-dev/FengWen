@@ -4,232 +4,226 @@
   <icon>https://learnprompt.github.io/ai-news-radar/assets/logo.svg</icon>
   <link href="https://learnprompt.github.io/ai-news-radar/data/daily-brief.json"/>
   <id>https://learnprompt.github.io/ai-news-radar/data/daily-brief.json</id>
-  <updated>2026-11-27T01:01:18.146328+00:00</updated>
+  <updated>2026-11-27T20:23:14+00:00</updated>
   <author>
     <name>AI News Radar</name>
   </author>
   <entry>
-    <title>Anthropic 面试不考手写代码了：AI 时代工程师的价值，改按“实际影响”称重</title>
-    <link href="https://www.aibase.com/news/32558"/>
-    <id>6b8eef97bb564c7ec53ac7afcb716f7e</id>
-    <published>2026-11-27T01:01:18.146328+00:00</published>
-    <updated>2026-11-27T01:01:18.146328+00:00</updated>
-    <summary type="text">Score: 0.768\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
-    <category term="行业动态"/>
-    <category term="high_ai_relevance"/>
-    <category term="high_importance"/>
-    <category term="industry"/>
-  </entry>
-  <entry>
-    <title>跟 AI 聊一句花多少钱？DeepSeek 灰度测试“消耗额度”，把账单摊在你面前</title>
-    <link href="https://www.aibase.com/news/32557"/>
-    <id>5fa983a6b35a3894d636f767c0704958</id>
-    <published>2026-11-27T01:01:18.146328+00:00</published>
-    <updated>2026-11-27T01:01:18.146328+00:00</updated>
-    <summary type="text">Score: 0.768\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
-    <category term="行业动态"/>
-    <category term="high_ai_relevance"/>
-    <category term="high_importance"/>
-    <category term="industry"/>
-  </entry>
-  <entry>
-    <title>AI 让自主托管重新变得有趣</title>
-    <link href="https://janlukas.blog/posts/ai-self-hosting"/>
-    <id>0d3ccedb88abe22cb8a6ff61e4bd0abf</id>
-    <published>2026-11-26T21:47:45+00:00</published>
-    <updated>2026-11-26T21:47:45+00:00</updated>
-    <summary type="text">Score: 0.567\nSources: 3 (Buzzing)\nImportance: 多源热议</summary>
-    <category term="多源热议"/>
-    <category term="multi_source"/>
-    <category term="multi_source"/>
-  </entry>
-  <entry>
-    <title>美国四家公司高被引AI科学家对比 / Top-cited AI scientists at four US companies compared</title>
-    <link href="https://topcitedscientists.com/figures/ai-at-four-us-companies"/>
-    <id>770edc655e551b0c8cbb712070641513</id>
-    <published>2026-11-26T19:44:31+00:00</published>
-    <updated>2026-11-26T19:44:31+00:00</updated>
-    <summary type="text">Score: 0.533\nSources: 2 (Zeli)\nImportance: 值得关注</summary>
+    <title>Prospero：轻量不臃肿的原生 AI 编程框架，基于 ImGui / Prospero: Bloat-free, native AI coding harness with ImGui</title>
+    <link href="https://github.com/skeeto/prospero"/>
+    <id>04f18981a8c55f229b60e02ba751fd4e</id>
+    <published>2026-11-27T20:23:14+00:00</published>
+    <updated>2026-11-27T20:23:14+00:00</updated>
+    <summary type="text">Score: 0.535\nSources: 2 (Zeli)\nImportance: 值得关注</summary>
     <category term="值得关注"/>
     <category term="multi_source"/>
     <category term="watch"/>
   </entry>
   <entry>
-    <title>追踪被人工智能治愈的疾病</title>
-    <link href="https://diseasescuredbyai.com"/>
-    <id>f99ea8edc4a6b2a6b514e8514c225ebb</id>
-    <published>2026-11-26T17:16:41+00:00</published>
-    <updated>2026-11-26T17:16:41+00:00</updated>
+    <title>各州起诉SpaceX，以阻止Grok生成儿童色情图像和报复性色情内容</title>
+    <link href="https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform"/>
+    <id>450df2e1ff7fef3ef17d916dac9e8633</id>
+    <published>2026-11-27T19:42:25+00:00</published>
+    <updated>2026-11-27T19:42:25+00:00</updated>
+    <summary type="text">Score: 0.564\nSources: 3 (Buzzing)\nImportance: 多源热议</summary>
+    <category term="多源热议"/>
+    <category term="multi_source"/>
+    <category term="multi_source"/>
+  </entry>
+  <entry>
+    <title>订阅者称害怕AI让大脑变笨，外包思考省力却无成就感</title>
+    <link href="https://thesoapbox.email/archive/3"/>
+    <id>ece7d103907fdd7c0125a8f94f8da750</id>
+    <published>2026-11-27T17:45:31+00:00</published>
+    <updated>2026-11-27T17:45:31+00:00</updated>
+    <summary type="text">Score: 0.531\nSources: 2 (Buzzing)\nImportance: 值得关注</summary>
+    <category term="值得关注"/>
+    <category term="multi_source"/>
+    <category term="watch"/>
+  </entry>
+  <entry>
+    <title>Depost AI — 能学习什么对你的品牌有效的 LinkedIn AI Agent / Depost AI — The LinkedIn AI agent that learns what works for your brand</title>
+    <link href="https://www.producthunt.com/products/depost-ai"/>
+    <id>6b0f7ff94fd5df3ff3c01398351341ed</id>
+    <published>2026-11-27T15:09:01.804000+00:00</published>
+    <updated>2026-11-27T15:09:01.804000+00:00</updated>
+    <summary type="text">Score: 0.593\nSources: 2 (Product Hunt)\nImportance: 值得关注</summary>
+    <category term="值得关注"/>
+    <category term="multi_source"/>
+    <category term="watch"/>
+  </entry>
+  <entry>
+    <title>Prosed AI 2.0 + MCP — 把公司的文字内容，汇编成一本书 / Prosed AI 2.0 + MCP — Your company's words, assembled into a book</title>
+    <link href="https://www.producthunt.com/products/prosed-turn-your-content-into-a-book"/>
+    <id>d26ed8333f76448c8573d49eb9ccd535</id>
+    <published>2026-11-27T15:09:01.804000+00:00</published>
+    <updated>2026-11-27T15:09:01.804000+00:00</updated>
+    <summary type="text">Score: 0.593\nSources: 2 (Product Hunt)\nImportance: 值得关注</summary>
+    <category term="值得关注"/>
+    <category term="multi_source"/>
+    <category term="watch"/>
+  </entry>
+  <entry>
+    <title>Spark AI — 面向数据中心的 AI 原生审批与尽职调查服务 / Spark AI — AI-native permitting &amp; diligence services for data centers</title>
+    <link href="https://www.producthunt.com/products/spark-ai-7"/>
+    <id>2cf31c08f84203e1f94bc116e4b6f3c0</id>
+    <published>2026-11-27T15:09:01.804000+00:00</published>
+    <updated>2026-11-27T15:09:01.804000+00:00</updated>
+    <summary type="text">Score: 0.582\nSources: 2 (Product Hunt)\nImportance: 值得关注</summary>
+    <category term="值得关注"/>
+    <category term="multi_source"/>
+    <category term="watch"/>
+  </entry>
+  <entry>
+    <title>Claude 能写代码也能审批合并了：Anthropic 拆开职责防“自审自批”，PR 合并量 3 个月翻倍</title>
+    <link href="https://www.aibase.com/news/32580"/>
+    <id>510ffa23125aab00dc426d019f1f0d7e</id>
+    <published>2026-11-27T15:05:27.039160+00:00</published>
+    <updated>2026-11-27T15:05:27.039160+00:00</updated>
+    <summary type="text">Score: 0.745\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
+    <category term="行业动态"/>
+    <category term="high_ai_relevance"/>
+    <category term="industry"/>
+  </entry>
+  <entry>
+    <title>GPT 6.2 Astra 解开了历史之谜</title>
+    <link href="https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical"/>
+    <id>cb2cc2b788ccd826acc4bd4c5489ddad</id>
+    <published>2026-11-27T15:03:17+00:00</published>
+    <updated>2026-11-27T15:03:17+00:00</updated>
     <summary type="text">Score: 0.529\nSources: 2 (Buzzing)\nImportance: 值得关注</summary>
     <category term="值得关注"/>
     <category term="multi_source"/>
     <category term="watch"/>
   </entry>
   <entry>
-    <title>Grand Theft Auto VI 证明效率为何不是美德 / Grand Theft Auto VI proves why efficiency isn’t a virtue</title>
-    <link href="https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue"/>
-    <id>3ac385e01f3718041f050d7ab0726724</id>
-    <published>2026-11-26T16:00:00+00:00</published>
-    <updated>2026-11-26T16:00:00+00:00</updated>
-    <summary type="text">Score: 0.627\nSources: 2 (Curated Media)\nImportance: 值得关注</summary>
+    <title>“Kimi for Science”：更多科学构想，化为现实</title>
+    <link href="https://www.kimi.ai/news/kimi-for-science-program"/>
+    <id>d81d1cff16896b21d130a6976b78260d</id>
+    <published>2026-11-27T12:03:11+00:00</published>
+    <updated>2026-11-27T12:03:11+00:00</updated>
+    <summary type="text">Score: 0.524\nSources: 2 (Buzzing)\nImportance: 值得关注</summary>
     <category term="值得关注"/>
     <category term="multi_source"/>
     <category term="watch"/>
   </entry>
   <entry>
-    <title>点几下就能订，退订却得绕回原路：德国消保机构把 OpenAI 告上法庭</title>
-    <link href="https://www.aibase.com/news/32556"/>
-    <id>bfadef0e879d1737487a31bea19b9114</id>
-    <published>2026-11-26T15:17:06.026914+00:00</published>
-    <updated>2026-11-26T15:17:06.026914+00:00</updated>
-    <summary type="text">Score: 0.744\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
+    <title>披萨历史：AI agent无卡支付成为英国首例 / Pizza history: AI agent's cardless purchase is a first for UK</title>
+    <link href="https://news.ycombinator.com/item?id=50665732"/>
+    <id>9c457a01046d2213013cd3293f92ed65</id>
+    <published>2026-11-27T11:41:11+00:00</published>
+    <updated>2026-11-27T11:41:11+00:00</updated>
+    <summary type="text">Score: 0.515\nSources: 2 (NewsNow)\nImportance: 值得关注</summary>
+    <category term="值得关注"/>
+    <category term="multi_source"/>
+    <category term="watch"/>
+  </entry>
+  <entry>
+    <title>数学家担心，人工智能即将使网络安全形同虚设</title>
+    <link href="https://www.thetimes.com/uk/technology-uk/article/ai-making-online-security-useless-smr73d3n8"/>
+    <id>29f0da734aba29702e4a887d4818aea7</id>
+    <published>2026-11-27T11:09:04+00:00</published>
+    <updated>2026-11-27T11:09:04+00:00</updated>
+    <summary type="text">Score: 0.529\nSources: 2 (Buzzing)\nImportance: 值得关注</summary>
+    <category term="值得关注"/>
+    <category term="multi_source"/>
+    <category term="watch"/>
+  </entry>
+  <entry>
+    <title>30B 击败 120B！Sakana AI 发布 Namazu Small：以 3B 激活参数终结企业级 AI 的“算力焦虑”</title>
+    <link href="https://www.aibase.com/news/32579"/>
+    <id>c33cd0bcb2ab2e22e7a90d1044cd623c</id>
+    <published>2026-11-27T09:43:22.077978+00:00</published>
+    <updated>2026-11-27T09:43:22.077978+00:00</updated>
+    <summary type="text">Score: 0.733\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
     <category term="行业动态"/>
     <category term="high_ai_relevance"/>
     <category term="industry"/>
   </entry>
   <entry>
-    <title>QA.tech MCP — 在 IDE 里用 QA Agent 验证每一次改动 / QA.tech MCP — Verify every change from your IDE with QA agents</title>
-    <link href="https://www.producthunt.com/products/qa-tech"/>
-    <id>4e5f3c0b20bdb6cde0b498ff77fe4c21</id>
-    <published>2026-11-26T14:54:07.954000+00:00</published>
-    <updated>2026-11-26T14:54:07.954000+00:00</updated>
-    <summary type="text">Score: 0.594\nSources: 2 (Product Hunt)\nImportance: 值得关注</summary>
-    <category term="值得关注"/>
-    <category term="multi_source"/>
-    <category term="watch"/>
-  </entry>
-  <entry>
-    <title>Transept AI — 用你自己的声音翻译你的书，并证明你的作者身份 / Transept AI — Translate your book in your own voice and prove authorship</title>
-    <link href="https://www.producthunt.com/products/transept-ai"/>
-    <id>aaca3153124d81c25c9e6ae6354c7442</id>
-    <published>2026-11-26T14:54:07.954000+00:00</published>
-    <updated>2026-11-26T14:54:07.954000+00:00</updated>
-    <summary type="text">Score: 0.587\nSources: 2 (Product Hunt)\nImportance: 值得关注</summary>
-    <category term="值得关注"/>
-    <category term="multi_source"/>
-    <category term="watch"/>
-  </entry>
-  <entry>
-    <title>推出面向 AMD Ryzen 和 Radeon 的 llama.cpp 基准测试面板 / Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon</title>
-    <link href="https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"/>
-    <id>1efef27431b80c473b83d3ee213b29ed</id>
-    <published>2026-11-26T11:37:17+00:00</published>
-    <updated>2026-11-26T11:37:17+00:00</updated>
-    <summary type="text">Score: 0.834\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
-    <category term="官方更新"/>
-    <category term="official_source"/>
+    <title>90天从空地到算力巨兽！SpaceX 狂砸240亿美元自建“能源孤岛”</title>
+    <link href="https://www.aibase.com/news/32574"/>
+    <id>7db57424b88716ecae38e2fc92e8bfad</id>
+    <published>2026-11-27T09:43:22.077978+00:00</published>
+    <updated>2026-11-27T09:43:22.077978+00:00</updated>
+    <summary type="text">Score: 0.733\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
+    <category term="行业动态"/>
     <category term="high_ai_relevance"/>
-    <category term="high_importance"/>
-    <category term="official"/>
+    <category term="industry"/>
   </entry>
   <entry>
-    <title>谷歌将要求人工智能代理使用其MCP服务器。其中Gmail代理无法发送电子邮件</title>
-    <link href="https://techstackups.com/articles/google-workspace-ai-agents-mcp"/>
-    <id>561536c6c20234d114830ed240a02962</id>
-    <published>2026-11-26T09:44:23+00:00</published>
-    <updated>2026-11-26T09:44:23+00:00</updated>
-    <summary type="text">Score: 0.557\nSources: 3 (Buzzing)\nImportance: 多源热议</summary>
+    <title>JetBrains 调查近 3 万开发者：96% 已在用 AI 工具，但 46% 感到对代码的归属感下降</title>
+    <link href="https://www.aibase.com/news/32577"/>
+    <id>d7a1ef69dbcac2d1fe1d7d464c64e7a4</id>
+    <published>2026-11-27T09:43:22.077978+00:00</published>
+    <updated>2026-11-27T09:43:22.077978+00:00</updated>
+    <summary type="text">Score: 0.733\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
+    <category term="行业动态"/>
+    <category term="high_ai_relevance"/>
+    <category term="industry"/>
+  </entry>
+  <entry>
+    <title>SAP 被曝拟裁至少 1 万人押注“AI 优先”：波及全球 9% 员工，重点砍产品与工程和销售</title>
+    <link href="https://www.aibase.com/news/32571"/>
+    <id>1888356b08d4034aeebd97a986fa02a0</id>
+    <published>2026-11-27T09:43:22.077978+00:00</published>
+    <updated>2026-11-27T09:43:22.077978+00:00</updated>
+    <summary type="text">Score: 0.733\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
+    <category term="行业动态"/>
+    <category term="high_ai_relevance"/>
+    <category term="industry"/>
+  </entry>
+  <entry>
+    <title>告别“拓扑地狱”与“贴图废片”！腾讯混元发布 Hy3D 3.6，原生 3D 生成直击专业管线痛点</title>
+    <link href="https://www.aibase.com/news/32569"/>
+    <id>eb9dceb2ad162ca3c58a22e072994ca0</id>
+    <published>2026-11-27T09:43:22.077978+00:00</published>
+    <updated>2026-11-27T09:43:22.077978+00:00</updated>
+    <summary type="text">Score: 0.733\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
+    <category term="行业动态"/>
+    <category term="high_ai_relevance"/>
+    <category term="industry"/>
+  </entry>
+  <entry>
+    <title>日本最大电力公司JERA联手五大科技巨头，欲在发电厂旁“就地”共建AI数据中心</title>
+    <link href="https://www.aibase.com/news/32572"/>
+    <id>672ee8fb84ccd592b80fe072db36c8cc</id>
+    <published>2026-11-27T09:43:22.077978+00:00</published>
+    <updated>2026-11-27T09:43:22.077978+00:00</updated>
+    <summary type="text">Score: 0.733\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
+    <category term="行业动态"/>
+    <category term="high_ai_relevance"/>
+    <category term="industry"/>
+  </entry>
+  <entry>
+    <title>月之暗面开放 Kimi 科研支持计划：面向自然科学与工程学科，送 API 额度和技术支持</title>
+    <link href="https://www.aibase.com/news/32570"/>
+    <id>d61cb875da46d91efbefb0c42aaba945</id>
+    <published>2026-11-27T09:43:22.077978+00:00</published>
+    <updated>2026-11-27T09:43:22.077978+00:00</updated>
+    <summary type="text">Score: 0.733\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
+    <category term="行业动态"/>
+    <category term="high_ai_relevance"/>
+    <category term="industry"/>
+  </entry>
+  <entry>
+    <title>克劳德破坏SOTA机器学习研究任务</title>
+    <link href="https://twitter.com/RealAstropulse/status/2126119408997466389"/>
+    <id>b020375f53915d32ce4358e32319b4ad</id>
+    <published>2026-11-27T08:28:08+00:00</published>
+    <updated>2026-11-27T08:28:08+00:00</updated>
+    <summary type="text">Score: 0.539\nSources: 3 (Buzzing)\nImportance: 多源热议</summary>
     <category term="多源热议"/>
     <category term="multi_source"/>
     <category term="multi_source"/>
   </entry>
   <entry>
-    <title>Anthropic CEO驳“让渡自由意志”指责：把治理权交给 AI 是坏主意，同行全在喊口号</title>
-    <link href="https://www.aibase.com/news/32549"/>
-    <id>a87166a0600d6f1a301666f4a003ca3e</id>
-    <published>2026-11-26T09:37:20.482643+00:00</published>
-    <updated>2026-11-26T09:37:20.482643+00:00</updated>
-    <summary type="text">Score: 0.732\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
-    <category term="行业动态"/>
-    <category term="high_ai_relevance"/>
-    <category term="industry"/>
-  </entry>
-  <entry>
-    <title>MiniMax 旗下 Talkie 因涉黄被下架，AI 陪伴赛道迎来最严监管大考</title>
-    <link href="https://www.aibase.com/news/32554"/>
-    <id>d73849c8a01e0967003fd6136943f4da</id>
-    <published>2026-11-26T09:37:20.482643+00:00</published>
-    <updated>2026-11-26T09:37:20.482643+00:00</updated>
-    <summary type="text">Score: 0.732\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
-    <category term="行业动态"/>
-    <category term="high_ai_relevance"/>
-    <category term="industry"/>
-  </entry>
-  <entry>
-    <title>SpaceX 算力降价两至三成出租：大客户 Anthropic 的 5 万卡合同续约存变数</title>
-    <link href="https://www.aibase.com/news/32553"/>
-    <id>1d678e1dbfd833e1ac5df559d13b6a97</id>
-    <published>2026-11-26T09:37:20.482643+00:00</published>
-    <updated>2026-11-26T09:37:20.482643+00:00</updated>
-    <summary type="text">Score: 0.732\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
-    <category term="行业动态"/>
-    <category term="high_ai_relevance"/>
-    <category term="industry"/>
-  </entry>
-  <entry>
-    <title>上海AI Lab开源Sage-Interaction，以1. 29 秒极致延迟重塑全双工交互新范式</title>
-    <link href="https://www.aibase.com/news/32551"/>
-    <id>043590d1efbf0d8909cd49383d29731f</id>
-    <published>2026-11-26T09:37:20.482643+00:00</published>
-    <updated>2026-11-26T09:37:20.482643+00:00</updated>
-    <summary type="text">Score: 0.732\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
-    <category term="行业动态"/>
-    <category term="high_ai_relevance"/>
-    <category term="industry"/>
-  </entry>
-  <entry>
-    <title>不换模型也能吐字快 4.2 倍：腾讯混元开源草稿模型 DFly2，专给 Hy4 flash 提速</title>
-    <link href="https://www.aibase.com/news/32555"/>
-    <id>21d2aab6a54c2dfa82bdd72626f13cf7</id>
-    <published>2026-11-26T09:37:20.482643+00:00</published>
-    <updated>2026-11-26T09:37:20.482643+00:00</updated>
-    <summary type="text">Score: 0.732\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
-    <category term="行业动态"/>
-    <category term="high_ai_relevance"/>
-    <category term="industry"/>
-  </entry>
-  <entry>
-    <title>OpenAI 可能已进入成本控制模式</title>
-    <link href="https://micjm.com/blog/openai-is-in-cost-control-mode"/>
-    <id>4a10ac688f18ee284a0e22f86371c5f8</id>
-    <published>2026-11-26T07:33:12+00:00</published>
-    <updated>2026-11-26T07:33:12+00:00</updated>
-    <summary type="text">Score: 0.561\nSources: 3 (Buzzing)\nImportance: 多源热议</summary>
-    <category term="多源热议"/>
-    <category term="multi_source"/>
-    <category term="multi_source"/>
-  </entry>
-  <entry>
-    <title>Moat：您的 OpenRouter 替代方案</title>
-    <link href="https://commandcode.ai/moat"/>
-    <id>b4055abe846fbcb60e5b6e363fdb84e3</id>
-    <published>2026-11-26T06:32:48+00:00</published>
-    <updated>2026-11-26T06:32:48+00:00</updated>
-    <summary type="text">Score: 0.515\nSources: 2 (Buzzing)\nImportance: 值得关注</summary>
-    <category term="值得关注"/>
-    <category term="multi_source"/>
-    <category term="watch"/>
-  </entry>
-  <entry>
-    <title>基于 Nemotron 3.5 Parse：开放数据、微调与更快的推理 / Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference</title>
-    <link href="https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin"/>
-    <id>68444ca47a68eb4735b87bf66e2c1b4e</id>
-    <published>2026-11-26T05:05:36+00:00</published>
-    <updated>2026-11-26T05:05:36+00:00</updated>
-    <summary type="text">Score: 0.815\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
-    <category term="官方更新"/>
-    <category term="official_source"/>
-    <category term="high_ai_relevance"/>
-    <category term="high_importance"/>
-    <category term="official"/>
-  </entry>
-  <entry>
-    <title>OpenAI 削减 GPT-6.2 的使用量：Astra 达到使用上限的速度加快了 40%，Sol 加快了 25%</title>
-    <link href="https://twitter.com/thsottiaux/status/2125784147889393806"/>
-    <id>8617b321bbc65dab2102b34bd41ed902</id>
-    <published>2026-11-26T03:36:58+00:00</published>
-    <updated>2026-11-26T03:36:58+00:00</updated>
-    <summary type="text">Score: 0.528\nSources: 3 (Buzzing)\nImportance: 多源热议</summary>
+    <title>那个你的AI在背后议论你的群聊</title>
+    <link href="https://construct22.com"/>
+    <id>57e1134d8b955359da5dfb00666ab584</id>
+    <published>2026-11-27T06:44:34+00:00</published>
+    <updated>2026-11-27T06:44:34+00:00</updated>
+    <summary type="text">Score: 0.534\nSources: 3 (Buzzing)\nImportance: 多源热议</summary>
     <category term="多源热议"/>
     <category term="multi_source"/>
     <category term="multi_source"/>
