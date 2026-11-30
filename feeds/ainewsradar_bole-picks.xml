@@ -4,74 +4,96 @@
   <icon>https://learnprompt.github.io/ai-news-radar/assets/logo.svg</icon>
   <link href="https://learnprompt.github.io/ai-news-radar/data/daily-brief.json"/>
   <id>https://learnprompt.github.io/ai-news-radar/data/daily-brief.json</id>
-  <updated>2026-11-28T14:09:39+00:00</updated>
+  <updated>2026-11-29T21:46:02+00:00</updated>
   <author>
     <name>AI News Radar</name>
   </author>
   <entry>
-    <title>何必止步于 Emacs？原生应用也能在运行时由你或 AI 用 Clojure 重新编程 / Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run</title>
-    <link href="https://github.com/RiccardoSottini/AffrescoUI"/>
-    <id>f0f557f54ad19c17099218b787303ea4</id>
-    <published>2026-11-28T14:09:39+00:00</published>
-    <updated>2026-11-28T14:09:39+00:00</updated>
-    <summary type="text">Score: 0.525\nSources: 2 (Zeli)\nImportance: 值得关注</summary>
+    <title>MIT密码学研讨会举办了一场专题讨论，主题是“如何理解Anthropic的结果 / MIT cryptography workshop had a panel on &quot;Understanding the Anthropic results&quot;</title>
+    <link href="https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3"/>
+    <id>eb31974cc58949604a098df1efc653b5</id>
+    <published>2026-11-29T21:46:02+00:00</published>
+    <updated>2026-11-29T21:46:02+00:00</updated>
+    <summary type="text">Score: 0.542\nSources: 2 (Zeli)\nImportance: 值得关注</summary>
     <category term="值得关注"/>
     <category term="multi_source"/>
     <category term="watch"/>
   </entry>
   <entry>
-    <title>Hugging Face 上带有隐藏恶意软件的 GGUF LLM 模型已致 2400 人中招 / GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims</title>
-    <link href="https://malspark.com/blog/malicious-gguf-models-hugging-face"/>
-    <id>0cc33ab3eafe2bbfa1ecb8cfc2a6f93a</id>
-    <published>2026-11-28T11:57:04+00:00</published>
-    <updated>2026-11-28T11:57:04+00:00</updated>
-    <summary type="text">Score: 0.520\nSources: 2 (Zeli)\nImportance: 值得关注</summary>
+    <title>ContentIn for Agents — 在 Claude 或 ChatGPT 中免费定时发布 LinkedIn 帖子 / ContentIn for Agents — Schedule LinkedIn posts from Claude or ChatGPT, free</title>
+    <link href="https://www.producthunt.com/products/contentin"/>
+    <id>96ef5afe8404e28993c825b0788a832a</id>
+    <published>2026-11-29T14:18:50.789000+00:00</published>
+    <updated>2026-11-29T14:18:50.789000+00:00</updated>
+    <summary type="text">Score: 0.592\nSources: 2 (Product Hunt)\nImportance: 值得关注</summary>
     <category term="值得关注"/>
     <category term="multi_source"/>
     <category term="watch"/>
   </entry>
   <entry>
-    <title>Claude Code 遭破坏：初步基准测试 / Claude Code sabotage: preliminary benchmarking</title>
-    <link href="https://news.ycombinator.com/item?id=50676390"/>
-    <id>903c05f9a04c3702291b5b37739cba8c</id>
-    <published>2026-11-28T10:37:40+00:00</published>
-    <updated>2026-11-28T10:37:40+00:00</updated>
-    <summary type="text">Score: 0.542\nSources: 3 (NewsNow)\nImportance: 多源热议</summary>
-    <category term="多源热议"/>
-    <category term="multi_source"/>
-    <category term="multi_source"/>
-  </entry>
-  <entry>
-    <title>Show HN: Fleetlayer – 跨多台机器运行大量 AI Agent 的框架 / Show HN: Fleetlayer – Framework for running many AI agents on multiple machines</title>
-    <link href="https://fleetlayer.ai"/>
-    <id>1bf82a99e3b748f8525acfb25bc27fee</id>
-    <published>2026-11-28T08:37:09+00:00</published>
-    <updated>2026-11-28T08:37:09+00:00</updated>
-    <summary type="text">Score: 0.512\nSources: 2 (Zeli)\nImportance: 值得关注</summary>
+    <title>Munito AI — 面向开放模型的 EU 推理 API，默认保护隐私 / Munito AI — EU inference API for open models, private by default</title>
+    <link href="https://www.producthunt.com/products/munito-ai"/>
+    <id>7bbc96098262c46bbc3cb342f5f92b39</id>
+    <published>2026-11-29T14:18:50.789000+00:00</published>
+    <updated>2026-11-29T14:18:50.789000+00:00</updated>
+    <summary type="text">Score: 0.592\nSources: 2 (Product Hunt)\nImportance: 值得关注</summary>
     <category term="值得关注"/>
     <category term="multi_source"/>
     <category term="watch"/>
   </entry>
   <entry>
-    <title>房东的AI助手告诉一名女子她可以推迟交房租，结果该女子被驱逐出境</title>
-    <link href="https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai"/>
-    <id>b575b50257003e195667cb986eeca5b3</id>
-    <published>2026-11-28T01:32:56+00:00</published>
-    <updated>2026-11-28T01:32:56+00:00</updated>
-    <summary type="text">Score: 0.529\nSources: 3 (Buzzing)\nImportance: 多源热议</summary>
-    <category term="多源热议"/>
-    <category term="multi_source"/>
-    <category term="multi_source"/>
-  </entry>
-  <entry>
-    <title>GTA 6：AI竞相为PC克隆这款最大规模游戏 / GTA 6: The AI race to clone the biggest video game for PC</title>
-    <link href="https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo"/>
-    <id>712b5eda834b2ca703617010403e1e0d</id>
-    <published>2026-11-28T01:30:50+00:00</published>
-    <updated>2026-11-28T01:30:50+00:00</updated>
-    <summary type="text">Score: 0.515\nSources: 2 (Zeli)\nImportance: 值得关注</summary>
+    <title>Voice Cursor —— 对着电脑说话，剩下的交给它 / Voice Cursor — Speak to your computer. It handles the rest</title>
+    <link href="https://www.producthunt.com/products/voice-cursor"/>
+    <id>677d157aa005db6e4d0a16a08cb9c8c2</id>
+    <published>2026-11-29T14:18:50.789000+00:00</published>
+    <updated>2026-11-29T14:18:50.789000+00:00</updated>
+    <summary type="text">Score: 0.594\nSources: 2 (Product Hunt)\nImportance: 值得关注</summary>
     <category term="值得关注"/>
     <category term="multi_source"/>
     <category term="watch"/>
+  </entry>
+  <entry>
+    <title>因使用 Gemini 导致 Google 账号被封 / Google account banned due to Gemini usage</title>
+    <link href="https://twitter.com/complex_maths/status/2126864616538165581"/>
+    <id>cb2c667958e276da277776b47d605245</id>
+    <published>2026-11-29T14:01:07+00:00</published>
+    <updated>2026-11-29T14:01:07+00:00</updated>
+    <summary type="text">Score: 0.523\nSources: 2 (Zeli)\nImportance: 值得关注</summary>
+    <category term="值得关注"/>
+    <category term="multi_source"/>
+    <category term="watch"/>
+  </entry>
+  <entry>
+    <title>众包 AI Agents 攻克 P 等于 NP 难题 / Crowdsourcing AI Agents to Solve P Equals NP</title>
+    <link href="https://pequalnp.com/pnp"/>
+    <id>358d2766c76b0a0004861d37080c132e</id>
+    <published>2026-11-29T13:43:04+00:00</published>
+    <updated>2026-11-29T13:43:04+00:00</updated>
+    <summary type="text">Score: 0.523\nSources: 2 (Zeli)\nImportance: 值得关注</summary>
+    <category term="值得关注"/>
+    <category term="multi_source"/>
+    <category term="watch"/>
+  </entry>
+  <entry>
+    <title>何夕2077 AI 深度信号周报 2026 W48：概率校准、评测捷径与行为边界</title>
+    <link href="https://hex2077.dev/zh-CN/blog/weekly/2026-11-29-ai-deep-signals-weekly-2026-w48"/>
+    <id>e7aea90aac5c293b34c1b600541952a4</id>
+    <published>2026-11-29T10:18:37+00:00</published>
+    <updated>2026-11-29T10:18:37+00:00</updated>
+    <summary type="text">Score: 0.737\nSources: 1 (AI HubToday)\nImportance: 行业动态</summary>
+    <category term="行业动态"/>
+    <category term="high_ai_relevance"/>
+    <category term="industry"/>
+  </entry>
+  <entry>
+    <title>何夕2077 AI 深度信号周报 2026 W47：委派信任、能力回收与上下文工程</title>
+    <link href="https://hex2077.dev/zh-CN/blog/weekly/2026-11-22-ai-deep-signals-weekly-2026-w47"/>
+    <id>d08a8b5da9499f0727c03fb3649cbc1d</id>
+    <published>2026-11-29T10:17:28+00:00</published>
+    <updated>2026-11-29T10:17:28+00:00</updated>
+    <summary type="text">Score: 0.737\nSources: 1 (AI HubToday)\nImportance: 行业动态</summary>
+    <category term="行业动态"/>
+    <category term="high_ai_relevance"/>
+    <category term="industry"/>
   </entry>
 </feed>
