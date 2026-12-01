@@ -4,10 +4,19 @@
   <icon>https://ltx.io/favicon.ico</icon>
   <link href="https://ltx.io/blog"/>
   <id>https://ltx.io/blog</id>
-  <updated>2026-11-28T00:00:00+00:00</updated>
+  <updated>2026-11-30T00:00:00+00:00</updated>
   <author>
     <name>LTX</name>
   </author>
+  <entry>
+    <title>How To Set Up LTX Desktop For Local AI Video Production</title>
+    <link href="https://ltx.io/blog/how-to-set-up-ltx-desktop"/>
+    <id>31a90d1aaa50afd9d393390c05326d57</id>
+    <published>2026-11-30T00:00:00+00:00</published>
+    <updated>2026-11-30T00:00:00+00:00</updated>
+    <summary type="text">LTX Desktop setup guide: GPU, VRAM and RAM requirements, what 10GB to 32GB cards can run, install steps and your first local LTX-2.5 video.</summary>
+    <category term="Tutorials"/>
+  </entry>
   <entry>
     <title>Hardware Guide for AI Video Models: LTX-2.5 VRAM and GPU Requirements</title>
     <link href="https://ltx.io/blog/hardware-for-ai-video-models"/>
@@ -430,14 +439,5 @@
     <updated>2026-10-13T00:00:00+00:00</updated>
     <summary type="text">LTX Trainer brings custom Character and Style LoRA training into LTX Explore. No GPU, no pipeline, and no leaving the platform.</summary>
     <category term="Product Updates"/>
-  </entry>
-  <entry>
-    <title>How To Make An AI Music Video With Audio-to-Video</title>
-    <link href="https://ltx.io/blog/how-to-make-an-ai-music-video"/>
-    <id>a81dd09cfbd6fd1430be6a464872a330</id>
-    <published>2026-10-03T00:00:00+00:00</published>
-    <updated>2026-10-03T00:00:00+00:00</updated>
-    <summary type="text">Make an AI music video from your own song with LTX-2.5 audio-to-video: split the track into sections, generate each shot to fixed audio, then assemble.</summary>
-    <category term="Tutorials"/>
   </entry>
 </feed>

@@ -4,16 +4,30 @@
   <icon>https://allenai.org/favicon.svg</icon>
   <link href="https://allenai.org/research"/>
   <id>https://allenai.org/research</id>
-  <updated>2026-11-25T00:00:00+00:00</updated>
+  <updated>2026-11-30T00:00:00+00:00</updated>
   <author>
     <name>Ai2</name>
   </author>
+  <entry>
+    <title>Introducing Olmicro: Small, efficient hybrid models built in the open</title>
+    <link href="https://allenai.org/blog/olmicro"/>
+    <id>25cbd0660995dd7be2ae4159d894dfa1</id>
+    <published>2026-11-30T00:00:00+00:00</published>
+    <updated>2026-11-30T00:00:00+00:00</updated>
+  </entry>
   <entry>
     <title>Where scientists draw the line on AI agents</title>
     <link href="https://allenai.org/blog/where-scientists-draw-the-line-on-ai-agents"/>
     <id>386144a61c5d52be9f1b076ca1d82aca</id>
     <published>2026-11-25T00:00:00+00:00</published>
     <updated>2026-11-25T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>RoboTrack: Point tracking for real-world robotic manipulation</title>
+    <link href="https://allenai.org/blog/robotrack"/>
+    <id>9e420574c6ca7e6c7758d14f885c24d3</id>
+    <published>2026-11-23T00:00:00+00:00</published>
+    <updated>2026-11-23T00:00:00+00:00</updated>
   </entry>
   <entry>
     <title>XYBench: Helping with the problem behind the question</title>
@@ -49,19 +63,5 @@
     <id>0a93e049aa4c6d31d61ad7ff200c7501</id>
     <published>2026-10-23T00:00:00+00:00</published>
     <updated>2026-10-23T00:00:00+00:00</updated>
-  </entry>
-  <entry>
-    <title>A crop-mapping benchmark for the tropics</title>
-    <link href="https://allenai.org/blog/planteur"/>
-    <id>c0a9d6815212cc6293ee78eee8932b7e</id>
-    <published>2026-10-22T00:00:00+00:00</published>
-    <updated>2026-10-22T00:00:00+00:00</updated>
-  </entry>
-  <entry>
-    <title>OlmoEarth v1.3: State-of-the-art embeddings for the whole planet</title>
-    <link href="https://allenai.org/blog/olmoearth-v1-3"/>
-    <id>8d6302ce1a17ed05275e28995c127a8f</id>
-    <published>2026-10-22T00:00:00+00:00</published>
-    <updated>2026-10-22T00:00:00+00:00</updated>
   </entry>
 </feed>

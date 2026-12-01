@@ -4,16 +4,36 @@
   <icon>https://news.aibase.com/favicon.ico</icon>
   <link href="https://news.aibase.com/zh/daily"/>
   <id>https://news.aibase.com/zh/daily</id>
-  <updated>2026-11-28T02:21:02.179748+00:00</updated>
+  <updated>2026-12-01T09:40:20.442650+00:00</updated>
   <author>
     <name>AIBase</name>
   </author>
   <entry>
+    <title>AI日报：阶跃星辰 Step 5 发布；Cursor 更名 Grok Build；火山引擎发布豆包语音合成模型Seed TTS3.0</title>
+    <link href="https://news.aibase.com/zh/daily/32639"/>
+    <id>09f61f203b3476c515fc4c02f4b81311</id>
+    <published>2026-12-01T09:40:20.442650+00:00</published>
+    <updated>2026-12-01T09:40:20.442650+00:00</updated>
+    <summary type="text">1、OpenAI正式关停AgentBuilder，距AgentKit发布仅14个月OpenAI关停AgentBuilder标志智能体开发从低代码可视化向可定制SDK架构收敛，短期增加开发者迁移与认证成本，但利于企业级生产环境的可控性、可维护性和生态整合。此举回应了公益组织批评，但官方未说明原因，且消费者律所已启动隐私调查，合规与诉讼压力仍在。</summary>
+    <category term="AI Daily"/>
+    <category term="人工智能"/>
+  </entry>
+  <entry>
+    <title>AI日报：ChatGPT 上线四周年；腾讯发布AI原生语音助手 Chatterfly；千问发布Qwen-Audio-3.1-Live</title>
+    <link href="https://news.aibase.com/zh/daily/32610"/>
+    <id>d01fe95c2c51dd56f0f208cd96ea36b7</id>
+    <published>2026-11-30T16:40:20.443250+00:00</published>
+    <updated>2026-11-30T16:40:20.443250+00:00</updated>
+    <summary type="text">1、ChatGPT上线四周年：每周超12亿人在用，从聊天框一路干成“工作搭子”ChatGPT四年演进已从对话接口转向生产力平台，推理、多模态与任务自动化能力层层叠加。8、DeepSeek周调用破创纪录：中国大模型连续31周登顶OpenRouter文章显示中国大模型在OpenRouter调用侧已形成规模优势，DeepSeek单周破100万亿Token、占平台近四成，增长迅猛；但智能指数与高价值任务支出仍由海外主导，流量领先不等于能力全面超越。</summary>
+    <category term="AI Daily"/>
+    <category term="人工智能"/>
+  </entry>
+  <entry>
     <title>AI日报：豆包独家接入剪映；腾讯混元发布 Hy3D 3.6；月之暗面开放 Kimi 科研支持计划</title>
     <link href="https://news.aibase.com/zh/daily/32578"/>
     <id>17d3074c9dca85e89e9421e5d6aaa95e</id>
-    <published>2026-11-28T02:21:02.179748+00:00</published>
-    <updated>2026-11-28T02:21:02.179748+00:00</updated>
+    <published>2026-11-28T09:40:20.443562+00:00</published>
+    <updated>2026-11-28T09:40:20.443562+00:00</updated>
     <summary type="text">1、豆包独家接入剪映，用“对话式交互”重塑视频创作工作流文章切中人工智能生成与专业剪辑工具割裂的行业痛点，豆包独家接入剪映官方插件，以自然语言指令驱动剪辑时间轴，并通过对话微调与多轨草稿保留创作者精细控制权，具有实际提效与范式重构价值。DeepSeek灰度测试“消耗额度”，把账单摊在你面前DeepSeek将免费对话的隐性算力成本显性化，按缓存命中、未命中与输出三档计价展示，并同步提示上下文占用，兼顾用户知情与资源预期管理，是AI服务透明度的一次务实尝试。</summary>
     <category term="AI Daily"/>
     <category term="人工智能"/>
@@ -22,8 +42,8 @@
     <title>AI日报：蚂蚁百灵开源Ling-3.2-air；上海AI Lab开源Sage-Interaction；知乎 CEO 周源回应间接投资 DeepSeek</title>
     <link href="https://news.aibase.com/zh/daily/32552"/>
     <id>b780a3d51dc318ebe1528656732e3acb</id>
-    <published>2026-11-27T02:21:02.185491+00:00</published>
-    <updated>2026-11-27T02:21:02.185491+00:00</updated>
+    <published>2026-11-27T09:40:20.443863+00:00</published>
+    <updated>2026-11-27T09:40:20.443863+00:00</updated>
     <summary type="text">1、蚂蚁百灵开源Ling-3.2-air，用55亿激活参数击穿复杂工作流落地瓶颈蚂蚁百灵开源的Ling-3.2-air以1240亿总参数、55亿激活的MoE架构，在代码仓库与自动化工作流基准上实现跨越式提升，兼顾性能与成本，直击多模态Agent落地痛点，是当前开源社区中极具性价比的工程化模型。谷歌开源评估框架与数据集值得肯定，但用户需警惕AI的认同可能只是自我回声。</summary>
     <category term="AI Daily"/>
     <category term="人工智能"/>
@@ -32,8 +52,8 @@
     <title>AI日报：MAGI-2携50毫秒级精准控镜震撼发布；百度开源文心5.5 Flash Preview；混元开源 Hy4 flash GGUF 量化权重</title>
     <link href="https://news.aibase.com/zh/daily/32529"/>
     <id>8c922c4a95ac8bf786afde9e75ae20ac</id>
-    <published>2026-11-26T02:21:02.186032+00:00</published>
-    <updated>2026-11-26T02:21:02.186032+00:00</updated>
+    <published>2026-11-26T09:40:20.444124+00:00</published>
+    <updated>2026-11-26T09:40:20.444124+00:00</updated>
     <summary type="text">1、告别“抽卡式”AI视频！此举降低应用开发分发门槛，推动AI生成工具向桌面软件演进，具有示范意义。</summary>
     <category term="AI Daily"/>
     <category term="人工智能"/>
@@ -42,8 +62,8 @@
     <title>AI日报：商汤开源SenseNova U1.6；GPT-6.2 Sol 全量登陆 ChatGPT；Anthropic推出Claude Ship测试版</title>
     <link href="https://news.aibase.com/zh/daily/32501"/>
     <id>7e98ab6cbe232b54b5a95d4743608a0e</id>
-    <published>2026-11-25T02:21:02.190515+00:00</published>
-    <updated>2026-11-25T02:21:02.190515+00:00</updated>
+    <published>2026-11-25T09:40:20.444372+00:00</published>
+    <updated>2026-11-25T09:40:20.444372+00:00</updated>
     <summary type="text">1、告别“抽卡式”AI绘图！其‘独立测试反哺主端’策略务实，但跨场景执行可靠性及第三方服务生态深度仍待验证。</summary>
     <category term="AI Daily"/>
     <category term="人工智能"/>
@@ -52,8 +72,8 @@
     <title>AI日报：谷歌给Gemini补上GIF生成功能；GLM-5.4悄然上线Coding Plan；MiniMax 拿内部模型开刀密码学</title>
     <link href="https://news.aibase.com/zh/daily/32476"/>
     <id>fc9c4bdc04473247ad6b622ec408e903</id>
-    <published>2026-11-24T02:21:02.191045+00:00</published>
-    <updated>2026-11-24T02:21:02.191045+00:00</updated>
+    <published>2026-11-23T00:00:00+00:00</published>
+    <updated>2026-11-23T00:00:00+00:00</updated>
     <summary type="text">1、谷歌给Gemini补上GIF生成功能，Omni1.2Flash掌勺、八国免费用户先用上谷歌在生成式AI领域持续发力，GIF生成功能降低动态内容创作门槛，由Omni1.2Flash高效驱动；同期发布Gemini4Neon瞄准专业场景，灵活定价覆盖不同需求，展现多模态与推理能力并进的战略。air-VL激活参数仅5.5B，本地部署且评测领先；flash支持1M上下文与证据核验；Pulse和MedGuard补强预防与合规，落地务实。</summary>
     <category term="AI Daily"/>
     <category term="人工智能"/>
@@ -185,26 +205,6 @@
     <published>2026-11-04T00:00:00+00:00</published>
     <updated>2026-11-04T00:00:00+00:00</updated>
     <summary type="text">1、百度首次发布物理AI世界模型ApolloWorld，萝卜快跑近百辆无人车搭载新架构运营百度ApolloWorld将交通参与者建模为自主智能体，单日可虚拟路测约10万公里，用于验证端到端架构安全性，体现L4从实车测试向仿真闭环演进。后续关键是内容持续更新与跨场景规模化复制。</summary>
-    <category term="AI Daily"/>
-    <category term="人工智能"/>
-  </entry>
-  <entry>
-    <title>AI日报：腾讯混元发布Hyra 2.0；商汤发布日日新SenseNova 6.8 Flash；AI 虚拟恋人正式被苹果关进成人区</title>
-    <link href="https://news.aibase.com/zh/daily/32056"/>
-    <id>d1626a194483b1a4ccb05c8ed989182f</id>
-    <published>2026-11-03T00:00:00+00:00</published>
-    <updated>2026-11-03T00:00:00+00:00</updated>
-    <summary type="text">1、腾讯混元重磅发布Hyra2.0，让AIAgent全面参与科学大模型与硬核研发Hyra2.0推动AI科研从单题求解转向工具研发，三层Agent架构贴近真实研发流程，七大方向成果初步验证智能复利路径，但稳定性和跨领域泛化仍需长期检验。若能保证改动可控性与工程兼容性，将显著降低原型试错成本。</summary>
-    <category term="AI Daily"/>
-    <category term="人工智能"/>
-  </entry>
-  <entry>
-    <title>AI日报：双十一Token上架电商平台；DeepSeek开源Super-agent架构；美团龙猫发布 LongCat-2.5</title>
-    <link href="https://news.aibase.com/zh/daily/32022"/>
-    <id>384e3108cc9687d96aced4724beff0c2</id>
-    <published>2026-11-02T00:00:00+00:00</published>
-    <updated>2026-11-02T00:00:00+00:00</updated>
-    <summary type="text">欢迎来到【AI日报】栏目!这里是你每天探索人工智能世界的指南，每天我们为你呈现AI领域的热点内容，聚焦开发者，助你洞悉技术趋势、了解创新AI产品应用。2、DeepSeek开源Super-agent架构:以经典计算机系统思想突破单会话智能体瓶颈该架构将调度、缓存、存算分离与看门狗等系统思想引入Agent底层，以Router/Worker双层解耦和事件驱动改善多任务并发与上下文。8、OpenAI宣布12月起ChatGPT与Codex共享使用额度，Instantchat不受影响OpenAI将ChatGPT与Codex额度打通，以Token统一计量并按任务复杂度消耗，有助于资源精细化和产品整合；保留即时对话免额度降低轻量用户干扰，但复杂任务成本透明度待观察。</summary>
     <category term="AI Daily"/>
     <category term="人工智能"/>
   </entry>

@@ -4,96 +4,261 @@
   <icon>https://learnprompt.github.io/ai-news-radar/assets/logo.svg</icon>
   <link href="https://learnprompt.github.io/ai-news-radar/data/daily-brief.json"/>
   <id>https://learnprompt.github.io/ai-news-radar/data/daily-brief.json</id>
-  <updated>2026-11-29T21:46:02+00:00</updated>
+  <updated>2026-12-01T07:44:41.209575+00:00</updated>
   <author>
     <name>AI News Radar</name>
   </author>
   <entry>
-    <title>MIT密码学研讨会举办了一场专题讨论，主题是“如何理解Anthropic的结果 / MIT cryptography workshop had a panel on &quot;Understanding the Anthropic results&quot;</title>
-    <link href="https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3"/>
-    <id>eb31974cc58949604a098df1efc653b5</id>
-    <published>2026-11-29T21:46:02+00:00</published>
-    <updated>2026-11-29T21:46:02+00:00</updated>
-    <summary type="text">Score: 0.542\nSources: 2 (Zeli)\nImportance: 值得关注</summary>
-    <category term="值得关注"/>
-    <category term="multi_source"/>
-    <category term="watch"/>
-  </entry>
-  <entry>
-    <title>ContentIn for Agents — 在 Claude 或 ChatGPT 中免费定时发布 LinkedIn 帖子 / ContentIn for Agents — Schedule LinkedIn posts from Claude or ChatGPT, free</title>
-    <link href="https://www.producthunt.com/products/contentin"/>
-    <id>96ef5afe8404e28993c825b0788a832a</id>
-    <published>2026-11-29T14:18:50.789000+00:00</published>
-    <updated>2026-11-29T14:18:50.789000+00:00</updated>
-    <summary type="text">Score: 0.592\nSources: 2 (Product Hunt)\nImportance: 值得关注</summary>
-    <category term="值得关注"/>
-    <category term="multi_source"/>
-    <category term="watch"/>
-  </entry>
-  <entry>
-    <title>Munito AI — 面向开放模型的 EU 推理 API，默认保护隐私 / Munito AI — EU inference API for open models, private by default</title>
-    <link href="https://www.producthunt.com/products/munito-ai"/>
-    <id>7bbc96098262c46bbc3cb342f5f92b39</id>
-    <published>2026-11-29T14:18:50.789000+00:00</published>
-    <updated>2026-11-29T14:18:50.789000+00:00</updated>
-    <summary type="text">Score: 0.592\nSources: 2 (Product Hunt)\nImportance: 值得关注</summary>
-    <category term="值得关注"/>
-    <category term="multi_source"/>
-    <category term="watch"/>
-  </entry>
-  <entry>
-    <title>Voice Cursor —— 对着电脑说话，剩下的交给它 / Voice Cursor — Speak to your computer. It handles the rest</title>
-    <link href="https://www.producthunt.com/products/voice-cursor"/>
-    <id>677d157aa005db6e4d0a16a08cb9c8c2</id>
-    <published>2026-11-29T14:18:50.789000+00:00</published>
-    <updated>2026-11-29T14:18:50.789000+00:00</updated>
-    <summary type="text">Score: 0.594\nSources: 2 (Product Hunt)\nImportance: 值得关注</summary>
-    <category term="值得关注"/>
-    <category term="multi_source"/>
-    <category term="watch"/>
-  </entry>
-  <entry>
-    <title>因使用 Gemini 导致 Google 账号被封 / Google account banned due to Gemini usage</title>
-    <link href="https://twitter.com/complex_maths/status/2126864616538165581"/>
-    <id>cb2c667958e276da277776b47d605245</id>
-    <published>2026-11-29T14:01:07+00:00</published>
-    <updated>2026-11-29T14:01:07+00:00</updated>
-    <summary type="text">Score: 0.523\nSources: 2 (Zeli)\nImportance: 值得关注</summary>
-    <category term="值得关注"/>
-    <category term="multi_source"/>
-    <category term="watch"/>
-  </entry>
-  <entry>
-    <title>众包 AI Agents 攻克 P 等于 NP 难题 / Crowdsourcing AI Agents to Solve P Equals NP</title>
-    <link href="https://pequalnp.com/pnp"/>
-    <id>358d2766c76b0a0004861d37080c132e</id>
-    <published>2026-11-29T13:43:04+00:00</published>
-    <updated>2026-11-29T13:43:04+00:00</updated>
-    <summary type="text">Score: 0.523\nSources: 2 (Zeli)\nImportance: 值得关注</summary>
-    <category term="值得关注"/>
-    <category term="multi_source"/>
-    <category term="watch"/>
-  </entry>
-  <entry>
-    <title>何夕2077 AI 深度信号周报 2026 W48：概率校准、评测捷径与行为边界</title>
-    <link href="https://hex2077.dev/zh-CN/blog/weekly/2026-11-29-ai-deep-signals-weekly-2026-w48"/>
-    <id>e7aea90aac5c293b34c1b600541952a4</id>
-    <published>2026-11-29T10:18:37+00:00</published>
-    <updated>2026-11-29T10:18:37+00:00</updated>
-    <summary type="text">Score: 0.737\nSources: 1 (AI HubToday)\nImportance: 行业动态</summary>
+    <title>Anthropic推迟下一代模型训练至少六周，CEO提出前沿AI监管五项原则</title>
+    <link href="https://www.aibase.com/news/32629"/>
+    <id>e89749b797f066873b5cf62cbbab5c95</id>
+    <published>2026-12-01T07:44:41.209575+00:00</published>
+    <updated>2026-12-01T07:44:41.209575+00:00</updated>
+    <summary type="text">Score: 0.768\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
     <category term="行业动态"/>
     <category term="high_ai_relevance"/>
+    <category term="high_importance"/>
     <category term="industry"/>
   </entry>
   <entry>
-    <title>何夕2077 AI 深度信号周报 2026 W47：委派信任、能力回收与上下文工程</title>
-    <link href="https://hex2077.dev/zh-CN/blog/weekly/2026-11-22-ai-deep-signals-weekly-2026-w47"/>
-    <id>d08a8b5da9499f0727c03fb3649cbc1d</id>
-    <published>2026-11-29T10:17:28+00:00</published>
-    <updated>2026-11-29T10:17:28+00:00</updated>
-    <summary type="text">Score: 0.737\nSources: 1 (AI HubToday)\nImportance: 行业动态</summary>
+    <title>B 站推出 AI 开源先锋计划：亿级流量扶持 AI 开发者，队伍一年壮大近九成</title>
+    <link href="https://www.aibase.com/news/32628"/>
+    <id>90bb657fd770f09689ef196a1aa25cc0</id>
+    <published>2026-12-01T07:44:41.209575+00:00</published>
+    <updated>2026-12-01T07:44:41.209575+00:00</updated>
+    <summary type="text">Score: 0.768\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
     <category term="行业动态"/>
     <category term="high_ai_relevance"/>
+    <category term="high_importance"/>
     <category term="industry"/>
+  </entry>
+  <entry>
+    <title>ChatGPT 6.2 Astra 20 分钟破案：200 年素描本作者藏在一条无人问津的脚注里</title>
+    <link href="https://www.aibase.com/news/32622"/>
+    <id>1c4ef082f972a6d2fff06d7ed360c5e5</id>
+    <published>2026-12-01T07:44:41.209575+00:00</published>
+    <updated>2026-12-01T07:44:41.209575+00:00</updated>
+    <summary type="text">Score: 0.768\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
+    <category term="行业动态"/>
+    <category term="high_ai_relevance"/>
+    <category term="high_importance"/>
+    <category term="industry"/>
+  </entry>
+  <entry>
+    <title>Kimi开发者关系负责人唐飞虎宣布离职，公开喊话Anthropic</title>
+    <link href="https://www.aibase.com/news/32619"/>
+    <id>200fc6ae756403eeabf22f098e16f4e4</id>
+    <published>2026-12-01T07:44:41.209575+00:00</published>
+    <updated>2026-12-01T07:44:41.209575+00:00</updated>
+    <summary type="text">Score: 0.768\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
+    <category term="行业动态"/>
+    <category term="high_ai_relevance"/>
+    <category term="high_importance"/>
+    <category term="industry"/>
+  </entry>
+  <entry>
+    <title>OpenAI 正式关停 Agent Builder，距 AgentKit 发布仅14个月</title>
+    <link href="https://www.aibase.com/news/32625"/>
+    <id>d056b5ad1f7b7005fae46bf732d199af</id>
+    <published>2026-12-01T07:44:41.209575+00:00</published>
+    <updated>2026-12-01T07:44:41.209575+00:00</updated>
+    <summary type="text">Score: 0.768\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
+    <category term="行业动态"/>
+    <category term="high_ai_relevance"/>
+    <category term="high_importance"/>
+    <category term="industry"/>
+  </entry>
+  <entry>
+    <title>弃用 OAuth 和 GitHub Apps 的 redirect URI fragment / Deprecating redirect URI fragments for OAuth and GitHub Apps</title>
+    <link href="https://github.blog/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps"/>
+    <id>4eaca2cc35b8c85424da34ea1064fe3e</id>
+    <published>2026-11-30T23:04:03+00:00</published>
+    <updated>2026-11-30T23:04:03+00:00</updated>
+    <summary type="text">Score: 0.823\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
+    <category term="官方更新"/>
+    <category term="official_source"/>
+    <category term="high_ai_relevance"/>
+    <category term="high_importance"/>
+    <category term="official"/>
+  </entry>
+  <entry>
+    <title>Hugging Face 开源现状：2026 年秋季 / State of Open Source on Hugging Face: Fall 2026</title>
+    <link href="https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026"/>
+    <id>37df41a678bb0685604037f5d15341b8</id>
+    <published>2026-11-30T22:15:02+00:00</published>
+    <updated>2026-11-30T22:15:02+00:00</updated>
+    <summary type="text">Score: 0.837\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
+    <category term="官方更新"/>
+    <category term="official_source"/>
+    <category term="high_ai_relevance"/>
+    <category term="high_importance"/>
+    <category term="official"/>
+  </entry>
+  <entry>
+    <title>Claude Opus 4.8（fast）将于2026年11月30日停用 / Claude Opus 4.8 (fast) deprecated on November 30, 2026</title>
+    <link href="https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026"/>
+    <id>92c57e2141a42f037c270a471c92a392</id>
+    <published>2026-11-30T21:12:27+00:00</published>
+    <updated>2026-11-30T21:12:27+00:00</updated>
+    <summary type="text">Score: 0.827\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
+    <category term="官方更新"/>
+    <category term="official_source"/>
+    <category term="high_ai_relevance"/>
+    <category term="high_importance"/>
+    <category term="official"/>
+  </entry>
+  <entry>
+    <title>GitHub Copilot for JetBrains 新增自动化等功能 / Automation and more in GitHub Copilot for JetBrains</title>
+    <link href="https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains"/>
+    <id>fe9b72297104f1ce468e14702a4256e4</id>
+    <published>2026-11-30T19:59:59+00:00</published>
+    <updated>2026-11-30T19:59:59+00:00</updated>
+    <summary type="text">Score: 0.824\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
+    <category term="官方更新"/>
+    <category term="official_source"/>
+    <category term="high_ai_relevance"/>
+    <category term="high_importance"/>
+    <category term="official"/>
+  </entry>
+  <entry>
+    <title>GitHub Code Quality 启用与禁用问题修复 / GitHub Code Quality enablement and disablement fixes</title>
+    <link href="https://github.blog/changelog/2026-11-30-github-code-quality-enablement-and-disablement-fixes"/>
+    <id>0ef336efdc1b2f08e679f80d329ce19f</id>
+    <published>2026-11-30T19:41:45+00:00</published>
+    <updated>2026-11-30T19:41:45+00:00</updated>
+    <summary type="text">Score: 0.815\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
+    <category term="官方更新"/>
+    <category term="official_source"/>
+    <category term="high_ai_relevance"/>
+    <category term="high_importance"/>
+    <category term="official"/>
+  </entry>
+  <entry>
+    <title>npm 为暂存包推出批量审批发布功能 / npm batch approval releases for staged packages</title>
+    <link href="https://github.blog/changelog/2026-11-30-npm-batch-approval-releases-for-staged-packages"/>
+    <id>30c02326e0d931b8aa0f70ee086cdf87</id>
+    <published>2026-11-30T17:36:51+00:00</published>
+    <updated>2026-11-30T17:36:51+00:00</updated>
+    <summary type="text">Score: 0.811\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
+    <category term="官方更新"/>
+    <category term="official_source"/>
+    <category term="high_ai_relevance"/>
+    <category term="high_importance"/>
+    <category term="official"/>
+  </entry>
+  <entry>
+    <title>更多 Agent，更少盲区：深入 GitHub Copilot 代码审查 / More agents, fewer blind spots: Inside GitHub Copilot code review</title>
+    <link href="https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review"/>
+    <id>6b9f7cf09eac10348cb33c414f7e86ea</id>
+    <published>2026-11-30T17:30:00+00:00</published>
+    <updated>2026-11-30T17:30:00+00:00</updated>
+    <summary type="text">Score: 0.819\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
+    <category term="官方更新"/>
+    <category term="official_source"/>
+    <category term="high_ai_relevance"/>
+    <category term="high_importance"/>
+    <category term="official"/>
+  </entry>
+  <entry>
+    <title>Agent正在如何重塑软件工程 / How agents are reshaping software engineering</title>
+    <link href="https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan"/>
+    <id>4de2eba26172bf3f9357bd13bd881692</id>
+    <published>2026-11-30T17:00:00+00:00</published>
+    <updated>2026-11-30T17:00:00+00:00</updated>
+    <summary type="text">Score: 0.809\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
+    <category term="官方更新"/>
+    <category term="official_source"/>
+    <category term="high_ai_relevance"/>
+    <category term="high_importance"/>
+    <category term="official"/>
+  </entry>
+  <entry>
+    <title>推出 Olmicro：小巧高效、公开构建的混合模型 / Introducing Olmicro: Small, efficient hybrid models built in the open</title>
+    <link href="https://huggingface.co/blog/allenai/olmicro"/>
+    <id>8c332e46d75c1559257f08aae8c2e50f</id>
+    <published>2026-11-30T16:17:39+00:00</published>
+    <updated>2026-11-30T16:17:39+00:00</updated>
+    <summary type="text">Score: 0.824\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
+    <category term="官方更新"/>
+    <category term="official_source"/>
+    <category term="high_ai_relevance"/>
+    <category term="high_importance"/>
+    <category term="official"/>
+  </entry>
+  <entry>
+    <title>Anthropic推迟下一代AI模型，Amodei呼吁立法给前沿AI降速 / Anthropic delays its next AI model as Amodei calls for laws to slow the frontier</title>
+    <link href="https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier"/>
+    <id>dbe5aad0628284c3c31d0cd45d59d76b</id>
+    <published>2026-11-30T15:59:45+00:00</published>
+    <updated>2026-11-30T15:59:45+00:00</updated>
+    <summary type="text">Score: 0.625\nSources: 2 (Curated Media)\nImportance: 值得关注</summary>
+    <category term="值得关注"/>
+    <category term="multi_source"/>
+    <category term="watch"/>
+  </entry>
+  <entry>
+    <title>Granite Docling V2：用于端到端文档转换的紧凑型视觉语言模型 / Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion</title>
+    <link href="https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models"/>
+    <id>47a7396b212d3b9d726516ed4569c8de</id>
+    <published>2026-11-30T15:10:01+00:00</published>
+    <updated>2026-11-30T15:10:01+00:00</updated>
+    <summary type="text">Score: 0.828\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
+    <category term="官方更新"/>
+    <category term="official_source"/>
+    <category term="high_ai_relevance"/>
+    <category term="high_importance"/>
+    <category term="official"/>
+  </entry>
+  <entry>
+    <title>我们正在为 Search Services History 推出一项新的模型训练控制功能。 / We're rolling out a new model training control for Search Services History.</title>
+    <link href="https://blog.google/products-and-platforms/products/search/search-services-history-controls"/>
+    <id>73849a9b8a2e256ab696d49168b23f31</id>
+    <published>2026-11-30T15:00:00+00:00</published>
+    <updated>2026-11-30T15:00:00+00:00</updated>
+    <summary type="text">Score: 0.805\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
+    <category term="官方更新"/>
+    <category term="official_source"/>
+    <category term="high_ai_relevance"/>
+    <category term="high_importance"/>
+    <category term="official"/>
+  </entry>
+  <entry>
+    <title>AutoFA：迈向更有针对性的 AI 改进 / AutoFA: Towards Targeted AI Improvement</title>
+    <link href="https://huggingface.co/blog/nvidia/autofa"/>
+    <id>2db2da62056039c4194b0390ab32132c</id>
+    <published>2026-11-30T13:56:10+00:00</published>
+    <updated>2026-11-30T13:56:10+00:00</updated>
+    <summary type="text">Score: 0.819\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
+    <category term="官方更新"/>
+    <category term="official_source"/>
+    <category term="high_ai_relevance"/>
+    <category term="high_importance"/>
+    <category term="official"/>
+  </entry>
+  <entry>
+    <title>边缘 AI 漫游奇境 / Edge AI in wonderland</title>
+    <link href="https://huggingface.co/blog/Arm/edge-ai-in-wonderland"/>
+    <id>c58be26da262e8cf5393a3c7ffc2f2f8</id>
+    <published>2026-11-30T11:16:32+00:00</published>
+    <updated>2026-11-30T11:16:32+00:00</updated>
+    <summary type="text">Score: 0.814\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
+    <category term="官方更新"/>
+    <category term="official_source"/>
+    <category term="high_ai_relevance"/>
+    <category term="high_importance"/>
+    <category term="official"/>
+  </entry>
+  <entry>
+    <title>Netomi unlocks the agentic web for the enterprise</title>
+    <link href="https://openai.com/business/customer-stories/netomi-2026"/>
+    <id>cddeaffb742ca9016cd3706b55a9785d</id>
+    <published>2026-11-30T08:00:00+00:00</published>
+    <updated>2026-11-30T08:00:00+00:00</updated>
+    <summary type="text">Score: 0.800\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
+    <category term="官方更新"/>
+    <category term="official_source"/>
+    <category term="high_ai_relevance"/>
+    <category term="high_importance"/>
+    <category term="official"/>
   </entry>
 </feed>
