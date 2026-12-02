@@ -4,10 +4,19 @@
   <icon>https://labs.scale.com/images/favicon.svg</icon>
   <link href="https://labs.scale.com/papers"/>
   <id>https://labs.scale.com/papers</id>
-  <updated>2026-12-02T06:09:00.000Z</updated>
+  <updated>2026-12-03T02:09:00.000Z</updated>
   <author>
     <name>Scale Labs</name>
   </author>
+  <entry>
+    <title>Build Once, Ask Many: How a Small Model Beat a Frontier Model at 1%of the Cost</title>
+    <link href="https://labs.scale.com/papers/build-once-ask-many-how-a-small-model-beat-afrontier-model-at-1of-the-cost"/>
+    <id>6e21b7068cb58e0b3323e6a42f8f309d</id>
+    <published>2026-12-03T02:09:00.000Z</published>
+    <updated>2026-12-03T02:09:00.000Z</updated>
+    <summary type="text">By Zhiyuan Ma , Sara Bolouki , Darsh Khandelwal</summary>
+    <category term="Evaluation and Alignment"/>
+  </entry>
   <entry>
     <title>Post-Training Nemotron for Deep Research: Specialize, Rebalance, Refine, and Audit</title>
     <link href="https://labs.scale.com/papers/post-training-nemotron-for-deep-research"/>
@@ -16,6 +25,15 @@
     <updated>2026-12-02T06:09:00.000Z</updated>
     <summary type="text">By Yuan (Christy) Li, Igor Shalyminovâ , George Puâ , Sanjay Patnalaâ , Jingxuan Fan, Yuang Yao, Devang Savita Ram Mohan, Anahita Sharma, Sajaysurya Ganesh, Anisha Gunjal, Tong Zhao, Robert Vacareanu, Yunzhong He, Francis deSouza, Yuan (Emily) Xue</summary>
     <category term="Post-Training"/>
+  </entry>
+  <entry>
+    <title>Cooperation Bench: Tools Are Easy, People Are Hard</title>
+    <link href="https://labs.scale.com/papers/cooperation-bench"/>
+    <id>12b376974375e61d8c4f22dda43d0323</id>
+    <published>2026-12-01T17:19:00.000Z</published>
+    <updated>2026-12-01T17:19:00.000Z</updated>
+    <summary type="text">By Razvan-Gabriel Dumitru, Tu Trinh, Edgar Arakelyan, Kelvin Luu, Rohit Agarwal, Andrew Liu, Isaac Ng, Mateusz Cikowski, Revan Aleti, Renxiong Wang, Nikhil Thakur, Kai Hackney, Alexander Schwartzman, Judah Engel, Christina Ba, Minglai Yang , Christopher Wang, Chen Yang, Guangze Luo, Soham Dinesh Tiwari, Vaibhav Shah, Pablo Paniagua, Mark Shi, Sunjie Hou, Mohamed Elfeki, Andrew Park, Yuan (Emily) Xue, Daniel Yue Zhang</summary>
+    <category term="Agents"/>
   </entry>
   <entry>
     <title>To Critic Or Not To Critic</title>

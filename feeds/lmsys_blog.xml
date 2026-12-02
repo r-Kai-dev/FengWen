@@ -4,10 +4,19 @@
   <icon>https://www.lmsys.org/images/logo-v2.png</icon>
   <link href="https://lmsys.org/blog"/>
   <id>https://lmsys.org/blog</id>
-  <updated>2026-11-30T00:00:00+00:00</updated>
+  <updated>2026-12-01T00:00:00+00:00</updated>
   <author>
     <name>LMSYS</name>
   </author>
+  <entry>
+    <title>SGLang and Miles Add Day-0 Support for Amazon Ergo</title>
+    <link href="https://lmsys.org/blog/2026-12-01-amazon-ergo"/>
+    <id>cdc846922ed4558192a26d2c59e444b4</id>
+    <published>2026-12-01T00:00:00+00:00</published>
+    <updated>2026-12-01T00:00:00+00:00</updated>
+    <summary type="text">We are excited to announce Day-0 support for Amazon Ergo in SGLang and Miles. Ergo is the first open-weights release from Amazon Frontier Model Research (FMR), announced today at the AWS re:Invent keynote. It is a mixture-of-experts (MoE) model built for agentic coding and professional work.</summary>
+    <category term="blog"/>
+  </entry>
   <entry>
     <title>Safety monitoring in SGLang: Reflection's AI safety tools add activation monitors and per-token content classification</title>
     <link href="https://lmsys.org/blog/2026-11-30-project-iris"/>

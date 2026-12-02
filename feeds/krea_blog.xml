@@ -6,8 +6,19 @@
   <link rel="self" href="https://www.krea.ai/blog/feed/atom.xml"/>
   <id>https://www.krea.ai/blog/feed/atom.xml</id>
   <icon>https://www.krea.ai/favicon/favicon-32.png</icon>
-  <updated>2026-11-17T00:00:00.000Z</updated>
+  <updated>2026-12-01T00:00:00.000Z</updated>
   <author><name>The Krea Team</name></author>
+  <entry>
+    <title>Winter in August</title>
+    <link href="https://www.krea.ai/blog/cream-productions-mayflower"/>
+    <id>https://www.krea.ai/blog/cream-productions-mayflower</id>
+    <updated>2026-12-01T00:00:00.000Z</updated>
+    <published>2026-12-01T00:00:00.000Z</published>
+    <author><name>The Krea Team</name></author>
+    <category term="case-studies"/>
+    <summary>How Cream Productions made a period docudrama for Fox Nation by keeping real actors at the center and letting AI build 46 minutes of the world around them.</summary>
+    <link rel="enclosure" href="https://s.krea.ai/cream-mayflower-media/thumbnail-winter.webp" type="image/webp"/>
+  </entry>
   <entry>
     <title>Krea Originals 01: ROCKET</title>
     <link href="https://www.krea.ai/blog/krea-originals-rocket-and-recess"/>
@@ -198,6 +209,17 @@
     <category term="veo3"/>
     <summary>Krea for Premiere Pro generates shots, inserts, and plates inside your edit. Results land as regular media you can trim and grade.</summary>
     <link rel="enclosure" href="https://s.krea.ai/blog-thumbnails/krea-premiere-pro-plugin.png" type="image/webp"/>
+  </entry>
+  <entry>
+    <title>As many rounds as it takes</title>
+    <link href="https://www.krea.ai/blog/maria-homs-dazzle"/>
+    <id>https://www.krea.ai/blog/maria-homs-dazzle</id>
+    <updated>2026-10-20T00:00:00.000Z</updated>
+    <published>2026-10-20T00:00:00.000Z</published>
+    <author><name>The Krea Team</name></author>
+    <category term="case-studies"/>
+    <summary>How Maria Homs, AI director at Dazzle AI, develops a new film for fashion brands every month in Krea.</summary>
+    <link rel="enclosure" href="https://s.krea.ai/case-studies/image-1795052862928.webp" type="image/webp"/>
   </entry>
   <entry>
     <title>Introducing Krea 3</title>
@@ -622,27 +644,5 @@
     <category term="product"/>
     <summary>Turn Krea 2 illustrations into fluid, stylistically consistent animation with Seedance 2.0, using a style reference or mood board, in one Krea workflow.</summary>
     <link rel="enclosure" href="https://s.krea.ai/blog-posts/mood-boards-krea-2-v2/1778873199624-2-e0314215-b6e7-485d-b50f-9d1842bf3667.png" type="image/webp"/>
-  </entry>
-  <entry>
-    <title>Krea 2 and Nano Banana 2, side by side</title>
-    <link href="https://www.krea.ai/blog/krea-2-and-nano-banana-2-side-by-side"/>
-    <id>https://www.krea.ai/blog/krea-2-and-nano-banana-2-side-by-side</id>
-    <updated>2026-05-22T00:00:00.000Z</updated>
-    <published>2026-05-22T00:00:00.000Z</published>
-    <author><name>The Krea Team</name></author>
-    <category term="product"/>
-    <summary>In 2026, you can finally stop asking which image model is the best one . The interesting question is which two you should keep open at the same time. Inside Kre</summary>
-    <link rel="enclosure" href="https://s.krea.ai/blog-posts/krea-2-and-nano-banana-2-side-by-side/agent/1779757477498-8fcdecdf-4ba5-4e99-b36c-6e07ff62baed.png" type="image/webp"/>
-  </entry>
-  <entry>
-    <title>Made with Krea 2 moodboards</title>
-    <link href="https://www.krea.ai/blog/made-with-krea-2-moodboards"/>
-    <id>https://www.krea.ai/blog/made-with-krea-2-moodboards</id>
-    <updated>2026-05-22T00:00:00.000Z</updated>
-    <published>2026-05-22T00:00:00.000Z</published>
-    <author><name>The Krea Team</name></author>
-    <category term="product"/>
-    <summary>A moodboard, in Krea 2, is a way to encode taste into the model. You drop in a curated set of and the system reads the whole set as a single creative direction.</summary>
-    <link rel="enclosure" href="https://s.krea.ai/blog-posts/made-with-krea-2-moodboards/agent/1779484661235-03-horned-girl-lamb-a.png" type="image/webp"/>
   </entry>
 </feed>

@@ -4,10 +4,20 @@
   <icon>https://labs.scale.com/images/favicon.svg</icon>
   <link href="https://labs.scale.com/blog"/>
   <id>https://labs.scale.com/blog</id>
-  <updated>2026-11-17</updated>
+  <updated>2026-12-01</updated>
   <author>
     <name>Scale Labs</name>
   </author>
+  <entry>
+    <title>Introducing Cooperation Bench: Measuring How Well AI Agents Work with People</title>
+    <link href="https://labs.scale.com/blog/cooperation-bench"/>
+    <id>3623cdc550f920966f9ba929f653a14f</id>
+    <published>2026-12-01</published>
+    <updated>2026-12-01</updated>
+    <summary type="text">Introducing Cooperation Bench: We built 75 dynamic workplace tasks set inside Star Property Management, a simulated company spanning 21 staff, 41 outside contacts, and 11 live enterprise tools running on Scale's open-source AgentEnv framework. — By Razvan Dumitru, Edgar Arakelyan, Isaac Ng</summary>
+    <category term="Agents"/>
+    <category term="Evaluation and Alignment"/>
+  </entry>
   <entry>
     <title>Measuring Robot Data Diversity: Insights from 20,000 Hours of Real-World Data</title>
     <link href="https://labs.scale.com/blog/measuring-robot-data-diversity"/>
