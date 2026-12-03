@@ -4,16 +4,23 @@
   <icon>https://allenai.org/favicon.svg</icon>
   <link href="https://allenai.org/research"/>
   <id>https://allenai.org/research</id>
-  <updated>2026-12-02T00:00:00+00:00</updated>
+  <updated>2026-12-03T00:00:00+00:00</updated>
   <author>
     <name>Ai2</name>
   </author>
   <entry>
-    <title>Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning</title>
-    <link href="https://allenai.org/blog/molmoweb2"/>
-    <id>3735b288902621435105b62cb35bbbc5</id>
-    <published>2026-12-02T00:00:00+00:00</published>
-    <updated>2026-12-02T00:00:00+00:00</updated>
+    <title>Molmo 3: Bringing 3D understanding and grounding to an open vision-language model</title>
+    <link href="https://allenai.org/blog/molmo3"/>
+    <id>527d20dc7dda0e27b97d434a08d8a634</id>
+    <published>2026-12-03T00:00:00+00:00</published>
+    <updated>2026-12-03T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments</title>
+    <link href="https://allenai.org/blog/dr-tulu2"/>
+    <id>1dbe6a94514f08a529be199020136b52</id>
+    <published>2026-12-01T00:00:00+00:00</published>
+    <updated>2026-12-01T00:00:00+00:00</updated>
   </entry>
   <entry>
     <title>Introducing Olmicro: Small, efficient hybrid models built in the open</title>
@@ -56,12 +63,5 @@
     <id>f01ddeed37dde08f1502729999c31446</id>
     <published>2026-11-06T00:00:00+00:00</published>
     <updated>2026-11-06T00:00:00+00:00</updated>
-  </entry>
-  <entry>
-    <title>StateBench: Testing how language models track state changes over long documents</title>
-    <link href="https://allenai.org/blog/statebench"/>
-    <id>e0179563f45e7b864bfc9040bf3c30df</id>
-    <published>2026-11-03T00:00:00+00:00</published>
-    <updated>2026-11-03T00:00:00+00:00</updated>
   </entry>
 </feed>

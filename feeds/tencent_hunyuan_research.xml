@@ -4,10 +4,19 @@
   <icon>https://hunyuan-blog-web-prod-1258344703.cos.ap-guangzhou.myqcloud.com/favicon.png</icon>
   <link href="https://hunyuan.tencent.com/research"/>
   <id>https://hunyuan.tencent.com/research</id>
-  <updated>2026-11-30T16:00:00+00:00</updated>
+  <updated>2026-12-02T16:18:18+00:00</updated>
   <author>
     <name>Tencent Hunyuan</name>
   </author>
+  <entry>
+    <title>Making Open-Source Models Reliable Research Assistants for Mathematicians</title>
+    <link href="https://hunyuan.tencent.com/research/hymath"/>
+    <id>ff7415ba68a620367510e6a4f09c215e</id>
+    <published>2026-12-02T16:18:18+00:00</published>
+    <updated>2026-12-02T16:18:18+00:00</updated>
+    <summary type="text">What can open-source models contribute to frontier mathematical research? To find out, we curated 140 open mathematical problems and evaluated 7 frontier models. Hy4 solved 65 of them, including a decades-old open case of Hammer's point-source X-ray problem along with its higher-dimensional and chord-function generalizations. We are open-sourcing all solutions, Hy4's raw chain-of-thought trajectories, and HyProver, our multi-agent system for mathematical theorem proving. We hope open-source models can also become reliable research assistants for mathematicians.</summary>
+    <category term="Tencent Hy"/>
+  </entry>
   <entry>
     <title>HyBioBench: Evaluating AI Agents on Real-World Life Science Research</title>
     <link href="https://hunyuan.tencent.com/research/hybiobench"/>
@@ -83,14 +92,5 @@
     <published>2026-07-07T16:00:00+00:00</published>
     <updated>2026-07-07T16:00:00+00:00</updated>
     <category term="Hy LLM"/>
-  </entry>
-  <entry>
-    <title>Real life is where context gets hard</title>
-    <link href="https://hunyuan.tencent.com/research/100039"/>
-    <id>ecc7d798389ec84432cdd0535851d1f9</id>
-    <published>2026-04-30T07:00:00+00:00</published>
-    <updated>2026-04-30T07:00:00+00:00</updated>
-    <summary type="text">Previously, we built CL-Bench to test whether AI could learn complex new knowledge, such as rules, and use it effectively. But real life doesn't come with a rulebook. To be a helpful everyday assistant, an AI must do more than just understand complex rules; it should also understand complex human relationships and piece together clues from messy, scattered context.</summary>
-    <category term="Shihan Dou and Pluto Zhou"/>
   </entry>
 </feed>

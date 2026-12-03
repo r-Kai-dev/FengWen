@@ -4,10 +4,19 @@
   <icon>https://www.lmsys.org/images/logo-v2.png</icon>
   <link href="https://lmsys.org/blog"/>
   <id>https://lmsys.org/blog</id>
-  <updated>2026-12-01T00:00:00+00:00</updated>
+  <updated>2026-12-02T00:00:00+00:00</updated>
   <author>
     <name>LMSYS</name>
   </author>
+  <entry>
+    <title>Paged Experts: Serving MoE Models Larger Than Your GPU in SGLang</title>
+    <link href="https://lmsys.org/blog/2026-12-02-paged-experts"/>
+    <id>626a6aae6d689456f13b0c520cc6b00b</id>
+    <published>2026-12-02T00:00:00+00:00</published>
+    <updated>2026-12-02T00:00:00+00:00</updated>
+    <summary type="text">Mixture-of-Experts (MoE) models are now a popular shape of open-weight LLMs, and most of their parameters are experts. A token only uses topk of the E experts in each layer, but every expert has to be somewhere the GPU can reach quickly, and a consumer GPU has 8â16 GB of VRAM: Qwen3-30B-A3B in 4-bit is 17 GB, its FP8 version 31 GB, Qwen3-Next-80B-A3B in NVFP4 about 48 GB.</summary>
+    <category term="blog"/>
+  </entry>
   <entry>
     <title>SGLang and Miles Add Day-0 Support for Amazon Ergo</title>
     <link href="https://lmsys.org/blog/2026-12-01-amazon-ergo"/>

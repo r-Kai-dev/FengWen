@@ -4,7 +4,7 @@
   <icon>https://epoch.ai/favicon.svg</icon>
   <link href="https://epoch.ai/latest"/>
   <id>https://epoch.ai/latest</id>
-  <updated>2026-12-02T16:32:11.472863+00:00</updated>
+  <updated>2026-12-03T20:59:44.048693+00:00</updated>
   <author>
     <name>Epoch AI</name>
   </author>
@@ -12,10 +12,19 @@
     <title>Nov. 18, 2026</title>
     <link href="https://epoch.ai/publications/chips-topic-overview"/>
     <id>bdb7b7160e38783eefc8ca833fcef3c8</id>
-    <published>2026-12-02T16:32:11.472863+00:00</published>
-    <updated>2026-12-02T16:32:11.472863+00:00</updated>
+    <published>2026-12-03T20:59:44.048693+00:00</published>
+    <updated>2026-12-03T20:59:44.048693+00:00</updated>
     <summary type="text">A look at the specialized hardware driving modern AI — why chips cost tens of thousands of dollars each, and why demand continues to outstrip supply.</summary>
     <category term="Topic Overview"/>
+  </entry>
+  <entry>
+    <title>People spot AI-generated images from recent models 54% of the time, close to chance</title>
+    <link href="https://epoch.ai/data-insights/ai-image-detection-accuracy"/>
+    <id>e723cb507214e0038c4966661d2b7b8c</id>
+    <published>2026-12-03T00:00:00+00:00</published>
+    <updated>2026-12-03T00:00:00+00:00</updated>
+    <summary type="text">US adults identify AI-generated images from early Midjourney models about 71% of the time, but only 54% of the time for models released since 2025.</summary>
+    <category term="Data Insight"/>
   </entry>
   <entry>
     <title>Agentic inference capacity grew 4.6× in a year, versus 2.6× for compute capacity</title>
@@ -88,14 +97,5 @@
     <updated>2026-11-04T00:00:00+00:00</updated>
     <summary type="text">A Bayesian model gives the ECI better-justified uncertainty estimates and lets us compare models directly.</summary>
     <category term="Report"/>
-  </entry>
-  <entry>
-    <title>LLM use is acknowledged almost as often as specialized AI tools in biology preprints</title>
-    <link href="https://epoch.ai/data-insights/biorxiv-llms-vs-ai-tools"/>
-    <id>6542059afeb4a0deed1407d15322721c</id>
-    <published>2026-10-30T00:00:00+00:00</published>
-    <updated>2026-10-30T00:00:00+00:00</updated>
-    <summary type="text">17% of biology preprints acknowledge LLM use, nearly matching specialized tools like AlphaFold. Epoch AI analyzes trends in AI acknowledgment in research.</summary>
-    <category term="Data Insight"/>
   </entry>
 </feed>

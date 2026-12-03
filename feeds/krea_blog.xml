@@ -6,8 +6,19 @@
   <link rel="self" href="https://www.krea.ai/blog/feed/atom.xml"/>
   <id>https://www.krea.ai/blog/feed/atom.xml</id>
   <icon>https://www.krea.ai/favicon/favicon-32.png</icon>
-  <updated>2026-12-01T00:00:00.000Z</updated>
+  <updated>2026-12-03T16:00:00.000Z</updated>
   <author><name>The Krea Team</name></author>
+  <entry>
+    <title>Introducing Krea Bots</title>
+    <link href="https://www.krea.ai/blog/introducing-krea-bots"/>
+    <id>https://www.krea.ai/blog/introducing-krea-bots</id>
+    <updated>2026-12-03T16:00:00.000Z</updated>
+    <published>2026-12-03T16:00:00.000Z</published>
+    <author><name>The Krea Team</name></author>
+    <category term="product"/>
+    <summary>Krea Bots are AI teammates with a face, a job and a memory. Message them like colleagues and get finished images, video, sound and 3D back.</summary>
+    <link rel="enclosure" href="https://s.krea.ai/bots-landing/bots-og.webp" type="image/webp"/>
+  </entry>
   <entry>
     <title>Winter in August</title>
     <link href="https://www.krea.ai/blog/cream-productions-mayflower"/>
@@ -633,16 +644,5 @@
     <category term="product"/>
     <summary>Access Krea 2 through the API: two model sizes, style transfer, moodboards, and creativity controls, with code examples and per-image pricing.</summary>
     <link rel="enclosure" href="https://s.krea.ai/Screenshot 2026-05-27 at 08.02.32.png" type="image/webp"/>
-  </entry>
-  <entry>
-    <title>Animate Krea 2 illustrations with Seedance 2.0</title>
-    <link href="https://www.krea.ai/blog/krea-2-seedance-animation"/>
-    <id>https://www.krea.ai/blog/krea-2-seedance-animation</id>
-    <updated>2026-05-25T00:00:00.000Z</updated>
-    <published>2026-05-25T00:00:00.000Z</published>
-    <author><name>The Krea Team</name></author>
-    <category term="product"/>
-    <summary>Turn Krea 2 illustrations into fluid, stylistically consistent animation with Seedance 2.0, using a style reference or mood board, in one Krea workflow.</summary>
-    <link rel="enclosure" href="https://s.krea.ai/blog-posts/mood-boards-krea-2-v2/1778873199624-2-e0314215-b6e7-485d-b50f-9d1842bf3667.png" type="image/webp"/>
   </entry>
 </feed>

@@ -4,14 +4,24 @@
   <icon>https://huggingface.co/favicon.ico</icon>
   <link href="https://huggingface.co/papers"/>
   <id>https://huggingface.co/papers</id>
-  <updated>2026-11-24T19:00:00.000Z</updated>
+  <updated>2026-11-30T19:00:00.000Z</updated>
+  <entry>
+    <title>Freehand: The Bitter Lesson Comes to Agent Harnesses</title>
+    <link href="https://arxiv.org/abs/2612.02442"/>
+    <id>0c14a73ff5971729b6318559025fd2bf</id>
+    <published>2026-11-30T19:00:00.000Z</published>
+    <updated>2026-11-30T19:00:00.000Z</updated>
+    <summary type="text">The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general methods. We show that this lesson has now come to agent harnesses. Mainstream harne... \u00b7 Upvotes: 166 \u00b7 GitHub Stars: 915 \u00b7 Authors: Zezi Zeng, Yuke Zhao, Muzhao Tian</summary>
+    <category term="research"/>
+    <category term="paper"/>
+  </entry>
   <entry>
     <title>Agentic LongLive: Asynchronous Agentic Memory for Long Video Generation</title>
     <link href="https://arxiv.org/abs/2611.34907"/>
     <id>0780504342f36fb987103c08c54b1629</id>
     <published>2026-11-24T19:00:00.000Z</published>
     <updated>2026-11-24T19:00:00.000Z</updated>
-    <summary type="text">Real-time autoregressive video generators stream minutes of video and accept new prompts on the fly, but struggle to keep people, objects, and places consistent over a long interactive story. Agent sy... \u00b7 Upvotes: 27 \u00b7 GitHub Stars: 2956 \u00b7 Authors: Shaoteng Liu, Shuai Yang, Wei Huang</summary>
+    <summary type="text">Real-time autoregressive video generators stream minutes of video and accept new prompts on the fly, but struggle to keep people, objects, and places consistent over a long interactive story. Agent sy... \u00b7 Upvotes: 27 \u00b7 GitHub Stars: 2959 \u00b7 Authors: Shaoteng Liu, Shuai Yang, Wei Huang</summary>
     <category term="research"/>
     <category term="paper"/>
   </entry>
@@ -21,7 +31,7 @@
     <id>c31f579e3c3871148dd12367cb4d2bfc</id>
     <published>2026-11-24T19:00:00.000Z</published>
     <updated>2026-11-24T19:00:00.000Z</updated>
-    <summary type="text">Agent harnesses today manage context on the model's behalf: when the window fills, the harness triggers a compaction that summarizes the history. We study the alternative, model-driven context managem... \u00b7 Upvotes: 18 \u00b7 GitHub Stars: 2375 \u00b7 Authors: Alessio Devoto, Avinash Vem, Tara Safavi</summary>
+    <summary type="text">Agent harnesses today manage context on the model's behalf: when the window fills, the harness triggers a compaction that summarizes the history. We study the alternative, model-driven context managem... \u00b7 Upvotes: 18 \u00b7 GitHub Stars: 2376 \u00b7 Authors: Alessio Devoto, Avinash Vem, Tara Safavi</summary>
     <category term="research"/>
     <category term="paper"/>
   </entry>
@@ -36,22 +46,22 @@
     <category term="paper"/>
   </entry>
   <entry>
-    <title>3AGameFactory-Motion: Agentic Rigging and Reliable Complex Motion Generation for Diverse 3D Assets</title>
-    <link href="https://arxiv.org/abs/2611.30013"/>
-    <id>ee290602fad7664d858f2b178f78de3c</id>
-    <published>2026-11-22T19:00:00.000Z</published>
-    <updated>2026-11-22T19:00:00.000Z</updated>
-    <summary type="text">Animating arbitrary 3D assets from instructions requires both structural inference and motion control, yet existing motion benchmarks mostly cover conventional human or animal skeletons with simple in... \u00b7 Upvotes: 62 \u00b7 GitHub Stars: 1543 \u00b7 Authors: Bohan Zeng, Kaixin Zhu, Yifan Yang</summary>
-    <category term="research"/>
-    <category term="paper"/>
-  </entry>
-  <entry>
     <title>Motion Mamba 2.0: Autoregressive Diffusion Mamba for Long-Horizon Humanoid Control</title>
     <link href="https://arxiv.org/abs/2611.29897"/>
     <id>8b356a1bf7c4b5dcc40d2609d98129de</id>
     <published>2026-11-22T19:00:00.000Z</published>
     <updated>2026-11-22T19:00:00.000Z</updated>
     <summary type="text">Long-horizon, real-time controllable motion generation is essential for interactive animation and humanoid robotics, where an agent must respond to changing instructions and spatial goals while moving... \u00b7 Upvotes: 234 \u00b7 GitHub Stars: 53 \u00b7 Authors: Yue Huang, Tianshan Zhang, Zeyu Zhang</summary>
+    <category term="research"/>
+    <category term="paper"/>
+  </entry>
+  <entry>
+    <title>Depth Pro 2: Sharp and Temporally Consistent Metric Monocular Depth</title>
+    <link href="https://arxiv.org/abs/2611.26603"/>
+    <id>59cba246e0759d49d15b970529289d3c</id>
+    <published>2026-11-18T19:00:00.000Z</published>
+    <updated>2026-11-18T19:00:00.000Z</updated>
+    <summary type="text">We present Depth Pro 2, an approach to estimating dense metric depth for images and video at full resolution. By analyzing prior methods for monocular depth estimation, we find that they commonly trad... \u00b7 Upvotes: 42 \u00b7 GitHub Stars: 935 \u00b7 Authors: Peiyun Hu, Marko Mihajlovic, Lyndon Duong</summary>
     <category term="research"/>
     <category term="paper"/>
   </entry>
@@ -66,22 +76,12 @@
     <category term="paper"/>
   </entry>
   <entry>
-    <title>Envisioning Agentic Robotics: A New Era of Robotic Systems</title>
-    <link href="https://arxiv.org/abs/2611.18359"/>
-    <id>b9d599e7349b455969ffabc2e093e905</id>
-    <published>2026-11-12T19:00:00.000Z</published>
-    <updated>2026-11-12T19:00:00.000Z</updated>
-    <summary type="text">The release of GPT-6 Astra marks the emergence of a new paradigm in robotics: agentic robotics. Within weeks, frontier models with agentic harnesses matched or exceeded task-specific policies on many ... \u00b7 Upvotes: 146 \u00b7 Authors: Grid Robotics, Qingfeng Lan, Duo Li</summary>
-    <category term="research"/>
-    <category term="paper"/>
-  </entry>
-  <entry>
     <title>Gamer: A Generalist Vision-Language-Action Foundation Model for Long-Horizon Real-Time Game Agent</title>
     <link href="https://arxiv.org/abs/2611.18397"/>
     <id>d6b759daf21b12a862e8f5985b785298</id>
     <published>2026-11-12T19:00:00.000Z</published>
     <updated>2026-11-12T19:00:00.000Z</updated>
-    <summary type="text">We introduce Gamer, a generalist agent framework built for long-horizon tasks in complex interactive environments. Its end-to-end architecture combines perception, memory management, and multi-step re... \u00b7 Upvotes: 173 \u00b7 GitHub Stars: 1741 \u00b7 Authors: Run Luo, Kuan Zhang, Qi Deng</summary>
+    <summary type="text">We introduce Gamer, a generalist agent framework built for long-horizon tasks in complex interactive environments. Its end-to-end architecture combines perception, memory management, and multi-step re... \u00b7 Upvotes: 173 \u00b7 GitHub Stars: 1751 \u00b7 Authors: Run Luo, Kuan Zhang, Qi Deng</summary>
     <category term="research"/>
     <category term="paper"/>
   </entry>
@@ -101,7 +101,7 @@
     <id>8496a1470d20e09547370ee4661315be</id>
     <published>2026-11-05T19:00:00.000Z</published>
     <updated>2026-11-05T19:00:00.000Z</updated>
-    <summary type="text">Lloyd's k-means algorithm is a long-running standard for clustering, with applications in data analysis, retrieval, quantization and data curation. In this paper, we introduce an exponential moving av... \u00b7 Upvotes: 22 \u00b7 GitHub Stars: 42001 \u00b7 Authors: Swann Bessa, Pierre-Emmanuel Mazaré, Gergely Szilvasy</summary>
+    <summary type="text">Lloyd's k-means algorithm is a long-running standard for clustering, with applications in data analysis, retrieval, quantization and data curation. In this paper, we introduce an exponential moving av... \u00b7 Upvotes: 22 \u00b7 GitHub Stars: 42022 \u00b7 Authors: Swann Bessa, Pierre-Emmanuel Mazaré, Gergely Szilvasy</summary>
     <category term="research"/>
     <category term="paper"/>
   </entry>

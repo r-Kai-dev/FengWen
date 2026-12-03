@@ -4,17 +4,17 @@
   <icon>https://learnprompt.github.io/ai-news-radar/assets/logo.svg</icon>
   <link href="https://learnprompt.github.io/ai-news-radar/data/daily-brief.json"/>
   <id>https://learnprompt.github.io/ai-news-radar/data/daily-brief.json</id>
-  <updated>2026-12-02T13:44:10+00:00</updated>
+  <updated>2026-12-03T18:00:00+00:00</updated>
   <author>
     <name>AI News Radar</name>
   </author>
   <entry>
-    <title>pull_request_target 将于 12 月 2 日起强制执行 / pull_request_target enforcement begins December 2</title>
-    <link href="https://blog.github.com/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo"/>
-    <id>9fcfd563b2d0965c9cf9c80987ef7ee3</id>
-    <published>2026-12-02T13:44:10+00:00</published>
-    <updated>2026-12-02T13:44:10+00:00</updated>
-    <summary type="text">Score: 0.842\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
+    <title>Gemini API 新增对话中途指令功能 / Introducing mid-conversation instructions in the Gemini API</title>
+    <link href="https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates"/>
+    <id>b96c0c5b1c6934d7f6f1441708406695</id>
+    <published>2026-12-03T18:00:00+00:00</published>
+    <updated>2026-12-03T18:00:00+00:00</updated>
+    <summary type="text">Score: 0.850\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
     <category term="官方更新"/>
     <category term="official_source"/>
     <category term="high_ai_relevance"/>
@@ -22,11 +22,35 @@
     <category term="official"/>
   </entry>
   <entry>
-    <title>PowerToys 0.102.3290.0 更新发布，高级粘贴新增 AI 合规提示</title>
-    <link href="https://www.aibase.com/news/32661"/>
-    <id>7965722361e07c7295e160f86422b1c8</id>
-    <published>2026-12-02T12:27:04.934937+00:00</published>
-    <updated>2026-12-02T12:27:04.934937+00:00</updated>
+    <title>Prelude 9B 开源欧洲模型</title>
+    <link href="https://openeurollm.eu/blog/prelude-announcement"/>
+    <id>250cb77409365ef9574f56b1d6659861</id>
+    <published>2026-12-03T17:32:51+00:00</published>
+    <updated>2026-12-03T17:32:51+00:00</updated>
+    <summary type="text">Score: 0.545\nSources: 2 (Buzzing)\nImportance: 值得关注</summary>
+    <category term="值得关注"/>
+    <category term="multi_source"/>
+    <category term="watch"/>
+  </entry>
+  <entry>
+    <title>SHA-256 Git 仓库现已开放公开预览 / SHA-256 Git repositories are now in public preview</title>
+    <link href="https://blog.github.com/changelog/2026-12-03-sha-256-git-repositories-are-now-in-public-preview"/>
+    <id>d6ed87168d69f73968dc3f23d63d0f18</id>
+    <published>2026-12-03T17:11:20+00:00</published>
+    <updated>2026-12-03T17:11:20+00:00</updated>
+    <summary type="text">Score: 0.840\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
+    <category term="官方更新"/>
+    <category term="official_source"/>
+    <category term="high_ai_relevance"/>
+    <category term="high_importance"/>
+    <category term="official"/>
+  </entry>
+  <entry>
+    <title>ChatGPT 付费用户破 1 亿，个人智能体 Dots 向 Plus 用户开放</title>
+    <link href="https://www.aibase.com/news/32695"/>
+    <id>d2ccc749f1182c68fcb402d6ef075308</id>
+    <published>2026-12-03T16:34:32.678944+00:00</published>
+    <updated>2026-12-03T16:34:32.678944+00:00</updated>
     <summary type="text">Score: 0.762\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
     <category term="行业动态"/>
     <category term="high_ai_relevance"/>
@@ -34,11 +58,11 @@
     <category term="industry"/>
   </entry>
   <entry>
-    <title>不再捆绑 Office，微软推出独立版 Copilot 加速渗透跨平台企业 AI 市场</title>
-    <link href="https://www.aibase.com/news/32663"/>
-    <id>b3cc4be14ee6eb370124e84d8313d925</id>
-    <published>2026-12-02T12:27:04.934937+00:00</published>
-    <updated>2026-12-02T12:27:04.934937+00:00</updated>
+    <title>小鹏人形机器人IRON定价将超30万元 计划2027年下半年对外销售</title>
+    <link href="https://www.aibase.com/news/32694"/>
+    <id>334c2634eb4c1df0e1bef557b36cfc88</id>
+    <published>2026-12-03T16:34:32.678944+00:00</published>
+    <updated>2026-12-03T16:34:32.678944+00:00</updated>
     <summary type="text">Score: 0.762\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
     <category term="行业动态"/>
     <category term="high_ai_relevance"/>
@@ -46,11 +70,11 @@
     <category term="industry"/>
   </entry>
   <entry>
-    <title>新型木马 TrojanPony 盯上 AI Skills ，超 480 个开源仓库沦陷</title>
-    <link href="https://www.aibase.com/news/32662"/>
-    <id>8685118d79d4cb57dc0b3d0b99b31327</id>
-    <published>2026-12-02T12:27:04.934937+00:00</published>
-    <updated>2026-12-02T12:27:04.934937+00:00</updated>
+    <title>灵光App连接能力增至63项，新增Steam、Notion、携程、高德等9项服务</title>
+    <link href="https://www.aibase.com/news/32693"/>
+    <id>451768ed8dc2bf44deb12aa465ce314c</id>
+    <published>2026-12-03T16:34:32.678944+00:00</published>
+    <updated>2026-12-03T16:34:32.678944+00:00</updated>
     <summary type="text">Score: 0.762\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
     <category term="行业动态"/>
     <category term="high_ai_relevance"/>
@@ -58,94 +82,144 @@
     <category term="industry"/>
   </entry>
   <entry>
-    <title>纯靠公式“捏”出 3D 光影！谷歌 AI 调动 10 万单元格演极限操作</title>
-    <link href="https://www.aibase.com/news/32665"/>
-    <id>ed11aa6c3fbdf1cf30a81d7afb40f2b3</id>
-    <published>2026-12-02T12:27:04.934937+00:00</published>
-    <updated>2026-12-02T12:27:04.934937+00:00</updated>
-    <summary type="text">Score: 0.762\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
-    <category term="行业动态"/>
-    <category term="high_ai_relevance"/>
-    <category term="high_importance"/>
-    <category term="industry"/>
-  </entry>
-  <entry>
-    <title>腾讯内部全面推广混元Hy4大模型 外部大模型额度削减至10%</title>
-    <link href="https://www.aibase.com/news/32660"/>
-    <id>bcca4600433680291dfbf2442dcf335d</id>
-    <published>2026-12-02T12:27:04.934937+00:00</published>
-    <updated>2026-12-02T12:27:04.934937+00:00</updated>
-    <summary type="text">Score: 0.762\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
-    <category term="行业动态"/>
-    <category term="high_ai_relevance"/>
-    <category term="high_importance"/>
-    <category term="industry"/>
-  </entry>
-  <entry>
-    <title>连说 100 遍“A”后突然狂笑打鸣！高拟真 AI 虚拟人互动翻车引热议</title>
-    <link href="https://www.aibase.com/news/32659"/>
-    <id>a6f3ce995c2ee9fb121cd5e047c106eb</id>
-    <published>2026-12-02T12:27:04.934937+00:00</published>
-    <updated>2026-12-02T12:27:04.934937+00:00</updated>
-    <summary type="text">Score: 0.762\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
-    <category term="行业动态"/>
-    <category term="high_ai_relevance"/>
-    <category term="high_importance"/>
-    <category term="industry"/>
-  </entry>
-  <entry>
-    <title>重罚最高1500万欧元!欧盟AI生成内容“强制打标”新规今起正式执行</title>
-    <link href="https://www.aibase.com/news/32664"/>
-    <id>ab3125531ce637f1c97cdcad6e2fd85a</id>
-    <published>2026-12-02T12:27:04.934937+00:00</published>
-    <updated>2026-12-02T12:27:04.934937+00:00</updated>
-    <summary type="text">Score: 0.762\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
-    <category term="行业动态"/>
-    <category term="high_ai_relevance"/>
-    <category term="high_importance"/>
-    <category term="industry"/>
-  </entry>
-  <entry>
-    <title>黄仁勋在美众议院听证会发声:呼吁支持发展开源AI模型</title>
-    <link href="https://www.aibase.com/news/32667"/>
-    <id>a0472246bac9a08b0e7bead4b96a997c</id>
-    <published>2026-12-02T12:27:04.934937+00:00</published>
-    <updated>2026-12-02T12:27:04.934937+00:00</updated>
-    <summary type="text">Score: 0.762\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
-    <category term="行业动态"/>
-    <category term="high_ai_relevance"/>
-    <category term="high_importance"/>
-    <category term="industry"/>
-  </entry>
-  <entry>
-    <title>Atelier Social MCP — 让你的 AI Agent 接管你的社交媒体 / Atelier Social MCP — Let your AI agent run your social media</title>
-    <link href="https://www.producthunt.com/products/atelier-social-mcp"/>
-    <id>95a786bf3c0da5f377770d4f607d1499</id>
-    <published>2026-12-02T12:06:52.403000+00:00</published>
-    <updated>2026-12-02T12:06:52.403000+00:00</updated>
+    <title>Wiro AI — 自带电脑的 AI Agent，替你完成外包出去的工作 / Wiro AI — AI agents with their own computer do the work you outsource</title>
+    <link href="https://www.producthunt.com/products/wiro-ai"/>
+    <id>a6d226550408737991572bd663d8ce36</id>
+    <published>2026-12-03T16:17:04.206000+00:00</published>
+    <updated>2026-12-03T16:17:04.206000+00:00</updated>
     <summary type="text">Score: 0.594\nSources: 2 (Product Hunt)\nImportance: 值得关注</summary>
     <category term="值得关注"/>
     <category term="multi_source"/>
     <category term="watch"/>
   </entry>
   <entry>
-    <title>苦涩教训吞噬了你的 AI 工厂</title>
-    <link href="https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory"/>
-    <id>3f46d8e0c75275535398a19f9bca01f8</id>
-    <published>2026-12-02T11:52:13+00:00</published>
-    <updated>2026-12-02T11:52:13+00:00</updated>
-    <summary type="text">Score: 0.570\nSources: 3 (Buzzing)\nImportance: 多源热议</summary>
+    <title>athletedata MCP — Garmin、WHOOP 和 40 多款应用，全都能在 Claude 和 ChatGPT 里使用 / athletedata MCP — Garmin, WHOOP and 40+ apps, all inside Claude and ChatGPT</title>
+    <link href="https://www.producthunt.com/products/athletedata-mcp"/>
+    <id>61e7784d1c7a961a848e3b80534b73b3</id>
+    <published>2026-12-03T16:17:04.206000+00:00</published>
+    <updated>2026-12-03T16:17:04.206000+00:00</updated>
+    <summary type="text">Score: 0.594\nSources: 2 (Product Hunt)\nImportance: 值得关注</summary>
+    <category term="值得关注"/>
+    <category term="multi_source"/>
+    <category term="watch"/>
+  </entry>
+  <entry>
+    <title>Molmo 3：让开源视觉语言模型具备 3D 理解与定位能力 / Molmo 3: Bringing 3D understanding and grounding to an open vision-language model</title>
+    <link href="https://huggingface.co/blog/allenai/molmo3"/>
+    <id>8784265297053af8b71fb352e262cdb9</id>
+    <published>2026-12-03T15:55:32+00:00</published>
+    <updated>2026-12-03T15:55:32+00:00</updated>
+    <summary type="text">Score: 0.859\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
+    <category term="官方更新"/>
+    <category term="official_source"/>
+    <category term="high_ai_relevance"/>
+    <category term="high_importance"/>
+    <category term="official"/>
+  </entry>
+  <entry>
+    <title>AWS 联手 Anthropic 与 OpenAI，前沿大模型首次搬进企业自有数据中心</title>
+    <link href="https://www.aibase.com/news/32691"/>
+    <id>924272fc99e322334f745a27aeca1cd2</id>
+    <published>2026-12-03T15:43:32.678944+00:00</published>
+    <updated>2026-12-03T15:43:32.678944+00:00</updated>
+    <summary type="text">Score: 0.760\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
+    <category term="行业动态"/>
+    <category term="high_ai_relevance"/>
+    <category term="high_importance"/>
+    <category term="industry"/>
+  </entry>
+  <entry>
+    <title>Meta 拟斥数百亿美元租用谷歌 TPU，从 Crux AI 入手加码算力</title>
+    <link href="https://www.aibase.com/news/32688"/>
+    <id>79acd67e1448881030f71d3002f24d3e</id>
+    <published>2026-12-03T15:34:32.678944+00:00</published>
+    <updated>2026-12-03T15:34:32.678944+00:00</updated>
+    <summary type="text">Score: 0.759\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
+    <category term="行业动态"/>
+    <category term="high_ai_relevance"/>
+    <category term="high_importance"/>
+    <category term="industry"/>
+  </entry>
+  <entry>
+    <title>OpenAI 与 SpaceX 达成新协议，原 Cursor 模型断供禁令正式撤销</title>
+    <link href="https://www.aibase.com/news/32689"/>
+    <id>404ded1256912033da984d44379582a8</id>
+    <published>2026-12-03T15:34:32.678944+00:00</published>
+    <updated>2026-12-03T15:34:32.678944+00:00</updated>
+    <summary type="text">Score: 0.759\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
+    <category term="行业动态"/>
+    <category term="high_ai_relevance"/>
+    <category term="high_importance"/>
+    <category term="industry"/>
+  </entry>
+  <entry>
+    <title>特斯拉叫停车载AI4.5芯片项目，内存带宽难题或影响FSD迭代</title>
+    <link href="https://www.aibase.com/news/32690"/>
+    <id>72120350576f14e418a30c86e4d9ec29</id>
+    <published>2026-12-03T15:34:32.678944+00:00</published>
+    <updated>2026-12-03T15:34:32.678944+00:00</updated>
+    <summary type="text">Score: 0.759\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
+    <category term="行业动态"/>
+    <category term="high_ai_relevance"/>
+    <category term="high_importance"/>
+    <category term="industry"/>
+  </entry>
+  <entry>
+    <title>ChatGPT 周活破 12 亿，付费用户超 1 亿，个人与企业双线增长</title>
+    <link href="https://www.aibase.com/news/32683"/>
+    <id>4d5f8c1c9ccb86eb721fbec1a2b06cf2</id>
+    <published>2026-12-03T14:34:32.678944+00:00</published>
+    <updated>2026-12-03T14:34:32.678944+00:00</updated>
+    <summary type="text">Score: 0.757\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
+    <category term="行业动态"/>
+    <category term="high_ai_relevance"/>
+    <category term="high_importance"/>
+    <category term="industry"/>
+  </entry>
+  <entry>
+    <title>Intuit 与 OpenAI 联手打造 NightFalcon，为复杂工作流提供安全保障 / Intuit and OpenAI build NightFalcon to secure complex workflows</title>
+    <link href="https://openai.com/business/customer-stories/intuit"/>
+    <id>b87fa5c8b039355d481fd513e77199b7</id>
+    <published>2026-12-03T14:00:00+00:00</published>
+    <updated>2026-12-03T14:00:00+00:00</updated>
+    <summary type="text">Score: 0.840\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
+    <category term="官方更新"/>
+    <category term="official_source"/>
+    <category term="high_ai_relevance"/>
+    <category term="high_importance"/>
+    <category term="official"/>
+  </entry>
+  <entry>
+    <title>我们如何衡量对齐 / How we measure alignment</title>
+    <link href="https://openai.com/index/how-we-measure-alignment"/>
+    <id>2dbf61d22748a3355105e06207ea0e1d</id>
+    <published>2026-12-03T12:00:00+00:00</published>
+    <updated>2026-12-03T12:00:00+00:00</updated>
+    <summary type="text">Score: 0.835\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
+    <category term="官方更新"/>
+    <category term="official_source"/>
+    <category term="high_ai_relevance"/>
+    <category term="high_importance"/>
+    <category term="official"/>
+  </entry>
+  <entry>
+    <title>军事AI杀伤链将生死决策交给有缺陷技术</title>
+    <link href="https://ai-killchain.airwars.org"/>
+    <id>fc586e90d53a4c2d055036b8d30f1afc</id>
+    <published>2026-12-03T08:18:38+00:00</published>
+    <updated>2026-12-03T08:18:38+00:00</updated>
+    <summary type="text">Score: 0.551\nSources: 3 (Buzzing)\nImportance: 多源热议</summary>
     <category term="多源热议"/>
     <category term="multi_source"/>
     <category term="multi_source"/>
   </entry>
   <entry>
-    <title>Codex CLI 0.173.0</title>
-    <link href="https://developers.openai.com/codex/changelog"/>
-    <id>873ff234c1a2a5e171b3eca2c6da9e3f</id>
-    <published>2026-12-02T00:00:00+00:00</published>
-    <updated>2026-12-02T00:00:00+00:00</updated>
-    <summary type="text">Score: 0.832\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
+    <title>VisionPsy2：推动端侧VLM迈向1B以下新前沿 / VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs</title>
+    <link href="https://huggingface.co/blog/qvac/visionpsy2-blog"/>
+    <id>d5ab28d81e6d8fbbe50953b65360038b</id>
+    <published>2026-12-03T05:01:31+00:00</published>
+    <updated>2026-12-03T05:01:31+00:00</updated>
+    <summary type="text">Score: 0.834\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
     <category term="官方更新"/>
     <category term="official_source"/>
     <category term="high_ai_relevance"/>
@@ -153,12 +227,12 @@
     <category term="official"/>
   </entry>
   <entry>
-    <title>针对特定组织模型的规则正在被废止 / Targeted organization model rules are closing down</title>
-    <link href="https://blog.github.com/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview"/>
-    <id>654ad223bc11cebb22aac48502be790b</id>
-    <published>2026-12-01T22:10:45+00:00</published>
-    <updated>2026-12-01T22:10:45+00:00</updated>
-    <summary type="text">Score: 0.806\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
+    <title>Leave a Nest 的 CIO 如何用他的 dot 揪出一张过时的幻灯片 / How Leave a Nest’s CIO caught an outdated slide with his dot</title>
+    <link href="https://openai.com/business/customer-stories/leave-a-nest"/>
+    <id>a6ba8a39163c781c8ecb21b36fced69c</id>
+    <published>2026-12-02T20:00:00+00:00</published>
+    <updated>2026-12-02T20:00:00+00:00</updated>
+    <summary type="text">Score: 0.801\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
     <category term="官方更新"/>
     <category term="official_source"/>
     <category term="high_ai_relevance"/>
@@ -166,90 +240,12 @@
     <category term="official"/>
   </entry>
   <entry>
-    <title>GitHub 平台即将推出限制措施，保障客户体验 / Upcoming GitHub platform limits protect the customer experience</title>
-    <link href="https://blog.github.com/changelog/2026-12-01-upcoming-github-platform-updates-to-protect-the-customer-experience"/>
-    <id>4cc06261d15c4769ca3d93faf95e3342</id>
-    <published>2026-12-01T21:10:28+00:00</published>
-    <updated>2026-12-01T21:10:28+00:00</updated>
-    <summary type="text">Score: 0.804\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
-    <category term="官方更新"/>
-    <category term="official_source"/>
-    <category term="high_ai_relevance"/>
-    <category term="high_importance"/>
-    <category term="official"/>
-  </entry>
-  <entry>
-    <title>GitHub 命令面板，全新重构 / The GitHub command palette, rebuilt</title>
-    <link href="https://blog.github.com/changelog/2026-12-01-a-rebuilt-command-palette-is-now-generally-available"/>
-    <id>d7f3863b4a40fb8e2d356d2dc3708665</id>
-    <published>2026-12-01T20:08:10+00:00</published>
-    <updated>2026-12-01T20:08:10+00:00</updated>
-    <summary type="text">Score: 0.802\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
-    <category term="官方更新"/>
-    <category term="official_source"/>
-    <category term="high_ai_relevance"/>
-    <category term="high_importance"/>
-    <category term="official"/>
-  </entry>
-  <entry>
-    <title>CellGemma：预测细胞反应，助力加速癌症研究 / CellGemma: Predicting cell responses to help accelerate cancer research</title>
-    <link href="https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research"/>
-    <id>30435dd4d60796351f0d98fe7d71e4e7</id>
-    <published>2026-12-01T17:01:46+00:00</published>
-    <updated>2026-12-01T17:01:46+00:00</updated>
-    <summary type="text">Score: 0.796\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
-    <category term="官方更新"/>
-    <category term="official_source"/>
-    <category term="high_ai_relevance"/>
-    <category term="high_importance"/>
-    <category term="official"/>
-  </entry>
-  <entry>
-    <title>借助 Google Antigravity 精准整理科学数据并核验引文 / Accurate scientific data curation and citation verification with Google Antigravity</title>
-    <link href="https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity"/>
-    <id>e0ee43d3601af61dc87e51a7bb4d7534</id>
-    <published>2026-12-01T16:58:29+00:00</published>
-    <updated>2026-12-01T16:58:29+00:00</updated>
-    <summary type="text">Score: 0.796\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
-    <category term="官方更新"/>
-    <category term="official_source"/>
-    <category term="high_ai_relevance"/>
-    <category term="high_importance"/>
-    <category term="official"/>
-  </entry>
-  <entry>
-    <title>OpenAI 与 AWS 在 re:Invent 大会上扩大合作 / OpenAI and AWS expand partnership at re:Invent</title>
-    <link href="https://openai.com/index/openai-aws-reinvent-2026"/>
-    <id>b0f1e4a584f48e0d81cce6c09f5303fb</id>
-    <published>2026-12-01T16:30:00+00:00</published>
-    <updated>2026-12-01T16:30:00+00:00</updated>
-    <summary type="text">Score: 0.803\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
-    <category term="官方更新"/>
-    <category term="official_source"/>
-    <category term="high_ai_relevance"/>
-    <category term="high_importance"/>
-    <category term="official"/>
-  </entry>
-  <entry>
-    <title>推出 DR Tulu 2：一个在多种模拟环境中训练的开源深度研究 Agent / Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments</title>
-    <link href="https://huggingface.co/blog/allenai/dr-tulu2"/>
-    <id>2d8e991e7593a750337a1a43eaeb340a</id>
-    <published>2026-12-01T15:56:55+00:00</published>
-    <updated>2026-12-01T15:56:55+00:00</updated>
-    <summary type="text">Score: 0.810\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
-    <category term="官方更新"/>
-    <category term="official_source"/>
-    <category term="high_ai_relevance"/>
-    <category term="high_importance"/>
-    <category term="official"/>
-  </entry>
-  <entry>
-    <title>通过配置实现驾驭工程：VAKRA 给 CUGA 的启示 / Harness Engineering Through Configuration: What VAKRA Taught CUGA</title>
-    <link href="https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra"/>
-    <id>7c8e8e9c2f3027598f4c4bec2869055d</id>
-    <published>2026-12-01T15:50:26+00:00</published>
-    <updated>2026-12-01T15:50:26+00:00</updated>
-    <summary type="text">Score: 0.810\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
+    <title>对前沿智能的需求 / The demand for frontier intelligence</title>
+    <link href="https://openai.com/index/the-demand-for-frontier-intelligence"/>
+    <id>1694dcc5facef0c61e2c3145eaa6bf9e</id>
+    <published>2026-12-02T20:00:00+00:00</published>
+    <updated>2026-12-02T20:00:00+00:00</updated>
+    <summary type="text">Score: 0.801\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
     <category term="官方更新"/>
     <category term="official_source"/>
     <category term="high_ai_relevance"/>

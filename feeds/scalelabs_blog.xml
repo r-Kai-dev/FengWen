@@ -4,10 +4,20 @@
   <icon>https://labs.scale.com/images/favicon.svg</icon>
   <link href="https://labs.scale.com/blog"/>
   <id>https://labs.scale.com/blog</id>
-  <updated>2026-12-01</updated>
+  <updated>2026-12-02</updated>
   <author>
     <name>Scale Labs</name>
   </author>
+  <entry>
+    <title>Introducing RSI Bench: Measuring Whether AI Agents Can Improve Themselves</title>
+    <link href="https://labs.scale.com/blog/rsi-bench"/>
+    <id>4f752be0a08414ef59d22edfd63b76af</id>
+    <published>2026-12-02</published>
+    <updated>2026-12-02</updated>
+    <summary type="text">Today weâre introducing RSI Bench and sharing our initial results. About 60 AI researchers contributed 45 tasks spanning 10 areas of AI research and development, from choosing training data and designing model architectures to improving inference efficiency and building better evaluators.
+
+ — By Darvin Yi, Advait Gosai</summary>
+  </entry>
   <entry>
     <title>Introducing Cooperation Bench: Measuring How Well AI Agents Work with People</title>
     <link href="https://labs.scale.com/blog/cooperation-bench"/>
