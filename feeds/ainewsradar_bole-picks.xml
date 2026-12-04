@@ -4,17 +4,89 @@
   <icon>https://learnprompt.github.io/ai-news-radar/assets/logo.svg</icon>
   <link href="https://learnprompt.github.io/ai-news-radar/data/daily-brief.json"/>
   <id>https://learnprompt.github.io/ai-news-radar/data/daily-brief.json</id>
-  <updated>2026-12-03T18:00:00+00:00</updated>
+  <updated>2026-12-04T02:01:55.439151+00:00</updated>
   <author>
     <name>AI News Radar</name>
   </author>
   <entry>
-    <title>Gemini API 新增对话中途指令功能 / Introducing mid-conversation instructions in the Gemini API</title>
-    <link href="https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates"/>
-    <id>b96c0c5b1c6934d7f6f1441708406695</id>
-    <published>2026-12-03T18:00:00+00:00</published>
-    <updated>2026-12-03T18:00:00+00:00</updated>
-    <summary type="text">Score: 0.850\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
+    <title>Anthropic 上市为加州贡献 10 亿美元税收，填补半数预算赤字</title>
+    <link href="https://www.aibase.com/news/32697"/>
+    <id>bb1fc27260650b1f32feaff8e32bc6dc</id>
+    <published>2026-12-04T02:01:55.439151+00:00</published>
+    <updated>2026-12-04T02:01:55.439151+00:00</updated>
+    <summary type="text">Score: 0.768\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
+    <category term="行业动态"/>
+    <category term="high_ai_relevance"/>
+    <category term="high_importance"/>
+    <category term="industry"/>
+  </entry>
+  <entry>
+    <title>Anthropic将于12月21日纳入纳斯达克100指数</title>
+    <link href="https://www.aibase.com/news/32707"/>
+    <id>d2ce7c69b5446404bb3ecbb7932b04dd</id>
+    <published>2026-12-04T02:01:55.439151+00:00</published>
+    <updated>2026-12-04T02:01:55.439151+00:00</updated>
+    <summary type="text">Score: 0.768\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
+    <category term="行业动态"/>
+    <category term="high_ai_relevance"/>
+    <category term="high_importance"/>
+    <category term="industry"/>
+  </entry>
+  <entry>
+    <title>ChatGPT 改外链跳转致 Statcounter 统计骤降，实为来源丢失引发乌龙</title>
+    <link href="https://www.aibase.com/news/32708"/>
+    <id>4577b69938c7c7cd191cab90c17b78bc</id>
+    <published>2026-12-04T02:01:55.439151+00:00</published>
+    <updated>2026-12-04T02:01:55.439151+00:00</updated>
+    <summary type="text">Score: 0.768\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
+    <category term="行业动态"/>
+    <category term="high_ai_relevance"/>
+    <category term="high_importance"/>
+    <category term="industry"/>
+  </entry>
+  <entry>
+    <title>DeepSeek 发布开源 AI 风险管控文件，设三道“防线”分级管理</title>
+    <link href="https://www.aibase.com/news/32701"/>
+    <id>1f87a1bccb3cb6c64b24732f3208ec87</id>
+    <published>2026-12-04T02:01:55.439151+00:00</published>
+    <updated>2026-12-04T02:01:55.439151+00:00</updated>
+    <summary type="text">Score: 0.768\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
+    <category term="行业动态"/>
+    <category term="high_ai_relevance"/>
+    <category term="high_importance"/>
+    <category term="industry"/>
+  </entry>
+  <entry>
+    <title>Instagram 重拳整治未标注 AI 内容：限制传播范围 屡犯者或将失去推荐资格</title>
+    <link href="https://www.aibase.com/news/32706"/>
+    <id>68369dcd588f3ea2cf08c5d358a6c6fd</id>
+    <published>2026-12-04T02:01:55.439151+00:00</published>
+    <updated>2026-12-04T02:01:55.439151+00:00</updated>
+    <summary type="text">Score: 0.768\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
+    <category term="行业动态"/>
+    <category term="high_ai_relevance"/>
+    <category term="high_importance"/>
+    <category term="industry"/>
+  </entry>
+  <entry>
+    <title>Meta拟围绕Muse AI重启智能手机及智能手表硬件布局</title>
+    <link href="https://www.aibase.com/news/32705"/>
+    <id>7b6584a4fae23f08129c2f0ee7a70384</id>
+    <published>2026-12-04T02:01:55.439151+00:00</published>
+    <updated>2026-12-04T02:01:55.439151+00:00</updated>
+    <summary type="text">Score: 0.768\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
+    <category term="行业动态"/>
+    <category term="high_ai_relevance"/>
+    <category term="high_importance"/>
+    <category term="industry"/>
+  </entry>
+  <entry>
+    <title>GitHub Copilot 服务器到服务器身份验证现已正式可用 / GitHub Copilot server-to-server authentication is now generally available</title>
+    <link href="https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available"/>
+    <id>1b564586ab00131ad36835de93a183ea</id>
+    <published>2026-12-04T01:29:34+00:00</published>
+    <updated>2026-12-04T01:29:34+00:00</updated>
+    <summary type="text">Score: 0.851\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
     <category term="官方更新"/>
     <category term="official_source"/>
     <category term="high_ai_relevance"/>
@@ -22,15 +94,69 @@
     <category term="official"/>
   </entry>
   <entry>
-    <title>Prelude 9B 开源欧洲模型</title>
-    <link href="https://openeurollm.eu/blog/prelude-announcement"/>
-    <id>250cb77409365ef9574f56b1d6659861</id>
-    <published>2026-12-03T17:32:51+00:00</published>
-    <updated>2026-12-03T17:32:51+00:00</updated>
-    <summary type="text">Score: 0.545\nSources: 2 (Buzzing)\nImportance: 值得关注</summary>
-    <category term="值得关注"/>
-    <category term="multi_source"/>
-    <category term="watch"/>
+    <title>Pull request 的 Overview 页面更新，改进评论与评审体验 / Pull request Overview updates for comments and reviews</title>
+    <link href="https://blog.github.com/changelog/2026-12-03-pull-request-overview-page-improvements-nov-16-30-public-preview"/>
+    <id>caaaa1327224c1babfeaac789397aefc</id>
+    <published>2026-12-04T00:30:02+00:00</published>
+    <updated>2026-12-04T00:30:02+00:00</updated>
+    <summary type="text">Score: 0.840\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
+    <category term="官方更新"/>
+    <category term="official_source"/>
+    <category term="high_ai_relevance"/>
+    <category term="high_importance"/>
+    <category term="official"/>
+  </entry>
+  <entry>
+    <title>Copilot 代码审查：依赖漏洞与许可证合规扫描 / Copilot code review: Dependency vulnerability and license compliance scans</title>
+    <link href="https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans"/>
+    <id>a8e57ff974951db1cd703f8b7f5a2fba</id>
+    <published>2026-12-03T23:47:58+00:00</published>
+    <updated>2026-12-03T23:47:58+00:00</updated>
+    <summary type="text">Score: 0.846\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
+    <category term="官方更新"/>
+    <category term="official_source"/>
+    <category term="high_ai_relevance"/>
+    <category term="high_importance"/>
+    <category term="official"/>
+  </entry>
+  <entry>
+    <title>聚焦问题时间线进入公开预览 / Focused issue timeline in public preview</title>
+    <link href="https://blog.github.com/changelog/2026-12-03-focused-issue-timeline-in-public-preview"/>
+    <id>c9ad6a6ced4a44ffe588eb9acf343083</id>
+    <published>2026-12-03T20:26:56+00:00</published>
+    <updated>2026-12-03T20:26:56+00:00</updated>
+    <summary type="text">Score: 0.830\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
+    <category term="官方更新"/>
+    <category term="official_source"/>
+    <category term="high_ai_relevance"/>
+    <category term="high_importance"/>
+    <category term="official"/>
+  </entry>
+  <entry>
+    <title>将 Azure DevOps、Trello、Cypress 等接入 Copilot / Connect Azure DevOps, Trello, Cypress, and more to Copilot</title>
+    <link href="https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot"/>
+    <id>7d29b2d76bb83b48dc12b86b781b8285</id>
+    <published>2026-12-03T20:05:47+00:00</published>
+    <updated>2026-12-03T20:05:47+00:00</updated>
+    <summary type="text">Score: 0.837\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
+    <category term="官方更新"/>
+    <category term="official_source"/>
+    <category term="high_ai_relevance"/>
+    <category term="high_importance"/>
+    <category term="official"/>
+  </entry>
+  <entry>
+    <title>Gemini API 新增对话中途指令功能 / Introducing mid-conversation instructions in the Gemini API</title>
+    <link href="https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates"/>
+    <id>b96c0c5b1c6934d7f6f1441708406695</id>
+    <published>2026-12-03T18:00:00+00:00</published>
+    <updated>2026-12-03T18:00:00+00:00</updated>
+    <summary type="text">Score: 0.832\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
+    <category term="官方更新"/>
+    <category term="official_source"/>
+    <category term="high_ai_relevance"/>
+    <category term="high_importance"/>
+    <category term="official"/>
   </entry>
   <entry>
     <title>SHA-256 Git 仓库现已开放公开预览 / SHA-256 Git repositories are now in public preview</title>
@@ -38,7 +164,7 @@
     <id>d6ed87168d69f73968dc3f23d63d0f18</id>
     <published>2026-12-03T17:11:20+00:00</published>
     <updated>2026-12-03T17:11:20+00:00</updated>
-    <summary type="text">Score: 0.840\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
+    <summary type="text">Score: 0.822\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
     <category term="官方更新"/>
     <category term="official_source"/>
     <category term="high_ai_relevance"/>
@@ -46,62 +172,17 @@
     <category term="official"/>
   </entry>
   <entry>
-    <title>ChatGPT 付费用户破 1 亿，个人智能体 Dots 向 Plus 用户开放</title>
-    <link href="https://www.aibase.com/news/32695"/>
-    <id>d2ccc749f1182c68fcb402d6ef075308</id>
-    <published>2026-12-03T16:34:32.678944+00:00</published>
-    <updated>2026-12-03T16:34:32.678944+00:00</updated>
-    <summary type="text">Score: 0.762\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
-    <category term="行业动态"/>
+    <title>我们在2026年11月发布的最新AI新闻 / The latest AI news we announced in November 2026</title>
+    <link href="https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026"/>
+    <id>3b7a3ba0f0f11b855242356592754314</id>
+    <published>2026-12-03T17:00:00+00:00</published>
+    <updated>2026-12-03T17:00:00+00:00</updated>
+    <summary type="text">Score: 0.822\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
+    <category term="官方更新"/>
+    <category term="official_source"/>
     <category term="high_ai_relevance"/>
     <category term="high_importance"/>
-    <category term="industry"/>
-  </entry>
-  <entry>
-    <title>小鹏人形机器人IRON定价将超30万元 计划2027年下半年对外销售</title>
-    <link href="https://www.aibase.com/news/32694"/>
-    <id>334c2634eb4c1df0e1bef557b36cfc88</id>
-    <published>2026-12-03T16:34:32.678944+00:00</published>
-    <updated>2026-12-03T16:34:32.678944+00:00</updated>
-    <summary type="text">Score: 0.762\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
-    <category term="行业动态"/>
-    <category term="high_ai_relevance"/>
-    <category term="high_importance"/>
-    <category term="industry"/>
-  </entry>
-  <entry>
-    <title>灵光App连接能力增至63项，新增Steam、Notion、携程、高德等9项服务</title>
-    <link href="https://www.aibase.com/news/32693"/>
-    <id>451768ed8dc2bf44deb12aa465ce314c</id>
-    <published>2026-12-03T16:34:32.678944+00:00</published>
-    <updated>2026-12-03T16:34:32.678944+00:00</updated>
-    <summary type="text">Score: 0.762\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
-    <category term="行业动态"/>
-    <category term="high_ai_relevance"/>
-    <category term="high_importance"/>
-    <category term="industry"/>
-  </entry>
-  <entry>
-    <title>Wiro AI — 自带电脑的 AI Agent，替你完成外包出去的工作 / Wiro AI — AI agents with their own computer do the work you outsource</title>
-    <link href="https://www.producthunt.com/products/wiro-ai"/>
-    <id>a6d226550408737991572bd663d8ce36</id>
-    <published>2026-12-03T16:17:04.206000+00:00</published>
-    <updated>2026-12-03T16:17:04.206000+00:00</updated>
-    <summary type="text">Score: 0.594\nSources: 2 (Product Hunt)\nImportance: 值得关注</summary>
-    <category term="值得关注"/>
-    <category term="multi_source"/>
-    <category term="watch"/>
-  </entry>
-  <entry>
-    <title>athletedata MCP — Garmin、WHOOP 和 40 多款应用，全都能在 Claude 和 ChatGPT 里使用 / athletedata MCP — Garmin, WHOOP and 40+ apps, all inside Claude and ChatGPT</title>
-    <link href="https://www.producthunt.com/products/athletedata-mcp"/>
-    <id>61e7784d1c7a961a848e3b80534b73b3</id>
-    <published>2026-12-03T16:17:04.206000+00:00</published>
-    <updated>2026-12-03T16:17:04.206000+00:00</updated>
-    <summary type="text">Score: 0.594\nSources: 2 (Product Hunt)\nImportance: 值得关注</summary>
-    <category term="值得关注"/>
-    <category term="multi_source"/>
-    <category term="watch"/>
+    <category term="official"/>
   </entry>
   <entry>
     <title>Molmo 3：让开源视觉语言模型具备 3D 理解与定位能力 / Molmo 3: Bringing 3D understanding and grounding to an open vision-language model</title>
@@ -109,7 +190,7 @@
     <id>8784265297053af8b71fb352e262cdb9</id>
     <published>2026-12-03T15:55:32+00:00</published>
     <updated>2026-12-03T15:55:32+00:00</updated>
-    <summary type="text">Score: 0.859\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
+    <summary type="text">Score: 0.842\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
     <category term="官方更新"/>
     <category term="official_source"/>
     <category term="high_ai_relevance"/>
@@ -117,64 +198,17 @@
     <category term="official"/>
   </entry>
   <entry>
-    <title>AWS 联手 Anthropic 与 OpenAI，前沿大模型首次搬进企业自有数据中心</title>
-    <link href="https://www.aibase.com/news/32691"/>
-    <id>924272fc99e322334f745a27aeca1cd2</id>
-    <published>2026-12-03T15:43:32.678944+00:00</published>
-    <updated>2026-12-03T15:43:32.678944+00:00</updated>
-    <summary type="text">Score: 0.760\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
-    <category term="行业动态"/>
+    <title>3 个 Gemini 节日趋势——以及可以一试的提示词 / 3 Gemini holiday trends — and prompts to try</title>
+    <link href="https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026"/>
+    <id>4efb2827f07712b00f848d290d1590ed</id>
+    <published>2026-12-03T14:00:00+00:00</published>
+    <updated>2026-12-03T14:00:00+00:00</updated>
+    <summary type="text">Score: 0.831\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
+    <category term="官方更新"/>
+    <category term="official_source"/>
     <category term="high_ai_relevance"/>
     <category term="high_importance"/>
-    <category term="industry"/>
-  </entry>
-  <entry>
-    <title>Meta 拟斥数百亿美元租用谷歌 TPU，从 Crux AI 入手加码算力</title>
-    <link href="https://www.aibase.com/news/32688"/>
-    <id>79acd67e1448881030f71d3002f24d3e</id>
-    <published>2026-12-03T15:34:32.678944+00:00</published>
-    <updated>2026-12-03T15:34:32.678944+00:00</updated>
-    <summary type="text">Score: 0.759\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
-    <category term="行业动态"/>
-    <category term="high_ai_relevance"/>
-    <category term="high_importance"/>
-    <category term="industry"/>
-  </entry>
-  <entry>
-    <title>OpenAI 与 SpaceX 达成新协议，原 Cursor 模型断供禁令正式撤销</title>
-    <link href="https://www.aibase.com/news/32689"/>
-    <id>404ded1256912033da984d44379582a8</id>
-    <published>2026-12-03T15:34:32.678944+00:00</published>
-    <updated>2026-12-03T15:34:32.678944+00:00</updated>
-    <summary type="text">Score: 0.759\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
-    <category term="行业动态"/>
-    <category term="high_ai_relevance"/>
-    <category term="high_importance"/>
-    <category term="industry"/>
-  </entry>
-  <entry>
-    <title>特斯拉叫停车载AI4.5芯片项目，内存带宽难题或影响FSD迭代</title>
-    <link href="https://www.aibase.com/news/32690"/>
-    <id>72120350576f14e418a30c86e4d9ec29</id>
-    <published>2026-12-03T15:34:32.678944+00:00</published>
-    <updated>2026-12-03T15:34:32.678944+00:00</updated>
-    <summary type="text">Score: 0.759\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
-    <category term="行业动态"/>
-    <category term="high_ai_relevance"/>
-    <category term="high_importance"/>
-    <category term="industry"/>
-  </entry>
-  <entry>
-    <title>ChatGPT 周活破 12 亿，付费用户超 1 亿，个人与企业双线增长</title>
-    <link href="https://www.aibase.com/news/32683"/>
-    <id>4d5f8c1c9ccb86eb721fbec1a2b06cf2</id>
-    <published>2026-12-03T14:34:32.678944+00:00</published>
-    <updated>2026-12-03T14:34:32.678944+00:00</updated>
-    <summary type="text">Score: 0.757\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
-    <category term="行业动态"/>
-    <category term="high_ai_relevance"/>
-    <category term="high_importance"/>
-    <category term="industry"/>
+    <category term="official"/>
   </entry>
   <entry>
     <title>Intuit 与 OpenAI 联手打造 NightFalcon，为复杂工作流提供安全保障 / Intuit and OpenAI build NightFalcon to secure complex workflows</title>
@@ -182,7 +216,7 @@
     <id>b87fa5c8b039355d481fd513e77199b7</id>
     <published>2026-12-03T14:00:00+00:00</published>
     <updated>2026-12-03T14:00:00+00:00</updated>
-    <summary type="text">Score: 0.840\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
+    <summary type="text">Score: 0.823\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
     <category term="官方更新"/>
     <category term="official_source"/>
     <category term="high_ai_relevance"/>
@@ -195,7 +229,7 @@
     <id>2dbf61d22748a3355105e06207ea0e1d</id>
     <published>2026-12-03T12:00:00+00:00</published>
     <updated>2026-12-03T12:00:00+00:00</updated>
-    <summary type="text">Score: 0.835\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
+    <summary type="text">Score: 0.819\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
     <category term="官方更新"/>
     <category term="official_source"/>
     <category term="high_ai_relevance"/>
@@ -203,15 +237,17 @@
     <category term="official"/>
   </entry>
   <entry>
-    <title>军事AI杀伤链将生死决策交给有缺陷技术</title>
-    <link href="https://ai-killchain.airwars.org"/>
-    <id>fc586e90d53a4c2d055036b8d30f1afc</id>
-    <published>2026-12-03T08:18:38+00:00</published>
-    <updated>2026-12-03T08:18:38+00:00</updated>
-    <summary type="text">Score: 0.551\nSources: 3 (Buzzing)\nImportance: 多源热议</summary>
-    <category term="多源热议"/>
-    <category term="multi_source"/>
-    <category term="multi_source"/>
+    <title>Pillsbury 正在重新思考如何获取其集体法律知识 / Pillsbury is rethinking access to its collective legal knowledge</title>
+    <link href="https://openai.com/business/customer-stories/pillsbury"/>
+    <id>03414be4cafae264c8035dbcc0f13222</id>
+    <published>2026-12-03T08:00:00+00:00</published>
+    <updated>2026-12-03T08:00:00+00:00</updated>
+    <summary type="text">Score: 0.811\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
+    <category term="官方更新"/>
+    <category term="official_source"/>
+    <category term="high_ai_relevance"/>
+    <category term="high_importance"/>
+    <category term="official"/>
   </entry>
   <entry>
     <title>VisionPsy2：推动端侧VLM迈向1B以下新前沿 / VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs</title>
@@ -219,33 +255,7 @@
     <id>d5ab28d81e6d8fbbe50953b65360038b</id>
     <published>2026-12-03T05:01:31+00:00</published>
     <updated>2026-12-03T05:01:31+00:00</updated>
-    <summary type="text">Score: 0.834\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
-    <category term="官方更新"/>
-    <category term="official_source"/>
-    <category term="high_ai_relevance"/>
-    <category term="high_importance"/>
-    <category term="official"/>
-  </entry>
-  <entry>
-    <title>Leave a Nest 的 CIO 如何用他的 dot 揪出一张过时的幻灯片 / How Leave a Nest’s CIO caught an outdated slide with his dot</title>
-    <link href="https://openai.com/business/customer-stories/leave-a-nest"/>
-    <id>a6ba8a39163c781c8ecb21b36fced69c</id>
-    <published>2026-12-02T20:00:00+00:00</published>
-    <updated>2026-12-02T20:00:00+00:00</updated>
-    <summary type="text">Score: 0.801\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
-    <category term="官方更新"/>
-    <category term="official_source"/>
-    <category term="high_ai_relevance"/>
-    <category term="high_importance"/>
-    <category term="official"/>
-  </entry>
-  <entry>
-    <title>对前沿智能的需求 / The demand for frontier intelligence</title>
-    <link href="https://openai.com/index/the-demand-for-frontier-intelligence"/>
-    <id>1694dcc5facef0c61e2c3145eaa6bf9e</id>
-    <published>2026-12-02T20:00:00+00:00</published>
-    <updated>2026-12-02T20:00:00+00:00</updated>
-    <summary type="text">Score: 0.801\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
+    <summary type="text">Score: 0.819\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
     <category term="官方更新"/>
     <category term="official_source"/>
     <category term="high_ai_relevance"/>
