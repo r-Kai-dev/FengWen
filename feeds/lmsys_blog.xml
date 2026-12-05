@@ -4,10 +4,19 @@
   <icon>https://www.lmsys.org/images/logo-v2.png</icon>
   <link href="https://lmsys.org/blog"/>
   <id>https://lmsys.org/blog</id>
-  <updated>2026-12-02T00:00:00+00:00</updated>
+  <updated>2026-12-04T00:00:00+00:00</updated>
   <author>
     <name>LMSYS</name>
   </author>
+  <entry>
+    <title>Announcing SGLang v1.0</title>
+    <link href="https://lmsys.org/blog/2026-12-04-sglang-v1"/>
+    <id>fb0b2fa080fe992c934378028e9783b6</id>
+    <published>2026-12-04T00:00:00+00:00</published>
+    <updated>2026-12-04T00:00:00+00:00</updated>
+    <summary type="text">Today we are pleased to announce the release of SGLang v1.0.0. SGLang is an open-source inference framework for large language, vision-language, and diffusion models. This release does not center on a single new feature.</summary>
+    <category term="blog"/>
+  </entry>
   <entry>
     <title>Paged Experts: Serving MoE Models Larger Than Your GPU in SGLang</title>
     <link href="https://lmsys.org/blog/2026-12-02-paged-experts"/>

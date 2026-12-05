@@ -4,10 +4,18 @@
   <icon>https://kyutai.org/favicon.ico</icon>
   <link href="https://kyutai.org/blog"/>
   <id>https://kyutai.org/blog</id>
-  <updated>2026-11-20T00:00:00+00:00</updated>
+  <updated>2026-12-04T00:00:00+00:00</updated>
   <author>
     <name>Kyutai</name>
   </author>
+  <entry>
+    <title>Reinforcement learning without knowing the log probability</title>
+    <link href="https://kyutai.org/blog/2026-12-04-pocket-tts-rl"/>
+    <id>0a21df0b78757fd71e2abfb18a87a4b6</id>
+    <published>2026-12-04T00:00:00+00:00</published>
+    <updated>2026-12-04T00:00:00+00:00</updated>
+    <summary type="text">Gaussian Z RL removes 32% of the word errors of Pocket TTS on hard texts, in four hours on one GPU.</summary>
+  </entry>
   <entry>
     <title>AURA: Audio-Driven Streaming Avatars in Real Time</title>
     <link href="https://kyutai.org/blog/2026-11-20-aura"/>
