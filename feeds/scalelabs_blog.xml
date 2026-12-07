@@ -4,10 +4,20 @@
   <icon>https://labs.scale.com/images/favicon.svg</icon>
   <link href="https://labs.scale.com/blog"/>
   <id>https://labs.scale.com/blog</id>
-  <updated>2026-12-02</updated>
+  <updated>2026-12-07</updated>
   <author>
     <name>Scale Labs</name>
   </author>
+  <entry>
+    <title>AI4Sci-Bench: Measuring Whether AI Agents Can Do Real Lab Science</title>
+    <link href="https://labs.scale.com/blog/ai4sci"/>
+    <id>90ec9a8343c5d29ad6def59783b30ca2</id>
+    <published>2026-12-07</published>
+    <updated>2026-12-07</updated>
+    <summary type="text">AI4Sci-Bench is 100 analysis tasks contributed by research groups from more than 10 universities, institutes, and national labs. Promising results from agents in moving scientific research forward were recognized by contributing scientists. 
+ — By Weijun Luo, Guangze Luo, Mohamed Elfeki</summary>
+    <category term="Agents"/>
+  </entry>
   <entry>
     <title>Introducing RSI Bench: Measuring Whether AI Agents Can Improve Themselves</title>
     <link href="https://labs.scale.com/blog/rsi-bench"/>
