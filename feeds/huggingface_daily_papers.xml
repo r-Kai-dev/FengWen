@@ -11,7 +11,7 @@
     <id>3e4edbb7b9139976f6f7e86e2f57f752</id>
     <published>2026-12-01T19:00:00.000Z</published>
     <updated>2026-12-01T19:00:00.000Z</updated>
-    <summary type="text">Existing benchmarks for physical AI remain concentrated on a narrow range of robotic platforms and activities, limiting their ability to assess unfamiliar embodiment use in unexpected conditions. We i... \u00b7 Upvotes: 217 \u00b7 GitHub Stars: 113 \u00b7 Authors: Chengyang Li, Bai Xu, Chi Su</summary>
+    <summary type="text">Existing benchmarks for physical AI remain concentrated on a narrow range of robotic platforms and activities, limiting their ability to assess unfamiliar embodiment use in unexpected conditions. We i... \u00b7 Upvotes: 209 \u00b7 GitHub Stars: 131 \u00b7 Authors: Chengyang Li, Bai Xu, Chi Su</summary>
     <category term="research"/>
     <category term="paper"/>
   </entry>
@@ -21,7 +21,7 @@
     <id>1995917c3a03cdbb4e228aedf1abce78</id>
     <published>2026-12-01T19:00:00.000Z</published>
     <updated>2026-12-01T19:00:00.000Z</updated>
-    <summary type="text">PaddleOCR-VL-1.8 keeps the two-stage design and the 0.9B recognition model of the PaddleOCR-VL series and targets the errors that remain: layout mistakes on photographed and deformed pages, and long-t... \u00b7 Upvotes: 17 \u00b7 GitHub Stars: 93869 \u00b7 Authors: Cheng Cui, Zhichao Liu, Yubo Zhang</summary>
+    <summary type="text">PaddleOCR-VL-1.8 keeps the two-stage design and the 0.9B recognition model of the PaddleOCR-VL series and targets the errors that remain: layout mistakes on photographed and deformed pages, and long-t... \u00b7 Upvotes: 17 \u00b7 GitHub Stars: 93945 \u00b7 Authors: Cheng Cui, Zhichao Liu, Yubo Zhang</summary>
     <category term="research"/>
     <category term="paper"/>
   </entry>
@@ -31,17 +31,7 @@
     <id>0c14a73ff5971729b6318559025fd2bf</id>
     <published>2026-11-30T19:00:00.000Z</published>
     <updated>2026-11-30T19:00:00.000Z</updated>
-    <summary type="text">The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general methods. We show that this lesson has now come to agent harnesses. Mainstream harne... \u00b7 Upvotes: 185 \u00b7 GitHub Stars: 3195 \u00b7 Authors: Zezi Zeng, Yuke Zhao, Muzhao Tian</summary>
-    <category term="research"/>
-    <category term="paper"/>
-  </entry>
-  <entry>
-    <title>PuzzleMixEscape: Let Multimodal Large Language Models Explore, Think, and Act</title>
-    <link href="https://arxiv.org/abs/2612.00725"/>
-    <id>f7049e78439cee9ee792199b03e489dc</id>
-    <published>2026-11-30T19:00:00.000Z</published>
-    <updated>2026-11-30T19:00:00.000Z</updated>
-    <summary type="text">As multimodal large language models (MLLMs) move from static perception into embodied agents, they must do more than interpret a curated frame: they must actively explore an environment, synthesize sc... \u00b7 Upvotes: 238 \u00b7 GitHub Stars: 5 \u00b7 Authors: Ran Chen, Haodong Wang, Haojian Huang</summary>
+    <summary type="text">The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general methods. We show that this lesson has now come to agent harnesses. Mainstream harne... \u00b7 Upvotes: 105 \u00b7 GitHub Stars: 5463 \u00b7 Authors: Zezi Zeng, Yuke Zhao, Muzhao Tian</summary>
     <category term="research"/>
     <category term="paper"/>
   </entry>
@@ -51,7 +41,7 @@
     <id>d2490b958e79450a7e87b5234cc9257b</id>
     <published>2026-11-29T19:00:00.000Z</published>
     <updated>2026-11-29T19:00:00.000Z</updated>
-    <summary type="text">GUI tasks require repeated visual grounding, whose efficiency is key to completion time. Efficiency relative to humans matters for agents' practical value and adoption. High-performing agents often pu... \u00b7 Upvotes: 275 \u00b7 GitHub Stars: 37 \u00b7 Authors: Chenhao Dang, Jiahe Song, Tonghan Wang</summary>
+    <summary type="text">GUI tasks require repeated visual grounding, whose efficiency is key to completion time. Efficiency relative to humans matters for agents' practical value and adoption. High-performing agents often pu... \u00b7 Upvotes: 175 \u00b7 GitHub Stars: 38 \u00b7 Authors: Chenhao Dang, Jiahe Song, Tonghan Wang</summary>
     <category term="research"/>
     <category term="paper"/>
   </entry>
@@ -61,7 +51,7 @@
     <id>0780504342f36fb987103c08c54b1629</id>
     <published>2026-11-24T19:00:00.000Z</published>
     <updated>2026-11-24T19:00:00.000Z</updated>
-    <summary type="text">Real-time autoregressive video generators stream minutes of video and accept new prompts on the fly, but struggle to keep people, objects, and places consistent over a long interactive story. Agent sy... \u00b7 Upvotes: 27 \u00b7 GitHub Stars: 2964 \u00b7 Authors: Shaoteng Liu, Shuai Yang, Wei Huang</summary>
+    <summary type="text">Real-time autoregressive video generators stream minutes of video and accept new prompts on the fly, but struggle to keep people, objects, and places consistent over a long interactive story. Agent sy... \u00b7 Upvotes: 28 \u00b7 GitHub Stars: 2968 \u00b7 Authors: Shaoteng Liu, Shuai Yang, Wei Huang</summary>
     <category term="research"/>
     <category term="paper"/>
   </entry>
@@ -71,7 +61,17 @@
     <id>c31f579e3c3871148dd12367cb4d2bfc</id>
     <published>2026-11-24T19:00:00.000Z</published>
     <updated>2026-11-24T19:00:00.000Z</updated>
-    <summary type="text">Agent harnesses today manage context on the model's behalf: when the window fills, the harness triggers a compaction that summarizes the history. We study the alternative, model-driven context managem... \u00b7 Upvotes: 18 \u00b7 GitHub Stars: 2383 \u00b7 Authors: Alessio Devoto, Avinash Vem, Tara Safavi</summary>
+    <summary type="text">Agent harnesses today manage context on the model's behalf: when the window fills, the harness triggers a compaction that summarizes the history. We study the alternative, model-driven context managem... \u00b7 Upvotes: 18 \u00b7 GitHub Stars: 2386 \u00b7 Authors: Alessio Devoto, Avinash Vem, Tara Safavi</summary>
+    <category term="research"/>
+    <category term="paper"/>
+  </entry>
+  <entry>
+    <title>Stable Gated DeltaNet-2: Understanding and Mitigating Recurrent State Instability</title>
+    <link href="https://arxiv.org/abs/2611.34051"/>
+    <id>97b4b1317511e422398113258e0d552d</id>
+    <published>2026-11-24T19:00:00.000Z</published>
+    <updated>2026-11-24T19:00:00.000Z</updated>
+    <summary type="text">Linear attention offers an efficient solution for long-sequence modeling via linear complexity and fixed-size recurrent states. Gated DeltaNet-2 (GDN-2) introduces independent channel-wise control ove... \u00b7 Upvotes: 150 \u00b7 Authors: Xichong Zhang, Xixuan Hao, Zhichen Liu</summary>
     <category term="research"/>
     <category term="paper"/>
   </entry>
@@ -86,12 +86,22 @@
     <category term="paper"/>
   </entry>
   <entry>
+    <title>TeleChat to Xing4: Advancing Frontier Agentic Models on Domestic Chips and Frameworks</title>
+    <link href="https://arxiv.org/abs/2611.22115"/>
+    <id>bc50563bb64edf8cd71c6c6f42525471</id>
+    <published>2026-11-16T19:00:00.000Z</published>
+    <updated>2026-11-16T19:00:00.000Z</updated>
+    <summary type="text">We present Xing 4, a series of large language models that extends the TeleChat lineage through coordinated advances in model architecture and training infrastructure on Ascend. This report describes t... \u00b7 Upvotes: 161 \u00b7 Authors: Xingchen AGI Lab, Baotian Hu, Bingkai Yang</summary>
+    <category term="research"/>
+    <category term="paper"/>
+  </entry>
+  <entry>
     <title>Gamer: A Generalist Vision-Language-Action Foundation Model for Long-Horizon Real-Time Game Agent</title>
     <link href="https://arxiv.org/abs/2611.18397"/>
     <id>d6b759daf21b12a862e8f5985b785298</id>
     <published>2026-11-12T19:00:00.000Z</published>
     <updated>2026-11-12T19:00:00.000Z</updated>
-    <summary type="text">We introduce Gamer, a generalist agent framework built for long-horizon tasks in complex interactive environments. Its end-to-end architecture combines perception, memory management, and multi-step re... \u00b7 Upvotes: 174 \u00b7 GitHub Stars: 1701 \u00b7 Authors: Run Luo, Kuan Zhang, Qi Deng</summary>
+    <summary type="text">We introduce Gamer, a generalist agent framework built for long-horizon tasks in complex interactive environments. Its end-to-end architecture combines perception, memory management, and multi-step re... \u00b7 Upvotes: 174 \u00b7 GitHub Stars: 1709 \u00b7 Authors: Run Luo, Kuan Zhang, Qi Deng</summary>
     <category term="research"/>
     <category term="paper"/>
   </entry>
@@ -111,7 +121,7 @@
     <id>8496a1470d20e09547370ee4661315be</id>
     <published>2026-11-05T19:00:00.000Z</published>
     <updated>2026-11-05T19:00:00.000Z</updated>
-    <summary type="text">Lloyd's k-means algorithm is a long-running standard for clustering, with applications in data analysis, retrieval, quantization and data curation. In this paper, we introduce an exponential moving av... \u00b7 Upvotes: 22 \u00b7 GitHub Stars: 42051 \u00b7 Authors: Swann Bessa, Pierre-Emmanuel Mazaré, Gergely Szilvasy</summary>
+    <summary type="text">Lloyd's k-means algorithm is a long-running standard for clustering, with applications in data analysis, retrieval, quantization and data curation. In this paper, we introduce an exponential moving av... \u00b7 Upvotes: 22 \u00b7 GitHub Stars: 42064 \u00b7 Authors: Swann Bessa, Pierre-Emmanuel Mazaré, Gergely Szilvasy</summary>
     <category term="research"/>
     <category term="paper"/>
   </entry>

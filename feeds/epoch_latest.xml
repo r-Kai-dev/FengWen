@@ -4,7 +4,7 @@
   <icon>https://epoch.ai/favicon.svg</icon>
   <link href="https://epoch.ai/latest"/>
   <id>https://epoch.ai/latest</id>
-  <updated>2026-12-07T02:12:21.302114+00:00</updated>
+  <updated>2026-12-08T06:57:21.630263+00:00</updated>
   <author>
     <name>Epoch AI</name>
   </author>
@@ -12,10 +12,19 @@
     <title>Nov. 18, 2026</title>
     <link href="https://epoch.ai/publications/chips-topic-overview"/>
     <id>bdb7b7160e38783eefc8ca833fcef3c8</id>
-    <published>2026-12-07T02:12:21.302114+00:00</published>
-    <updated>2026-12-07T02:12:21.302114+00:00</updated>
+    <published>2026-12-08T06:57:21.630263+00:00</published>
+    <updated>2026-12-08T06:57:21.630263+00:00</updated>
     <summary type="text">A look at the specialized hardware driving modern AI — why chips cost tens of thousands of dollars each, and why demand continues to outstrip supply.</summary>
     <category term="Topic Overview"/>
+  </entry>
+  <entry>
+    <title>AI can now learn from practice almost as much as humans on EBR-bench</title>
+    <link href="https://epoch.ai/data-insights/ebr-bench-learning-from-practice"/>
+    <id>a3f4b0b9522a3b7d6e3c86d9e472afa4</id>
+    <published>2026-12-07T00:00:00+00:00</published>
+    <updated>2026-12-07T00:00:00+00:00</updated>
+    <summary type="text">On EBR-bench, Gemini 4 Neon, Gemini 4 Carbon, and Fable 5.2 are the first models to improve substantially over 10 board game playthroughs. Our breakdown of how frontier models learn from practice.</summary>
+    <category term="Data Insight"/>
   </entry>
   <entry>
     <title>People spot AI-generated images from recent models 54% of the time, close to chance</title>
@@ -88,14 +97,5 @@
     <updated>2026-11-04T00:00:00+00:00</updated>
     <summary type="text">Broadcom’s shipments of TPU by unit volume increased by about 65% quarter over quarter to roughly 800,000 chips, while compute output doubled, driven by a shift to more powerful chips.</summary>
     <category term="Data Insight"/>
-  </entry>
-  <entry>
-    <title>Updating the Epoch Capabilities Index methodology to use a Bayesian model</title>
-    <link href="https://epoch.ai/publications/eci-bayesian-methodology"/>
-    <id>08a0640d93f66bf081f08313f5bde71a</id>
-    <published>2026-11-04T00:00:00+00:00</published>
-    <updated>2026-11-04T00:00:00+00:00</updated>
-    <summary type="text">A Bayesian model gives the ECI better-justified uncertainty estimates and lets us compare models directly.</summary>
-    <category term="Report"/>
   </entry>
 </feed>

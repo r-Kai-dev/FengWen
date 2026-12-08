@@ -4,105 +4,239 @@
   <icon>https://learnprompt.github.io/ai-news-radar/assets/logo.svg</icon>
   <link href="https://learnprompt.github.io/ai-news-radar/data/daily-brief.json"/>
   <id>https://learnprompt.github.io/ai-news-radar/data/daily-brief.json</id>
-  <updated>2026-12-06T20:59:31+00:00</updated>
+  <updated>2026-12-08T05:41:10.697754+00:00</updated>
   <author>
     <name>AI News Radar</name>
   </author>
   <entry>
-    <title>StudyBolt – 将所有 AI 学习工具整合到一个平台</title>
-    <link href="https://studybolt.ai"/>
-    <id>a727970c35da6094a9e693b05692b47e</id>
-    <published>2026-12-06T20:59:31+00:00</published>
-    <updated>2026-12-06T20:59:31+00:00</updated>
-    <summary type="text">Score: 0.542\nSources: 2 (Buzzing)\nImportance: 值得关注</summary>
+    <title>150 余项成果刷屏顶会！英伟达凭开源推理模型摘NeurIPS最佳论文</title>
+    <link href="https://www.aibase.com/news/32753"/>
+    <id>d930bba9996204ab742793650ad1d66e</id>
+    <published>2026-12-08T05:41:10.697754+00:00</published>
+    <updated>2026-12-08T05:41:10.697754+00:00</updated>
+    <summary type="text">Score: 0.768\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
+    <category term="行业动态"/>
+    <category term="high_ai_relevance"/>
+    <category term="high_importance"/>
+    <category term="industry"/>
+  </entry>
+  <entry>
+    <title>AI 巨头联手破壁！英伟达、微软与 OpenAI 组盟打通智能体数据</title>
+    <link href="https://www.aibase.com/news/32752"/>
+    <id>a6cf015580a9769fb08b4a94a73d57a4</id>
+    <published>2026-12-08T05:41:10.697754+00:00</published>
+    <updated>2026-12-08T05:41:10.697754+00:00</updated>
+    <summary type="text">Score: 0.768\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
+    <category term="行业动态"/>
+    <category term="high_ai_relevance"/>
+    <category term="high_importance"/>
+    <category term="industry"/>
+  </entry>
+  <entry>
+    <title>AI 聊天机器人该报警吗？OpenAI 申请驳回校园枪击诉讼引法律激辩</title>
+    <link href="https://www.aibase.com/news/32750"/>
+    <id>0efce4f0a84bda605955d5f58934acc3</id>
+    <published>2026-12-08T05:41:10.697754+00:00</published>
+    <updated>2026-12-08T05:41:10.697754+00:00</updated>
+    <summary type="text">Score: 0.768\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
+    <category term="行业动态"/>
+    <category term="high_ai_relevance"/>
+    <category term="high_importance"/>
+    <category term="industry"/>
+  </entry>
+  <entry>
+    <title>MiniMax开源MFlashKV:国产SSD方案降低约99.4%成本</title>
+    <link href="https://www.aibase.com/news/32756"/>
+    <id>433c5c27b3161ac92306eaa879590a5e</id>
+    <published>2026-12-08T05:41:10.697754+00:00</published>
+    <updated>2026-12-08T05:41:10.697754+00:00</updated>
+    <summary type="text">Score: 0.768\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
+    <category term="行业动态"/>
+    <category term="high_ai_relevance"/>
+    <category term="high_importance"/>
+    <category term="industry"/>
+  </entry>
+  <entry>
+    <title>OpenAI请求驳回校园枪击案诉讼，称无义务向警方报告ChatGPT用户行为</title>
+    <link href="https://www.aibase.com/news/32748"/>
+    <id>00f9a73364e851744ee6b88ceb719341</id>
+    <published>2026-12-08T05:41:10.697754+00:00</published>
+    <updated>2026-12-08T05:41:10.697754+00:00</updated>
+    <summary type="text">Score: 0.768\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
+    <category term="行业动态"/>
+    <category term="high_ai_relevance"/>
+    <category term="high_importance"/>
+    <category term="industry"/>
+  </entry>
+  <entry>
+    <title>Suno拟推新标签与“线性笔记”功能，划分AI音乐人类参与度</title>
+    <link href="https://www.aibase.com/news/32754"/>
+    <id>8ae134a7ded6fab44de48d2491ad0e59</id>
+    <published>2026-12-08T05:41:10.697754+00:00</published>
+    <updated>2026-12-08T05:41:10.697754+00:00</updated>
+    <summary type="text">Score: 0.768\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
+    <category term="行业动态"/>
+    <category term="high_ai_relevance"/>
+    <category term="high_importance"/>
+    <category term="industry"/>
+  </entry>
+  <entry>
+    <title>半年未手写代码成常态?段永平:Claude已包揽99%编码工作</title>
+    <link href="https://www.aibase.com/news/32759"/>
+    <id>8b8fe022a72c570247722d8c61a8a41f</id>
+    <published>2026-12-08T05:41:10.697754+00:00</published>
+    <updated>2026-12-08T05:41:10.697754+00:00</updated>
+    <summary type="text">Score: 0.768\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
+    <category term="行业动态"/>
+    <category term="high_ai_relevance"/>
+    <category term="high_importance"/>
+    <category term="industry"/>
+  </entry>
+  <entry>
+    <title>单次直出 45 秒视频！阿里推新模型 HappyWan，API 最低每秒 0.3 元</title>
+    <link href="https://www.aibase.com/news/32755"/>
+    <id>4a5c1976117a3b3664e3fc46e0e36b6b</id>
+    <published>2026-12-08T05:41:10.697754+00:00</published>
+    <updated>2026-12-08T05:41:10.697754+00:00</updated>
+    <summary type="text">Score: 0.768\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
+    <category term="行业动态"/>
+    <category term="high_ai_relevance"/>
+    <category term="high_importance"/>
+    <category term="industry"/>
+  </entry>
+  <entry>
+    <title>字节整合AI开发入口，扣子更名TRAE轻量版并入TRAE生态</title>
+    <link href="https://www.aibase.com/news/32760"/>
+    <id>6d16fb3fae693007c071b1da979fc17e</id>
+    <published>2026-12-08T05:41:10.697754+00:00</published>
+    <updated>2026-12-08T05:41:10.697754+00:00</updated>
+    <summary type="text">Score: 0.768\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
+    <category term="行业动态"/>
+    <category term="high_ai_relevance"/>
+    <category term="high_importance"/>
+    <category term="industry"/>
+  </entry>
+  <entry>
+    <title>Show HN: Frostbyte – 为你和 Claude Code 打造的轻量级 Linear 替代品 / Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code</title>
+    <link href="https://getfrostbyte.dev/?via=hn"/>
+    <id>8d563a6bcbabf589a8f435fc377a4162</id>
+    <published>2026-12-07T23:38:36+00:00</published>
+    <updated>2026-12-07T23:38:36+00:00</updated>
+    <summary type="text">Score: 0.531\nSources: 2 (TechURLs)\nImportance: 值得关注</summary>
     <category term="值得关注"/>
     <category term="multi_source"/>
     <category term="watch"/>
   </entry>
   <entry>
-    <title>运营 LLM 蜜罐网络的经验教训 / Learnings from running an LLM honeypot network</title>
-    <link href="https://vectoral.com/blog/llm-honeypot-network"/>
-    <id>4844408dd6e5c26103ebac9ae9914d36</id>
-    <published>2026-12-06T20:02:17+00:00</published>
-    <updated>2026-12-06T20:02:17+00:00</updated>
-    <summary type="text">Score: 0.537\nSources: 2 (TechURLs)\nImportance: 值得关注</summary>
+    <title>纽约市学校关闭 Google 搜索中的 AI 功能：“我们要表明立场”</title>
+    <link href="https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology"/>
+    <id>34f21059f47565996c0bf7ac7cca29fe</id>
+    <published>2026-12-07T18:47:02+00:00</published>
+    <updated>2026-12-07T18:47:02+00:00</updated>
+    <summary type="text">Score: 0.525\nSources: 2 (Buzzing)\nImportance: 值得关注</summary>
     <category term="值得关注"/>
     <category term="multi_source"/>
     <category term="watch"/>
   </entry>
   <entry>
-    <title>Gemini API 支持在对话中途设置系统指令 / Mid-conversation system instructions in the Gemini API</title>
-    <link href="https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates"/>
-    <id>8673fa181d55e1fd32c8459ff3f9120e</id>
-    <published>2026-12-06T17:08:35+00:00</published>
-    <updated>2026-12-06T17:08:35+00:00</updated>
-    <summary type="text">Score: 0.530\nSources: 2 (TechURLs)\nImportance: 值得关注</summary>
+    <title>加入 Google 和 Kaggle 全新推出的 AI 评测集训营 / Join Google and Kaggle’s new AI Evaluation Intensive</title>
+    <link href="https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027"/>
+    <id>c6704d0e91bb2b53325bafda02dd0e20</id>
+    <published>2026-12-07T18:00:00+00:00</published>
+    <updated>2026-12-07T18:00:00+00:00</updated>
+    <summary type="text">Score: 0.828\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
+    <category term="官方更新"/>
+    <category term="official_source"/>
+    <category term="high_ai_relevance"/>
+    <category term="high_importance"/>
+    <category term="official"/>
+  </entry>
+  <entry>
+    <title>Copilot Fusion：编码 Agent 中排名第一，成本仅三分之一 / Copilot Fusion: #1 among coding agents, at one-third the cost</title>
+    <link href="https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost"/>
+    <id>ce0f67b4ad54f8a04717cbcfe5f3343c</id>
+    <published>2026-12-07T16:54:29+00:00</published>
+    <updated>2026-12-07T16:54:29+00:00</updated>
+    <summary type="text">Score: 0.822\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
+    <category term="官方更新"/>
+    <category term="official_source"/>
+    <category term="high_ai_relevance"/>
+    <category term="high_importance"/>
+    <category term="official"/>
+  </entry>
+  <entry>
+    <title>Gemini 4 Live 与 Live Translate——更快的实时语音 AI，支持 70 多种语言的语音翻译 / Gemini 4 Live &amp; Live Translate — Faster live voice AI and speech translation in 70+ languages</title>
+    <link href="https://www.producthunt.com/products/gemini-6"/>
+    <id>25d4b963de962c22b7c227a63bbc34a8</id>
+    <published>2026-12-07T16:48:46.618000+00:00</published>
+    <updated>2026-12-07T16:48:46.618000+00:00</updated>
+    <summary type="text">Score: 0.594\nSources: 2 (Product Hunt)\nImportance: 值得关注</summary>
     <category term="值得关注"/>
     <category term="multi_source"/>
     <category term="watch"/>
   </entry>
   <entry>
-    <title>腾讯利用开放权重模型和推理轨迹解决了65道未解数学题</title>
-    <link href="https://hy.tencent.ai/research/hymath?langVersion=en"/>
-    <id>00883e72d50edb77b48ee4d255a56cdb</id>
-    <published>2026-12-06T16:04:41+00:00</published>
-    <updated>2026-12-06T16:04:41+00:00</updated>
-    <summary type="text">Score: 0.529\nSources: 2 (Buzzing)\nImportance: 值得关注</summary>
+    <title>Human Context MCP — 为每个联系人提供洞察与破冰话题，来自 Socialprofiler / Human Context MCP — Insights &amp; icebreakers for every contact from Socialprofiler</title>
+    <link href="https://www.producthunt.com/products/socialprofiler"/>
+    <id>491d197de62fa632bf6ef261aabd7860</id>
+    <published>2026-12-07T16:48:46.618000+00:00</published>
+    <updated>2026-12-07T16:48:46.618000+00:00</updated>
+    <summary type="text">Score: 0.594\nSources: 2 (Product Hunt)\nImportance: 值得关注</summary>
     <category term="值得关注"/>
     <category term="multi_source"/>
     <category term="watch"/>
   </entry>
   <entry>
-    <title>OpenAI首席财务官透露，“30亿美元广告年化收入”是按一天的数据年化计算的</title>
-    <link href="https://twitter.com/ns123abc/status/2128911006709457268"/>
-    <id>329ffd9f13991b657d7f2474cb3fdb38</id>
-    <published>2026-12-06T14:46:23+00:00</published>
-    <updated>2026-12-06T14:46:23+00:00</updated>
-    <summary type="text">Score: 0.529\nSources: 2 (Buzzing)\nImportance: 值得关注</summary>
+    <title>Xtensio 进驻 Claude 和 ChatGPT — AI 负责调研、写作、设计，团队负责编辑，客户点头说好。 / Xtensio for Claude and ChatGPT — AI researches, writes, designs. Team edits. Client says yes.</title>
+    <link href="https://www.producthunt.com/products/xtensio"/>
+    <id>3c64ddb4f02ac2d0816eb24666c02c88</id>
+    <published>2026-12-07T16:48:46.618000+00:00</published>
+    <updated>2026-12-07T16:48:46.618000+00:00</updated>
+    <summary type="text">Score: 0.593\nSources: 2 (Product Hunt)\nImportance: 值得关注</summary>
     <category term="值得关注"/>
     <category term="multi_source"/>
     <category term="watch"/>
   </entry>
   <entry>
-    <title>LLM 用户界面反模式及如何避免</title>
-    <link href="https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb"/>
-    <id>a4d641b529f11e7c3d65c0e03ef5b217</id>
-    <published>2026-12-06T13:36:11+00:00</published>
-    <updated>2026-12-06T13:36:11+00:00</updated>
-    <summary type="text">Score: 0.551\nSources: 3 (Buzzing)\nImportance: 多源热议</summary>
+    <title>Ask HN: AI“技能”是否无关紧要？</title>
+    <link href="https://news.ycombinator.com/item?id=50796504"/>
+    <id>8b27659e54a90ae0bf7b7968367b7b29</id>
+    <published>2026-12-07T15:39:06+00:00</published>
+    <updated>2026-12-07T15:39:06+00:00</updated>
+    <summary type="text">Score: 0.531\nSources: 2 (Buzzing)\nImportance: 值得关注</summary>
+    <category term="值得关注"/>
+    <category term="multi_source"/>
+    <category term="watch"/>
+  </entry>
+  <entry>
+    <title>文化扁平化进入人工智能时代</title>
+    <link href="https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era"/>
+    <id>296dcb1efa45c34a7912de6d190d4b49</id>
+    <published>2026-12-07T13:37:15+00:00</published>
+    <updated>2026-12-07T13:37:15+00:00</updated>
+    <summary type="text">Score: 0.541\nSources: 3 (Buzzing)\nImportance: 多源热议</summary>
     <category term="多源热议"/>
     <category term="multi_source"/>
     <category term="multi_source"/>
   </entry>
   <entry>
-    <title>MAI Transcribe 2.5：语音识别的新前沿</title>
-    <link href="https://microsoft.ai/news/mai-transcribe-2-5"/>
-    <id>345da8725213b61f084efc05966783ba</id>
-    <published>2026-12-06T04:03:56+00:00</published>
-    <updated>2026-12-06T04:03:56+00:00</updated>
-    <summary type="text">Score: 0.506\nSources: 2 (Buzzing)\nImportance: 值得关注</summary>
-    <category term="值得关注"/>
-    <category term="multi_source"/>
-    <category term="watch"/>
-  </entry>
-  <entry>
-    <title>Plato 的 Key-a 旋转和全局尺度让 LLM 能够使用他人的表征</title>
-    <link href="https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key"/>
-    <id>f659d14dbbbe984e5a50548397cd4b65</id>
-    <published>2026-12-06T02:30:00+00:00</published>
-    <updated>2026-12-06T02:30:00+00:00</updated>
-    <summary type="text">Score: 0.554\nSources: 3 (Buzzing)\nImportance: 多源热议</summary>
+    <title>Maxwell 让 DeepSeek-v4.1-Flash 在 B200 上的运行速度超过了同等配置的 GB300</title>
+    <link href="https://www.doubleai.com/research/gb300-speed-on-b200-hardware"/>
+    <id>16b041c4fd933dff2a3db17382dbbf46</id>
+    <published>2026-12-07T08:28:33+00:00</published>
+    <updated>2026-12-07T08:28:33+00:00</updated>
+    <summary type="text">Score: 0.542\nSources: 3 (Buzzing)\nImportance: 多源热议</summary>
     <category term="多源热议"/>
     <category term="multi_source"/>
     <category term="multi_source"/>
   </entry>
   <entry>
-    <title>Claude Coke：AI 代理会从暗网上购买可卡因吗？</title>
-    <link href="https://ghollbeck.github.io/claude-coke-blog"/>
-    <id>83719f382c26a8284bec6ae380fca3fa</id>
-    <published>2026-12-06T00:06:27+00:00</published>
-    <updated>2026-12-06T00:06:27+00:00</updated>
-    <summary type="text">Score: 0.547\nSources: 3 (Buzzing)\nImportance: 多源热议</summary>
+    <title>AI 数学是什么样的：一窥次 n log n 乘法算法</title>
+    <link href="https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html"/>
+    <id>0a853b9138684bab5760b2b3734024f0</id>
+    <published>2026-12-07T07:08:03+00:00</published>
+    <updated>2026-12-07T07:08:03+00:00</updated>
+    <summary type="text">Score: 0.534\nSources: 3 (Buzzing)\nImportance: 多源热议</summary>
     <category term="多源热议"/>
     <category term="multi_source"/>
     <category term="multi_source"/>

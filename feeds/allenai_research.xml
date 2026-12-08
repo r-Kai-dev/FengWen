@@ -4,16 +4,23 @@
   <icon>https://allenai.org/favicon.svg</icon>
   <link href="https://allenai.org/research"/>
   <id>https://allenai.org/research</id>
-  <updated>2026-12-03T00:00:00+00:00</updated>
+  <updated>2026-12-07T00:00:00+00:00</updated>
   <author>
     <name>Ai2</name>
   </author>
   <entry>
-    <title>Molmo 3: Bringing 3D understanding and grounding to an open vision-language model</title>
-    <link href="https://allenai.org/blog/molmo3"/>
-    <id>527d20dc7dda0e27b97d434a08d8a634</id>
-    <published>2026-12-03T00:00:00+00:00</published>
-    <updated>2026-12-03T00:00:00+00:00</updated>
+    <title>Introducing Vernier, our new model that learns how the land shapes surface weather at high resolutions</title>
+    <link href="https://allenai.org/blog/weather-downscaling"/>
+    <id>aff4b51ca3782896828bff770ddadb47</id>
+    <published>2026-12-07T00:00:00+00:00</published>
+    <updated>2026-12-07T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning</title>
+    <link href="https://allenai.org/blog/molmoweb2"/>
+    <id>3735b288902621435105b62cb35bbbc5</id>
+    <published>2026-12-02T00:00:00+00:00</published>
+    <updated>2026-12-02T00:00:00+00:00</updated>
   </entry>
   <entry>
     <title>Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments</title>
@@ -56,12 +63,5 @@
     <id>5135c3b48d5e135b4495517cecdf4734</id>
     <published>2026-11-13T00:00:00+00:00</published>
     <updated>2026-11-13T00:00:00+00:00</updated>
-  </entry>
-  <entry>
-    <title>ToyBlocks: A controlled world for robot learning and evaluation</title>
-    <link href="https://allenai.org/blog/toyblocks"/>
-    <id>f01ddeed37dde08f1502729999c31446</id>
-    <published>2026-11-06T00:00:00+00:00</published>
-    <updated>2026-11-06T00:00:00+00:00</updated>
   </entry>
 </feed>

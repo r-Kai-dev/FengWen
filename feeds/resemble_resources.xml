@@ -4,10 +4,19 @@
   <icon>https://cdn.prod.website-files.com/69bc3de63d285e297507b3ef/69c2960ee70ed6776049e2fe_favicon.jpg</icon>
   <link href="https://www.resemble.ai/resources"/>
   <id>https://www.resemble.ai/resources</id>
-  <updated>2026-12-04T00:00:00+00:00</updated>
+  <updated>2026-12-07T00:00:00+00:00</updated>
   <author>
     <name>Resemble AI</name>
   </author>
+  <entry>
+    <title>GDPR-Compliant Deepfake Detection: An Evaluation Guide for Enterprise Teams</title>
+    <link href="https://www.resemble.ai/resources/gdpr-compliant-deepfake-detection-methods"/>
+    <id>a417957ecee1a5547d52397f149263f4</id>
+    <published>2026-12-07T00:00:00+00:00</published>
+    <updated>2026-12-07T00:00:00+00:00</updated>
+    <summary type="text">Deepfake detection can trigger GDPR before a fake is even found. Learn what security, legal, and procurement teams must verify before deployment.</summary>
+    <category term="Blog"/>
+  </entry>
   <entry>
     <title>Contact Center Fraud Explained</title>
     <link href="https://www.resemble.ai/resources/contact-center-fraud-explained"/>
@@ -105,15 +114,6 @@
     <published>2026-11-17T00:00:00+00:00</published>
     <updated>2026-11-17T00:00:00+00:00</updated>
     <summary type="text">Explore how real-time deepfake detection for onboarding helps prevent identity fraud, improve verification speed, and secure digital onboarding workflows.</summary>
-    <category term="Blog"/>
-  </entry>
-  <entry>
-    <title>Deepfake Detection for Identity Verification: How It Works</title>
-    <link href="https://www.resemble.ai/resources/deepfake-detection-for-identity-verification"/>
-    <id>abd9e23b2c3efd2dda1d7f0b473afdeb</id>
-    <published>2026-11-16T00:00:00+00:00</published>
-    <updated>2026-11-16T00:00:00+00:00</updated>
-    <summary type="text">Learn how deepfake detection for identity verification works, how it differs from liveness checks, and what to test before deploying it in a KYC workflow.</summary>
     <category term="Blog"/>
   </entry>
 </feed>
