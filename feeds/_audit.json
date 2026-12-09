@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-08T06:57:49.728392+00:00",
+  "generated_at": "2026-12-09T05:15:05.778988+00:00",
   "feeds": {
     "anthropic_news.xml": {
       "output_file": "anthropic_news.xml",
       "entry_count": 14,
       "newest_date": "2026-10-18",
       "oldest_date": "2026-09-22",
-      "age_days": 51,
+      "age_days": 52,
       "issues": [
-        "stale_51d"
+        "stale_52d"
       ],
       "status": "warning",
       "name": "Anthropic",
@@ -24,9 +24,9 @@
       "entry_count": 13,
       "newest_date": "2026-10-16",
       "oldest_date": "2026-09-17",
-      "age_days": 53,
+      "age_days": 54,
       "issues": [
-        "stale_53d"
+        "stale_54d"
       ],
       "status": "warning",
       "name": "Anthropic",
@@ -42,9 +42,9 @@
       "entry_count": 26,
       "newest_date": "2026-10-13",
       "oldest_date": "2024-09-19",
-      "age_days": 56,
+      "age_days": 57,
       "issues": [
-        "stale_56d"
+        "stale_57d"
       ],
       "status": "warning",
       "name": "Anthropic",
@@ -75,9 +75,9 @@
     },
     "github_trending-since-daily.xml": {
       "output_file": "github_trending-since-daily.xml",
-      "entry_count": 16,
-      "newest_date": "2026-12-08",
-      "oldest_date": "2026-12-08",
+      "entry_count": 21,
+      "newest_date": "2026-12-09",
+      "oldest_date": "2026-12-09",
       "age_days": 0,
       "issues": [
         "all_same_date"
@@ -93,9 +93,9 @@
     },
     "github_trending-since-weekly.xml": {
       "output_file": "github_trending-since-weekly.xml",
-      "entry_count": 14,
-      "newest_date": "2026-12-08",
-      "oldest_date": "2026-12-08",
+      "entry_count": 15,
+      "newest_date": "2026-12-09",
+      "oldest_date": "2026-12-09",
       "age_days": 0,
       "issues": [
         "all_same_date"
@@ -111,9 +111,9 @@
     },
     "github_trending-since-monthly.xml": {
       "output_file": "github_trending-since-monthly.xml",
-      "entry_count": 18,
-      "newest_date": "2026-12-08",
-      "oldest_date": "2026-12-08",
+      "entry_count": 17,
+      "newest_date": "2026-12-09",
+      "oldest_date": "2026-12-09",
       "age_days": 0,
       "issues": [
         "all_same_date"
@@ -129,9 +129,9 @@
     },
     "github_trends.xml": {
       "output_file": "github_trends.xml",
-      "entry_count": 41,
-      "newest_date": "2026-12-08",
-      "oldest_date": "2026-12-08",
+      "entry_count": 48,
+      "newest_date": "2026-12-09",
+      "oldest_date": "2026-12-09",
       "age_days": 0,
       "issues": [
         "all_same_date"
@@ -150,9 +150,9 @@
       "entry_count": 5,
       "newest_date": "2026-07-27",
       "oldest_date": "2026-06-29",
-      "age_days": 134,
+      "age_days": 135,
       "issues": [
-        "stale_134d"
+        "stale_135d"
       ],
       "status": "warning",
       "name": "Meta AI",
@@ -168,7 +168,7 @@
       "entry_count": 20,
       "newest_date": "2026-12-01",
       "oldest_date": "2026-11-04",
-      "age_days": 6,
+      "age_days": 7,
       "issues": [],
       "status": "healthy",
       "name": "AIbase",
@@ -184,9 +184,9 @@
       "entry_count": 19,
       "newest_date": "2026-07-24",
       "oldest_date": "2025-01-22",
-      "age_days": 137,
+      "age_days": 138,
       "issues": [
-        "stale_137d"
+        "stale_138d"
       ],
       "status": "warning",
       "name": "DeepLearning.AI",
@@ -200,8 +200,8 @@
     "artificial_analysis_articles.xml": {
       "output_file": "artificial_analysis_articles.xml",
       "entry_count": 12,
-      "newest_date": "2026-12-07",
-      "oldest_date": "2026-11-06",
+      "newest_date": "2026-12-08",
+      "oldest_date": "2026-11-09",
       "age_days": 1,
       "issues": [],
       "status": "healthy",
@@ -218,9 +218,9 @@
       "entry_count": 8,
       "newest_date": "2026-04-20",
       "oldest_date": "2025-07-11",
-      "age_days": 232,
+      "age_days": 233,
       "issues": [
-        "stale_232d"
+        "stale_233d"
       ],
       "status": "warning",
       "name": "Kimi (Moonshot AI)",
@@ -236,9 +236,9 @@
       "entry_count": 9,
       "newest_date": "2026-02-25",
       "oldest_date": "2025-07-11",
-      "age_days": 286,
+      "age_days": 287,
       "issues": [
-        "stale_286d"
+        "stale_287d"
       ],
       "status": "warning",
       "name": "Moonshot AI",
@@ -254,7 +254,7 @@
       "entry_count": 25,
       "newest_date": "2026-12-03",
       "oldest_date": "2025-01-15",
-      "age_days": 5,
+      "age_days": 6,
       "issues": [],
       "status": "healthy",
       "name": "MiniMax",
@@ -270,9 +270,9 @@
       "entry_count": 8,
       "newest_date": "2026-08-26",
       "oldest_date": "2025-09-30",
-      "age_days": 104,
+      "age_days": 105,
       "issues": [
-        "stale_104d"
+        "stale_105d"
       ],
       "status": "warning",
       "name": "Z.AI",
@@ -288,7 +288,7 @@
       "entry_count": 10,
       "newest_date": "2026-12-03",
       "oldest_date": "2026-06-17",
-      "age_days": 5,
+      "age_days": 6,
       "issues": [],
       "status": "healthy",
       "name": "Black Forest Labs",
@@ -304,9 +304,9 @@
       "entry_count": 3,
       "newest_date": "2026-03-03",
       "oldest_date": "2025-05-29",
-      "age_days": 280,
+      "age_days": 281,
       "issues": [
-        "stale_280d"
+        "stale_281d"
       ],
       "status": "warning",
       "name": "Black Forest Labs",
@@ -322,7 +322,7 @@
       "entry_count": 357,
       "newest_date": "2026-12-05",
       "oldest_date": "2025-03-11",
-      "age_days": 3,
+      "age_days": 4,
       "issues": [],
       "status": "healthy",
       "name": "Luma AI",
@@ -336,8 +336,8 @@
     "thinkingmachines_news.xml": {
       "output_file": "thinkingmachines_news.xml",
       "entry_count": 16,
-      "newest_date": "2026-12-08",
-      "oldest_date": "2026-12-08",
+      "newest_date": "2026-12-09",
+      "oldest_date": "2026-12-09",
       "age_days": 0,
       "issues": [
         "all_same_date"
@@ -356,9 +356,9 @@
       "entry_count": 6,
       "newest_date": "2025-11-19",
       "oldest_date": "2025-02-07",
-      "age_days": 384,
+      "age_days": 385,
       "issues": [
-        "stale_384d"
+        "stale_385d"
       ],
       "status": "warning",
       "name": "Udio",
@@ -374,9 +374,9 @@
       "entry_count": 1,
       "newest_date": "2026-03-10",
       "oldest_date": "2026-03-10",
-      "age_days": 273,
+      "age_days": 274,
       "issues": [
-        "stale_273d"
+        "stale_274d"
       ],
       "status": "warning",
       "name": "AMI Lab",
@@ -390,8 +390,8 @@
     "resemble_resources.xml": {
       "output_file": "resemble_resources.xml",
       "entry_count": 12,
-      "newest_date": "2026-12-07",
-      "oldest_date": "2026-11-17",
+      "newest_date": "2026-12-08",
+      "oldest_date": "2026-11-19",
       "age_days": 1,
       "issues": [],
       "status": "healthy",
@@ -405,14 +405,12 @@
     },
     "worldlabs_blog.xml": {
       "output_file": "worldlabs_blog.xml",
-      "entry_count": 14,
-      "newest_date": "2026-11-05",
+      "entry_count": 15,
+      "newest_date": "2026-12-08",
       "oldest_date": "2024-12-02",
-      "age_days": 33,
-      "issues": [
-        "stale_33d"
-      ],
-      "status": "warning",
+      "age_days": 1,
+      "issues": [],
+      "status": "healthy",
       "name": "World Labs",
       "strategy": "scrape",
       "category": "Labs",
@@ -426,7 +424,7 @@
       "entry_count": 9,
       "newest_date": "2026-12-01",
       "oldest_date": "2026-10-01",
-      "age_days": 7,
+      "age_days": 8,
       "issues": [],
       "status": "healthy",
       "name": "Ai2",
@@ -440,8 +438,8 @@
     "allenai_research.xml": {
       "output_file": "allenai_research.xml",
       "entry_count": 8,
-      "newest_date": "2026-12-07",
-      "oldest_date": "2026-11-13",
+      "newest_date": "2026-12-08",
+      "oldest_date": "2026-11-23",
       "age_days": 1,
       "issues": [],
       "status": "healthy",
@@ -458,9 +456,9 @@
       "entry_count": 11,
       "newest_date": "2026-08-19",
       "oldest_date": "2026-08-18",
-      "age_days": 111,
+      "age_days": 112,
       "issues": [
-        "stale_111d"
+        "stale_112d"
       ],
       "status": "warning",
       "name": "AlphaSignal",
@@ -473,10 +471,10 @@
     },
     "boson_blog.xml": {
       "output_file": "boson_blog.xml",
-      "entry_count": 6,
-      "newest_date": "2026-12-03",
-      "oldest_date": "2026-10-30",
-      "age_days": 5,
+      "entry_count": 1,
+      "newest_date": "2026-12-09",
+      "oldest_date": "2026-12-09",
+      "age_days": 0,
       "issues": [],
       "status": "healthy",
       "name": "Boson AI",
@@ -492,9 +490,9 @@
       "entry_count": 18,
       "newest_date": "2026-10-28",
       "oldest_date": "2023-04-27",
-      "age_days": 40,
+      "age_days": 41,
       "issues": [
-        "stale_40d"
+        "stale_41d"
       ],
       "status": "warning",
       "name": "ElevenLabs",
@@ -510,7 +508,7 @@
       "entry_count": 6,
       "newest_date": "2026-12-07",
       "oldest_date": "2026-09-29",
-      "age_days": 1,
+      "age_days": 2,
       "issues": [],
       "status": "healthy",
       "name": "Hume AI",
@@ -523,8 +521,8 @@
     },
     "kyutai_blog.xml": {
       "output_file": "kyutai_blog.xml",
-      "entry_count": 37,
-      "newest_date": "2026-12-07",
+      "entry_count": 38,
+      "newest_date": "2026-12-08",
       "oldest_date": "2023-11-17",
       "age_days": 1,
       "issues": [],
@@ -539,10 +537,10 @@
     },
     "kyutai_papers.xml": {
       "output_file": "kyutai_papers.xml",
-      "entry_count": 27,
-      "newest_date": "2026-12-04",
+      "entry_count": 28,
+      "newest_date": "2026-12-07",
       "oldest_date": "2024-09-17",
-      "age_days": 3,
+      "age_days": 2,
       "issues": [],
       "status": "healthy",
       "name": "Kyutai",
@@ -558,7 +556,7 @@
       "entry_count": 156,
       "newest_date": "2026-12-04",
       "oldest_date": "2023-03-30",
-      "age_days": 4,
+      "age_days": 5,
       "issues": [],
       "status": "healthy",
       "name": "LMSYS",
@@ -574,9 +572,9 @@
       "entry_count": 128,
       "newest_date": "2026-08-13",
       "oldest_date": "2023-03-28",
-      "age_days": 117,
+      "age_days": 118,
       "issues": [
-        "stale_117d"
+        "stale_118d"
       ],
       "status": "warning",
       "name": "Perplexity",
@@ -592,9 +590,9 @@
       "entry_count": 4,
       "newest_date": "2026-07-15",
       "oldest_date": "2026-06-01",
-      "age_days": 146,
+      "age_days": 147,
       "issues": [
-        "stale_146d"
+        "stale_147d"
       ],
       "status": "warning",
       "name": "Perplexity Research",
@@ -610,9 +608,9 @@
       "entry_count": 74,
       "newest_date": "2026-08-20",
       "oldest_date": "2018-05-28",
-      "age_days": 109,
+      "age_days": 110,
       "issues": [
-        "stale_109d"
+        "stale_110d"
       ],
       "status": "warning",
       "name": "Runway",
@@ -628,9 +626,9 @@
       "entry_count": 1,
       "newest_date": "2026-07-19",
       "oldest_date": "2026-07-19",
-      "age_days": 142,
+      "age_days": 143,
       "issues": [
-        "stale_142d"
+        "stale_143d"
       ],
       "status": "warning",
       "name": "Runway",
@@ -646,9 +644,9 @@
       "entry_count": 6,
       "newest_date": "2026-10-06",
       "oldest_date": "2025-02-27",
-      "age_days": 63,
+      "age_days": 64,
       "issues": [
-        "stale_63d"
+        "stale_64d"
       ],
       "status": "warning",
       "name": "Sesame AI",
@@ -664,9 +662,9 @@
       "entry_count": 51,
       "newest_date": "2026-10-13",
       "oldest_date": "2024-02-08",
-      "age_days": 55,
+      "age_days": 56,
       "issues": [
-        "stale_55d"
+        "stale_56d"
       ],
       "status": "warning",
       "name": "Suno",
@@ -680,8 +678,8 @@
     "hackernews_best.xml": {
       "output_file": "hackernews_best.xml",
       "entry_count": 50,
-      "newest_date": "2026-12-08",
-      "oldest_date": "2026-12-06",
+      "newest_date": "2026-12-09",
+      "oldest_date": "2026-12-07",
       "age_days": 0,
       "issues": [],
       "status": "healthy",
@@ -696,8 +694,8 @@
     "huggingface_trending_models.xml": {
       "output_file": "huggingface_trending_models.xml",
       "entry_count": 20,
-      "newest_date": "2026-12-08",
-      "oldest_date": "2026-12-08",
+      "newest_date": "2026-12-09",
+      "oldest_date": "2026-12-09",
       "age_days": 0,
       "issues": [
         "all_same_date"
@@ -714,8 +712,8 @@
     "huggingface_trending_datasets.xml": {
       "output_file": "huggingface_trending_datasets.xml",
       "entry_count": 20,
-      "newest_date": "2026-12-08",
-      "oldest_date": "2026-12-08",
+      "newest_date": "2026-12-09",
+      "oldest_date": "2026-12-09",
       "age_days": 0,
       "issues": [
         "all_same_date"
@@ -732,7 +730,7 @@
     "huggingface_daily_papers.xml": {
       "output_file": "huggingface_daily_papers.xml",
       "entry_count": 12,
-      "newest_date": "2026-12-01",
+      "newest_date": "2026-12-02",
       "oldest_date": "2026-11-05",
       "age_days": 6,
       "issues": [],
@@ -750,7 +748,7 @@
       "entry_count": 102,
       "newest_date": "2026-12-01",
       "oldest_date": "2025-05-14",
-      "age_days": 6,
+      "age_days": 7,
       "issues": [],
       "status": "healthy",
       "name": "Groq",
@@ -766,9 +764,9 @@
       "entry_count": 25,
       "newest_date": "2026-08-17",
       "oldest_date": "2025-05-14",
-      "age_days": 112,
+      "age_days": 113,
       "issues": [
-        "stale_112d"
+        "stale_113d"
       ],
       "status": "warning",
       "name": "Groq",
@@ -782,8 +780,8 @@
     "ainewsradar_bole-picks.xml": {
       "output_file": "ainewsradar_bole-picks.xml",
       "entry_count": 20,
-      "newest_date": "2026-12-08",
-      "oldest_date": "2026-12-07",
+      "newest_date": "2026-12-09",
+      "oldest_date": "2026-12-08",
       "age_days": 0,
       "issues": [],
       "status": "healthy",
@@ -800,9 +798,9 @@
       "entry_count": 9,
       "newest_date": "2026-08-04",
       "oldest_date": "2026-04-08",
-      "age_days": 125,
+      "age_days": 126,
       "issues": [
-        "stale_125d"
+        "stale_126d"
       ],
       "status": "warning",
       "name": "ByteDance Seed",
@@ -818,7 +816,7 @@
       "entry_count": 19,
       "newest_date": "2026-11-13",
       "oldest_date": "2026-09-28",
-      "age_days": 24,
+      "age_days": 25,
       "issues": [],
       "status": "healthy",
       "name": "ByteDance Seed",
@@ -834,9 +832,9 @@
       "entry_count": 18,
       "newest_date": "2026-09-10",
       "oldest_date": "2024-07-25",
-      "age_days": 89,
+      "age_days": 90,
       "issues": [
-        "stale_89d"
+        "stale_90d"
       ],
       "status": "warning",
       "name": "DeepSeek",
@@ -852,7 +850,7 @@
       "entry_count": 10,
       "newest_date": "2026-12-02",
       "oldest_date": "2026-07-07",
-      "age_days": 5,
+      "age_days": 6,
       "issues": [],
       "status": "healthy",
       "name": "Tencent Hunyuan",
@@ -868,7 +866,7 @@
       "entry_count": 5,
       "newest_date": "2026-11-16",
       "oldest_date": "2026-09-03",
-      "age_days": 22,
+      "age_days": 23,
       "issues": [],
       "status": "healthy",
       "name": "Qwen (Alibaba)",
@@ -884,9 +882,9 @@
       "entry_count": 36,
       "newest_date": "2026-05-11",
       "oldest_date": "2023-12-14",
-      "age_days": 211,
+      "age_days": 212,
       "issues": [
-        "stale_211d"
+        "stale_212d"
       ],
       "status": "warning",
       "name": "Unsloth",
@@ -902,9 +900,9 @@
       "entry_count": 5,
       "newest_date": "2026-07-28",
       "oldest_date": "2026-07-27",
-      "age_days": 133,
+      "age_days": 134,
       "issues": [
-        "stale_133d"
+        "stale_134d"
       ],
       "status": "warning",
       "name": "alphaXiv",
@@ -918,7 +916,7 @@
     "epoch_latest.xml": {
       "output_file": "epoch_latest.xml",
       "entry_count": 10,
-      "newest_date": "2026-12-08",
+      "newest_date": "2026-12-09",
       "oldest_date": "2026-11-04",
       "age_days": 0,
       "issues": [],
@@ -936,7 +934,7 @@
       "entry_count": 48,
       "newest_date": "2026-11-30",
       "oldest_date": "2026-10-13",
-      "age_days": 8,
+      "age_days": 9,
       "issues": [],
       "status": "healthy",
       "name": "LTX Studio",
@@ -952,9 +950,9 @@
       "entry_count": 9,
       "newest_date": "2026-08-11",
       "oldest_date": "2025-05-06",
-      "age_days": 119,
+      "age_days": 120,
       "issues": [
-        "stale_119d"
+        "stale_120d"
       ],
       "status": "warning",
       "name": "LTX Studio",
@@ -970,9 +968,9 @@
       "entry_count": 5,
       "newest_date": "2026-11-02",
       "oldest_date": "2026-03-04",
-      "age_days": 36,
+      "age_days": 37,
       "issues": [
-        "stale_36d"
+        "stale_37d"
       ],
       "status": "warning",
       "name": "Agents' Last Exam",
@@ -988,9 +986,9 @@
       "entry_count": 13,
       "newest_date": "2026-08-12",
       "oldest_date": "2026-06-12",
-      "age_days": 117,
+      "age_days": 118,
       "issues": [
-        "stale_117d"
+        "stale_118d"
       ],
       "status": "warning",
       "name": "Vals AI",
@@ -1006,9 +1004,9 @@
       "entry_count": 31,
       "newest_date": "2026-07-31",
       "oldest_date": "2025-10-16",
-      "age_days": 130,
+      "age_days": 131,
       "issues": [
-        "stale_130d"
+        "stale_131d"
       ],
       "status": "warning",
       "name": "Higgsfield",
@@ -1024,9 +1022,9 @@
       "entry_count": 116,
       "newest_date": "2026-09-23",
       "oldest_date": "2023-06-11",
-      "age_days": 75,
+      "age_days": 76,
       "issues": [
-        "stale_75d"
+        "stale_76d"
       ],
       "status": "warning",
       "name": "Cursor",
@@ -1042,7 +1040,7 @@
       "entry_count": 18,
       "newest_date": "2026-12-03",
       "oldest_date": "2026-06-08",
-      "age_days": 4,
+      "age_days": 5,
       "issues": [],
       "status": "healthy",
       "name": "Figma",
@@ -1058,9 +1056,9 @@
       "entry_count": 137,
       "newest_date": "2026-07-15",
       "oldest_date": "2024-01-09",
-      "age_days": 145,
+      "age_days": 146,
       "issues": [
-        "stale_145d"
+        "stale_146d"
       ],
       "status": "warning",
       "name": "Lovable",
@@ -1076,9 +1074,9 @@
       "entry_count": 38,
       "newest_date": "2026-10-27",
       "oldest_date": "2024-04-22",
-      "age_days": 41,
+      "age_days": 42,
       "issues": [
-        "stale_41d"
+        "stale_42d"
       ],
       "status": "warning",
       "name": "Microsoft AI",
@@ -1094,9 +1092,9 @@
       "entry_count": 91,
       "newest_date": "2026-10-16",
       "oldest_date": "2024-03-12",
-      "age_days": 53,
+      "age_days": 54,
       "issues": [
-        "stale_53d"
+        "stale_54d"
       ],
       "status": "warning",
       "name": "Cognition",
@@ -1112,7 +1110,7 @@
       "entry_count": 50,
       "newest_date": "2026-12-03",
       "oldest_date": "2026-05-27",
-      "age_days": 4,
+      "age_days": 5,
       "issues": [],
       "status": "healthy",
       "name": "Krea",
@@ -1128,7 +1126,7 @@
       "entry_count": 35,
       "newest_date": "2026-12-07",
       "oldest_date": "2025-11-17",
-      "age_days": 1,
+      "age_days": 2,
       "issues": [],
       "status": "healthy",
       "name": "Scale Labs",
@@ -1144,7 +1142,7 @@
       "entry_count": 94,
       "newest_date": "2026-12-07",
       "oldest_date": "2020-11-27",
-      "age_days": 0,
+      "age_days": 1,
       "issues": [],
       "status": "healthy",
       "name": "Scale Labs",
@@ -1160,9 +1158,9 @@
       "entry_count": 50,
       "newest_date": "2026-10-22",
       "oldest_date": "2026-05-19",
-      "age_days": 47,
+      "age_days": 48,
       "issues": [
-        "stale_47d"
+        "stale_48d"
       ],
       "status": "warning",
       "name": "Fireworks AI",
@@ -2091,8 +2089,8 @@
   },
   "summary": {
     "total": 129,
-    "healthy": 26,
-    "warning": 42,
+    "healthy": 27,
+    "warning": 41,
     "error": 0,
     "unchecked": 61
   }
