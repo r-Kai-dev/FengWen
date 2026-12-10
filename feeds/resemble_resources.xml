@@ -4,10 +4,28 @@
   <icon>https://cdn.prod.website-files.com/69bc3de63d285e297507b3ef/69c2960ee70ed6776049e2fe_favicon.jpg</icon>
   <link href="https://www.resemble.ai/resources"/>
   <id>https://www.resemble.ai/resources</id>
-  <updated>2026-12-08T00:00:00+00:00</updated>
+  <updated>2026-12-09T00:00:00+00:00</updated>
   <author>
     <name>Resemble AI</name>
   </author>
+  <entry>
+    <title>A confidence score alone isn’t enough. Umanitek needed the “why” behind every deepfake verdict.</title>
+    <link href="https://www.resemble.ai/resources/a-confidence-score-alone-isnt-enough-umanitek-needed-the-why-behind-every-deepfake-verdict"/>
+    <id>97e1622ab6e1c43ab227f7dbe1166271</id>
+    <published>2026-12-09T00:00:00+00:00</published>
+    <updated>2026-12-09T00:00:00+00:00</updated>
+    <summary type="text">Umanitek brings Resemble Detect and Intelligence into True Seal, its public deepfake scanner, so it can show users why a scan came back fake. Scan volume has grown 2,180% since the integration.</summary>
+    <category term="Case study"/>
+  </entry>
+  <entry>
+    <title>Right for the Wrong Reasons: Trivial Shortcuts in Audio Deepfake Datasets</title>
+    <link href="https://www.resemble.ai/resources/right-for-the-wrong-reasons-trivial-shortcuts-in-audio-deepfake-datasets"/>
+    <id>cabd0a694027477290df4155ac8a067d</id>
+    <published>2026-12-09T00:00:00+00:00</published>
+    <updated>2026-12-09T00:00:00+00:00</updated>
+    <summary type="text">Clip length and silence can give audio deepfake detectors the answer without listening, and short, real speech gets flagged as fake.</summary>
+    <category term="Research"/>
+  </entry>
   <entry>
     <title>Biometric Deepfake Detection for Fintech: KYC, Liveness, and Fraud Controls</title>
     <link href="https://www.resemble.ai/resources/biometric-deepfake-detection-for-fintech"/>
@@ -96,24 +114,6 @@
     <published>2026-11-23T00:00:00+00:00</published>
     <updated>2026-11-23T00:00:00+00:00</updated>
     <summary type="text">Learn how AI-powered deepfake detection helps prevent account opening fraud by combining identity verification, liveness checks, and synthetic media detection.</summary>
-    <category term="Blog"/>
-  </entry>
-  <entry>
-    <title>The Deepfake Watchlist: Week of November 13–19, 2026</title>
-    <link href="https://www.resemble.ai/resources/the-deepfake-watchlist-week-of-november-13-19-2026"/>
-    <id>f9492a9f9bcdc8c1e6201dc18751d4e2</id>
-    <published>2026-11-20T00:00:00+00:00</published>
-    <updated>2026-11-20T00:00:00+00:00</updated>
-    <summary type="text">The Deepfake Watchlist is Resemble AI's weekly surveillance of synthetic media incidents, ongoing cases, and disputed content shaping the news cycle. Each week we track confirmed incidents, emerging attack vectors, and claims under investigation, alongside the provenance, detection, and policy threads running underneath them.</summary>
-    <category term="Deepfake Watchlist"/>
-  </entry>
-  <entry>
-    <title>Resemble AI Named a Certified Deepfake Detection Partner for Microsoft Teams</title>
-    <link href="https://www.resemble.ai/resources/microsoft-teams-certified-deepfake-detection-partner"/>
-    <id>cdbaa8d45dce264813fbd1b27ea4edfc</id>
-    <published>2026-11-19T00:00:00+00:00</published>
-    <updated>2026-11-19T00:00:00+00:00</updated>
-    <summary type="text">Resemble AI is a certified deepfake detection partner for Microsoft Teams, with continuous identity checks, tunable fraud detection and bot or botless setup.</summary>
     <category term="Blog"/>
   </entry>
 </feed>

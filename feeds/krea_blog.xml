@@ -6,8 +6,42 @@
   <link rel="self" href="https://www.krea.ai/blog/feed/atom.xml"/>
   <id>https://www.krea.ai/blog/feed/atom.xml</id>
   <icon>https://www.krea.ai/favicon/favicon-32.png</icon>
-  <updated>2026-12-03T16:00:00.000Z</updated>
+  <updated>2026-12-09T06:15:00.000Z</updated>
   <author><name>The Krea Team</name></author>
+  <entry>
+    <title>Making Diffusion Go Faster</title>
+    <link href="https://www.krea.ai/blog/making-diffusion-go-faster"/>
+    <id>https://www.krea.ai/blog/making-diffusion-go-faster</id>
+    <updated>2026-12-09T06:15:00.000Z</updated>
+    <published>2026-12-09T06:15:00.000Z</published>
+    <author><name>Aibek Bekbayev</name></author>
+    <category term="research"/>
+    <category term="krea-3"/>
+    <category term="inference"/>
+    <category term="nvfp4"/>
+    <category term="fp4 quantization"/>
+    <category term="cuda kernels"/>
+    <category term="sequence parallelism"/>
+    <category term="diffusion transformer"/>
+    <summary>How we serve Krea 3 at 5–6 seconds of denoising for a 2K edit on B300s: rowwise NVFP4 GEMMs, fused CuTe DSL kernels, allgather sequence parallelism, CFG skipping, and timestep caching.</summary>
+    <link rel="enclosure" href="https://s.krea.ai/diffusion-go-faster/hero.webp" type="image/webp"/>
+  </entry>
+  <entry>
+    <title>Krea Originals 02: RECESS</title>
+    <link href="https://www.krea.ai/blog/krea-originals-02-recess"/>
+    <id>https://www.krea.ai/blog/krea-originals-02-recess</id>
+    <updated>2026-12-09T00:00:00.000Z</updated>
+    <published>2026-12-09T00:00:00.000Z</published>
+    <author><name>The Krea Team</name></author>
+    <category term="krea-originals"/>
+    <category term="krea originals"/>
+    <category term="ai film"/>
+    <category term="short film"/>
+    <category term="seedance 2.5"/>
+    <category term="nodes"/>
+    <summary>Krea Originals are short films from Krea. Here is how RECESS was made: one Nodes canvas, Krea 2 Turbo for characters and locations, Seedance 2.5 for every scene, and prompts written in Claude.</summary>
+    <link rel="enclosure" href="https://s.krea.ai/krea-originals/recess-teaser.mp4" type="image/webp"/>
+  </entry>
   <entry>
     <title>Introducing Krea Bots</title>
     <link href="https://www.krea.ai/blog/introducing-krea-bots"/>
@@ -622,27 +656,5 @@
     <category term="case-studies"/>
     <summary>Krea partners with Henning Larsen Architects to integrate AI-powered design tools into their architectural workflow.</summary>
     <link rel="enclosure" href="https://s.krea.ai/blog-thumbnails/henning.webp" type="image/webp"/>
-  </entry>
-  <entry>
-    <title>Moodboard Gallery in Krea 2 + Preview of Random and Auto</title>
-    <link href="https://www.krea.ai/blog/moodboard-gallery-krea-2-random-auto"/>
-    <id>https://www.krea.ai/blog/moodboard-gallery-krea-2-random-auto</id>
-    <updated>2026-05-28T00:00:00.000Z</updated>
-    <published>2026-05-28T00:00:00.000Z</published>
-    <author><name>The Krea Team</name></author>
-    <category term="product"/>
-    <summary>Moodboard Gallery now includes thousands of moodboards in Krea 2, with new Random and Auto moodboard selection modes in preview.</summary>
-    <link rel="enclosure" href="https://s.krea.ai/blog-posts/moodboard-gallery-krea-2-random-auto/1779981485417-0-aiflnhrhnjj4wvfl.jpg" type="image/webp"/>
-  </entry>
-  <entry>
-    <title>Krea 2 API: Style Transfer, Moodboards &amp; Pricing</title>
-    <link href="https://www.krea.ai/blog/krea-2-api-launch"/>
-    <id>https://www.krea.ai/blog/krea-2-api-launch</id>
-    <updated>2026-05-27T00:00:00.000Z</updated>
-    <published>2026-05-27T00:00:00.000Z</published>
-    <author><name>The Krea Team</name></author>
-    <category term="product"/>
-    <summary>Access Krea 2 through the API: two model sizes, style transfer, moodboards, and creativity controls, with code examples and per-image pricing.</summary>
-    <link rel="enclosure" href="https://s.krea.ai/Screenshot 2026-05-27 at 08.02.32.png" type="image/webp"/>
   </entry>
 </feed>

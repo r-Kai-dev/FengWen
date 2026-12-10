@@ -4,10 +4,20 @@
   <icon>https://labs.scale.com/images/favicon.svg</icon>
   <link href="https://labs.scale.com/blog"/>
   <id>https://labs.scale.com/blog</id>
-  <updated>2026-12-07</updated>
+  <updated>2026-12-10</updated>
   <author>
     <name>Scale Labs</name>
   </author>
+  <entry>
+    <title>INTERACT-Med: Clinically Grounded and Controllable Patient Simulation for Medical Agent Evaluation</title>
+    <link href="https://labs.scale.com/blog/interact-med"/>
+    <id>c083effe0b80d36fe90b8803b1e258fd</id>
+    <published>2026-12-10</published>
+    <updated>2026-12-10</updated>
+    <summary type="text">Why medical knowledge alone is not enough for AI agents to conduct clinical consultations.
+ — By Tianran Hu , Benjamin Nguyen, Jimmy Feng, Yuan (Emily) Xue</summary>
+    <category term="Agents"/>
+  </entry>
   <entry>
     <title>AI4Sci-Bench: Measuring Whether AI Agents Can Do Real Lab Science</title>
     <link href="https://labs.scale.com/blog/ai4sci"/>
