@@ -4,10 +4,19 @@
   <icon>https://ltx.io/favicon.ico</icon>
   <link href="https://ltx.io/blog"/>
   <id>https://ltx.io/blog</id>
-  <updated>2026-12-09T00:00:00+00:00</updated>
+  <updated>2026-12-10T00:00:00+00:00</updated>
   <author>
     <name>LTX</name>
   </author>
+  <entry>
+    <title>How LTX ships to developers on day 0 with fal</title>
+    <link href="https://ltx.io/blog/ltx-2-5-fal-api"/>
+    <id>c53a47ab9e7b7b0420d984718acf929f</id>
+    <published>2026-12-10T00:00:00+00:00</published>
+    <updated>2026-12-10T00:00:00+00:00</updated>
+    <summary type="text">LTX-2.5 is live on fal from launch day: ten endpoints from text-to-video to 8K upscaling, one API key, no GPUs. Tiers, a delivery recipe and a quickstart.</summary>
+    <category term="Tutorials"/>
+  </entry>
   <entry>
     <title>Best 5 Video Generation APIs In 2026 (Compared)</title>
     <link href="https://ltx.io/blog/best-video-generation-apis"/>
@@ -430,14 +439,5 @@
     <updated>2026-10-19T00:00:00+00:00</updated>
     <summary type="text">Explore how open-source world foundation models enable developers to build physical AI, generate synthetic training data, and run simulations on their own hardware.</summary>
     <category term="Physical AI"/>
-  </entry>
-  <entry>
-    <title>Best Runway Alternatives To Use In 2026</title>
-    <link href="https://ltx.io/blog/best-runway-alternatives-to-use"/>
-    <id>120ecb3980efb0494582e4fb523e503d</id>
-    <published>2026-10-18T00:00:00+00:00</published>
-    <updated>2026-10-18T00:00:00+00:00</updated>
-    <summary type="text">Best Runway alternatives in 2026: LTX-2.5, Kling 4.0, Veo 3.1, Pika, Hailuo, Luma and Synthesia, compared with Runway Gen-4.5 pricing.</summary>
-    <category term="Production"/>
   </entry>
 </feed>

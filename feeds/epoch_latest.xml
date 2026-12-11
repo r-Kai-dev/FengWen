@@ -4,7 +4,7 @@
   <icon>https://epoch.ai/favicon.svg</icon>
   <link href="https://epoch.ai/latest"/>
   <id>https://epoch.ai/latest</id>
-  <updated>2026-12-10T09:08:59.643446+00:00</updated>
+  <updated>2026-12-11T10:44:24.858362+00:00</updated>
   <author>
     <name>Epoch AI</name>
   </author>
@@ -12,10 +12,19 @@
     <title>Nov. 18, 2026</title>
     <link href="https://epoch.ai/publications/chips-topic-overview"/>
     <id>bdb7b7160e38783eefc8ca833fcef3c8</id>
-    <published>2026-12-10T09:08:59.643446+00:00</published>
-    <updated>2026-12-10T09:08:59.643446+00:00</updated>
+    <published>2026-12-11T10:44:24.858362+00:00</published>
+    <updated>2026-12-11T10:44:24.858362+00:00</updated>
     <summary type="text">A look at the specialized hardware driving modern AI — why chips cost tens of thousands of dollars each, and why demand continues to outstrip supply.</summary>
     <category term="Topic Overview"/>
+  </entry>
+  <entry>
+    <title>Open-weight models store 2.3× more context tokens per GB of memory per layer each year</title>
+    <link href="https://epoch.ai/data-insights/context-cache-efficiency-open-models"/>
+    <id>8508190eb2b7d1a05208e15d680aed05</id>
+    <published>2026-12-10T00:00:00+00:00</published>
+    <updated>2026-12-10T00:00:00+00:00</updated>
+    <summary type="text">An analysis of context memory efficiency across 79 models since 2023, and what this means for inference.</summary>
+    <category term="Data Insight"/>
   </entry>
   <entry>
     <title>AI can now learn from practice almost as much as humans on EBR-bench</title>
@@ -88,14 +97,5 @@
     <updated>2026-11-06T00:00:00+00:00</updated>
     <summary type="text">Huawei’s AI data center in Horinger, Inner Mongolia, uses Ascend chips and has an estimated AI computing capacity that is just 7% that of the world’s largest AI data center, SpaceX’s Colossus 2 in Tennessee.</summary>
     <category term="Report"/>
-  </entry>
-  <entry>
-    <title>Broadcom TPU compute shipments doubled from Q2 to Q3 2026, reaching 2 million H100-equivalents</title>
-    <link href="https://epoch.ai/data-insights/tpu-production-doubling"/>
-    <id>74aecfc5cda5beb6226fd60349cac106</id>
-    <published>2026-11-04T00:00:00+00:00</published>
-    <updated>2026-11-04T00:00:00+00:00</updated>
-    <summary type="text">Broadcom’s shipments of TPU by unit volume increased by about 65% quarter over quarter to roughly 800,000 chips, while compute output doubled, driven by a shift to more powerful chips.</summary>
-    <category term="Data Insight"/>
   </entry>
 </feed>

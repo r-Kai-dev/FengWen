@@ -4,10 +4,24 @@
   <icon>https://artificialanalysis.ai/favicon.ico</icon>
   <link href="https://artificialanalysis.ai/articles"/>
   <id>https://artificialanalysis.ai/articles</id>
-  <updated>2026-12-09T00:00:00+00:00</updated>
+  <updated>2026-12-10T00:00:00+00:00</updated>
   <author>
     <name>Artificial Analysis</name>
   </author>
+  <entry>
+    <title>Can a model run a calendar consistently: Announcing AA-CalendarBench v0.1</title>
+    <link href="https://artificialanalysis.ai/articles/aa-calendarbench"/>
+    <id>647f687f8452dadaf91b68da9f963fda</id>
+    <published>2026-12-10T00:00:00+00:00</published>
+    <updated>2026-12-10T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>The Artificial Analysis Diarization Index: ranking Speech to Text APIs on who said each word</title>
+    <link href="https://artificialanalysis.ai/articles/artificial-analysis-diarization-index"/>
+    <id>ebca1f8e5b665d02f3d8a177915f1efa</id>
+    <published>2026-12-10T00:00:00+00:00</published>
+    <updated>2026-12-10T00:00:00+00:00</updated>
+  </entry>
   <entry>
     <title>Nanbeige4.3-3B is the highest scoring open weights model under 20B total parameters</title>
     <link href="https://artificialanalysis.ai/articles/nanbeige4-3-3b-is-the-highest-scoring-open-weights-model-under-20b-total-parameters"/>
@@ -77,19 +91,5 @@
     <id>6d69ebcfb19ace012e14c4a719fed0c8</id>
     <published>2026-11-17T00:00:00+00:00</published>
     <updated>2026-11-17T00:00:00+00:00</updated>
-  </entry>
-  <entry>
-    <title>Multimodal Knowledge Agent (MKA) benchmark: testing knowledge work capabilities with complex visual files</title>
-    <link href="https://artificialanalysis.ai/articles/google-deepmind-multimodal-knowledge-agent"/>
-    <id>2280e05631602dfaa97f82969a3c815d</id>
-    <published>2026-11-10T00:00:00+00:00</published>
-    <updated>2026-11-10T00:00:00+00:00</updated>
-  </entry>
-  <entry>
-    <title>Endpoint Accuracy Index v1.1: Tighter long context intervals and expanded model coverage</title>
-    <link href="https://artificialanalysis.ai/articles/endpoint-accuracy-index-v1-1"/>
-    <id>ecda251724e6cc911ff1429050747a2d</id>
-    <published>2026-11-09T00:00:00+00:00</published>
-    <updated>2026-11-09T00:00:00+00:00</updated>
   </entry>
 </feed>
