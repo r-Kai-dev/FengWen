@@ -4,14 +4,14 @@
   <icon>https://huggingface.co/favicon.ico</icon>
   <link href="https://huggingface.co/papers"/>
   <id>https://huggingface.co/papers</id>
-  <updated>2026-12-06T19:00:00.000Z</updated>
+  <updated>2026-12-08T19:00:00.000Z</updated>
   <entry>
-    <title>CausalViT: A Native Causal Vision Encoder at Million-Token Scale</title>
-    <link href="https://arxiv.org/abs/2612.11463"/>
-    <id>26669e525543aca6d0860609fba26c46</id>
-    <published>2026-12-06T19:00:00.000Z</published>
-    <updated>2026-12-06T19:00:00.000Z</updated>
-    <summary type="text">We introduce CausalViT, a native causal vision encoder that scales to millions of visual tokens under constant history memory while preserving fine-grained spatial semantics. At its core lies a 3:1 hy... \u00b7 Upvotes: 159 \u00b7 Authors: Muxi Diao, Lele Yang, Jiankang Chen</summary>
+    <title>Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation</title>
+    <link href="https://arxiv.org/abs/2612.15631"/>
+    <id>65b0b89ab75dac2ad9e76368161babf1</id>
+    <published>2026-12-08T19:00:00.000Z</published>
+    <updated>2026-12-08T19:00:00.000Z</updated>
+    <summary type="text">Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform. Of these representations, only language has explicit sema... \u00b7 Upvotes: 50 \u00b7 GitHub Stars: 2667 \u00b7 Authors: Zekai Zhang, Yanran Zhang, Shengming Yin</summary>
     <category term="research"/>
     <category term="paper"/>
   </entry>
@@ -21,7 +21,7 @@
     <id>55f9ef54ea9e4da6869841034cbb28dd</id>
     <published>2026-12-05T19:00:00.000Z</published>
     <updated>2026-12-05T19:00:00.000Z</updated>
-    <summary type="text">Coding agents are extending code generation beyond software development into media production, interactive world building, and physical control. Across these settings, generated code specifies how a r... \u00b7 Upvotes: 189 \u00b7 GitHub Stars: 15 \u00b7 Authors: Ke Wang, Jingtong Tan, Chengyu Shen</summary>
+    <summary type="text">Coding agents are extending code generation beyond software development into media production, interactive world building, and physical control. Across these settings, generated code specifies how a r... \u00b7 Upvotes: 189 \u00b7 GitHub Stars: 32 \u00b7 Authors: Ke Wang, Jingtong Tan, Chengyu Shen</summary>
     <category term="research"/>
     <category term="paper"/>
   </entry>
@@ -31,7 +31,7 @@
     <id>d58f260f3e821801c3fb131183efb71a</id>
     <published>2026-12-02T19:00:00.000Z</published>
     <updated>2026-12-02T19:00:00.000Z</updated>
-    <summary type="text">We present Vidu S3, a family of models for character interaction, video editing, and code-driven gaming. Each uses a large mixture-of-experts backbone and outputs 1080p video in real time on consumer ... \u00b7 Upvotes: 191 \u00b7 GitHub Stars: 1275 \u00b7 Authors: Jintao Zhang, Kai Jiang, Jintao Chen</summary>
+    <summary type="text">We present Vidu S3, a family of models for character interaction, video editing, and code-driven gaming. Each uses a large mixture-of-experts backbone and outputs 1080p video in real time on consumer ... \u00b7 Upvotes: 192 \u00b7 GitHub Stars: 1469 \u00b7 Authors: Jintao Zhang, Kai Jiang, Jintao Chen</summary>
     <category term="research"/>
     <category term="paper"/>
   </entry>
@@ -41,7 +41,17 @@
     <id>1995917c3a03cdbb4e228aedf1abce78</id>
     <published>2026-12-01T19:00:00.000Z</published>
     <updated>2026-12-01T19:00:00.000Z</updated>
-    <summary type="text">PaddleOCR-VL-1.8 keeps the two-stage design and the 0.9B recognition model of the PaddleOCR-VL series and targets the errors that remain: layout mistakes on photographed and deformed pages, and long-t... \u00b7 Upvotes: 19 \u00b7 GitHub Stars: 94186 \u00b7 Authors: Cheng Cui, Zhichao Liu, Yubo Zhang</summary>
+    <summary type="text">PaddleOCR-VL-1.8 keeps the two-stage design and the 0.9B recognition model of the PaddleOCR-VL series and targets the errors that remain: layout mistakes on photographed and deformed pages, and long-t... \u00b7 Upvotes: 19 \u00b7 GitHub Stars: 94210 \u00b7 Authors: Cheng Cui, Zhichao Liu, Yubo Zhang</summary>
+    <category term="research"/>
+    <category term="paper"/>
+  </entry>
+  <entry>
+    <title>Recurloop Transformer: Superposition Across Depth and Tokens</title>
+    <link href="https://arxiv.org/abs/2612.03907"/>
+    <id>f5209d49d3237dda226d9e4825716d07</id>
+    <published>2026-12-01T19:00:00.000Z</published>
+    <updated>2026-12-01T19:00:00.000Z</updated>
+    <summary type="text">Scaling large language models has relied on growing parameters, data, and compute together, leaving open how far efficiency can be pushed at fixed parameter count, in both finite-data and fresh-data r... \u00b7 Upvotes: 146 \u00b7 GitHub Stars: 110 \u00b7 Authors: Wenjun Feng, Yifei Shen, Hao Liu</summary>
     <category term="research"/>
     <category term="paper"/>
   </entry>
@@ -51,17 +61,7 @@
     <id>0c14a73ff5971729b6318559025fd2bf</id>
     <published>2026-11-30T19:00:00.000Z</published>
     <updated>2026-11-30T19:00:00.000Z</updated>
-    <summary type="text">The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general methods. We show that this lesson has now come to agent harnesses. Mainstream harne... \u00b7 Upvotes: 118 \u00b7 GitHub Stars: 10112 \u00b7 Authors: Zezi Zeng, Yuke Zhao, Muzhao Tian</summary>
-    <category term="research"/>
-    <category term="paper"/>
-  </entry>
-  <entry>
-    <title>Lumine 2: An Open Generalist Agent for Completing Full-Length AAA Games</title>
-    <link href="https://arxiv.org/abs/2612.02332"/>
-    <id>d01b46839ac299fbb5e4fb02da23aaff</id>
-    <published>2026-11-30T19:00:00.000Z</published>
-    <updated>2026-11-30T19:00:00.000Z</updated>
-    <summary type="text">We introduce Lumine 2, an open generalist agent that completes full-length modern AAA games in real time and generalizes across seen and unseen worlds. Operating directly from raw pixels to keyboard a... \u00b7 Upvotes: 7 \u00b7 GitHub Stars: 1970 \u00b7 Authors: Weihao Tan, Zhiyuan Hu, Bairen Yi</summary>
+    <summary type="text">The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general methods. We show that this lesson has now come to agent harnesses. Mainstream harne... \u00b7 Upvotes: 119 \u00b7 GitHub Stars: 10466 \u00b7 Authors: Zezi Zeng, Yuke Zhao, Muzhao Tian</summary>
     <category term="research"/>
     <category term="paper"/>
   </entry>
@@ -71,17 +71,7 @@
     <id>0780504342f36fb987103c08c54b1629</id>
     <published>2026-11-24T19:00:00.000Z</published>
     <updated>2026-11-24T19:00:00.000Z</updated>
-    <summary type="text">Real-time autoregressive video generators stream minutes of video and accept new prompts on the fly, but struggle to keep people, objects, and places consistent over a long interactive story. Agent sy... \u00b7 Upvotes: 29 \u00b7 GitHub Stars: 2977 \u00b7 Authors: Shaoteng Liu, Shuai Yang, Wei Huang</summary>
-    <category term="research"/>
-    <category term="paper"/>
-  </entry>
-  <entry>
-    <title>Letting Models Manage Their Own Context: Where We Stand</title>
-    <link href="https://arxiv.org/abs/2611.34147"/>
-    <id>c31f579e3c3871148dd12367cb4d2bfc</id>
-    <published>2026-11-24T19:00:00.000Z</published>
-    <updated>2026-11-24T19:00:00.000Z</updated>
-    <summary type="text">Agent harnesses today manage context on the model's behalf: when the window fills, the harness triggers a compaction that summarizes the history. We study the alternative, model-driven context managem... \u00b7 Upvotes: 18 \u00b7 GitHub Stars: 2391 \u00b7 Authors: Alessio Devoto, Avinash Vem, Tara Safavi</summary>
+    <summary type="text">Real-time autoregressive video generators stream minutes of video and accept new prompts on the fly, but struggle to keep people, objects, and places consistent over a long interactive story. Agent sy... \u00b7 Upvotes: 29 \u00b7 GitHub Stars: 2975 \u00b7 Authors: Shaoteng Liu, Shuai Yang, Wei Huang</summary>
     <category term="research"/>
     <category term="paper"/>
   </entry>
@@ -111,7 +101,7 @@
     <id>d6b759daf21b12a862e8f5985b785298</id>
     <published>2026-11-12T19:00:00.000Z</published>
     <updated>2026-11-12T19:00:00.000Z</updated>
-    <summary type="text">We introduce Gamer, a generalist agent framework built for long-horizon tasks in complex interactive environments. Its end-to-end architecture combines perception, memory management, and multi-step re... \u00b7 Upvotes: 174 \u00b7 GitHub Stars: 1743 \u00b7 Authors: Run Luo, Kuan Zhang, Qi Deng</summary>
+    <summary type="text">We introduce Gamer, a generalist agent framework built for long-horizon tasks in complex interactive environments. Its end-to-end architecture combines perception, memory management, and multi-step re... \u00b7 Upvotes: 175 \u00b7 GitHub Stars: 1750 \u00b7 Authors: Run Luo, Kuan Zhang, Qi Deng</summary>
     <category term="research"/>
     <category term="paper"/>
   </entry>
@@ -122,6 +112,16 @@
     <published>2026-11-08T19:00:00.000Z</published>
     <updated>2026-11-08T19:00:00.000Z</updated>
     <summary type="text">Long-term memory lets LLM agents personalize, stay consistent, and reuse what worked before. Parametric memories need training, consolidation can lose details for good, and keeping every record leaves... \u00b7 Upvotes: 57 \u00b7 GitHub Stars: 3528 \u00b7 Authors: Wei-Chieh Huang, Weizhi Zhang, Jiayan Nan</summary>
+    <category term="research"/>
+    <category term="paper"/>
+  </entry>
+  <entry>
+    <title>KTransformers-FineTune: Beyond Offload with Layout-Aware and Schedule-Optimized Heterogeneous MoE Fine-Tuning</title>
+    <link href="https://arxiv.org/abs/2612.13730"/>
+    <id>4291a0897ead8ce81b3ba9b18c45912a</id>
+    <published>2026-08-10T20:00:00.000Z</published>
+    <updated>2026-08-10T20:00:00.000Z</updated>
+    <summary type="text">Fine-tuning trillion-parameter Mixture-of-Experts (MoE) models locally is essential for privacy-sensitive adaptation, but existing GPU-CPU offloading systems are bottlenecked by PCIe bandwidth and mem... \u00b7 Upvotes: 16 \u00b7 GitHub Stars: 19765 \u00b7 Authors: Peilin Li, Xingxing Hao, Hongtao Chen</summary>
     <category term="research"/>
     <category term="paper"/>
   </entry>

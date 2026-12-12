@@ -4,10 +4,19 @@
   <icon>https://labs.scale.com/images/favicon.svg</icon>
   <link href="https://labs.scale.com/blog"/>
   <id>https://labs.scale.com/blog</id>
-  <updated>2026-12-10</updated>
+  <updated>2026-12-11</updated>
   <author>
     <name>Scale Labs</name>
   </author>
+  <entry>
+    <title>cmx: SOTA Lossless Compression with Per-File Models, from Text Files to LLM Fine-Tunes, Built for Under $500 with Claude Opus</title>
+    <link href="https://labs.scale.com/blog/cmx-lossless-compression"/>
+    <id>19ef6eed329f8288408def47e1fa4de2</id>
+    <published>2026-12-11</published>
+    <updated>2026-12-11</updated>
+    <summary type="text">We built cmx, an open-source (MIT) compressor built on one design: rather than applying one fixed model to every input, it quickly measures the data being compressed, fits a probability model to it (no trained weights ship with cmx), and uses that model to drive an entropy coder, so the archive is about as small as the model's log loss on that input. — By Shreyas Subramanian</summary>
+    <category term="Multimodal"/>
+  </entry>
   <entry>
     <title>INTERACT-Med: Clinically Grounded and Controllable Patient Simulation for Medical Agent Evaluation</title>
     <link href="https://labs.scale.com/blog/interact-med"/>

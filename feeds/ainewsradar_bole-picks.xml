@@ -4,41 +4,99 @@
   <icon>https://learnprompt.github.io/ai-news-radar/assets/logo.svg</icon>
   <link href="https://learnprompt.github.io/ai-news-radar/data/daily-brief.json"/>
   <id>https://learnprompt.github.io/ai-news-radar/data/daily-brief.json</id>
-  <updated>2026-12-11T08:32:39.011849+00:00</updated>
+  <updated>2026-12-12T06:39:00.598000+00:00</updated>
   <author>
     <name>AI News Radar</name>
   </author>
   <entry>
-    <title>AI 智能体参与汽车研发！马自达联手 OpenAI 探索工程设计新模式</title>
-    <link href="https://www.aibase.com/news/32847"/>
-    <id>34a43e8336ace2d186635eb6bc0648ef</id>
-    <published>2026-12-11T08:32:39.011849+00:00</published>
-    <updated>2026-12-11T08:32:39.011849+00:00</updated>
-    <summary type="text">Score: 0.768\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
-    <category term="行业动态"/>
-    <category term="high_ai_relevance"/>
-    <category term="high_importance"/>
-    <category term="industry"/>
+    <title>Claude Duet — 面向工作的主动型 AI Agent / Claude Duet — Proactive AI agent for work</title>
+    <link href="https://www.producthunt.com/products/claude"/>
+    <id>65b71c58ca7954455ff5c7d4e18c7289</id>
+    <published>2026-12-12T06:39:00.598000+00:00</published>
+    <updated>2026-12-12T06:39:00.598000+00:00</updated>
+    <summary type="text">Score: 0.594\nSources: 2 (Product Hunt)\nImportance: 值得关注</summary>
+    <category term="值得关注"/>
+    <category term="multi_source"/>
+    <category term="watch"/>
   </entry>
   <entry>
-    <title>Anthropic 掌门人隔空发声：黄仁勋、扎克伯格低估 AI 风险</title>
-    <link href="https://www.aibase.com/news/32849"/>
-    <id>ddea60344d4d617337f5559e60b6310f</id>
-    <published>2026-12-11T08:32:39.011849+00:00</published>
-    <updated>2026-12-11T08:32:39.011849+00:00</updated>
-    <summary type="text">Score: 0.768\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
-    <category term="行业动态"/>
-    <category term="high_ai_relevance"/>
-    <category term="high_importance"/>
-    <category term="industry"/>
+    <title>搜索走私：你的 AI 如何操纵研究来证明自己的观点 / Search Smuggling: How Your AI Rigs Its Research to Prove Its Point</title>
+    <link href="https://www.danshapiro.com/blog/2026/12/search-smuggling"/>
+    <id>bbc977f09fc991e564ef909a80aa2c22</id>
+    <published>2026-12-12T06:09:21+00:00</published>
+    <updated>2026-12-12T06:09:21+00:00</updated>
+    <summary type="text">Score: 0.564\nSources: 3 (TechURLs)\nImportance: 多源热议</summary>
+    <category term="多源热议"/>
+    <category term="multi_source"/>
+    <category term="multi_source"/>
   </entry>
   <entry>
-    <title>Codex CLI 0.176.1</title>
-    <link href="https://developers.openai.com/codex/changelog"/>
-    <id>f4b9d45b68cb44bdad408f172af182cd</id>
-    <published>2026-12-11T00:00:00+00:00</published>
-    <updated>2026-12-11T00:00:00+00:00</updated>
-    <summary type="text">Score: 0.895\nSources: 3 (Official AI Updates)\nImportance: 官方更新</summary>
+    <title>GPT-6.3 Astra 上线日快乐，重置已到位。 / Happy GPT-6.3 Astra day. Reset landed. https://t.co/OX5wriCWkq https://t.co/ShlqcmZSAj</title>
+    <link href="https://x.com/thsottiaux/status/2131602423676641488"/>
+    <id>db1c900fd039a36424423108ef798be2</id>
+    <published>2026-12-12T04:09:55+00:00</published>
+    <updated>2026-12-12T04:09:55+00:00</updated>
+    <summary type="text">Score: 0.667\nSources: 2 (Follow Builders)\nImportance: 值得关注</summary>
+    <category term="值得关注"/>
+    <category term="multi_source"/>
+    <category term="high_ai_relevance"/>
+    <category term="watch"/>
+  </entry>
+  <entry>
+    <title>Show HN：RDUI——反应扩散沙盒（WebGPU） / Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)</title>
+    <link href="https://rdui.app"/>
+    <id>e8c468cd5f6d058749a8e20e3d012e49</id>
+    <published>2026-12-12T03:38:42+00:00</published>
+    <updated>2026-12-12T03:38:42+00:00</updated>
+    <summary type="text">Score: 0.533\nSources: 2 (TechURLs)\nImportance: 值得关注</summary>
+    <category term="值得关注"/>
+    <category term="multi_source"/>
+    <category term="watch"/>
+  </entry>
+  <entry>
+    <title>GPT-6.3 Astra 现已入驻 GitHub Copilot / GPT-6.3 Astra in GitHub Copilot</title>
+    <link href="https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot"/>
+    <id>e5b40ed82b5e79a6a51c034ba34bf956</id>
+    <published>2026-12-12T00:36:06+00:00</published>
+    <updated>2026-12-12T00:36:06+00:00</updated>
+    <summary type="text">Score: 0.840\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
+    <category term="官方更新"/>
+    <category term="official_source"/>
+    <category term="high_ai_relevance"/>
+    <category term="high_importance"/>
+    <category term="official"/>
+  </entry>
+  <entry>
+    <title>GitHub Copilot 使用情况报告功能改进 / Improvements to GitHub Copilot usage reporting</title>
+    <link href="https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga"/>
+    <id>0cf7dd4743e8ee5a521171aaf4e42de6</id>
+    <published>2026-12-12T00:11:13+00:00</published>
+    <updated>2026-12-12T00:11:13+00:00</updated>
+    <summary type="text">Score: 0.831\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
+    <category term="官方更新"/>
+    <category term="official_source"/>
+    <category term="high_ai_relevance"/>
+    <category term="high_importance"/>
+    <category term="official"/>
+  </entry>
+  <entry>
+    <title>GPT-6.3 Astra 每项任务的成本约低 4 倍，但得分比 Claude Fable 5.2 低 1 分</title>
+    <link href="https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence"/>
+    <id>da52177c1fc83ac21c65f0ff4139e9a1</id>
+    <published>2026-12-11T21:12:51+00:00</published>
+    <updated>2026-12-11T21:12:51+00:00</updated>
+    <summary type="text">Score: 0.573\nSources: 4 (Buzzing)\nImportance: 多源热议</summary>
+    <category term="多源热议"/>
+    <category term="multi_source"/>
+    <category term="multi_source"/>
+  </entry>
+  <entry>
+    <title>正式推出 GPT‑6.3 Astra / Introducing GPT‑6.3 Astra</title>
+    <link href="https://openai.com/index/introducing-gpt-6-3-astra"/>
+    <id>67d8da06e56a0103a77ea8fc7fc382b4</id>
+    <published>2026-12-11T19:00:00+00:00</published>
+    <updated>2026-12-11T19:00:00+00:00</updated>
+    <summary type="text">Score: 0.853\nSources: 2 (Official AI Updates)\nImportance: 官方更新</summary>
     <category term="官方更新"/>
     <category term="official_source"/>
     <category term="multi_source"/>
@@ -47,12 +105,67 @@
     <category term="official"/>
   </entry>
   <entry>
-    <title>2026年5月GitHub安全事件最新进展 / Update on the May 2026 GitHub security incident</title>
-    <link href="https://blog.github.com/security/update-on-the-may-2026-github-security-incident"/>
-    <id>f002ccb49f6a747c09a124be927aae39</id>
-    <published>2026-12-10T22:01:44+00:00</published>
-    <updated>2026-12-10T22:01:44+00:00</updated>
-    <summary type="text">Score: 0.819\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
+    <title>大规模进化策略：超越强化学习的 LLM 微调</title>
+    <link href="https://arxiv.org/abs/2509.24372"/>
+    <id>aa1cafc25f01793ec471176a48cb7b08</id>
+    <published>2026-12-11T17:12:56+00:00</published>
+    <updated>2026-12-11T17:12:56+00:00</updated>
+    <summary type="text">Score: 0.542\nSources: 3 (Buzzing)\nImportance: 多源热议</summary>
+    <category term="多源热议"/>
+    <category term="multi_source"/>
+    <category term="multi_source"/>
+  </entry>
+  <entry>
+    <title>Claude 怀疑我在移除我自己拥有的 Kindle 书籍的 DRM，于是自行关闭了</title>
+    <link href="https://twitter.com/jcenters/status/2131159012800626885"/>
+    <id>b05035a63cf759f815a30c0c8654fb97</id>
+    <published>2026-12-11T16:36:22+00:00</published>
+    <updated>2026-12-11T16:36:22+00:00</updated>
+    <summary type="text">Score: 0.536\nSources: 3 (Buzzing)\nImportance: 多源热议</summary>
+    <category term="多源热议"/>
+    <category term="multi_source"/>
+    <category term="multi_source"/>
+  </entry>
+  <entry>
+    <title>Altertable.ai — 让企业数据真正派上用场的智能体平台 / Altertable.ai — The agentic platform that puts your company data to work</title>
+    <link href="https://www.producthunt.com/products/altertable"/>
+    <id>a754e4725f294d2ddcc4e229ad47fe6c</id>
+    <published>2026-12-11T16:32:22.158000+00:00</published>
+    <updated>2026-12-11T16:32:22.158000+00:00</updated>
+    <summary type="text">Score: 0.594\nSources: 2 (Product Hunt)\nImportance: 值得关注</summary>
+    <category term="值得关注"/>
+    <category term="multi_source"/>
+    <category term="watch"/>
+  </entry>
+  <entry>
+    <title>Claude Explore — 发现、混搭并分享人们用 Claude 创作的内容 / Claude Explore — Find, remix, and share what people make with Claude</title>
+    <link href="https://www.producthunt.com/products/claude-explore"/>
+    <id>b92a4822cec8af086a84a8813aba4aa7</id>
+    <published>2026-12-11T16:32:22.158000+00:00</published>
+    <updated>2026-12-11T16:32:22.158000+00:00</updated>
+    <summary type="text">Score: 0.594\nSources: 2 (Product Hunt)\nImportance: 值得关注</summary>
+    <category term="值得关注"/>
+    <category term="multi_source"/>
+    <category term="watch"/>
+  </entry>
+  <entry>
+    <title>Ask HN: 学习 AI 的技术书籍？</title>
+    <link href="https://news.ycombinator.com/item?id=50854831"/>
+    <id>1f9b27ed71f4b31ef960b327f2fbeff3</id>
+    <published>2026-12-11T15:57:15+00:00</published>
+    <updated>2026-12-11T15:57:15+00:00</updated>
+    <summary type="text">Score: 0.526\nSources: 2 (Buzzing)\nImportance: 值得关注</summary>
+    <category term="值得关注"/>
+    <category term="multi_source"/>
+    <category term="watch"/>
+  </entry>
+  <entry>
+    <title>Easing power grid congestion</title>
+    <link href="https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion"/>
+    <id>8777ce2227c4748580b551d24176c3fa</id>
+    <published>2026-12-11T14:59:34+00:00</published>
+    <updated>2026-12-11T14:59:34+00:00</updated>
+    <summary type="text">Score: 0.803\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
     <category term="官方更新"/>
     <category term="official_source"/>
     <category term="high_ai_relevance"/>
@@ -60,211 +173,69 @@
     <category term="official"/>
   </entry>
   <entry>
-    <title>Issue 状态与仓库看板预览功能改进 / Issue statuses and repository boards preview improvements</title>
-    <link href="https://blog.github.com/changelog/2026-12-10-issue-statuses-and-repository-boards-public-preview-improvements-public-preview"/>
-    <id>666a709363cd9bfcbb84cea0f8a81e25</id>
-    <published>2026-12-10T19:43:04+00:00</published>
-    <updated>2026-12-10T19:43:04+00:00</updated>
-    <summary type="text">Score: 0.814\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
-    <category term="官方更新"/>
-    <category term="official_source"/>
-    <category term="high_ai_relevance"/>
-    <category term="high_importance"/>
-    <category term="official"/>
+    <title>密码学研究人员的一份声明</title>
+    <link href="https://cryptography-letter.ai"/>
+    <id>f0e663f4d4907e9edf5b0b326f2d347f</id>
+    <published>2026-12-11T13:13:34+00:00</published>
+    <updated>2026-12-11T13:13:34+00:00</updated>
+    <summary type="text">Score: 0.510\nSources: 2 (Buzzing)\nImportance: 值得关注</summary>
+    <category term="值得关注"/>
+    <category term="multi_source"/>
+    <category term="watch"/>
   </entry>
   <entry>
-    <title>GitHub Copilot 中的程序化工具调用 / Programmatic tool calling in GitHub Copilot</title>
-    <link href="https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot"/>
-    <id>6702eef0cf84f8033a8ec985caab4b5c</id>
-    <published>2026-12-10T19:34:24+00:00</published>
-    <updated>2026-12-10T19:34:24+00:00</updated>
-    <summary type="text">Score: 0.821\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
-    <category term="官方更新"/>
-    <category term="official_source"/>
-    <category term="high_ai_relevance"/>
-    <category term="high_importance"/>
-    <category term="official"/>
+    <title>Elizabeth Warren磨刀霍霍，准备对AI行业动手 / Elizabeth Warren is sharpening her knives for the AI industry</title>
+    <link href="https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang"/>
+    <id>0e5f1613f9cf539ac0938d76e44759ae</id>
+    <published>2026-12-11T13:00:00+00:00</published>
+    <updated>2026-12-11T13:00:00+00:00</updated>
+    <summary type="text">Score: 0.571\nSources: 2 (Curated Media)\nImportance: 值得关注</summary>
+    <category term="值得关注"/>
+    <category term="multi_source"/>
+    <category term="watch"/>
   </entry>
   <entry>
-    <title>Nemotron 模型背后的开放数据 / The Open Data Behind Nemotron Models</title>
-    <link href="https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models"/>
-    <id>90afc912f4ca2579eb8eb2bcb19d64c0</id>
-    <published>2026-12-10T19:15:09+00:00</published>
-    <updated>2026-12-10T19:15:09+00:00</updated>
-    <summary type="text">Score: 0.829\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
-    <category term="官方更新"/>
-    <category term="official_source"/>
-    <category term="high_ai_relevance"/>
-    <category term="high_importance"/>
-    <category term="official"/>
+    <title>Anthropic 首席执行官 Dario Amodei 想通过 TRACE 法案摧毁开放式大语言模型</title>
+    <link href="https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants"/>
+    <id>f31e1a72ec932a5077ec4885120dce17</id>
+    <published>2026-12-11T12:28:05+00:00</published>
+    <updated>2026-12-11T12:28:05+00:00</updated>
+    <summary type="text">Score: 0.552\nSources: 4 (Buzzing)\nImportance: 多源热议</summary>
+    <category term="多源热议"/>
+    <category term="multi_source"/>
+    <category term="multi_source"/>
   </entry>
   <entry>
-    <title>GitHub Desktop 4.0：Copilot 辅助提交与按账号提交 / GitHub Desktop 4.0: Copilot-assisted and per-account commits</title>
-    <link href="https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga"/>
-    <id>9d891625cfb84ecd8a9d2b256004530b</id>
-    <published>2026-12-10T17:56:49+00:00</published>
-    <updated>2026-12-10T17:56:49+00:00</updated>
-    <summary type="text">Score: 0.818\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
-    <category term="官方更新"/>
-    <category term="official_source"/>
+    <title>AI服务器只租不卖还要查岗？英伟达拟改租赁模式防转卖</title>
+    <link href="https://www.aibase.com/news/32859"/>
+    <id>511abacfd09b39fc505410cf8d0e4408</id>
+    <published>2026-12-11T12:01:53.842037+00:00</published>
+    <updated>2026-12-11T12:01:53.842037+00:00</updated>
+    <summary type="text">Score: 0.721\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
+    <category term="行业动态"/>
     <category term="high_ai_relevance"/>
-    <category term="high_importance"/>
-    <category term="official"/>
+    <category term="industry"/>
   </entry>
   <entry>
-    <title>GitHub Copilot 的图像生成功能已正式上线 / Image generation in GitHub Copilot is generally available</title>
-    <link href="https://blog.github.com/changelog/2026-12-10-image-generation-in-copilot-ga"/>
-    <id>75c5b0f1817b8d916cca96acd543bcf0</id>
-    <published>2026-12-10T17:42:01+00:00</published>
-    <updated>2026-12-10T17:42:01+00:00</updated>
-    <summary type="text">Score: 0.817\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
-    <category term="官方更新"/>
-    <category term="official_source"/>
-    <category term="high_ai_relevance"/>
-    <category term="high_importance"/>
-    <category term="official"/>
+    <title>Anthropic 声称其内部模型能够自我改进</title>
+    <link href="https://www.anthropic.com/news/risk-report-updates"/>
+    <id>eac27faaa760873bd331b25bf7bcc49b</id>
+    <published>2026-12-11T09:13:04+00:00</published>
+    <updated>2026-12-11T09:13:04+00:00</updated>
+    <summary type="text">Score: 0.555\nSources: 4 (Buzzing)\nImportance: 多源热议</summary>
+    <category term="多源热议"/>
+    <category term="multi_source"/>
+    <category term="multi_source"/>
   </entry>
   <entry>
-    <title>为真实场景音频提供准确、稳健的转写 / Accurate, robust transcription for real-world audio</title>
-    <link href="https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio"/>
-    <id>2500c00f51c4b421f2239ad3d9ec6b74</id>
-    <published>2026-12-10T17:06:40+00:00</published>
-    <updated>2026-12-10T17:06:40+00:00</updated>
-    <summary type="text">Score: 0.808\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
-    <category term="官方更新"/>
-    <category term="official_source"/>
-    <category term="high_ai_relevance"/>
-    <category term="high_importance"/>
-    <category term="official"/>
-  </entry>
-  <entry>
-    <title>Playground 正在扩展到全球更多国家和地区，并支持更多语言。 / Playground is expanding to more countries and languages around the world.</title>
-    <link href="https://blog.google/innovation-and-ai/technology/ai/playground-expansion"/>
-    <id>21f1a3e3458f9f9c01934f5807a82f58</id>
-    <published>2026-12-10T17:00:00+00:00</published>
-    <updated>2026-12-10T17:00:00+00:00</updated>
-    <summary type="text">Score: 0.808\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
-    <category term="官方更新"/>
-    <category term="official_source"/>
-    <category term="high_ai_relevance"/>
-    <category term="high_importance"/>
-    <category term="official"/>
-  </entry>
-  <entry>
-    <title>Search Live为语音对话新增视觉回应功能 / Search Live adds new visual responses for your voice conversations.</title>
-    <link href="https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live"/>
-    <id>ecc32ad2b8ef083e82b12415e0a31a33</id>
-    <published>2026-12-10T17:00:00+00:00</published>
-    <updated>2026-12-10T17:00:00+00:00</updated>
-    <summary type="text">Score: 0.808\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
-    <category term="官方更新"/>
-    <category term="official_source"/>
-    <category term="high_ai_relevance"/>
-    <category term="high_importance"/>
-    <category term="official"/>
-  </entry>
-  <entry>
-    <title>SynthID Detector 迎来新更新 / New updates to SynthID Detector</title>
-    <link href="https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector"/>
-    <id>a521057873f0f1d0160b501c94265d4a</id>
-    <published>2026-12-10T17:00:00+00:00</published>
-    <updated>2026-12-10T17:00:00+00:00</updated>
-    <summary type="text">Score: 0.808\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
-    <category term="官方更新"/>
-    <category term="official_source"/>
-    <category term="high_ai_relevance"/>
-    <category term="high_importance"/>
-    <category term="official"/>
-  </entry>
-  <entry>
-    <title>我们与Farm Bureau携手支持美国农民 / Our work with the Farm Bureau to support U.S. farmers</title>
-    <link href="https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership"/>
-    <id>d23e5257f2f98b7882f5169e4926a0f9</id>
-    <published>2026-12-10T16:00:00+00:00</published>
-    <updated>2026-12-10T16:00:00+00:00</updated>
-    <summary type="text">Score: 0.806\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
-    <category term="官方更新"/>
-    <category term="official_source"/>
-    <category term="high_ai_relevance"/>
-    <category term="high_importance"/>
-    <category term="official"/>
-  </entry>
-  <entry>
-    <title>用Google Cloud TPUs训练下一代Olmo / Training the next Olmo with Google Cloud TPUs</title>
-    <link href="https://huggingface.co/blog/allenai/google-cloud-neurips"/>
-    <id>a10b132a01744552da4a899ce0bc2bd7</id>
-    <published>2026-12-10T15:05:52+00:00</published>
-    <updated>2026-12-10T15:05:52+00:00</updated>
-    <summary type="text">Score: 0.826\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
-    <category term="官方更新"/>
-    <category term="official_source"/>
-    <category term="high_ai_relevance"/>
-    <category term="high_importance"/>
-    <category term="official"/>
-  </entry>
-  <entry>
-    <title>Investing in San Francisco</title>
-    <link href="https://openai.com/index/investing-in-san-francisco-housing"/>
-    <id>7914895d584db5560031d05ea1926058</id>
-    <published>2026-12-10T15:00:00+00:00</published>
-    <updated>2026-12-10T15:00:00+00:00</updated>
-    <summary type="text">Score: 0.812\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
-    <category term="官方更新"/>
-    <category term="official_source"/>
-    <category term="high_ai_relevance"/>
-    <category term="high_importance"/>
-    <category term="official"/>
-  </entry>
-  <entry>
-    <title>Honoring human rights defenders</title>
-    <link href="https://openai.com/index/honoring-human-rights-defenders"/>
-    <id>f92a3bf7c8245305236977a09531b1cb</id>
-    <published>2026-12-10T14:00:00+00:00</published>
-    <updated>2026-12-10T14:00:00+00:00</updated>
-    <summary type="text">Score: 0.810\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
-    <category term="官方更新"/>
-    <category term="official_source"/>
-    <category term="high_ai_relevance"/>
-    <category term="high_importance"/>
-    <category term="official"/>
-  </entry>
-  <entry>
-    <title>AlphaFold Kinome：绘制细胞内部的连接网络 / AlphaFold Kinome: Mapping the internal wiring of the cell</title>
-    <link href="https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell"/>
-    <id>709ce7846f5aace67491b7874caeef98</id>
-    <published>2026-12-10T13:59:25+00:00</published>
-    <updated>2026-12-10T13:59:25+00:00</updated>
-    <summary type="text">Score: 0.802\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
-    <category term="官方更新"/>
-    <category term="official_source"/>
-    <category term="high_ai_relevance"/>
-    <category term="high_importance"/>
-    <category term="official"/>
-  </entry>
-  <entry>
-    <title>面向澳大利亚用户的补充隐私信息 / Additional privacy information for Australian users</title>
-    <link href="https://openai.com/policies/au-privacy-information"/>
-    <id>c28ef25b137a1bd614a3890b1511ca93</id>
-    <published>2026-12-10T12:00:00+00:00</published>
-    <updated>2026-12-10T12:00:00+00:00</updated>
-    <summary type="text">Score: 0.806\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
-    <category term="官方更新"/>
-    <category term="official_source"/>
-    <category term="high_ai_relevance"/>
-    <category term="high_importance"/>
-    <category term="official"/>
-  </entry>
-  <entry>
-    <title>QVAC TranscribePsy2：更精准的多语言语音识别，从手机到 GPU 全面支持 / QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU</title>
-    <link href="https://huggingface.co/blog/qvac/transcribepsy2"/>
-    <id>972d11dc3ef835cad59afaab02b0136c</id>
-    <published>2026-12-10T09:18:08+00:00</published>
-    <updated>2026-12-10T09:18:08+00:00</updated>
-    <summary type="text">Score: 0.815\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
-    <category term="官方更新"/>
-    <category term="official_source"/>
-    <category term="high_ai_relevance"/>
-    <category term="high_importance"/>
-    <category term="official"/>
+    <title>OpenFace——开源 AI 模型的永久档案库</title>
+    <link href="https://openface.co"/>
+    <id>470ccf6d144cf4d950757ef8d60abd05</id>
+    <published>2026-12-11T08:57:01+00:00</published>
+    <updated>2026-12-11T08:57:01+00:00</updated>
+    <summary type="text">Score: 0.528\nSources: 3 (Buzzing)\nImportance: 多源热议</summary>
+    <category term="多源热议"/>
+    <category term="multi_source"/>
+    <category term="multi_source"/>
   </entry>
 </feed>

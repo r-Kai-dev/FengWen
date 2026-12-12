@@ -4,7 +4,7 @@
   <icon>https://epoch.ai/favicon.svg</icon>
   <link href="https://epoch.ai/latest"/>
   <id>https://epoch.ai/latest</id>
-  <updated>2026-12-11T10:44:24.858362+00:00</updated>
+  <updated>2026-12-12T10:51:36.188679+00:00</updated>
   <author>
     <name>Epoch AI</name>
   </author>
@@ -12,10 +12,19 @@
     <title>Nov. 18, 2026</title>
     <link href="https://epoch.ai/publications/chips-topic-overview"/>
     <id>bdb7b7160e38783eefc8ca833fcef3c8</id>
-    <published>2026-12-11T10:44:24.858362+00:00</published>
-    <updated>2026-12-11T10:44:24.858362+00:00</updated>
+    <published>2026-12-12T10:51:36.188679+00:00</published>
+    <updated>2026-12-12T10:51:36.188679+00:00</updated>
     <summary type="text">A look at the specialized hardware driving modern AI — why chips cost tens of thousands of dollars each, and why demand continues to outstrip supply.</summary>
     <category term="Topic Overview"/>
+  </entry>
+  <entry>
+    <title>Anthropic’s life sciences job postings have grown 6× since March</title>
+    <link href="https://epoch.ai/data-insights/anthropic-life-sciences-hiring"/>
+    <id>90c7deee47b42f2a936a40486ded7742</id>
+    <published>2026-12-11T00:00:00+00:00</published>
+    <updated>2026-12-11T00:00:00+00:00</updated>
+    <summary type="text">Anthropic’s open roles in life sciences, healthcare, and biosecurity more than tripled from March to December 2026, led by life sciences, passing OpenAI’s.</summary>
+    <category term="Data Insight"/>
   </entry>
   <entry>
     <title>Open-weight models store 2.3× more context tokens per GB of memory per layer each year</title>
@@ -87,15 +96,6 @@
     <published>2026-11-09T00:00:00+00:00</published>
     <updated>2026-11-09T00:00:00+00:00</updated>
     <summary type="text">Comparing AI hardware for inference beyond FLOP/s with memory and inter-chip communication</summary>
-    <category term="Report"/>
-  </entry>
-  <entry>
-    <title>What Huawei’s Horinger data center reveals about China’s compute gap</title>
-    <link href="https://epoch.ai/publications/huawei-horinger-china-compute-gap"/>
-    <id>663c5d4eab1aa36c1a651ea5538171da</id>
-    <published>2026-11-06T00:00:00+00:00</published>
-    <updated>2026-11-06T00:00:00+00:00</updated>
-    <summary type="text">Huawei’s AI data center in Horinger, Inner Mongolia, uses Ascend chips and has an estimated AI computing capacity that is just 7% that of the world’s largest AI data center, SpaceX’s Colossus 2 in Tennessee.</summary>
     <category term="Report"/>
   </entry>
 </feed>
