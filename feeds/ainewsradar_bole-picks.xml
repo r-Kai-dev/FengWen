@@ -4,238 +4,88 @@
   <icon>https://learnprompt.github.io/ai-news-radar/assets/logo.svg</icon>
   <link href="https://learnprompt.github.io/ai-news-radar/data/daily-brief.json"/>
   <id>https://learnprompt.github.io/ai-news-radar/data/daily-brief.json</id>
-  <updated>2026-12-12T06:39:00.598000+00:00</updated>
+  <updated>2026-12-13T04:29:36+00:00</updated>
   <author>
     <name>AI News Radar</name>
   </author>
   <entry>
-    <title>Claude Duet — 面向工作的主动型 AI Agent / Claude Duet — Proactive AI agent for work</title>
-    <link href="https://www.producthunt.com/products/claude"/>
-    <id>65b71c58ca7954455ff5c7d4e18c7289</id>
-    <published>2026-12-12T06:39:00.598000+00:00</published>
-    <updated>2026-12-12T06:39:00.598000+00:00</updated>
-    <summary type="text">Score: 0.594\nSources: 2 (Product Hunt)\nImportance: 值得关注</summary>
-    <category term="值得关注"/>
-    <category term="multi_source"/>
-    <category term="watch"/>
-  </entry>
-  <entry>
-    <title>搜索走私：你的 AI 如何操纵研究来证明自己的观点 / Search Smuggling: How Your AI Rigs Its Research to Prove Its Point</title>
-    <link href="https://www.danshapiro.com/blog/2026/12/search-smuggling"/>
-    <id>bbc977f09fc991e564ef909a80aa2c22</id>
-    <published>2026-12-12T06:09:21+00:00</published>
-    <updated>2026-12-12T06:09:21+00:00</updated>
-    <summary type="text">Score: 0.564\nSources: 3 (TechURLs)\nImportance: 多源热议</summary>
-    <category term="多源热议"/>
-    <category term="multi_source"/>
-    <category term="multi_source"/>
-  </entry>
-  <entry>
-    <title>GPT-6.3 Astra 上线日快乐，重置已到位。 / Happy GPT-6.3 Astra day. Reset landed. https://t.co/OX5wriCWkq https://t.co/ShlqcmZSAj</title>
-    <link href="https://x.com/thsottiaux/status/2131602423676641488"/>
-    <id>db1c900fd039a36424423108ef798be2</id>
-    <published>2026-12-12T04:09:55+00:00</published>
-    <updated>2026-12-12T04:09:55+00:00</updated>
-    <summary type="text">Score: 0.667\nSources: 2 (Follow Builders)\nImportance: 值得关注</summary>
-    <category term="值得关注"/>
-    <category term="multi_source"/>
-    <category term="high_ai_relevance"/>
-    <category term="watch"/>
-  </entry>
-  <entry>
-    <title>Show HN：RDUI——反应扩散沙盒（WebGPU） / Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)</title>
-    <link href="https://rdui.app"/>
-    <id>e8c468cd5f6d058749a8e20e3d012e49</id>
-    <published>2026-12-12T03:38:42+00:00</published>
-    <updated>2026-12-12T03:38:42+00:00</updated>
-    <summary type="text">Score: 0.533\nSources: 2 (TechURLs)\nImportance: 值得关注</summary>
-    <category term="值得关注"/>
-    <category term="multi_source"/>
-    <category term="watch"/>
-  </entry>
-  <entry>
-    <title>GPT-6.3 Astra 现已入驻 GitHub Copilot / GPT-6.3 Astra in GitHub Copilot</title>
-    <link href="https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot"/>
-    <id>e5b40ed82b5e79a6a51c034ba34bf956</id>
-    <published>2026-12-12T00:36:06+00:00</published>
-    <updated>2026-12-12T00:36:06+00:00</updated>
-    <summary type="text">Score: 0.840\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
-    <category term="官方更新"/>
-    <category term="official_source"/>
-    <category term="high_ai_relevance"/>
-    <category term="high_importance"/>
-    <category term="official"/>
-  </entry>
-  <entry>
-    <title>GitHub Copilot 使用情况报告功能改进 / Improvements to GitHub Copilot usage reporting</title>
-    <link href="https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga"/>
-    <id>0cf7dd4743e8ee5a521171aaf4e42de6</id>
-    <published>2026-12-12T00:11:13+00:00</published>
-    <updated>2026-12-12T00:11:13+00:00</updated>
-    <summary type="text">Score: 0.831\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
-    <category term="官方更新"/>
-    <category term="official_source"/>
-    <category term="high_ai_relevance"/>
-    <category term="high_importance"/>
-    <category term="official"/>
-  </entry>
-  <entry>
-    <title>GPT-6.3 Astra 每项任务的成本约低 4 倍，但得分比 Claude Fable 5.2 低 1 分</title>
-    <link href="https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence"/>
-    <id>da52177c1fc83ac21c65f0ff4139e9a1</id>
-    <published>2026-12-11T21:12:51+00:00</published>
-    <updated>2026-12-11T21:12:51+00:00</updated>
-    <summary type="text">Score: 0.573\nSources: 4 (Buzzing)\nImportance: 多源热议</summary>
-    <category term="多源热议"/>
-    <category term="multi_source"/>
-    <category term="multi_source"/>
-  </entry>
-  <entry>
-    <title>正式推出 GPT‑6.3 Astra / Introducing GPT‑6.3 Astra</title>
-    <link href="https://openai.com/index/introducing-gpt-6-3-astra"/>
-    <id>67d8da06e56a0103a77ea8fc7fc382b4</id>
-    <published>2026-12-11T19:00:00+00:00</published>
-    <updated>2026-12-11T19:00:00+00:00</updated>
-    <summary type="text">Score: 0.853\nSources: 2 (Official AI Updates)\nImportance: 官方更新</summary>
-    <category term="官方更新"/>
-    <category term="official_source"/>
-    <category term="multi_source"/>
-    <category term="high_ai_relevance"/>
-    <category term="high_importance"/>
-    <category term="official"/>
-  </entry>
-  <entry>
-    <title>大规模进化策略：超越强化学习的 LLM 微调</title>
-    <link href="https://arxiv.org/abs/2509.24372"/>
-    <id>aa1cafc25f01793ec471176a48cb7b08</id>
-    <published>2026-12-11T17:12:56+00:00</published>
-    <updated>2026-12-11T17:12:56+00:00</updated>
-    <summary type="text">Score: 0.542\nSources: 3 (Buzzing)\nImportance: 多源热议</summary>
-    <category term="多源热议"/>
-    <category term="multi_source"/>
-    <category term="multi_source"/>
-  </entry>
-  <entry>
-    <title>Claude 怀疑我在移除我自己拥有的 Kindle 书籍的 DRM，于是自行关闭了</title>
-    <link href="https://twitter.com/jcenters/status/2131159012800626885"/>
-    <id>b05035a63cf759f815a30c0c8654fb97</id>
-    <published>2026-12-11T16:36:22+00:00</published>
-    <updated>2026-12-11T16:36:22+00:00</updated>
-    <summary type="text">Score: 0.536\nSources: 3 (Buzzing)\nImportance: 多源热议</summary>
-    <category term="多源热议"/>
-    <category term="multi_source"/>
-    <category term="multi_source"/>
-  </entry>
-  <entry>
-    <title>Altertable.ai — 让企业数据真正派上用场的智能体平台 / Altertable.ai — The agentic platform that puts your company data to work</title>
-    <link href="https://www.producthunt.com/products/altertable"/>
-    <id>a754e4725f294d2ddcc4e229ad47fe6c</id>
-    <published>2026-12-11T16:32:22.158000+00:00</published>
-    <updated>2026-12-11T16:32:22.158000+00:00</updated>
-    <summary type="text">Score: 0.594\nSources: 2 (Product Hunt)\nImportance: 值得关注</summary>
-    <category term="值得关注"/>
-    <category term="multi_source"/>
-    <category term="watch"/>
-  </entry>
-  <entry>
-    <title>Claude Explore — 发现、混搭并分享人们用 Claude 创作的内容 / Claude Explore — Find, remix, and share what people make with Claude</title>
-    <link href="https://www.producthunt.com/products/claude-explore"/>
-    <id>b92a4822cec8af086a84a8813aba4aa7</id>
-    <published>2026-12-11T16:32:22.158000+00:00</published>
-    <updated>2026-12-11T16:32:22.158000+00:00</updated>
-    <summary type="text">Score: 0.594\nSources: 2 (Product Hunt)\nImportance: 值得关注</summary>
-    <category term="值得关注"/>
-    <category term="multi_source"/>
-    <category term="watch"/>
-  </entry>
-  <entry>
-    <title>Ask HN: 学习 AI 的技术书籍？</title>
-    <link href="https://news.ycombinator.com/item?id=50854831"/>
-    <id>1f9b27ed71f4b31ef960b327f2fbeff3</id>
-    <published>2026-12-11T15:57:15+00:00</published>
-    <updated>2026-12-11T15:57:15+00:00</updated>
-    <summary type="text">Score: 0.526\nSources: 2 (Buzzing)\nImportance: 值得关注</summary>
-    <category term="值得关注"/>
-    <category term="multi_source"/>
-    <category term="watch"/>
-  </entry>
-  <entry>
-    <title>Easing power grid congestion</title>
-    <link href="https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion"/>
-    <id>8777ce2227c4748580b551d24176c3fa</id>
-    <published>2026-12-11T14:59:34+00:00</published>
-    <updated>2026-12-11T14:59:34+00:00</updated>
-    <summary type="text">Score: 0.803\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
-    <category term="官方更新"/>
-    <category term="official_source"/>
-    <category term="high_ai_relevance"/>
-    <category term="high_importance"/>
-    <category term="official"/>
-  </entry>
-  <entry>
-    <title>密码学研究人员的一份声明</title>
-    <link href="https://cryptography-letter.ai"/>
-    <id>f0e663f4d4907e9edf5b0b326f2d347f</id>
-    <published>2026-12-11T13:13:34+00:00</published>
-    <updated>2026-12-11T13:13:34+00:00</updated>
-    <summary type="text">Score: 0.510\nSources: 2 (Buzzing)\nImportance: 值得关注</summary>
-    <category term="值得关注"/>
-    <category term="multi_source"/>
-    <category term="watch"/>
-  </entry>
-  <entry>
-    <title>Elizabeth Warren磨刀霍霍，准备对AI行业动手 / Elizabeth Warren is sharpening her knives for the AI industry</title>
-    <link href="https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang"/>
-    <id>0e5f1613f9cf539ac0938d76e44759ae</id>
-    <published>2026-12-11T13:00:00+00:00</published>
-    <updated>2026-12-11T13:00:00+00:00</updated>
-    <summary type="text">Score: 0.571\nSources: 2 (Curated Media)\nImportance: 值得关注</summary>
-    <category term="值得关注"/>
-    <category term="multi_source"/>
-    <category term="watch"/>
-  </entry>
-  <entry>
-    <title>Anthropic 首席执行官 Dario Amodei 想通过 TRACE 法案摧毁开放式大语言模型</title>
-    <link href="https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants"/>
-    <id>f31e1a72ec932a5077ec4885120dce17</id>
-    <published>2026-12-11T12:28:05+00:00</published>
-    <updated>2026-12-11T12:28:05+00:00</updated>
-    <summary type="text">Score: 0.552\nSources: 4 (Buzzing)\nImportance: 多源热议</summary>
-    <category term="多源热议"/>
-    <category term="multi_source"/>
-    <category term="multi_source"/>
-  </entry>
-  <entry>
-    <title>AI服务器只租不卖还要查岗？英伟达拟改租赁模式防转卖</title>
-    <link href="https://www.aibase.com/news/32859"/>
-    <id>511abacfd09b39fc505410cf8d0e4408</id>
-    <published>2026-12-11T12:01:53.842037+00:00</published>
-    <updated>2026-12-11T12:01:53.842037+00:00</updated>
-    <summary type="text">Score: 0.721\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
+    <title>何夕2077 AI 深度信号周报 2026 W50：实时干预、记忆权限与协作成本</title>
+    <link href="https://hex2077.dev/zh-CN/blog/weekly/2026-12-13-ai-deep-signals-weekly-2026-w50"/>
+    <id>5b980f9dc2b78bb0d87167820ddf4dbe</id>
+    <published>2026-12-13T04:29:36+00:00</published>
+    <updated>2026-12-13T04:29:36+00:00</updated>
+    <summary type="text">Score: 0.762\nSources: 1 (AI HubToday)\nImportance: 行业动态</summary>
     <category term="行业动态"/>
     <category term="high_ai_relevance"/>
+    <category term="high_importance"/>
     <category term="industry"/>
   </entry>
   <entry>
-    <title>Anthropic 声称其内部模型能够自我改进</title>
-    <link href="https://www.anthropic.com/news/risk-report-updates"/>
-    <id>eac27faaa760873bd331b25bf7bcc49b</id>
-    <published>2026-12-11T09:13:04+00:00</published>
-    <updated>2026-12-11T09:13:04+00:00</updated>
-    <summary type="text">Score: 0.555\nSources: 4 (Buzzing)\nImportance: 多源热议</summary>
+    <title>OpenAI 对广义黎曼假设的证明通过了 Lean 检查</title>
+    <link href="https://math.mit.edu/~drew/erh"/>
+    <id>694478c7d95be2f05efff55e2c51b822</id>
+    <published>2026-12-12T22:48:46+00:00</published>
+    <updated>2026-12-12T22:48:46+00:00</updated>
+    <summary type="text">Score: 0.556\nSources: 3 (Buzzing)\nImportance: 多源热议</summary>
     <category term="多源热议"/>
     <category term="multi_source"/>
     <category term="multi_source"/>
   </entry>
   <entry>
-    <title>OpenFace——开源 AI 模型的永久档案库</title>
-    <link href="https://openface.co"/>
-    <id>470ccf6d144cf4d950757ef8d60abd05</id>
-    <published>2026-12-11T08:57:01+00:00</published>
-    <updated>2026-12-11T08:57:01+00:00</updated>
-    <summary type="text">Score: 0.528\nSources: 3 (Buzzing)\nImportance: 多源热议</summary>
+    <title>OpenAI 声称证明了 Schanuel 猜想 [pdf]</title>
+    <link href="https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf"/>
+    <id>72bbb0b1b1caec5342cd232464a8d5ce</id>
+    <published>2026-12-12T21:35:37+00:00</published>
+    <updated>2026-12-12T21:35:37+00:00</updated>
+    <summary type="text">Score: 0.528\nSources: 2 (Buzzing)\nImportance: 值得关注</summary>
+    <category term="值得关注"/>
+    <category term="multi_source"/>
+    <category term="watch"/>
+  </entry>
+  <entry>
+    <title>GitHub Copilot 中的决策模型 / Decision models in GitHub Copilot</title>
+    <link href="https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk"/>
+    <id>9ec3842a2cbc4d39c96e7ed883362d3e</id>
+    <published>2026-12-12T20:14:56+00:00</published>
+    <updated>2026-12-12T20:14:56+00:00</updated>
+    <summary type="text">Score: 0.826\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
+    <category term="官方更新"/>
+    <category term="official_source"/>
+    <category term="high_ai_relevance"/>
+    <category term="high_importance"/>
+    <category term="official"/>
+  </entry>
+  <entry>
+    <title>OpenAI 被曝营收大幅放缓 / OpenAI reportedly sees major revenue slowdown</title>
+    <link href="https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown"/>
+    <id>d814eb637120a73bebd60714183e9164</id>
+    <published>2026-12-12T17:27:55+00:00</published>
+    <updated>2026-12-12T17:27:55+00:00</updated>
+    <summary type="text">Score: 0.655\nSources: 3 (Curated Media)\nImportance: 多源热议</summary>
     <category term="多源热议"/>
     <category term="multi_source"/>
     <category term="multi_source"/>
+  </entry>
+  <entry>
+    <title>GPT-6.3 Astra —— OpenAI 新旗舰：能看、能听，还能连续工作数小时 / GPT-6.3 Astra — OpenAI's new flagship that sees, hears and works for hours</title>
+    <link href="https://www.producthunt.com/products/openai"/>
+    <id>78fb4a61e595a8d9ee9807c01d68575a</id>
+    <published>2026-12-12T16:31:00.246000+00:00</published>
+    <updated>2026-12-12T16:31:00.246000+00:00</updated>
+    <summary type="text">Score: 0.594\nSources: 2 (Product Hunt)\nImportance: 值得关注</summary>
+    <category term="值得关注"/>
+    <category term="multi_source"/>
+    <category term="watch"/>
+  </entry>
+  <entry>
+    <title>CopilotKit/OpenBot — The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.</title>
+    <link href="https://github.com/CopilotKit/OpenBot"/>
+    <id>142b835930d70467825d13977e43faca</id>
+    <published>2026-12-12T16:27:32.420000+00:00</published>
+    <updated>2026-12-12T16:27:32.420000+00:00</updated>
+    <summary type="text">Score: 0.561\nSources: 2 (GitHub Trending)\nImportance: 值得关注</summary>
+    <category term="值得关注"/>
+    <category term="multi_source"/>
+    <category term="watch"/>
   </entry>
 </feed>
