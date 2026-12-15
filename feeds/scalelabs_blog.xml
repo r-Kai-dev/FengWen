@@ -4,10 +4,19 @@
   <icon>https://labs.scale.com/images/favicon.svg</icon>
   <link href="https://labs.scale.com/blog"/>
   <id>https://labs.scale.com/blog</id>
-  <updated>2026-12-11</updated>
+  <updated>2026-12-15</updated>
   <author>
     <name>Scale Labs</name>
   </author>
+  <entry>
+    <title>Agentic Robotics: Can frontier models drive a real robot?</title>
+    <link href="https://labs.scale.com/blog/agentic-robotics-can-frontier-models-drive-a-real-robot"/>
+    <id>3a4c74be45b4f9edce1e27ac31d729dc</id>
+    <published>2026-12-15</published>
+    <updated>2026-12-15</updated>
+    <summary type="text">Recent work [1, 2] has demonstrated that frontier vision-language models can directly control robots without task-specific policy training, opening up new possibilities for robot learning.  — By Aseem Doriwala, Pragna Mannam, Yuan (Emily) Xue</summary>
+    <category term="Physical AI"/>
+  </entry>
   <entry>
     <title>cmx: SOTA Lossless Compression with Per-File Models, from Text Files to LLM Fine-Tunes, Built for Under $500 with Claude Opus</title>
     <link href="https://labs.scale.com/blog/cmx-lossless-compression"/>
@@ -73,7 +82,7 @@
     <published>2026-11-12</published>
     <updated>2026-11-12</updated>
     <summary type="text">When we delegate tasks to an AI agent, we often emphasize the task description and the overall goal of the task. We are rarely explicit about how an agent should safely complete the task and what boundaries the agent should adhere to. Often, these boundaries are often left unsaid because theyâre common sense or only discoverable after exploring the workspace.
- — By Kang Kang Li, Kelvin Luu, Lily Ma, Tu Trinh, Ying Liu, Yuan (Emily) Xue, Mohamed Elfeki</summary>
+ — By Kangkang Li, Kelvin Luu, Lily Ma, Tu Trinh, Ying Liu, Yuan (Emily) Xue, Mohamed Elfeki</summary>
     <category term="Agents"/>
   </entry>
   <entry>

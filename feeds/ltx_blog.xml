@@ -18,12 +18,12 @@
     <category term="Production"/>
   </entry>
   <entry>
-    <title>Best 5 Video Generation APIs In 2026 (Compared)</title>
+    <title>Best 10 Video Generation APIs In 2026 (Compared)</title>
     <link href="https://ltx.io/blog/best-video-generation-apis"/>
     <id>578345de026e1cc212df5a75ce952fd4</id>
     <published>2026-12-13T00:00:00+00:00</published>
     <updated>2026-12-13T00:00:00+00:00</updated>
-    <summary type="text">Comparing the best video generation APIs in 2026 by access model, deployment, native audio, and pricing, so you can choose the right one for production.</summary>
+    <summary type="text">The 10 best video generation APIs in 2026 compared: LTX, Gemini, Runway, Kling, Seedance, MiniMax, Wan, Luma and Pika by deployment, audio and price per second.</summary>
     <category term="Production"/>
   </entry>
   <entry>
@@ -45,6 +45,15 @@
     <category term="Production"/>
   </entry>
   <entry>
+    <title>IC-LoRA In LTX-2.5: ComfyUI Workflow For AI Character Consistency</title>
+    <link href="https://ltx.io/blog/how-to-use-ic-lora-in-ltx-2"/>
+    <id>1780db31d915806f7e4940ceeca581c6</id>
+    <published>2026-12-11T00:00:00+00:00</published>
+    <updated>2026-12-11T00:00:00+00:00</updated>
+    <summary type="text">How to use IC-LoRA in LTX-2.5: Union Control for depth, canny and pose, the Ingredients IC-LoRA for character consistency, Motion Control, ComfyUI steps and settings.</summary>
+    <category term="Tutorials"/>
+  </entry>
+  <entry>
     <title>How LTX ships to developers on day 0 with fal</title>
     <link href="https://ltx.io/blog/ltx-2-5-fal-api"/>
     <id>c53a47ab9e7b7b0420d984718acf929f</id>
@@ -52,6 +61,15 @@
     <updated>2026-12-10T00:00:00+00:00</updated>
     <summary type="text">LTX-2.5 is live on fal from launch day: ten endpoints from text-to-video to 8K upscaling, one API key, no GPUs. Tiers, a delivery recipe and a quickstart.</summary>
     <category term="Tutorials"/>
+  </entry>
+  <entry>
+    <title>Video Generation API Pricing Per Second Compared (2026)</title>
+    <link href="https://ltx.io/blog/video-generation-api-pricing"/>
+    <id>be7fe26c30cbbc02f97f48efdb917eab</id>
+    <published>2026-12-09T00:00:00+00:00</published>
+    <updated>2026-12-09T00:00:00+00:00</updated>
+    <summary type="text">Video generation API pricing per second at 720p, 1080p and 4K for LTX-2.5, Veo 3.1, Gemini, Runway, Kling, Seedance, MiniMax, Wan and Pika, plus billing rules.</summary>
+    <category term="Production"/>
   </entry>
   <entry>
     <title>How To Train A LoRA For Video Generation</title>
@@ -69,6 +87,60 @@
     <published>2026-12-07T00:00:00+00:00</published>
     <updated>2026-12-07T00:00:00+00:00</updated>
     <summary type="text">The best open-source AI video models in December 2026: LTX-2.5, Wan 2.2, HunyuanVideo 1.5, MiniMax H3 and more, compared by audio, VRAM and licence.</summary>
+    <category term="Production"/>
+  </entry>
+  <entry>
+    <title>Open Source vs Closed Source AI Video Models (2026)</title>
+    <link href="https://ltx.io/blog/open-source-vs-closed-source-video-models"/>
+    <id>ad966544fe9211fdff47839133f45eab</id>
+    <published>2026-12-06T00:00:00+00:00</published>
+    <updated>2026-12-06T00:00:00+00:00</updated>
+    <summary type="text">Open source vs closed source AI video models in 2026: which models have open weights, the tradeoffs in control, cost, IP and licences, and when to choose each.</summary>
+    <category term="Production"/>
+  </entry>
+  <entry>
+    <title>The 7 Best AI Video Generators in 2026 (Compared)</title>
+    <link href="https://ltx.io/blog/best-ai-video-generators"/>
+    <id>8c4ff086182e84ddd3b43901ee611576</id>
+    <published>2026-12-05T00:00:00+00:00</published>
+    <updated>2026-12-05T00:00:00+00:00</updated>
+    <summary type="text">The 7 best AI video generators in 2026 compared on clip length, resolution, audio, open weights and price: LTX-2.5, Veo 3.1, Kling 4.0, Seedance 2.5 and more.</summary>
+    <category term="Production"/>
+  </entry>
+  <entry>
+    <title>How Much VRAM Do You Need for AI Video Generation? (2026)</title>
+    <link href="https://ltx.io/blog/open-video-model-vram-requirements"/>
+    <id>39db97b32c2e270714479608f4539ae0</id>
+    <published>2026-12-04T00:00:00+00:00</published>
+    <updated>2026-12-04T00:00:00+00:00</updated>
+    <summary type="text">VRAM needed for open AI video models in 2026: published floors for Wan2.1, HunyuanVideo-1.5, Wan2.2 and LTX-2.5, a GPU tier table and ways to cut memory.</summary>
+    <category term="Tutorials"/>
+  </entry>
+  <entry>
+    <title>Fastest AI Video Generation Models (2026): Speed and Real-Time Compared</title>
+    <link href="https://ltx.io/blog/ai-video-model-speed-comparison"/>
+    <id>1ac654e35da3f18fbad283198a22886e</id>
+    <published>2026-12-03T00:00:00+00:00</published>
+    <updated>2026-12-03T00:00:00+00:00</updated>
+    <summary type="text">Fastest AI video models in 2026: LTX-2.5 renders a 10s clip in 6.8s self-hosted vs 52s to 398s for hosted rivals, plus real-time streaming models compared.</summary>
+    <category term="Production"/>
+  </entry>
+  <entry>
+    <title>Open Source Video Generation Models on Hugging Face (2026 Guide)</title>
+    <link href="https://ltx.io/blog/open-source-video-generation-models-guide"/>
+    <id>71e31cd215de36f35fd9234f9a9f6971</id>
+    <published>2026-12-02T00:00:00+00:00</published>
+    <updated>2026-12-02T00:00:00+00:00</updated>
+    <summary type="text">Open source video models in 2026: LTX-2.5, Wan 2.2, HunyuanVideo 1.5 and CogVideoX compared, plus which LTX checkpoints to download from Hugging Face.</summary>
+    <category term="Production"/>
+  </entry>
+  <entry>
+    <title>How To Integrate A Video Generation API Into Your Application (Python Example)</title>
+    <link href="https://ltx.io/blog/how-to-integrate-a-video-generation-api-into-your-application"/>
+    <id>4a3c5e60e51cdf90f4b88bc2e88ebf44</id>
+    <published>2026-12-01T00:00:00+00:00</published>
+    <updated>2026-12-01T00:00:00+00:00</updated>
+    <summary type="text">Integrate a video generation API step by step: async jobs, a full Python example for the LTX API, request parameters, rate limits, errors and retries.</summary>
     <category term="Production"/>
   </entry>
   <entry>
@@ -198,30 +270,12 @@
     <category term="Production"/>
   </entry>
   <entry>
-    <title>VRAM Requirements for Open Source Video Models (2026)</title>
-    <link href="https://ltx.io/blog/open-video-model-vram-requirements"/>
-    <id>39db97b32c2e270714479608f4539ae0</id>
-    <published>2026-11-10T00:00:00+00:00</published>
-    <updated>2026-11-10T00:00:00+00:00</updated>
-    <summary type="text">Published VRAM floors for LTX-2.5, Wan2.2 and HunyuanVideo-1.5, why the numbers disagree, and the settings that cut GPU memory on a local video model.</summary>
-    <category term="Tutorials"/>
-  </entry>
-  <entry>
     <title>Best Storyboard Software in 2026</title>
     <link href="https://ltx.io/blog/best-storyboard-software-tools-2025"/>
     <id>aef9f34adbcc6d6029096e216ff3c8c9</id>
     <published>2026-11-09T00:00:00+00:00</published>
     <updated>2026-11-09T00:00:00+00:00</updated>
     <summary type="text">Best storyboard software in 2026 compared: LTX-2.5 for AI animatics, Storyboarder (free), Boords, FrameForge, Toon Boom Storyboard Pro, Milanote and Canva.</summary>
-    <category term="Production"/>
-  </entry>
-  <entry>
-    <title>The 7 Best AI Video Generators in 2026</title>
-    <link href="https://ltx.io/blog/best-ai-video-generators"/>
-    <id>8c4ff086182e84ddd3b43901ee611576</id>
-    <published>2026-11-08T00:00:00+00:00</published>
-    <updated>2026-11-08T00:00:00+00:00</updated>
-    <summary type="text">The 7 best AI video generators in 2026, from LTX-2.5 and Veo 3.1 to Kling 4.0, Seedance 2.5 and Luma Ray3.2, compared on quality, control and price.</summary>
     <category term="Production"/>
   </entry>
   <entry>
@@ -276,15 +330,6 @@
     <published>2026-11-04T00:00:00+00:00</published>
     <updated>2026-11-04T00:00:00+00:00</updated>
     <summary type="text">FP8, MXFP8 and NVFP4 explained for local AI video: how each cuts VRAM, which GPUs support them, and how to enable FP8 or NVFP4 in LTX-2.5.</summary>
-    <category term="Production"/>
-  </entry>
-  <entry>
-    <title>Video Generation API Pricing Per Second Compared (2026)</title>
-    <link href="https://ltx.io/blog/video-generation-api-pricing"/>
-    <id>be7fe26c30cbbc02f97f48efdb917eab</id>
-    <published>2026-11-04T00:00:00+00:00</published>
-    <updated>2026-11-04T00:00:00+00:00</updated>
-    <summary type="text">Video generation API pricing per second at 1080p and 4K: LTX-2.5, Veo 3.1, Runway Gen-4.5, Kling 3.0 and Seedance 2.0, plus minimums and billing rules.</summary>
     <category term="Production"/>
   </entry>
   <entry>
@@ -387,57 +432,12 @@
     <category term="Production"/>
   </entry>
   <entry>
-    <title>How to Fix Hum, Robotic Voices &amp; Pitch Drift in AI Video Audio</title>
-    <link href="https://ltx.io/blog/fix-robotic-ai-voice"/>
-    <id>be92cd3a8d0274c8c42238d6da6d1257</id>
-    <published>2026-10-22T00:00:00+00:00</published>
-    <updated>2026-10-22T00:00:00+00:00</updated>
-    <summary type="text">Fix a robotic AI voice, constant hum, and pitch drift in LTX-2.5 audio using prompt rewrites, guidance settings, audio-to-video, and targeted retakes.</summary>
-    <category term="Tutorials"/>
-  </entry>
-  <entry>
     <title>How to Run LTX-2.5 in Docker</title>
     <link href="https://ltx.io/blog/ltx-2-5-docker"/>
     <id>772c8dfc59fb442f1f6a30df1735bd0a</id>
     <published>2026-10-22T00:00:00+00:00</published>
     <updated>2026-10-22T00:00:00+00:00</updated>
     <summary type="text">Run LTX-2.5 in Docker with GPU access: NVIDIA Container Toolkit setup, a Dockerfile for ltx-pipelines, mounted model weights, and a ComfyUI Docker option.</summary>
-    <category term="Tutorials"/>
-  </entry>
-  <entry>
-    <title>How To Fix Seams And Flicker When You Extend Video With AI</title>
-    <link href="https://ltx.io/blog/extend-video-seams-flicker"/>
-    <id>7ad25ac80adc10b0a1780ffb2f1091cb</id>
-    <published>2026-10-21T00:00:00+00:00</published>
-    <updated>2026-10-21T00:00:00+00:00</updated>
-    <summary type="text">Extend video with AI without visible seams or flicker. Learn how context frames, retakes, guidance, and decode settings keep LTX continuations consistent.</summary>
-    <category term="Tutorials"/>
-  </entry>
-  <entry>
-    <title>How To Fix Video Compression Artifacts With AI</title>
-    <link href="https://ltx.io/blog/fix-video-compression-artifacts"/>
-    <id>0787d48f9434c8aac6b4c51ffda0f466</id>
-    <published>2026-10-21T00:00:00+00:00</published>
-    <updated>2026-10-21T00:00:00+00:00</updated>
-    <summary type="text">Fix video compression artifacts with AI. Remove macroblocking, banding, and ringing from low-bitrate video footage with the LTX-2.5 Decompression IC-LoRA.</summary>
-    <category term="Tutorials"/>
-  </entry>
-  <entry>
-    <title>ACES &amp; Generative Video: Color Management For AI Footage</title>
-    <link href="https://ltx.io/blog/aces-color-management"/>
-    <id>1d944d2b52de0ad752251c5e135a4025</id>
-    <published>2026-10-20T00:00:00+00:00</published>
-    <updated>2026-10-20T00:00:00+00:00</updated>
-    <summary type="text">Bring ACES into AI video color management. Feed ACEScg, ACEScct or linear EXR plates to LTX-2.5 and get half-float EXR plus a BT.2020/HLG master back.</summary>
-    <category term="Production"/>
-  </entry>
-  <entry>
-    <title>Day To Night AI: How to Turn Daytime Footage Into Night With AI</title>
-    <link href="https://ltx.io/blog/day-for-night-ai"/>
-    <id>9ac0863636b9f5c530a5e171324a8205</id>
-    <published>2026-10-20T00:00:00+00:00</published>
-    <updated>2026-10-20T00:00:00+00:00</updated>
-    <summary type="text">Turn day into night with AI. The LTX Day-to-Night IC-LoRA relights a daytime clip as the same shot at night, frame for frame, with prompts and settings.</summary>
     <category term="Tutorials"/>
   </entry>
 </feed>

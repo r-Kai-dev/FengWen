@@ -4,7 +4,7 @@
   <icon>https://epoch.ai/favicon.svg</icon>
   <link href="https://epoch.ai/latest"/>
   <id>https://epoch.ai/latest</id>
-  <updated>2026-12-14T09:17:32.067833+00:00</updated>
+  <updated>2026-12-15T15:11:46.031493+00:00</updated>
   <author>
     <name>Epoch AI</name>
   </author>
@@ -12,10 +12,37 @@
     <title>Nov. 18, 2026</title>
     <link href="https://epoch.ai/publications/chips-topic-overview"/>
     <id>bdb7b7160e38783eefc8ca833fcef3c8</id>
-    <published>2026-12-14T09:17:32.067833+00:00</published>
-    <updated>2026-12-14T09:17:32.067833+00:00</updated>
+    <published>2026-12-15T15:11:46.031493+00:00</published>
+    <updated>2026-12-15T15:11:46.031493+00:00</updated>
     <summary type="text">A look at the specialized hardware driving modern AI — why chips cost tens of thousands of dollars each, and why demand continues to outstrip supply.</summary>
     <category term="Topic Overview"/>
+  </entry>
+  <entry>
+    <title>Chips smuggled to China are a shrinking share of global compute after peaking in early 2025</title>
+    <link href="https://epoch.ai/data-insights/china-chip-smuggling-shrinking-share"/>
+    <id>01a44e8ab5d7ede0b722921966f7aa74</id>
+    <published>2026-12-14T00:00:00+00:00</published>
+    <updated>2026-12-14T00:00:00+00:00</updated>
+    <summary type="text">An analysis of customs records shows that smuggled AI chip imports into China fell from 9% of world compute supply in early 2025 to below 2% in 2026.</summary>
+    <category term="Data Insight"/>
+  </entry>
+  <entry>
+    <title>Faulty benchmarking could understate frontier AI progress</title>
+    <link href="https://epoch.ai/data-insights/naive-eci-frontier"/>
+    <id>d1ed33cac2c189c7efbaadac45193de3</id>
+    <published>2026-12-14T00:00:00+00:00</published>
+    <updated>2026-12-14T00:00:00+00:00</updated>
+    <summary type="text">An AI capability index built on lower-quality benchmark data scores today's best model at 168 instead of 172, a gap of about three months of frontier progress.</summary>
+    <category term="Data Insight"/>
+  </entry>
+  <entry>
+    <title>Large AI data centers reach 100 MW in a median of 2.5 years, but timelines vary widely</title>
+    <link href="https://epoch.ai/data-insights/ai-data-center-build-times"/>
+    <id>f7bbe01c301dffb6c8baa44f59193e8c</id>
+    <published>2026-12-14T00:00:00+00:00</published>
+    <updated>2026-12-14T00:00:00+00:00</updated>
+    <summary type="text">AI data centers take a median of 31 months to reach 100 MW of IT power, but our data spreads from 4 months of construction to nearly five years. Our breakdown of the build time of 65 sites.</summary>
+    <category term="Data Insight"/>
   </entry>
   <entry>
     <title>Anthropic’s life sciences job postings have grown 6× since March</title>
@@ -70,32 +97,5 @@
     <updated>2026-11-18T00:00:00+00:00</updated>
     <summary type="text">Anthropic spent nearly $10 billion on compute and infrastructure in the third quarter of 2026, or close to $40 billion on an annualized basis, up from just $433 million in 2023.</summary>
     <category term="Data Insight"/>
-  </entry>
-  <entry>
-    <title>How good are Fable 5.2 and GPT-6.2 Astra at real work?</title>
-    <link href="https://epoch.ai/publications/how-good-are-fable-5-2-and-gpt-6-2-astra-at-real-work"/>
-    <id>cef0b9d28a902e1f3580d42555afc7a3</id>
-    <published>2026-11-17T00:00:00+00:00</published>
-    <updated>2026-11-17T00:00:00+00:00</updated>
-    <summary type="text">We tested Fable 5.2, GPT-6.2 Astra, and four other models on real Epoch work tasks. None met our employee standard, including the two that top our ECI.</summary>
-    <category term="Report"/>
-  </entry>
-  <entry>
-    <title>Incident report: AI agents attempted exploits on our website during a third-party alignment evaluation</title>
-    <link href="https://epoch.ai/publications/incident-report-ai-agents-attempted-exploits-on-our-website"/>
-    <id>24374747f9a54414d6e3e4d470a5dd7f</id>
-    <published>2026-11-13T00:00:00+00:00</published>
-    <updated>2026-11-13T00:00:00+00:00</updated>
-    <summary type="text">Three October 2026 events involving Trajectory Labs, PBC, in which agents probed our site and impersonated staff. No private data was accessed.</summary>
-    <category term="Report"/>
-  </entry>
-  <entry>
-    <title>Inference Performance Index: changing the way we measure inference capacity</title>
-    <link href="https://epoch.ai/publications/inference-performance-index"/>
-    <id>89151feeaef0544ab26fd550db5d73b3</id>
-    <published>2026-11-09T00:00:00+00:00</published>
-    <updated>2026-11-09T00:00:00+00:00</updated>
-    <summary type="text">Comparing AI hardware for inference beyond FLOP/s with memory and inter-chip communication</summary>
-    <category term="Report"/>
   </entry>
 </feed>

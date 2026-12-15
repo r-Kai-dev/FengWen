@@ -4,10 +4,19 @@
   <icon>https://static.figma.com/app/icon/2/favicon.svg</icon>
   <link href="https://www.figma.com/blog/"/>
   <id>https://www.figma.com/blog/</id>
-  <updated>2026-12-09T19:00:00.000Z</updated>
+  <updated>2026-12-14T20:21:00.000Z</updated>
   <author>
-    <name>Figma</name>
+    <name>Oscar Watson-Smith</name>
   </author>
+  <entry>
+    <title>Workflow lab: From existing code to editable designs with MCP</title>
+    <link href="https://www.figma.com/blog/workflow-lab-mcp/"/>
+    <id>c33006a69f472f2239ecd0a844d0721d</id>
+    <published>2026-12-14T20:21:00.000Z</published>
+    <updated>2026-12-14T20:21:00.000Z</updated>
+    <summary type="text">Figma’s MCP server lets coding agents create and edit designs on the canvas. See how one engineer uses it to bring an existing app into Figma and guide Codex through an onboarding redesign.</summary>
+    <category term="Working Well"/>
+  </entry>
   <entry>
     <title>How leaders are approaching AI adoption that endures</title>
     <link href="https://www.figma.com/blog/how-leaders-are-approaching-ai-adoption-that-endures/"/>
@@ -16,15 +25,6 @@
     <updated>2026-12-09T19:00:00.000Z</updated>
     <summary type="text">Figma’s Director of AI Model Design Emily Campbell joins Head of Insights Andrew Hogan in a conversation about how teams at Figma drive AI adoption that lasts.</summary>
     <category term="Insights"/>
-  </entry>
-  <entry>
-    <title>How to prevent drift in your design system</title>
-    <link href="https://www.figma.com/blog/how-to-prevent-drift-in-your-design-system/"/>
-    <id>1b2e0879ffdf3914ea7ad0404c95e81e</id>
-    <published>2026-12-03T15:46:47.936Z</published>
-    <updated>2026-12-03T15:46:47.936Z</updated>
-    <summary type="text">Generated code can look right while losing the connections that make a design system maintainable. Here’s how to make sure your agent is using your components the way it should.</summary>
-    <category term="Working Well"/>
   </entry>
   <entry>
     <title>The Figma agent is now available in FigJam and Slides</title>

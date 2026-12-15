@@ -179,4 +179,13 @@
     <summary type="text">Chunked KV-cache compression reduces the memory and attention costs of long-context inference by compressing windows of consecutive tokens into fewer cache entries at a fixed stride. Such compression also introduces a new positional coordinate: a token's phase, or its position relative to compression-window boundaries. We uncover a systematic asymmetry in models using such compression: the same information can be easy to retrieve at one phase and difficult at another. We call this periodic varia</summary>
     <category term="Machine Learning"/>
   </entry>
+  <entry>
+    <title>Block Sparse Attention with Log-Linear Complexity</title>
+    <link href="https://seed.bytedance.com/en/public_papers/block-sparse-attention-with-log-linear-complexity"/>
+    <id>b3d7f210ea8a89f887d9472cec52c3be</id>
+    <published>2026-09-25T12:00:00+00:00</published>
+    <updated>2026-09-25T12:00:00+00:00</updated>
+    <summary type="text">Scaling language models to long contexts is limited by the quadratic cost of self-attention. Block sparse attention offers an efficient alternative, but selecting the retained blocks remains a bottleneck. Conventional block selection requires scoring all query-block pairs and therefore remains quadratic in sequence length. To address this issue, we propose PISA, a block-sparse attention mechanism that employs a pyramid Top-$K$ selection strategy. The main idea is to gradually narrow down the can</summary>
+    <category term="Machine Learning"/>
+  </entry>
 </feed>
