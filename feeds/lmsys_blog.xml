@@ -18,6 +18,15 @@
     <category term="blog"/>
   </entry>
   <entry>
+    <title>Qwen3.8-Flash-Next on AMD Instinctâ¢ MI355X: Fast Serving and Optimization with SGLang</title>
+    <link href="https://lmsys.org/blog/2026-12-08-qwen38-flash-next-mi355x"/>
+    <id>7347755d6686b91d567063aab3da148a</id>
+    <published>2026-12-08T00:00:00+00:00</published>
+    <updated>2026-12-08T00:00:00+00:00</updated>
+    <summary type="text">On a single AMD Instinctâ¢ MI355X GPU, we served Qwen3.8-Flash-Next with SGLang at a total throughput of 232,600 tokens/s across 80 concurrent coding agents. With one agent, P90 interactivity reached 391 tokens/s per user.</summary>
+    <category term="blog"/>
+  </entry>
+  <entry>
     <title>Announcing SGLang v1.0</title>
     <link href="https://lmsys.org/blog/2026-12-04-sglang-v1"/>
     <id>fb0b2fa080fe992c934378028e9783b6</id>

@@ -4,10 +4,19 @@
   <icon>https://cdn.prod.website-files.com/69bc3de63d285e297507b3ef/69c2960ee70ed6776049e2fe_favicon.jpg</icon>
   <link href="https://www.resemble.ai/resources"/>
   <id>https://www.resemble.ai/resources</id>
-  <updated>2026-12-14T00:00:00+00:00</updated>
+  <updated>2026-12-15T00:00:00+00:00</updated>
   <author>
     <name>Resemble AI</name>
   </author>
+  <entry>
+    <title>How Invisible Watermarks Help Detect AI-Generated Images</title>
+    <link href="https://www.resemble.ai/resources/invisible-watermark-ai-generated-images-detection"/>
+    <id>2ecdf1dbb75653f73e01059f1c57d495</id>
+    <published>2026-12-15T00:00:00+00:00</published>
+    <updated>2026-12-15T00:00:00+00:00</updated>
+    <summary type="text">Learn how invisible watermark AI-generated image detection helps organizations verify image origins, detect AI content, and reduce misinformation risks.</summary>
+    <category term="Blog"/>
+  </entry>
   <entry>
     <title>Voice Clone Detection: How It Works and What Actually Catches an AI Voice</title>
     <link href="https://www.resemble.ai/resources/voice-clone-detection-how-it-works"/>
@@ -106,14 +115,5 @@
     <updated>2026-11-26T00:00:00+00:00</updated>
     <summary type="text">The Deepfake Watchlist is Resemble AI's weekly surveillance of synthetic media incidents, ongoing cases, and disputed content shaping the news cycle.</summary>
     <category term="Deepfake Watchlist"/>
-  </entry>
-  <entry>
-    <title>How to Detect Deepfakes During Google Meet Calls</title>
-    <link href="https://www.resemble.ai/resources/detect-deepfakes-google-meet"/>
-    <id>15a40ff19393a36ed9ee50ad84a0c5f8</id>
-    <published>2026-11-25T00:00:00+00:00</published>
-    <updated>2026-11-25T00:00:00+00:00</updated>
-    <summary type="text">Learn how to detect deepfake Google Meet calls using real-time signals, behavioral checks, and AI tools to identify manipulation during live meetings.</summary>
-    <category term="Blog"/>
   </entry>
 </feed>
