@@ -2,7 +2,8 @@
 
 import hashlib
 import logging
-from datetime import datetime, timezone
+import re
+from datetime import datetime, timedelta, timezone
 
 from bs4 import BeautifulSoup
 
@@ -20,7 +21,7 @@ BASE_URL = "https://www.alphaxiv.org"
 def parse_date(date_str):
     if not date_str:
         return None
-    for fmt in ("%d %b %Y", "%d %B %Y"):
+    for fmt in ("%d %b %Y", "%d %B %Y", "%b %d, %Y", "%B %d, %Y"):
         try:
             return datetime.strptime(date_str.strip(), fmt).replace(tzinfo=timezone.utc).isoformat()
         except ValueError:
@@ -28,25 +29,59 @@ def parse_date(date_str):
     return None
 
 
+def _parse_relative_date(text):
+    if not text:
+        return None
+    m = re.search(r"(\d+)\s+(minute|hour|day|week|month|year)s?\s+ago", text)
+    if not m:
+        return parse_date(text)
+    value = int(m.group(1))
+    unit = m.group(2)
+    now = datetime.now(timezone.utc)
+    if unit == "minute":
+        return (now - timedelta(minutes=value)).isoformat()
+    if unit == "hour":
+        return (now - timedelta(hours=value)).isoformat()
+    if unit == "day":
+        return (now - timedelta(days=value)).isoformat()
+    if unit == "week":
+        return (now - timedelta(weeks=value)).isoformat()
+    if unit == "month":
+        return (now - timedelta(days=30 * value)).isoformat()
+    return (now - timedelta(days=365 * value)).isoformat()
+
+
 def extract_papers(soup):
     posts = []
     seen = set()
-    for card in soup.select('.rounded-xl'):
-        if not card.select_one("a[href^='/abs/']"):
+    for link_el in soup.select("a[href^='/abs/']"):
+        title = link_el.get_text(" ", strip=True)
+        if not title or len(title) < 5:
             continue
-        link_el = card.select_one("a[href^='/abs/']")
         href = link_el.get("href", "")
-        if href in seen:
+        if not href or href in seen:
             continue
         seen.add(href)
         arxiv_id = href.replace("/abs/", "")
-        title = link_el.get_text(strip=True)
-        if not title or len(title) < 5:
+
+        card = link_el
+        for _ in range(6):
+            card = card.parent
+            if not card:
+                break
+            classes = " ".join(card.get("class") or [])
+            if "group/card" in classes:
+                break
+        card_text = card.get_text(" ", strip=True) if card else ""
+        date_el = card.find("span", class_=lambda c: c and "mr-auto" in str(c)) if card else None
+        date_str = date_el.get_text(strip=True) if date_el else ""
+        if not date_str:
+            m = re.search(r"\b(\d+\s+(?:minute|hour|day|week|month|year)s?\s+ago)\b", card_text)
+            date_str = m.group(1) if m else ""
+        pub = _parse_relative_date(date_str)
+        if not pub:
             continue
-        date_el = card.select_one("span.text-sm.font-medium")
-        if not date_el:
-            continue
-        pub = parse_date(date_el.get_text(strip=True)) or datetime.now(timezone.utc).isoformat()
+
         paper_url = f"{BASE_URL}{href}"
         item_id = hashlib.md5(f"alphaxiv_hot_{arxiv_id}".encode()).hexdigest()
         posts.append(compact({

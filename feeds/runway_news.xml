@@ -4,10 +4,273 @@
   <icon>https://runwayml.com/icon.png</icon>
   <link href="https://runwayml.com/news"/>
   <id>https://runwayml.com/news</id>
-  <updated>2026-08-20T23:32:55.990000+00:00</updated>
+  <updated>2026-12-07T15:52:50.419000+00:00</updated>
   <author>
     <name>Runway</name>
   </author>
+  <entry>
+    <title>Inside How GPJ Previsualizes Global Events with Runway</title>
+    <link href="https://runwayml.com/news/customers/gpj"/>
+    <id>4e348428b5772937a2431f4811dd5bf9</id>
+    <published>2026-12-07T15:52:50.419000+00:00</published>
+    <updated>2026-12-07T15:52:50.419000+00:00</updated>
+    <category term="Customer Stories"/>
+  </entry>
+  <entry>
+    <title>Runway and Meta Bring Praxis-1 to ExecuTorch</title>
+    <link href="https://runwayml.com/news/company-news/runway-meta-praxis-1-executorch"/>
+    <id>8e638da4b4737e1983df5aa8e2836697</id>
+    <published>2026-11-25T17:21:04.913000+00:00</published>
+    <updated>2026-11-25T17:21:04.913000+00:00</updated>
+    <summary type="text">Built with the PyTorch team at Meta, Runwayâs Praxis-1 now runs up to 1.7x faster on NVIDIA GPUs with ExecuTorch and TensorRT.</summary>
+    <category term="Company News"/>
+  </entry>
+  <entry>
+    <title>Building a Software Factory</title>
+    <link href="https://runwayml.com/news/engineering/building-a-software-factory"/>
+    <id>fe0906be85be2cae0fcfb9d9cca78c91</id>
+    <published>2026-11-20T00:00:00</published>
+    <updated>2026-11-20T00:00:00</updated>
+    <summary type="text">AI made writing code fast, but reviewing it became a bottleneck for our engineers. This is how we handed our delivery line to agents one step at a time, and what the numbers say.</summary>
+    <category term="Engineering"/>
+  </entry>
+  <entry>
+    <title>Closing the Gap Between Policy and Practice</title>
+    <link href="https://runwayml.com/news/safety/closing-the-gap"/>
+    <id>66498ffd124fb57662a8e0ee5fef5fde</id>
+    <published>2026-11-12T18:50:00+00:00</published>
+    <updated>2026-11-12T18:50:00+00:00</updated>
+    <summary type="text">How LLMs let Runway write its own moderation policies and apply them more accurately, making room for more stories while still blocking real harm.</summary>
+    <category term="Safety"/>
+  </entry>
+  <entry>
+    <title>Praxis-1 Is Now Available</title>
+    <link href="https://runwayml.com/news/company-news/praxis-1-is-now-available"/>
+    <id>1fb753ee6606d9060dcd13752b21b0da</id>
+    <published>2026-11-11T15:00:00+00:00</published>
+    <updated>2026-11-11T15:00:00+00:00</updated>
+    <summary type="text">Praxis-1, Runwayâs world action model for robotics, is now available with open weights under Apache 2.0. Download it on Hugging Face and GitHub.</summary>
+    <category term="Company News"/>
+  </entry>
+  <entry>
+    <title>Real-Time Video at Batch Size One</title>
+    <link href="https://runwayml.com/news/research/real-time-video-at-batch-size-one"/>
+    <id>8fb7a43b86aaa9285e6d295e90b0725b</id>
+    <published>2026-11-05T16:43:27.003000+00:00</published>
+    <updated>2026-11-05T16:43:27.003000+00:00</updated>
+    <summary type="text">How we serve the 57-billion-parameter model behind Runway Characters fast enough for live conversation, on half the GPUs we launched with.</summary>
+    <category term="Research"/>
+  </entry>
+  <entry>
+    <title>Runway Dev is in Claude Code, Codex and Cursor</title>
+    <link href="https://runwayml.com/news/developers/runway-dev-plugins-for-coding-agents"/>
+    <id>575a0b628dab116b95e7c187be8e9538</id>
+    <published>2026-11-02T15:00:00+00:00</published>
+    <updated>2026-11-02T15:00:00+00:00</updated>
+    <category term="Developers"/>
+  </entry>
+  <entry>
+    <title>Runway Ads Is Generally Available</title>
+    <link href="https://runwayml.com/news/company-news/runway-ads"/>
+    <id>59133d16c02f44cf64462a6a28b1c3b3</id>
+    <published>2026-10-27T16:11:00+00:00</published>
+    <updated>2026-10-27T16:11:00+00:00</updated>
+    <summary type="text">Runway Ads is now on every paid plan. Connect Meta, Google and TikTok, generate on-brand variants of your top ads and publish the ones your team approves.</summary>
+    <category term="Company News"/>
+  </entry>
+  <entry>
+    <title>Introducing Runway App Studio</title>
+    <link href="https://runwayml.com/news/company-news/introducing-runway-app-studio"/>
+    <id>5bca2e1bc7bae2d2c22d00b43ab3644a</id>
+    <published>2026-10-26T20:31:00+00:00</published>
+    <updated>2026-10-26T20:31:00+00:00</updated>
+    <summary type="text">App Studio lets you build custom creative apps inside Runway with no code. Describe the tool you need, then share it with your team or anyone on Runway.</summary>
+    <category term="Company News"/>
+  </entry>
+  <entry>
+    <title>Runway Joins Claude Marketplace</title>
+    <link href="https://runwayml.com/news/company-news/runway-claude-marketplace"/>
+    <id>91e98f58b03c51b70984ef3f8818f2b1</id>
+    <published>2026-10-20T17:18:00+00:00</published>
+    <updated>2026-10-20T17:18:00+00:00</updated>
+    <summary type="text">Enterprise customers can now buy Runway Creative through Claude Marketplace and apply their existing Anthropic commitment toward Runway.</summary>
+    <category term="Company News"/>
+  </entry>
+  <entry>
+    <title>Runway Joins the Tech Coalition and Lantern</title>
+    <link href="https://runwayml.com/news/company-news/runway-tech-coalition-lantern"/>
+    <id>a34eb71baf01949aa0429c27da1bb1ef</id>
+    <published>2026-10-08T20:37:00+00:00</published>
+    <updated>2026-10-08T20:37:00+00:00</updated>
+    <summary type="text">Runway has joined the Tech Coalition and its Lantern signal-sharing program to help detect and address online child sexual exploitation and abuse.</summary>
+    <category term="Company News"/>
+  </entry>
+  <entry>
+    <title>Runway is in Claude Motion</title>
+    <link href="https://runwayml.com/news/company-news/runway-claude-motion"/>
+    <id>53fa7398c93994ad5b3230b21eb59372</id>
+    <published>2026-10-08T17:29:00+00:00</published>
+    <updated>2026-10-08T17:29:00+00:00</updated>
+    <summary type="text">Runway is a launch partner for Claude Motion. Export animated explainers from Claude to Runway to add generated video, images, sound and more.</summary>
+    <category term="Company News"/>
+  </entry>
+  <entry>
+    <title>Introducing Runway Ads</title>
+    <link href="https://runwayml.com/news/company-news/introducing-runway-ads"/>
+    <id>3668102180a87c0c8fc1fbde7347702c</id>
+    <published>2026-09-30T18:32:00+00:00</published>
+    <updated>2026-09-30T18:32:00+00:00</updated>
+    <summary type="text">Runway Ads automatically generates on-brand video and image ads, publishes them to Meta, Google and TikTok, then builds the next round around what earned spend.</summary>
+    <category term="Company News"/>
+  </entry>
+  <entry>
+    <title>Runway Joins the OpenAI Marketplace</title>
+    <link href="https://runwayml.com/news/company-news/runway-openai-marketplace"/>
+    <id>7078b7428b50044a98cc2ec1fd49d73c</id>
+    <published>2026-09-29T15:19:00+00:00</published>
+    <updated>2026-09-29T15:19:00+00:00</updated>
+    <summary type="text">Runway is now in the OpenAI Marketplace. Eligible enterprise teams can use existing OpenAI commitments to buy the best video, image and audio tools.</summary>
+    <category term="Company News"/>
+  </entry>
+  <entry>
+    <title>How the World Juggling Federation Fills Empty Seats for Broadcast Television</title>
+    <link href="https://runwayml.com/news/customers/world-juggling-federation"/>
+    <id>b3714a885a5be4c36578775cb1a964a6</id>
+    <published>2026-09-29T00:52:14.404000+00:00</published>
+    <updated>2026-09-29T00:52:14.404000+00:00</updated>
+    <category term="Customer Stories"/>
+  </entry>
+  <entry>
+    <title>Bonjour Turns One Script Into Every Ad Style with Runway</title>
+    <link href="https://runwayml.com/news/customers/bonjour"/>
+    <id>4bd60c4d166024b5e7817e8ce36e876f</id>
+    <published>2026-09-28T23:46:29.430000+00:00</published>
+    <updated>2026-09-28T23:46:29.430000+00:00</updated>
+    <category term="Customer Stories"/>
+  </entry>
+  <entry>
+    <title>Evaluating Cost vs. Quality Using Runway Model Router</title>
+    <link href="https://runwayml.com/news/developers/evaluating-runway-model-router"/>
+    <id>d60ef981c6dabab33edca040f63e56a9</id>
+    <published>2026-09-24T20:13:00+00:00</published>
+    <updated>2026-09-24T20:13:00+00:00</updated>
+    <summary type="text">Runway Dev's Model Router cut video generation costs by up to 66% while keeping 95% of SOTA usable quality across a 250-prompt image-to-video benchmark.</summary>
+    <category term="Developers"/>
+  </entry>
+  <entry>
+    <title>Runway is Now in DaVinci Resolve</title>
+    <link href="https://runwayml.com/news/company-news/runway-davinci-resolve"/>
+    <id>a5c45d118e332a4a83ff8042ae0db4aa</id>
+    <published>2026-09-23T23:29:00+00:00</published>
+    <updated>2026-09-23T23:29:00+00:00</updated>
+    <summary type="text">The Runway Plugin for DaVinci Resolve lets you generate and restyle footage without leaving the app, then import results directly to your timeline.</summary>
+    <category term="Company News"/>
+  </entry>
+  <entry>
+    <title>Introducing DIFFUSE: A New Hiring Platform for the AI-Native Creative Workforce</title>
+    <link href="https://runwayml.com/news/company-news/introducing-diffuse"/>
+    <id>784a71f8d68733dde1e86d43225bc4e2</id>
+    <published>2026-09-22T17:45:00+00:00</published>
+    <updated>2026-09-22T17:45:00+00:00</updated>
+    <summary type="text">Runway launches DIFFUSE, a platform connecting AI-native creative talent with the brands, agencies and studios hiring for generative video work.</summary>
+    <category term="Company News"/>
+  </entry>
+  <entry>
+    <title>Working Smarter with Runway: Unified Pricing</title>
+    <link href="https://runwayml.com/news/company-news/working-smarter-with-runway-unified-pricing"/>
+    <id>ef42a839e58c85086370889c7f12c8fb</id>
+    <published>2026-09-18T14:00:23.395000+00:00</published>
+    <updated>2026-09-18T14:00:23.395000+00:00</updated>
+    <category term="Company News"/>
+  </entry>
+  <entry>
+    <title>Introducing Enhance Frame Rate</title>
+    <link href="https://runwayml.com/news/company-news/introducing-enhance-frame-rate"/>
+    <id>a4c2a94b111e2fbf2b5c34af4b7629ea</id>
+    <published>2026-09-17T17:44:00+00:00</published>
+    <updated>2026-09-17T17:44:00+00:00</updated>
+    <summary type="text">Enhance Frame Rate converts any video to 25, 30, 48, 60 or 120 fps, up to 4K resolution, for broadcast and delivery-ready output. Live now on Runway.</summary>
+    <category term="Company News"/>
+  </entry>
+  <entry>
+    <title>Moderation in Real Time</title>
+    <link href="https://runwayml.com/news/safety/moderation-in-real-time"/>
+    <id>69553b2e7c53c092fb0e74310724108d</id>
+    <published>2026-09-16T15:09:00+00:00</published>
+    <updated>2026-09-16T15:09:00+00:00</updated>
+    <summary type="text">Runway built a synchronous moderation system that scans real-time video streams frame by frame, catching harmful content in under half a second.</summary>
+    <category term="Safety"/>
+  </entry>
+  <entry>
+    <title>How VOIDZ Went From 15-Second VFX Shots to 95-Second Documentary Films</title>
+    <link href="https://runwayml.com/news/customers/voidz"/>
+    <id>09ec0cdc034dd81c61a6fbedaf82b517</id>
+    <published>2026-09-11T17:57:23.012000+00:00</published>
+    <updated>2026-09-11T17:57:23.012000+00:00</updated>
+    <category term="Customer Stories"/>
+  </entry>
+  <entry>
+    <title>Towards Instant Video Generation</title>
+    <link href="https://runwayml.com/news/research/towards-instant-video-generation"/>
+    <id>f311533cdf103fe59fb29b20a6ddba4c</id>
+    <published>2026-09-10T21:31:00+00:00</published>
+    <updated>2026-09-10T21:31:00+00:00</updated>
+    <summary type="text">A look at how Runway is making video models generate in real time, streaming frames as you prompt instead of waiting for a finished file.</summary>
+    <category term="Research"/>
+  </entry>
+  <entry>
+    <title>Introducing Runway for Premiere Pro &amp; After Effects</title>
+    <link href="https://runwayml.com/news/company-news/runway-for-adobe"/>
+    <id>c7e8766e684abe67e7ca4528cb0eae9f</id>
+    <published>2026-09-08T21:11:29.030000+00:00</published>
+    <updated>2026-09-08T21:11:29.030000+00:00</updated>
+    <category term="Company News"/>
+  </entry>
+  <entry>
+    <title>The Kinetix Team is Joining Runway</title>
+    <link href="https://runwayml.com/news/company-news/kinetix-joins-runway"/>
+    <id>4d877c6f10f4e6d4e19437f758785628</id>
+    <published>2026-09-08T19:37:00+00:00</published>
+    <updated>2026-09-08T19:37:00+00:00</updated>
+    <summary type="text">The team from Kinetix, a Paris-based AI research lab specializing in physically-grounded motion, is joining Runway to advance world models for robotics.</summary>
+    <category term="Company News"/>
+  </entry>
+  <entry>
+    <title>Introducing Team Plan</title>
+    <link href="https://runwayml.com/news/company-news/introducing-team-plan"/>
+    <id>888c0cc6ab7506a405d7e4f03fdbd76c</id>
+    <published>2026-09-04T19:19:00+00:00</published>
+    <updated>2026-09-04T19:19:00+00:00</updated>
+    <summary type="text">Runway's new Team plan gives teams shared projects, one pooled credit balance and built-in collaboration tools. Available now for as low as $55 per seat.</summary>
+    <category term="Company News"/>
+  </entry>
+  <entry>
+    <title>Introducing Runway Dev MCP</title>
+    <link href="https://runwayml.com/news/company-news/runway-dev-mcp"/>
+    <id>3bed0a8adb4b5773583313b9563167cd</id>
+    <published>2026-09-02T14:25:16.960000+00:00</published>
+    <updated>2026-09-02T14:25:16.960000+00:00</updated>
+    <summary type="text">Runway Dev MCP is a hosted MCP server that lets your coding agent research models, configure a Model Router and debug failed generations without leaving your editor.</summary>
+    <category term="Company News"/>
+  </entry>
+  <entry>
+    <title>How Miro Produced Its Keynote Video for Four Global Markets with Runway</title>
+    <link href="https://runwayml.com/news/customers/miro"/>
+    <id>2b9a1d0a7c6865ba2d91a244d9d6ab86</id>
+    <published>2026-09-01T17:33:41.600000+00:00</published>
+    <updated>2026-09-01T17:33:41.600000+00:00</updated>
+    <summary type="text">Miro's 11-person brand team built the Canvas26 intro video entirely in Runway, localized it across four cities and cut production time in half, with no stock footage and no shoot.</summary>
+    <category term="Customer Stories"/>
+  </entry>
+  <entry>
+    <title>Introducing Solaris</title>
+    <link href="https://runwayml.com/news/research/introducing-solaris"/>
+    <id>f652869371af68ef186125866e2e451f</id>
+    <published>2026-08-31T21:16:00+00:00</published>
+    <updated>2026-08-31T21:16:00+00:00</updated>
+    <summary type="text">Introducing Solaris: the first model in a new family of AI systems we call Interface World Models.</summary>
+    <category term="Research"/>
+  </entry>
   <entry>
     <title>The Next Phase of Enterprise Video Generation</title>
     <link href="https://runwayml.com/news/company-news/the-next-phase-of-enterprise-video-generation"/>
@@ -110,7 +373,7 @@
     <id>a8c1c030fbd82facd990e55c1afe160f</id>
     <published>2026-07-23T17:00:23.330000+00:00</published>
     <updated>2026-07-23T17:00:23.330000+00:00</updated>
-    <summary type="text">Runway Media Router is the first preference-optimized router for generative media, built into the Runway Dev platform.</summary>
+    <summary type="text">Runway Media Router is the first preference-optimized model router for generative media, built into the Runway Dev platform.</summary>
     <category term="Company News"/>
   </entry>
   <entry>
@@ -210,7 +473,7 @@
   <entry>
     <title>Runway and Lionsgate Expand Partnership</title>
     <link href="https://runwayml.com/news/company-news/runway-and-lionsgate-expand-partnership"/>
-    <id>7df3bd68e457fdf61d52da14f7e3a420</id>
+    <id>e2de414eeaa4ff345bbd4233b46c96b8</id>
     <published>2026-06-11T10:10:10.110000+00:00</published>
     <updated>2026-06-11T10:10:10.110000+00:00</updated>
     <summary type="text">Companies Will Launch a Joint Development Program to Create New IP; Lionsgate Has Taken an Equity Interest in Runway</summary>
@@ -233,6 +496,14 @@
     <updated>2026-06-01T05:30:00+00:00</updated>
     <summary type="text">Runway is a founding member of the Cosmos Coalition, a new global initiative with NVIDIA and leading AI labs to build and open-source frontier world models for physical AI.</summary>
     <category term="Company News"/>
+  </entry>
+  <entry>
+    <title>Inside Salomonâs Latest Global Brand Campaign, Built on Runway</title>
+    <link href="https://runwayml.com/news/customers/inside-salomons-latest-global-brand-campaign-built-on-runway"/>
+    <id>ccd044cc84871706f7b7774c4c7d6808</id>
+    <published>2026-05-29T00:00:00+00:00</published>
+    <updated>2026-05-29T00:00:00+00:00</updated>
+    <category term="Customer Stories"/>
   </entry>
   <entry>
     <title>Introducing Runway MCP</title>
@@ -260,6 +531,14 @@
     <updated>2026-05-21T10:00:00+00:00</updated>
     <summary type="text">Aleph 2.0 is an upgrade to Runway's flagship video editing model, launching alongside Edit Studioâa new product experience designed to close the gap between the video you have and the video you actually need.</summary>
     <category term="Company News"/>
+  </entry>
+  <entry>
+    <title>How Silverside AI Builds Coca-Cola's Best Ads for 65% Less</title>
+    <link href="https://runwayml.com/news/customers/how-silverside-ai-builds-coca-colas-best-ads-for-65-percent-less"/>
+    <id>95581c0598ca2a2288a007ac6157d0f6</id>
+    <published>2026-05-20T00:00:00+00:00</published>
+    <updated>2026-05-20T00:00:00+00:00</updated>
+    <category term="Customer Stories"/>
   </entry>
   <entry>
     <title>Why Distributed Training Is Hard: DTensor, Correctness and the Costs of Abstraction</title>
@@ -318,6 +597,14 @@
     <updated>2026-05-04T00:00:00</updated>
     <summary type="text">How we built a real-time video agent from any single image â photorealistic human, cartoon mascot or fantasy creature â into a fully expressive conversational character at 24fps, with fast end-to-end latency. Zero fine-tuning required.</summary>
     <category term="Engineering"/>
+  </entry>
+  <entry>
+    <title>How BBC Studios Brought a Live AI Avatar to Broadcast Television for the First Time</title>
+    <link href="https://runwayml.com/news/customers/how-bbc-studios-brought-a-live-avatar-to-broadcast-television-for-the-first-time"/>
+    <id>b8ad16e8c9c15808383ff7fe17700c02</id>
+    <published>2026-04-28T00:00:00+00:00</published>
+    <updated>2026-04-28T00:00:00+00:00</updated>
+    <category term="Customer Stories"/>
   </entry>
   <entry>
     <title>No Idle GPUs: Managing Research Compute at Runway</title>
@@ -400,6 +687,30 @@
     <updated>2026-01-05T10:10:10.110000+00:00</updated>
     <summary type="text">Accelerating our video and world models research with NVIDIA's Rubin architecture</summary>
     <category term="Company News"/>
+  </entry>
+  <entry>
+    <title>Behind the Scenes of an Under Armour TV Commercial, Powered by Runway</title>
+    <link href="https://runwayml.com/news/customers/behind-the-scenes-of-an-under-armour-tv-commercial-powered-by-runway"/>
+    <id>45cf9772b9cda824a7e06f2c66f3e617</id>
+    <published>2025-10-14T10:10:10.110000+00:00</published>
+    <updated>2025-10-14T10:10:10.110000+00:00</updated>
+    <category term="Customer Stories"/>
+  </entry>
+  <entry>
+    <title>How Eggplant Picture &amp; Sound transformed History Channel's &quot;Life After People&quot; with Runway</title>
+    <link href="https://runwayml.com/news/customers/how-eggplant-picture-and-sound-transformed-history-channels-life-after-people-with-runway"/>
+    <id>c8a187158efe23f712fb2cc299f3d5c7</id>
+    <published>2025-10-01T10:10:10.110000+00:00</published>
+    <updated>2025-10-01T10:10:10.110000+00:00</updated>
+    <category term="Customer Stories"/>
+  </entry>
+  <entry>
+    <title>How âHouse of Davidâ Used Runway to Become Amazonâs Latest Hit Series</title>
+    <link href="https://runwayml.com/news/customers/how-house-of-david-used-runway-to-become-amazons-latest-hit-series"/>
+    <id>9d0cef315d44256e66b75dc71f3f5e66</id>
+    <published>2025-09-10T10:10:10.110000+00:00</published>
+    <updated>2025-09-10T10:10:10.110000+00:00</updated>
+    <category term="Customer Stories"/>
   </entry>
   <entry>
     <title>Runway and IMAXÂ® Partner on Exclusive Presentation of the 2025 AI Film Festival</title>

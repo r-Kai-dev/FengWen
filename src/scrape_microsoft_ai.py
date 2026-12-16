@@ -3,6 +3,7 @@
 import hashlib
 import logging
 import re
+from datetime import datetime, timezone
 
 from bs4 import BeautifulSoup
 
@@ -34,66 +35,55 @@ def main():
 
     for page_key, page in config["pages"].items():
         logging.info("Fetching %s: %s", page["label"], page["url"])
-        # The posts are server-rendered in #news-container when ?subject=all is present
         html = fetch_page(page["url"] + "?subject=all", impersonate="chrome131")
         soup = BeautifulSoup(html, "html.parser")
 
-        container = soup.find(id="news-container")
-        if not container:
-            logging.warning("No news-container found for %s", page_key)
-            continue
-
-        posts = container.find_all("scroll-object")
-        logging.info("Found %d scroll-object elements", len(posts))
-
         entries = []
         seen = set()
-        for post in posts:
-            # Find the main heading link
-            h2 = post.find("h2")
-            link = h2.find("a", href=True) if h2 else None
+        for article in soup.find_all("article"):
+            heading = article.find(["h2", "h3"])
+            link = heading.find("a", href=True) if heading else article.find(
+                "a", href=re.compile(r"https?://microsoft\.ai/news/")
+            )
             if not link:
-                # Try the image link (featured post layout)
-                link = post.find("a", href=True, title=True)
+                link = article.find("a", href=re.compile(r"https?://microsoft\.ai/news/"))
             if not link:
                 continue
-
             href = link.get("href", "").strip()
             if not href or href in seen:
                 continue
-            seen.add(href)
 
-            # Title: from h2 link, or fallback to the title attr
-            title = ""
-            if h2:
-                h2_link = h2.find("a", href=True)
-                if h2_link:
-                    title = h2_link.get_text(strip=True)
-            if not title:
-                title = link.get("title", "").replace(" Link", "")
-
+            title = heading.get_text(" ", strip=True) if heading else link.get_text(" ", strip=True)
             if not title:
                 continue
+            seen.add(href)
 
-            # Category tag
-            tag_span = post.find("span", class_=lambda c: c and "tag" in c if c else False)
-            category = tag_span.get_text(strip=True) if tag_span else ""
-
-            # Fetch article page to grab the real publication date
-            pub_date = _extract_date_from_article(href)
+            time_el = article.find("time")
+            pub_date = None
+            if time_el:
+                pub_date = time_el.get("datetime") or time_el.get_text(strip=True)
+            if not pub_date:
+                text = article.get_text(" ", strip=True)
+                m = re.search(r"([A-Z][a-z]+ \d{1,2}, \d{4})", text)
+                if m:
+                    try:
+                        pub_date = datetime.strptime(m.group(1), "%B %d, %Y").replace(
+                            tzinfo=timezone.utc
+                        ).isoformat()
+                    except ValueError:
+                        pass
+            if not pub_date:
+                pub_date = _extract_date_from_article(href)
 
             entry_id = hashlib.md5(f"{ORG_KEY}_{href}".encode()).hexdigest()
-
             entries.append(compact({
                 "title": title.strip(),
                 "url": href,
                 "id": entry_id,
                 "published_date": pub_date,
-                "categories": [category] if category else [],
                 "organization": "Microsoft AI",
             }))
 
-        # Interpolate missing dates from adjacent entries
         logging.info("Parsed %d entries for %s", len(entries), page_key)
 
         if entries:

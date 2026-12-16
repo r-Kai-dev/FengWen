@@ -4,23 +4,62 @@
   <icon>https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/favicon_1/favicon.ico</icon>
   <link href="https://seed.bytedance.com/en/blog"/>
   <id>https://seed.bytedance.com/en/blog</id>
-  <updated>2026-08-04T16:00:00+00:00</updated>
+  <updated>2026-12-13T16:00:00+00:00</updated>
   <author>
     <name>ByteDance Seed</name>
   </author>
   <entry>
-    <title>SeedRealtime Audio-Visual Full-Duplex LLM Released: Toward Omni-Modal Natural Interaction</title>
-    <link href="https://seed.bytedance.com/en/blog/seedrealtime-audio-visual-full-duplex-llm-released-toward-omni-modal-natural-interaction"/>
-    <id>79e77fc5cd7e45cf2dda22c56c7eb0e8</id>
-    <published>2026-08-04T16:00:00+00:00</published>
-    <updated>2026-08-04T16:00:00+00:00</updated>
-    <summary type="text">As a native audio-visual full-duplex LLM, SeedRealtime can jointly understand audio, visual, and temporal information, accurately identify the interaction target and user intent, delivering a brand-new &quot;watch, listen, and speak&quot; experience.</summary>
+    <title>Introducing Seed3D 3.0: Finer Detail, More Control</title>
+    <link href="https://seed.bytedance.com/en/blog/introducing-seed3d-3-0-finer-detail-more-control"/>
+    <id>4b850980390bf84d91881a8888d186b2</id>
+    <published>2026-12-13T16:00:00+00:00</published>
+    <updated>2026-12-13T16:00:00+00:00</updated>
+    <summary type="text">Choose your geometry detail, guide generation with reference views, and refine individual parts. Built for real-world production.</summary>
+    <category term="Visual"/>
+  </entry>
+  <entry>
+    <title>Introducing Seed Audio 1.5: Audio Creation for Professional Production</title>
+    <link href="https://seed.bytedance.com/en/blog/introducing-seed-audio-1-5-audio-creation-for-professional-production"/>
+    <id>45e0a363bfeaa82721f76966f676956b</id>
+    <published>2026-11-29T16:00:00+00:00</published>
+    <updated>2026-11-29T16:00:00+00:00</updated>
+    <summary type="text">Generate up to six minutes of audio from text, audio, and video references, with flexible multi-track separation.</summary>
     <category term="Audio"/>
   </entry>
   <entry>
-    <title>One-take Creation, Flexible Referencing: Introducing Seedance 2.5</title>
+    <title>More Realistic Images, More Stable Editing
+ Across 100 Rounds | Introducing Seedream 5.5</title>
+    <link href="https://seed.bytedance.com/en/blog/more-realistic-images-more-stable-editing-across-100-rounds-introducing-seedream-5-5"/>
+    <id>1ffafbfa90dee05f41c67a5cf8372680</id>
+    <published>2026-11-08T16:00:00+00:00</published>
+    <updated>2026-11-08T16:00:00+00:00</updated>
+    <summary type="text">Pixel-level preservation of unedited regions, with major improvements in realism and small-text rendering.</summary>
+    <category term="Visual"/>
+  </entry>
+  <entry>
+    <title>Seed Alignment &amp; Preparedness team looking for global talents</title>
+    <link href="https://seed.bytedance.com/en/blog/seed-alignment-preparedness-team-looking-for-global-talents"/>
+    <id>ce40e748c73216faa0b7f744a9c2eb56</id>
+    <published>2026-10-13T16:00:00+00:00</published>
+    <updated>2026-10-13T16:00:00+00:00</updated>
+    <summary type="text"> </summary>
+    <category term="Recruitment"/>
+  </entry>
+  <entry>
+    <title>SeedRealtime Audio-Visual Full-Duplex LLM Released
+Toward Omni-Modal Natural Interaction</title>
+    <link href="https://seed.bytedance.com/en/blog/seedrealtime-audio-visual-full-duplex-llm-released-toward-omni-modal-natural-interaction"/>
+    <id>e6145b05d94730bde8373eb9a2a27629</id>
+    <published>2026-08-04T16:00:00+00:00</published>
+    <updated>2026-08-04T16:00:00+00:00</updated>
+    <summary type="text">SeedRealtime jointly understands sound, vision, and temporal cues for natural, full-duplex interaction as you watch, listen, and speak.</summary>
+    <category term="Audio"/>
+  </entry>
+  <entry>
+    <title>One-take Creation, Flexible Referencing
+Introducing Seedance 2.5</title>
     <link href="https://seed.bytedance.com/en/blog/one-take-creation-flexible-referencing-introducing-seedance-2-5"/>
-    <id>0b97c31cd59c2598d09f638c56e57a56</id>
+    <id>5afbf976c08f5801a12af788c5758d4f</id>
     <published>2026-07-30T16:00:00+00:00</published>
     <updated>2026-07-30T16:00:00+00:00</updated>
     <summary type="text">30-second long-form storytelling with fully upgraded multimodal referencing and editing capabilities.</summary>
@@ -63,14 +102,6 @@
     <category term="Foundation models"/>
   </entry>
   <entry>
-    <title>Seed-2.1-Preview Model Release on Arena</title>
-    <link href="https://seed.bytedance.com/en/blog/seed-2-1-preview-model-release-on-arena"/>
-    <id>49de8f789182e000c29513563c3616e6</id>
-    <published>2026-06-18T16:00:00+00:00</published>
-    <updated>2026-06-18T16:00:00+00:00</updated>
-    <category term="Foundation models"/>
-  </entry>
-  <entry>
     <title>Seed3D 2.0 Released: Higher Precision and Greater Usability</title>
     <link href="https://seed.bytedance.com/en/blog/seed3d-2-0-released-higher-precision-and-greater-usability"/>
     <id>ef238d3be798c41be1b6c0e6044e9d74</id>
@@ -87,5 +118,366 @@
     <updated>2026-04-08T16:00:00+00:00</updated>
     <summary type="text">As a native full-duplex speech LLM, it achieves high-precision interference suppression and adaptive endpoint detection.</summary>
     <category term="Audio"/>
+  </entry>
+  <entry>
+    <title>ByteDance Seed 2027 Foundation Model Campus Recruitment is Now Open (Internships Included)</title>
+    <link href="https://seed.bytedance.com/en/blog/bytedance-seed-2027-foundation-model-campus-recruitment-is-now-open-internships-included"/>
+    <id>30d8e0f5a259b2afc7437267481f228f</id>
+    <published>2026-03-31T16:00:00+00:00</published>
+    <updated>2026-03-31T16:00:00+00:00</updated>
+    <summary type="text"> </summary>
+    <category term="Recruitment"/>
+  </entry>
+  <entry>
+    <title>Seed 2.0 Official Launch</title>
+    <link href="https://seed.bytedance.com/en/blog/seed-2-0-official-launch"/>
+    <id>250801bd62e06ea28509d167090e2e0c</id>
+    <published>2026-02-13T16:00:00+00:00</published>
+    <updated>2026-02-13T16:00:00+00:00</updated>
+    <summary type="text">A breakthrough in real-world complex task execution.</summary>
+    <category term="Foundation models"/>
+  </entry>
+  <entry>
+    <title>Deeper Thinking, More Accurate Generation | Introducing Seedream 5.0 Lite</title>
+    <link href="https://seed.bytedance.com/en/blog/deeper-thinking-more-accurate-generation-introducing-seedream-5-0-lite"/>
+    <id>74fe27c1aa66da61d4913c7e54bdb104</id>
+    <published>2026-02-12T16:00:00+00:00</published>
+    <updated>2026-02-12T16:00:00+00:00</updated>
+    <summary type="text">Significant improvements in understanding, reasoning, and generation.</summary>
+    <category term="Visual"/>
+  </entry>
+  <entry>
+    <title>Seedance 2.0 Official Launch</title>
+    <link href="https://seed.bytedance.com/en/blog/seedance-2-0-official-launch"/>
+    <id>53dc817ecf74467665ea2a7873eb2d7b</id>
+    <published>2026-02-11T16:00:00+00:00</published>
+    <updated>2026-02-11T16:00:00+00:00</updated>
+    <summary type="text">Unified multimodal audio-video generation with SOTA performance in complex motion.</summary>
+    <category term="Visual"/>
+  </entry>
+  <entry>
+    <title>Seed Prover 1.5: Advanced Mathematical Reasoning through a Novel Agentic Architecture</title>
+    <link href="https://seed.bytedance.com/en/blog/seed-prover-1-5-advanced-mathematical-reasoning-through-a-novel-agentic-architecture"/>
+    <id>dd64812cf2d26c8270bbbd15ba30f5d3</id>
+    <published>2025-12-23T16:00:00+00:00</published>
+    <updated>2025-12-23T16:00:00+00:00</updated>
+    <summary type="text">Solved 11 problems of the 2025 Putnam competition in just 9 hours.</summary>
+    <category term="Foundation models"/>
+  </entry>
+  <entry>
+    <title>Official Release of Seed1.8: A Generalized Agentic Model</title>
+    <link href="https://seed.bytedance.com/en/blog/official-release-of-seed1-8-a-generalized-agentic-model"/>
+    <id>be9dec7bab780737cff55427053ba240</id>
+    <published>2025-12-17T16:00:00+00:00</published>
+    <updated>2025-12-17T16:00:00+00:00</updated>
+    <summary type="text">An all-in-one integration of search, coding, and GUI Agent capabilities.</summary>
+    <category term="Foundation models"/>
+  </entry>
+  <entry>
+    <title>Sound and Vision, All in One Take | The Official Release of Seedance 1.5 pro</title>
+    <link href="https://seed.bytedance.com/en/blog/sound-and-vision-all-in-one-take-the-official-release-of-seedance-1-5-pro"/>
+    <id>ae6d46b580925a8d36e62ff36741c900</id>
+    <published>2025-12-16T10:47:38+00:00</published>
+    <updated>2025-12-16T10:47:38+00:00</updated>
+    <summary type="text">Unlock a new audio-visual experience.</summary>
+    <category term="Visual"/>
+  </entry>
+  <entry>
+    <title>GR-RL: A Breakthrough in Dexterous Manipulation, Achieving the First Real-Robot Shoe Lacing with Reinforcement Learning</title>
+    <link href="https://seed.bytedance.com/en/blog/gr-rl-a-breakthrough-in-dexterous-manipulation-achieving-the-first-real-robot-shoe-lacing-with-reinforcement-learning"/>
+    <id>807ce70978c0ac9676f97ee8893dba81</id>
+    <published>2025-12-01T16:00:00+00:00</published>
+    <updated>2025-12-01T16:00:00+00:00</updated>
+    <summary type="text">Enabling VLA models to learn through real-world interaction.</summary>
+    <category term="Frontier research"/>
+  </entry>
+  <entry>
+    <title>Depth Anything 3: A Single-Transformer Architecture for Space Reconstruction from Any Views</title>
+    <link href="https://seed.bytedance.com/en/blog/depth-anything-3-a-single-transformer-architecture-for-space-reconstruction-from-any-views"/>
+    <id>fabe46d4adac0221cdbdbec13faa4919</id>
+    <published>2025-11-26T16:00:00+00:00</published>
+    <updated>2025-11-26T16:00:00+00:00</updated>
+    <summary type="text">Overcome the technical bottlenecks in monocular depth estimation and multi-view reconstruction.</summary>
+    <category term="Visual"/>
+  </entry>
+  <entry>
+    <title>Seed3D 1.0 Released: Generate High-Fidelity 3D Models from Single Images, Featuring SOTA Texturing</title>
+    <link href="https://seed.bytedance.com/en/blog/seed3d-1-0-released-generate-high-fidelity-3d-models-from-single-images-featuring-sota-texturing"/>
+    <id>693cba96e2a21cb8600f01266a2a1478</id>
+    <published>2025-10-22T16:00:00+00:00</published>
+    <updated>2025-10-22T16:00:00+00:00</updated>
+    <summary type="text">Extensible to scene generation, providing a foundation for world simulators.</summary>
+    <category term="Visual"/>
+  </entry>
+  <entry>
+    <title>Seedream 4.0 Officially Released: Beyond Drawing, Into Imagination</title>
+    <link href="https://seed.bytedance.com/en/blog/seedream-4-0-officially-released-beyond-drawing-into-imagination"/>
+    <id>20695de89d30c7fc08b04ac9c12275a9</id>
+    <published>2025-09-08T16:00:00+00:00</published>
+    <updated>2025-09-08T16:00:00+00:00</updated>
+    <summary type="text">Multimodal generation fully upgraded.</summary>
+    <category term="Visual"/>
+  </entry>
+  <entry>
+    <title>Seed-OSS Open-Source Models Release</title>
+    <link href="https://seed.bytedance.com/en/blog/seed-oss-open-source-models-release"/>
+    <id>748eca2f5219872de662f2f5c2002b54</id>
+    <published>2025-08-20T16:00:00+00:00</published>
+    <updated>2025-08-20T16:00:00+00:00</updated>
+    <summary type="text">Native long context window and flexible control of thinking budget.</summary>
+    <category term="Foundation models"/>
+  </entry>
+  <entry>
+    <title>ByteDance Seed Open-Sources VeOmni
+Unlocking Any Modality Model Training </title>
+    <link href="https://seed.bytedance.com/en/blog/bytedance-seed-open-sources-veomni-unlocking-any-modality-model-training"/>
+    <id>7a687b04eeddce647b3d9a8cfc609325</id>
+    <published>2025-08-13T16:00:00+00:00</published>
+    <updated>2025-08-13T16:00:00+00:00</updated>
+    <summary type="text">Reduces engineering development time from weeks to days.</summary>
+    <category term="AI Infra"/>
+  </entry>
+  <entry>
+    <title>ByteDance Seed Helps Tsinghua Win RoboCup Championship</title>
+    <link href="https://seed.bytedance.com/en/blog/bytedance-seed-helps-tsinghua-win-robocup-championship"/>
+    <id>0f40362434ef13651b7e046de0531a1b</id>
+    <published>2025-07-31T16:00:00+00:00</published>
+    <updated>2025-07-31T16:00:00+00:00</updated>
+    <summary type="text">The first championship win for a Chinese team in the Humanoid AdultSize league.</summary>
+    <category term="Team News"/>
+  </entry>
+  <entry>
+    <title>Seed Research￨Seed Diffusion Preview Released: A Diffusion Language Model Delivering Breakthrough 2,146 Tokens/s Inference Speed</title>
+    <link href="https://seed.bytedance.com/en/blog/seed-research-seed-diffusion-preview-released-a-diffusion-language-model-delivering-breakthrough-2-146-tokens-s-inference-speed"/>
+    <id>e9846ed134f205dc964c096f342bfea7</id>
+    <published>2025-07-30T16:00:00+00:00</published>
+    <updated>2025-07-30T16:00:00+00:00</updated>
+    <summary type="text">Over 100 lines of code can be generated within one second.</summary>
+    <category term="Foundation models"/>
+  </entry>
+  <entry>
+    <title>Seed LiveInterpret 2.0 Released: An End-to-End Simultaneous Interpretation Model Featuring Ultra-High Accuracy Close to Human Interpreters, Low Latency of 3 Seconds, and Real-Time Voice Cloning</title>
+    <link href="https://seed.bytedance.com/en/blog/seed-liveinterpret-2-0-released-an-end-to-end-simultaneous-interpretation-model-featuring-ultra-high-accuracy-close-to-human-interpreters-low-latency-of-3-seconds-and-real-time-voice-cloning"/>
+    <id>970a3c0fa1ef0a0f4dbe83bbf3456649</id>
+    <published>2025-07-23T16:00:00+00:00</published>
+    <updated>2025-07-23T16:00:00+00:00</updated>
+    <summary type="text">Seed LiveInterpret 2.0 achieves SOTA quality in both Chinese-to-English and English-to-Chinese interpretation with ultra-low latency.</summary>
+    <category term="Audio"/>
+  </entry>
+  <entry>
+    <title>ByteDance Seed Prover Achieves Silver Medal Score in IMO 2025</title>
+    <link href="https://seed.bytedance.com/en/blog/bytedance-seed-prover-achieves-silver-medal-score-in-imo-2025"/>
+    <id>e3089773a860b43867580038de252e76</id>
+    <published>2025-07-22T16:00:00+00:00</published>
+    <updated>2025-07-22T16:00:00+00:00</updated>
+    <summary type="text">Formal verification + computational power scaling at inference time to enhance the depth of mathematical reasoning.</summary>
+    <category term="Team News"/>
+  </entry>
+  <entry>
+    <title>Seed Research ￨ GR-3 Released: A Generalist Robot Model for Generalization, Long-Horizon Tasks, and Bi-Manual Deformable Object Manipulation</title>
+    <link href="https://seed.bytedance.com/en/blog/seed-research-gr-3-released-a-generalist-robot-model-for-generalization-long-horizon-tasks-and-bi-manual-deformable-object-manipulation"/>
+    <id>357a43e64946e7a9f5826a8bd39e746e</id>
+    <published>2025-07-21T16:00:00+00:00</published>
+    <updated>2025-07-21T16:00:00+00:00</updated>
+    <summary type="text">A generalizable robot operation model that supports long-range and complex tasks.</summary>
+    <category term="Frontier research"/>
+  </entry>
+  <entry>
+    <title>Seed's Open-Source RL Recipe Makes 4B Model Rival 235B on Math Reasoning</title>
+    <link href="https://seed.bytedance.com/en/blog/seed-s-open-source-rl-recipe-makes-4b-model-rival-235b-on-math-reasoning"/>
+    <id>58bb42665ab0e92e77718a33fada92f0</id>
+    <published>2025-07-14T16:00:00+00:00</published>
+    <updated>2025-07-14T16:00:00+00:00</updated>
+    <summary type="text">700 steps of RL training enhances the math reasoning power of small models.</summary>
+    <category term="Frontier research"/>
+  </entry>
+  <entry>
+    <title>Meet Seed at ICML 2025: 25 Papers Accepted</title>
+    <link href="https://seed.bytedance.com/en/blog/meet-seed-at-icml-2025-25-papers-accepted"/>
+    <id>9d809c2b33531ab15f170e69ceb6c348</id>
+    <published>2025-07-13T16:00:00+00:00</published>
+    <updated>2025-07-13T16:00:00+00:00</updated>
+    <summary type="text">3 of which were selected as Spotlight papers.</summary>
+    <category term="Conferences"/>
+  </entry>
+  <entry>
+    <title>Built on Seed1.6-Flash, Seed-1.6-Embedding Launched</title>
+    <link href="https://seed.bytedance.com/en/blog/built-on-seed1-6-flash-seed-1-6-embedding-launched"/>
+    <id>d9bbbc282c84b2ae160184f4264db38a</id>
+    <published>2025-06-27T16:00:00+00:00</published>
+    <updated>2025-06-27T16:00:00+00:00</updated>
+    <summary type="text">It stands out with multimodal hybrid retrieval, SOTA performance and flexibility.</summary>
+    <category term="Foundation models"/>
+  </entry>
+  <entry>
+    <title>Introduction to Techniques Used in Seed1.6</title>
+    <link href="https://seed.bytedance.com/en/blog/introduction-to-techniques-used-in-seed1-6"/>
+    <id>695d6d769d8dbac97125790a34745d9b</id>
+    <published>2025-06-24T16:00:00+00:00</published>
+    <updated>2025-06-24T16:00:00+00:00</updated>
+    <summary type="text">Adaptive thinking powered by multimodal capabilities (Including college entrance examination scores).</summary>
+    <category term="Foundation models"/>
+  </entry>
+  <entry>
+    <title>ByteDance Seed and BYD Lithium Battery Partner to Launch AI Lab for Battery R&amp;D</title>
+    <link href="https://seed.bytedance.com/en/blog/bytedance-seed-and-byd-lithium-battery-partner-to-launch-ai-lab-for-battery-r-d"/>
+    <id>2b803b8af65fdb62e9c8647f8a88821c</id>
+    <published>2025-06-17T16:00:00+00:00</published>
+    <updated>2025-06-17T16:00:00+00:00</updated>
+    <summary type="text">AI for Science and high-throughput experimentation to tackle key challenges in power battery technology.</summary>
+    <category term="Partnership"/>
+  </entry>
+  <entry>
+    <title>Tech Report of Seedance 1.0 Is Now Publicly Available</title>
+    <link href="https://seed.bytedance.com/en/blog/tech-report-of-seedance-1-0-is-now-publicly-available"/>
+    <id>e8958c9103b5ba5a193642719ce8a71e</id>
+    <published>2025-06-10T16:00:00+00:00</published>
+    <updated>2025-06-10T16:00:00+00:00</updated>
+    <summary type="text">Tech report of Seedance 1.0 is now publicly available.</summary>
+    <category term="Visual"/>
+  </entry>
+  <entry>
+    <title>Meet Seed at CVPR 2025: 12 Papers Accepted and 2 Talks</title>
+    <link href="https://seed.bytedance.com/en/blog/meet-seed-at-cvpr-2025-12-papers-accepted-and-2-talks"/>
+    <id>bae565ba06d755b5c6d940fa2c51784e</id>
+    <published>2025-06-09T16:00:00+00:00</published>
+    <updated>2025-06-09T16:00:00+00:00</updated>
+    <summary type="text">4 of which were selected as Highlight papers.</summary>
+    <category term="Conferences"/>
+  </entry>
+  <entry>
+    <title>ByteDance Released Image Editing Model SeedEdit 3.0: Enhanced Image Consistency and Usability Rate</title>
+    <link href="https://seed.bytedance.com/en/blog/bytedance-released-image-editing-model-seededit-3-0-enhanced-image-consistency-and-usability-rate"/>
+    <id>e0c308589a99b94320650a474ba5ce82</id>
+    <published>2025-06-05T16:00:00+00:00</published>
+    <updated>2025-06-05T16:00:00+00:00</updated>
+    <summary type="text">This model is now open for testing on the web page of Jimeng and will be applied in the Doubao app soon. </summary>
+    <category term="Visual"/>
+  </entry>
+  <entry>
+    <title>Seed Research｜BAGEL: The Open-Source Unified Multimodal Model - An All-in-One Model!</title>
+    <link href="https://seed.bytedance.com/en/blog/seed-research-bagel-the-open-source-unified-multimodal-model-an-all-in-one-model"/>
+    <id>f83764fc62da686aeb8817185d05d6d6</id>
+    <published>2025-05-27T16:00:00+00:00</published>
+    <updated>2025-05-27T16:00:00+00:00</updated>
+    <summary type="text">Supports text, images, videos, and multimodal interleaving.</summary>
+    <category term="Frontier research"/>
+  </entry>
+  <entry>
+    <title>Seed-Coder Open-Sourced: LLM-Based Code Data Building Method Validated</title>
+    <link href="https://seed.bytedance.com/en/blog/seed-coder-open-sourced-llm-based-code-data-building-method-validated"/>
+    <id>25242b2354efdfa12ec773df036f6a66</id>
+    <published>2025-05-18T16:00:00+00:00</published>
+    <updated>2025-05-18T16:00:00+00:00</updated>
+    <summary type="text">The data pipeline and BF16 precision version are now available for download.</summary>
+    <category term="Foundation models"/>
+  </entry>
+  <entry>
+    <title>First Release of Seed VLM Tech Report: Comprehensive Solutions for Image, Video, GUI, and Game</title>
+    <link href="https://seed.bytedance.com/en/blog/first-release-of-seed-vlm-tech-report-comprehensive-solutions-for-image-video-gui-and-game"/>
+    <id>1d6caba5b775a301947ed115baba5422</id>
+    <published>2025-05-12T16:00:00+00:00</published>
+    <updated>2025-05-12T16:00:00+00:00</updated>
+    <summary type="text">Achieves SOTA on 38 Benchmarks.</summary>
+    <category term="Foundation models"/>
+  </entry>
+  <entry>
+    <title>ByteDance's Seed1.5-Embedding Model Achieves SOTA in Retrieval: Training Details Unveiled</title>
+    <link href="https://seed.bytedance.com/en/blog/bytedance-s-seed1-5-embedding-model-achieves-sota-in-retrieval-training-details-unveiled"/>
+    <id>c699bf9cf338485557ecb46c5f6f9085</id>
+    <published>2025-05-11T16:00:00+00:00</published>
+    <updated>2025-05-11T16:00:00+00:00</updated>
+    <summary type="text">The API interface is now available.</summary>
+    <category term="Foundation models"/>
+  </entry>
+  <entry>
+    <title>23 papers featured, 2 interactive sessions—ByteDance Seed invites you to ICLR 2025!</title>
+    <link href="https://seed.bytedance.com/en/blog/23-papers-featured-2-interactive-sessions-bytedance-seed-invites-you-to-iclr-2025"/>
+    <id>88a414ae27f3f38c5bf6d132b9f40d18</id>
+    <published>2025-04-22T16:00:00+00:00</published>
+    <updated>2025-04-22T16:00:00+00:00</updated>
+    <summary type="text">Welcome on-site communication!</summary>
+    <category term="Conferences"/>
+  </entry>
+  <entry>
+    <title>ByteDance Seed Agent Model UI-TARS-1.5 Open Source: Achieving SOTA Performance in Various Benchmarks</title>
+    <link href="https://seed.bytedance.com/en/blog/bytedance-seed-agent-model-ui-tars-1-5-open-source-achieving-sota-performance-in-various-benchmarks"/>
+    <id>c399bfe436e535937093453183434001</id>
+    <published>2025-04-16T16:00:00+00:00</published>
+    <updated>2025-04-16T16:00:00+00:00</updated>
+    <summary type="text">Adds a game scenario supporting up to 1000 interactions.</summary>
+    <category term="Frontier research"/>
+  </entry>
+  <entry>
+    <title>Seedream 3.0 Text-to-Image Model Technical Report Released</title>
+    <link href="https://seed.bytedance.com/en/blog/seedream-3-0-text-to-image-model-technical-report-released"/>
+    <id>3afdb98ec0a3c3c2934d9a48ecce27ee</id>
+    <published>2025-04-15T16:00:00+00:00</published>
+    <updated>2025-04-15T16:00:00+00:00</updated>
+    <summary type="text">Supports native 2K output with enhanced small text accuracy.</summary>
+    <category term="Visual"/>
+  </entry>
+  <entry>
+    <title>ByteDance's Latest Thinking Model, Seed-Thinking-v1.5 Technical Details Disclosed</title>
+    <link href="https://seed.bytedance.com/en/blog/bytedance-s-latest-thinking-model-seed-thinking-v1-5-technical-details-disclosed"/>
+    <id>7dea964205756656c3f5a07f1787dc2c</id>
+    <published>2025-04-13T16:00:00+00:00</published>
+    <updated>2025-04-13T16:00:00+00:00</updated>
+    <summary type="text">API officially launched on April 17.</summary>
+    <category term="Foundation models"/>
+  </entry>
+  <entry>
+    <title>Multi-SWE-bench: First Multilingual Code Fix Benchmark Open Source</title>
+    <link href="https://seed.bytedance.com/en/blog/multi-swe-bench-first-multilingual-code-fix-benchmark-open-source"/>
+    <id>e655e3c79f446494e70b53ea2277b1a2</id>
+    <published>2025-04-13T16:00:00+00:00</published>
+    <updated>2025-04-13T16:00:00+00:00</updated>
+    <summary type="text">All data is sourced from GitHub issues, constructed over nearly a year.</summary>
+    <category term="Frontier research"/>
+  </entry>
+  <entry>
+    <title>Doubao Text-to-Image Technical Report Released! Full Disclosure of Data Processing, Pre-training, and RLHF Workflow</title>
+    <link href="https://seed.bytedance.com/en/blog/doubao-text-to-image-technical-report-released-full-disclosure-of-data-processing-pre-training-and-rlhf-workflow"/>
+    <id>65c23dd11d10e21dcdde53f29220e43e</id>
+    <published>2025-03-11T16:00:00+00:00</published>
+    <updated>2025-03-11T16:00:00+00:00</updated>
+    <summary type="text">Outstanding text rendering and exceptional Chinese aesthetic performance, leading in overall capabilities.</summary>
+    <category term="Visual"/>
+  </entry>
+  <entry>
+    <title>Comet has been deployed in large-scale clusters, saving millions of GPU hours! MoE communication optimization technology COMET is now open-source!</title>
+    <link href="https://seed.bytedance.com/en/blog/comet-has-been-deployed-in-large-scale-clusters-saving-millions-of-gpu-hours-moe-communication-optimization-technology-comet-is-now-open-source"/>
+    <id>962fa70cf6c604e0bca6441cc94d1c2a</id>
+    <published>2025-03-09T16:00:00+00:00</published>
+    <updated>2025-03-09T16:00:00+00:00</updated>
+    <summary type="text">Now open source! Compatible with mainstream large models, accepted with high scores at MLSys 2025.</summary>
+    <category term="AI Infra"/>
+  </entry>
+  <entry>
+    <title>Doubao (Seed) Team Launched SuperGPQA— an Open-source Benchmark Test Set Covering 285 Disciplines</title>
+    <link href="https://seed.bytedance.com/en/blog/doubao-seed-team-launched-supergpqa-an-open-source-benchmark-test-set-covering-285-disciplines"/>
+    <id>66de148f9849dae6b39a3049c9e2e715</id>
+    <published>2025-03-03T16:00:00+00:00</published>
+    <updated>2025-03-03T16:00:00+00:00</updated>
+    <summary type="text">After half a year of development, we are finally filling the gap in long-tail knowledge evaluation.</summary>
+    <category term="Frontier research"/>
+  </entry>
+  <entry>
+    <title>Seed Research | New ultra-sparse architecture reduces inference costs by up to 83% compared to MoE!</title>
+    <link href="https://seed.bytedance.com/en/blog/seed-research-new-ultra-sparse-architecture-reduces-inference-costs-by-up-to-83-compared-to-moe"/>
+    <id>7e30f250fe2d4c9603f2963482dddb3e</id>
+    <published>2025-02-11T16:00:00+00:00</published>
+    <updated>2025-02-11T16:00:00+00:00</updated>
+    <summary type="text">Inference speed is 2-6 times faster than that of MoE. The related paper has been accepted by ICLR 2025.</summary>
+    <category term="AI Infra"/>
+  </entry>
+  <entry>
+    <title>Seed Research | Latest Breakthrough in Video Generation: Learning to Understand the World Through Vision Alone! Now Open Source</title>
+    <link href="https://seed.bytedance.com/en/blog/seed-research-latest-breakthrough-in-video-generation-learning-to-understand-the-world-through-vision-alone-now-open-source"/>
+    <id>6414367c45fe23b574a497eb68d56de5</id>
+    <published>2025-02-09T16:00:00+00:00</published>
+    <updated>2025-02-09T16:00:00+00:00</updated>
+    <summary type="text">VideoWorld eliminates the need for language models, and learns knowledge solely from vision.</summary>
+    <category term="Visual"/>
   </entry>
 </feed>

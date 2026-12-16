@@ -31,7 +31,7 @@
     {
       "org_key": "xai",
       "name": "xAI",
-      "strategy": "scrape",
+      "strategy": "crawl",
       "base_url": "https://x.ai",
       "category": "Labs",
       "pages": [
@@ -452,7 +452,7 @@
     {
       "org_key": "perplexity_blog",
       "name": "Perplexity",
-      "strategy": "scrape",
+      "strategy": "crawl",
       "base_url": "https://www.perplexity.ai/hub",
       "favicon": "https://www.perplexity.ai/favicon.ico",
       "category": "Labs",

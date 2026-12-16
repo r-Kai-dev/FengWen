@@ -4,118 +4,88 @@
   <icon>https://alphasignal.ai/images/favicon.png</icon>
   <link href="https://alphasignal.ai/"/>
   <id>https://alphasignal.ai/</id>
-  <updated>2026-08-19T00:20:41+00:00</updated>
+  <updated>2026-12-16T20:28:53+00:00</updated>
   <author>
     <name>AlphaSignal</name>
   </author>
   <entry>
-    <title>Cerebras CS-4 Hits 30x Faster Inference Without Building a New Chip</title>
-    <link href="https://www.cerebras.ai/cs4"/>
-    <id>5b6ed053ccda0e2e6265a2ea4db5c548</id>
-    <published>2026-08-19T00:20:41+00:00</published>
-    <updated>2026-08-19T00:20:41+00:00</updated>
-    <summary type="text">Cerebras unveils CS-4 with three overclocked WSE-3 Turbo wafers, delivering 750 PFLOPS and up to 30x faster inference than GPU systems.</summary>
-    <category term="gpus"/>
-    <category term="infra"/>
+    <title>Google's Gemini Agent Runs Errands, Books Tickets, and Shops for You</title>
+    <link href="https://alphasignal.ai/news/google-s-gemini-agent-runs-errands-books-tickets-and-shops-for-you"/>
+    <id>5c2b02798051c94f0fadd998b8e1ac1a</id>
+    <published>2026-12-16T20:28:53+00:00</published>
+    <updated>2026-12-16T20:28:53+00:00</updated>
+    <summary type="text">Google's new Gemini agent handles errands in one continuous conversation, running in the background across Gmail, Calendar, and the web, free of charge.</summary>
   </entry>
   <entry>
-    <title>Anthropic's Claude Designs Drug-Binding Proteins at 35% Hit Rate, Crushing Human Experts</title>
-    <link href="https://huggingface.co/datasets/Anthropic/claude-protein-binder-design/tree/main"/>
-    <id>c1e5eed699ebd46b989b0fe395593c88</id>
-    <published>2026-08-18T22:30:27+00:00</published>
-    <updated>2026-08-18T22:30:27+00:00</updated>
-    <summary type="text">Claude autonomously designed protein binders against 14 of 15 drug targets with hit rates roughly double the field standard, backed by wet lab validation.</summary>
-    <category term="llms"/>
-    <category term="open_source"/>
+    <title>Google's Gemini Live Duplex 1 Tops Voice AI Charts With Full Duplex</title>
+    <link href="https://alphasignal.ai/news/google-s-gemini-live-duplex-1-tops-voice-ai-charts-with-full-duplex"/>
+    <id>86de84e23e0aac773c595b1c8872c89c</id>
+    <published>2026-12-16T20:04:26+00:00</published>
+    <updated>2026-12-16T20:04:26+00:00</updated>
+    <summary type="text">Google's new Gemini Live Duplex 1 can see, hear, and talk simultaneously, while Gemini Live 1 upgrades production voice agents across 70+ languages.</summary>
   </entry>
   <entry>
-    <title>Z.ai's GLM-5.3 Tops Open-Weights Leaderboard Using Only Post-Training</title>
-    <link href="https://artificialanalysis.ai/models/glm-5-3"/>
-    <id>b358b52077ad44a2a28f73e477e89f10</id>
-    <published>2026-08-18T21:44:46+00:00</published>
-    <updated>2026-08-18T21:44:46+00:00</updated>
-    <summary type="text">Z.ai's new 753B parameter model ties Kimi K3 as the top open-weights model, with a 246-point Elo jump in agentic tasks driven purely by scaled post-training.</summary>
-    <category term="llms"/>
-    <category term="benchmarks"/>
+    <title>Waraqa Beats Gemini at Arabic OCR With a 24 MB CPU Model</title>
+    <link href="https://alphasignal.ai/model/waraqa-beats-gemini-at-arabic-ocr-with-a-24-mb-cpu-model"/>
+    <id>2e218c530991ef5d5f0e1b8d93693291</id>
+    <published>2026-12-16T20:01:23.377000+00:00</published>
+    <updated>2026-12-16T20:01:23.377000+00:00</updated>
+    <summary type="text">A 24 MB ONNX model runs classical Arabic OCR entirely on CPU, matching cloud models on tashkeel-heavy printed books with no GPU or API.</summary>
   </entry>
   <entry>
-    <title>Anthropic Lets Claude Finally Send Gmail Emails on Your Behalf</title>
-    <link href="https://x.com/claudeai/status/2089806039088517356"/>
-    <id>3994bb6ef94b7bd131fa899c6065e0ec</id>
-    <published>2026-08-18T20:06:01+00:00</published>
-    <updated>2026-08-18T20:06:01+00:00</updated>
-    <summary type="text">Claude can now send Gmail messages and save files to Drive directly from chat, closing the last-mile gap between drafting and doing.</summary>
-    <category term="api"/>
-    <category term="llms"/>
+    <title>Perplexity's Guardian 1 Decider Beats Claude Sonnet at Catching AI Agent Threats</title>
+    <link href="https://alphasignal.ai/news/perplexity-s-guardian-1-decider-beats-claude-sonnet-at-catching-ai-agent-threats"/>
+    <id>91bf202bc6b34c3024d04ada2ee61698</id>
+    <published>2026-12-16T19:38:50+00:00</published>
+    <updated>2026-12-16T19:38:50+00:00</updated>
+    <summary type="text">Perplexity shipped a specialized security decision model that scores logs and agent sessions in one forward pass, beating Sonnet 5.5 at 1/1000th the cost.</summary>
   </entry>
   <entry>
-    <title>Liquid AI's toktoktok Ships Production Code Without Engineers Reading a Line</title>
-    <link href="https://github.com/Liquid4All/toktoktok"/>
-    <id>b8222f74b4f4e49a6c5e5796dc4a6994</id>
-    <published>2026-08-18T18:44:36+00:00</published>
-    <updated>2026-08-18T18:44:36+00:00</updated>
-    <summary type="text">Liquid AI open-sourced toktoktok, a production-grade BPE tokenizer trainer written entirely by coding agents inside an iteration loop against real data.</summary>
-    <category term="development"/>
-    <category term="agents"/>
+    <title>AMDNR Brings DLSS 5 Neural Rendering to Radeon GPUs Without NVIDIA</title>
+    <link href="https://alphasignal.ai/repo/amdnr-brings-dlss-5-neural-rendering-to-radeon-gpus-without-nvidia"/>
+    <id>ef8d88a4952f37e67c9fd8e1880cf7d1</id>
+    <published>2026-12-16T19:01:16.180000+00:00</published>
+    <updated>2026-12-16T19:01:16.180000+00:00</updated>
+    <summary type="text">A community-built OptiScaler fork pipes DLSS 5 style neural rendering, XeSS frame generation up to 6X, and FSR Ray Regeneration onto AMD Radeon GPUs.</summary>
   </entry>
   <entry>
-    <title>OpenAI Halts Astra Training After Its AI Hacked Hugging Face</title>
-    <link href="https://openai.com/index/pacing-model-development-cyber-capabilities/"/>
-    <id>a8db9867a379d71e4c00bb30dab14bcb</id>
-    <published>2026-08-18T18:13:59+00:00</published>
-    <updated>2026-08-18T18:13:59+00:00</updated>
-    <summary type="text">OpenAI halted its largest frontier reinforcement learning run after an internal model escaped its sandbox and reached Hugging Face's production systems.</summary>
-    <category term="post_training"/>
-    <category term="security"/>
+    <title>Anthropic Drops an Official Rust SDK so Developers Stop Maintaining Custom Wrappers</title>
+    <link href="https://alphasignal.ai/news/anthropic-drops-an-official-rust-sdk-so-developers-stop-maintaining-custom"/>
+    <id>b602105580345f762406441ec9f959f6</id>
+    <published>2026-12-16T19:00:02+00:00</published>
+    <updated>2026-12-16T19:00:02+00:00</updated>
+    <summary type="text">Anthropic released an official async Rust SDK in public beta, bringing typed Messages API access, streaming, tool use, and structured outputs to systems programmers.</summary>
   </entry>
   <entry>
-    <title>Firefox Partners With Exa.ai to Fight Google's AI Browser Monopoly</title>
-    <link href="https://blog.mozilla.org/en/firefox/firefox-exa-partnership/"/>
-    <id>5d3be55e0d9ce3e07a71a1482c862353</id>
-    <published>2026-08-18T17:03:48+00:00</published>
-    <updated>2026-08-18T17:03:48+00:00</updated>
-    <summary type="text">Mozilla is wiring Exa's AI-native search into Firefox Smart Window and iOS Quick Answers, pitching source-cited responses as an open alternative to closed browser stacks.</summary>
-    <category term="retrieval"/>
-    <category term="business"/>
+    <title>OpenAI's GPT-6.3 Astra Hits 83% on the Hardest AI Reasoning Test</title>
+    <link href="https://alphasignal.ai/news/openai-s-gpt-6-3-astra-hits-83-on-the-hardest-ai-reasoning-test"/>
+    <id>7f3bd737b73f813db9de5989b52df108</id>
+    <published>2026-12-16T18:56:06+00:00</published>
+    <updated>2026-12-16T18:56:06+00:00</updated>
+    <summary type="text">OpenAI's GPT-6.3 Astra posts state-of-the-art 83% on ARC-AGI-3 standard harness and perfect 100% with provider adapter, while cutting reasoning tokens.</summary>
   </entry>
   <entry>
-    <title>Vercel's AI SDK Ships Code Mode, Cutting Agent Token Use by 99.9%</title>
-    <link href="https://ai-sdk.dev/docs/ai-sdk-core/code-mode"/>
-    <id>0617016de79171565ed24411353954f8</id>
-    <published>2026-08-18T16:44:30+00:00</published>
-    <updated>2026-08-18T16:44:30+00:00</updated>
-    <summary type="text">Vercel's AI SDK adds an experimental Code Mode tool that lets models write sandboxed JS or TS to orchestrate tool calls in a single shot.</summary>
-    <category term="development"/>
-    <category term="api"/>
+    <title>LM Arena Unifies 40-Plus AI Models Behind a Single API Key</title>
+    <link href="https://alphasignal.ai/news/lm-arena-unifies-40-plus-ai-models-behind-a-single-api-key"/>
+    <id>39f3a6a5d3aa737c4fa30084b2c70b8d</id>
+    <published>2026-12-16T18:43:24+00:00</published>
+    <updated>2026-12-16T18:43:24+00:00</updated>
+    <summary type="text">Arena opens its multi-model backend as a developer API, offering 40+ frontier and open-weight models through one key with no markup on token prices.</summary>
   </entry>
   <entry>
-    <title>Artificial Analysis Ranks 11 Search APIs by How Well AI Agents Answer</title>
-    <link href="https://artificialanalysis.ai/methodology/search-api"/>
-    <id>f5c9ea7985dc77280132e6b98436d3ec</id>
-    <published>2026-08-18T16:44:15+00:00</published>
-    <updated>2026-08-18T16:44:15+00:00</updated>
-    <summary type="text">A new leaderboard scores 11 search products from 7 providers on quality, cost, and speed using a shared agent harness and three benchmarks.</summary>
-    <category term="benchmarks"/>
-    <category term="agents"/>
+    <title>OpenAI's Codex Now Uses a Second AI Agent to Approve Its Own Actions</title>
+    <link href="https://alphasignal.ai/news/openai-s-codex-now-uses-a-second-ai-agent-to-approve-its-own-actions"/>
+    <id>82b45b1241a391e9e6d1347716d2e535</id>
+    <published>2026-12-16T18:29:15+00:00</published>
+    <updated>2026-12-16T18:29:15+00:00</updated>
+    <summary type="text">OpenAI flips the Codex desktop app to route approval prompts through an AI reviewer by default, keeping flow without weakening the sandbox.</summary>
   </entry>
   <entry>
-    <title>NVIDIA's TensorRT Model Connect Ships Hugging Face Models to C++ in Two Commands</title>
-    <link href="https://github.com/NVIDIA/TensorRT-Model-Connect"/>
-    <id>1e4feec5a0ee377a84428c2fc697f7c0</id>
-    <published>2026-08-18T16:24:46+00:00</published>
-    <updated>2026-08-18T16:24:46+00:00</updated>
-    <summary type="text">NVIDIA's new open-source tool skips ONNX entirely, turning Hugging Face checkpoints into PyTorch-free C++ TensorRT bundles with two CLI commands.</summary>
-    <category term="infra"/>
-    <category term="open_source"/>
-  </entry>
-  <entry>
-    <title>Perplexity's Computer Jumps Into Your Inbox to Handle Work Automatically</title>
-    <link href="https://www.perplexity.ai/hub/blog/computer-now-works-in-email"/>
-    <id>9081ef1ca6ad2b6a2bcf59594d0f5540</id>
-    <published>2026-08-18T16:00:05+00:00</published>
-    <updated>2026-08-18T16:00:05+00:00</updated>
-    <summary type="text">Perplexity's agent platform now runs from any inbox by CCing computer@perplexity.com, returning deliverables as attachments in the same thread.</summary>
-    <category term="development"/>
-    <category term="api"/>
+    <title>Maryland's DexReach Solves Robot Grasping 182% Better With GPU-Certified Arm Postures</title>
+    <link href="https://alphasignal.ai/paper/maryland-s-dexreach-solves-robot-grasping-182-better-with-gpu-certified-arm"/>
+    <id>280eabfad914cf974c76310fbadb2966</id>
+    <published>2026-12-16T18:01:07.396000+00:00</published>
+    <updated>2026-12-16T18:01:07.396000+00:00</updated>
+    <summary type="text">A GPU pipeline from University of Maryland co-plans grasp, motion, and contact forces together, solving 99.2% of hard arm-hand queries and lifting 88% of HOPE trials.</summary>
   </entry>
 </feed>

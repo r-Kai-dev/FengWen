@@ -22,6 +22,12 @@ def parse_date(date_str):
     if not date_str:
         return ""
     date_str = re.sub(r"(\d)(st|nd|rd|th)", r"\1", date_str)
+    if "T" in date_str:
+        try:
+            dt = datetime.fromisoformat(date_str.replace("Z", "+00:00"))
+            return dt.isoformat()
+        except (ValueError, TypeError):
+            pass
     for fmt in (
         "%Y-%m-%dT%H:%M:%S.%f%z", "%Y-%m-%dT%H:%M:%S%z",
         "%Y-%m-%d", "%B %d, %Y", "%b %d, %Y", "%b. %d, %Y",
@@ -39,35 +45,25 @@ def parse_date(date_str):
 def extract_posts(soup):
     posts = []
     seen = set()
-    for script in soup.select('script[type="application/ld+json"]'):
-        try:
-            data = json.loads(script.string)
-        except (json.JSONDecodeError, TypeError):
+    for card in soup.select('a[href^="/blog/"]'):
+        href = card.get("href", "")
+        title_el = card.find(["h1", "h2", "h3"])
+        time_el = card.find("time")
+        if not href or not title_el or not time_el or href in seen:
             continue
-        if isinstance(data, list):
-            data = data[0] if data else {}
-        if not isinstance(data, dict):
+        title = title_el.get_text(" ", strip=True)
+        if not title:
             continue
-        headline = (data.get("headline") or "").strip()
-        url = data.get("url") or ""
-        me = data.get("mainEntityOfPage", {})
-        if isinstance(me, dict):
-            url = url or me.get("@id", "")
-        date_str = data.get("datePublished", "")
-        description = data.get("description", "")
-        if not headline or not url or not date_str:
-            continue
-        if url in seen:
-            continue
-        seen.add(url)
-        pub = parse_date(date_str)
+        seen.add(href)
+        pub = parse_date(time_el.get("datetime", "") or time_el.get_text(strip=True))
         if not pub:
             pub = datetime.now(timezone.utc).replace(microsecond=0).isoformat()
-        slug = url.rstrip("/").split("/")[-1]
+        slug = href.rstrip("/").split("/")[-1]
         item_id = hashlib.md5(f"higgsfield_blog_{slug}".encode()).hexdigest()
+        url = f"https://higgsfield.ai{href}" if href.startswith("/") else href
         posts.append(compact({
             "id": item_id, "source": "higgsfield", "type": "blog",
-            "title": headline, "url": url, "summary": description,
+            "title": title, "url": url,
             "published_date": pub, "organization": "Higgsfield",
         }))
     return posts

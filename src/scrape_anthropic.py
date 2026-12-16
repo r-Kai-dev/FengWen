@@ -27,264 +27,105 @@ ensure_output_dir()
 ORG_KEY = "anthropic"
 ORGANIZATION = "Anthropic"
 
+# Class-name fragments used by the article links on each page type.
+LINK_CLASS_HINTS = {
+    "news": ("title-link", "tileLink", "info-link"),
+    "research": ("metaTitleLink", "info-link", "tileLink"),
+    "engineering": ("metaTitleLink", "info-link", "tileLink"),
+}
 
-# ═══════════════════════════════════════════════════════════════════
-#  Extraction
-# ═══════════════════════════════════════════════════════════════════
 
-def _create_post_item(
-    post, title_element, date_element, base_url, page_type, categories=None
-):
-    """Create a post item from extracted elements."""
-    title = title_element.get_text(strip=True) if title_element else ""
-    if not title:
+def _parse_date(date_str):
+    if not date_str:
         return None
-
-    href = str(post["href"])
-    slug = href.split("/")[-1] if "/" in href else href
-    url = str(base_url).rstrip("/") + "/" + slug
-
-    published_date = None
-    if date_element:
-        date_str = date_element.get_text(strip=True)
+    date_str = date_str.strip()
+    if re.match(r"^\d{4}-\d{2}-\d{2}$", date_str):
         try:
-            published_date = (
-                datetime.strptime(date_str, "%b %d, %Y")
-                .replace(tzinfo=timezone.utc)
-                .isoformat()
-            )
+            return datetime.strptime(date_str, "%Y-%m-%d").replace(tzinfo=timezone.utc).isoformat()
         except ValueError:
-            logging.warning(
-                "Could not parse date '%s' for article '%s...'",
-                date_str, title[:50],
-            )
-
-    if not published_date:
-        published_date = datetime.now(timezone.utc).isoformat()
-
-    id_components = [ORG_KEY, title, url]
-    item_id = hashlib.md5("_".join(filter(None, id_components)).encode()).hexdigest()
-
-    return compact(
-        {
-            "id": item_id,
-            "source": ORG_KEY,
-            "type": page_type,
-            "title": title,
-            "url": url,
-            "published_date": published_date,
-            "organization": ORGANIZATION,
-            "categories": categories,
-        }
-    )
-
-
-def _extract_research(soup, base_url):
-    """Extract research publications from PublicationList and FeaturedGrid."""
-    post_items = []
-
-    # PublicationList items
-    for post in soup.select(
-        'a[class*="PublicationList-module-scss-module"][class*="listItem"]'
-    ):
-        title_el = post.select_one(
-            '[class*="PublicationList-module-scss-module"][class*="title"]'
-        )
-        date_el = post.select_one(
-            '[class*="PublicationList-module-scss-module"][class*="date"]'
-        )
-        cat_el = post.select_one(
-            '[class*="PublicationList-module-scss-module"][class*="subject"]'
-        )
-        categories = [cat_el.get_text(strip=True)] if cat_el else []
-        if title_el:
-            item = _create_post_item(post, title_el, date_el, base_url, "research", categories)
-            if item:
-                post_items.append(item)
-
-    # FeaturedGrid items
-    for post in soup.select(
-        'a[class*="FeaturedGrid-module-scss-module"][class*="sideLink"]'
-    ):
-        title_el = post.select_one(
-            '[class*="FeaturedGrid-module-scss-module"][class*="title"]'
-        )
-        date_el = post.select_one(
-            '[class*="FeaturedGrid-module-scss-module"][class*="date"]'
-        )
-        cat_el = post.select_one("span.caption.bold")
-        categories = [cat_el.get_text(strip=True)] if cat_el else []
-        if title_el:
-            item = _create_post_item(post, title_el, date_el, base_url, "research", categories)
-            if item:
-                post_items.append(item)
-
-    return post_items
-
-
-def _extract_news(soup, base_url):
-    """Extract news articles from PublicationList and FeaturedGrid."""
-    post_items = []
-
-    # PublicationList items
-    for post in soup.select(
-        'a[class*="PublicationList-module-scss-module"][class*="listItem"]'
-    ):
-        title_el = post.select_one(
-            '[class*="PublicationList-module-scss-module"][class*="title"]'
-        )
-        date_el = post.select_one(
-            '[class*="PublicationList-module-scss-module"][class*="date"]'
-        )
-        cat_el = post.select_one(
-            '[class*="PublicationList-module-scss-module"][class*="subject"]'
-        )
-        categories = [cat_el.get_text(strip=True)] if cat_el else []
-        if title_el:
-            item = _create_post_item(post, title_el, date_el, base_url, "news", categories)
-            if item:
-                post_items.append(item)
-
-    # FeaturedGrid items
-    for post in soup.select(
-        'a[class*="FeaturedGrid-module-scss-module"][class*="sideLink"]'
-    ):
-        title_el = post.select_one(
-            '[class*="FeaturedGrid-module-scss-module"][class*="title"]'
-        )
-        date_el = post.select_one(
-            '[class*="FeaturedGrid-module-scss-module"][class*="date"]'
-        )
-        cat_el = post.select_one("span.caption.bold")
-        categories = [cat_el.get_text(strip=True)] if cat_el else []
-        if title_el:
-            item = _create_post_item(post, title_el, date_el, base_url, "news", categories)
-            if item:
-                post_items.append(item)
-
-    return post_items
-
-
-def _parse_rsc_article_dates(html):
-    """Extract article publish dates from Next.js RSC payload.
-
-    The engineering page embeds a Sanity CMS articleList inside a
-    self.__next_f.push() call.  We extract each engineeringArticle's
-    slug.current → publishedOn mapping for date fallback.
-
-    Returns dict mapping slug → "YYYY-MM-DD" date string.
-    """
-    dates = {}
-    push_pattern = r'self\.__next_f\.push\(\[1,"(.*?)"\]\)'
-    for match in re.finditer(push_pattern, html, re.DOTALL):
-        chunk = match.group(1)
+            pass
+    for fmt in ("%b %d, %Y", "%B %d, %Y"):
         try:
-            decoded = chunk.encode("utf-8").decode("unicode_escape", errors="replace")
-        except Exception:
-            decoded = chunk
-
-        if "articleList" not in decoded or "engineeringArticle" not in decoded:
+            return datetime.strptime(date_str, fmt).replace(tzinfo=timezone.utc).isoformat()
+        except ValueError:
             continue
-
-        # Brace-depth match around each engineeringArticle marker
-        for m in re.finditer(r'"_type":"engineeringArticle"', decoded):
-            marker = m.start()
-            # Walk backwards to opening brace
-            depth = 0
-            obj_start = marker
-            for j in range(marker, -1, -1):
-                if decoded[j] == "}":
-                    depth += 1
-                elif decoded[j] == "{":
-                    if depth == 0:
-                        obj_start = j
-                        break
-                    depth -= 1
-            # Walk forwards to closing brace
-            depth = 0
-            obj_end = marker
-            for j in range(obj_start, len(decoded)):
-                if decoded[j] == "{":
-                    depth += 1
-                elif decoded[j] == "}":
-                    depth -= 1
-                    if depth == 0:
-                        obj_end = j + 1
-                        break
-
-            try:
-                obj = json.loads(decoded[obj_start:obj_end])
-                slug = obj.get("slug", {}).get("current", "")
-                pub = obj.get("publishedOn", "")
-                if slug and pub:
-                    dates[slug] = pub
-            except (json.JSONDecodeError, KeyError):
-                pass
-
-        break  # only the first matching chunk matters
-
-    return dates
+    return None
 
 
-def _extract_engineering(soup, base_url, html):
-    """Extract engineering blog articles from ArticleList.
-
-    Falls back to dates from the embedded RSC payload when an article
-    card (typically the featured / hero card) omits a visible date.
-    """
-    post_items = []
-    rsc_dates = _parse_rsc_article_dates(html)
-
-    article_items = soup.find_all(
-        "article", class_=lambda x: x and "ArticleList-module" in x
-    )
-    for post in article_items:
-        card_link = post.find("a", class_=lambda x: x and "cardLink" in x)
-        if not card_link:
-            continue
-
-        title_el = post.select_one("h3.headline-4")
-        if not title_el:
-            title_el = post.select_one("h2.headline-1")
-
-        date_el = post.find("div", class_=lambda x: x and "__date" in str(x))
-
-        if title_el:
-            item = _create_post_item(card_link, title_el, date_el, base_url, "engineering")
-            if item:
-                # If no date was found in the HTML card, try the RSC payload
-                if not date_el:
-                    href = card_link.get("href", "")
-                    slug = href.rstrip("/").split("/")[-1] if href else ""
-                    if slug in rsc_dates:
-                        try:
-                            item["published_date"] = (
-                                datetime.strptime(rsc_dates[slug], "%Y-%m-%d")
-                                .replace(tzinfo=timezone.utc)
-                                .isoformat()
-                            )
-                            logging.info(
-                                "Filled date from RSC for '%s': %s",
-                                slug, rsc_dates[slug],
-                            )
-                        except ValueError:
-                            pass
-                post_items.append(item)
-
-    return post_items
+def _href_allowed(page_key, href):
+    if page_key == "research":
+        return href.startswith("/research/") or href.startswith("/institute/")
+    if page_key == "engineering":
+        return href.startswith("/research/")
+    return href.startswith("/") and not href.startswith("//")
 
 
 def extract_entries(soup, page_key, base_url, html=""):
-    """Route to the correct extraction function based on page key."""
-    if page_key == "research":
-        return _extract_research(soup, base_url)
-    elif page_key == "engineering":
-        return _extract_engineering(soup, base_url, html)
-    elif page_key == "news":
-        return _extract_news(soup, base_url)
-    else:
-        logging.error("Unknown page key: %s", page_key)
-        return []
+    """Extract article cards from the current Anthropic site layout.
+
+    Each card has a date near an anchor whose class marks it as an article
+    title/tile/carousel link.  Iterating time elements keeps this resilient
+    to CSS-module hash renames, which change frequently on anthropic.com.
+    """
+    hints = LINK_CLASS_HINTS.get(page_key, ())
+    entries = []
+    seen_urls = set()
+
+    for time_el in soup.find_all("time"):
+        date_text = time_el.get_text(strip=True) or time_el.get("datetime", "")
+        published = _parse_date(date_text) or _parse_date(time_el.get("datetime", ""))
+        if not published:
+            continue
+
+        ancestor = time_el
+        matched = None
+        for _ in range(6):
+            ancestor = ancestor.parent
+            if not ancestor:
+                break
+            candidates = []
+            for a in ancestor.find_all("a", href=True):
+                href = a.get("href", "")
+                cls = " ".join(a.get("class") or [])
+                if not any(hint in cls for hint in hints):
+                    continue
+                if not _href_allowed(page_key, href):
+                    continue
+                title_el = a.find(["h1", "h2", "h3"])
+                title = title_el.get_text(" ", strip=True) if title_el else a.get_text(" ", strip=True)
+                if not title:
+                    continue
+                candidates.append((a, href, title))
+            if candidates:
+                matched = candidates[0]
+                break
+
+        if not matched:
+            continue
+        anchor, href, title = matched
+        url = href if href.startswith("http") else base_url.rstrip("/") + href
+        if url in seen_urls:
+            continue
+        seen_urls.add(url)
+
+        summary = None
+        desc_el = anchor.find("p")
+        if desc_el:
+            summary = desc_el.get_text(" ", strip=True) or None
+
+        item_id = hashlib.md5(f"{ORG_KEY}_{title}_{url}".encode()).hexdigest()
+        entries.append(compact({
+            "id": item_id,
+            "source": ORG_KEY,
+            "type": page_key,
+            "title": title,
+            "url": url,
+            "summary": summary,
+            "published_date": published,
+            "organization": ORGANIZATION,
+        }))
+
+    return entries
 
 
 # ═══════════════════════════════════════════════════════════════════
@@ -316,11 +157,9 @@ def _get_date(item):
 
 def process_and_write(post_items, page, favicon):
     """Deduplicate, apply date fallbacks, sort, and write Atom feed."""
-    # Deduplicate by JSON serialization
     dedup = [json.loads(s) for s in {json.dumps(d) for d in post_items}]
     dedup.sort(key=_get_date, reverse=True)
 
-    # Compute fallback date: latest valid date + 1 day
     valid_dates = [_get_date(item) for item in dedup if _is_valid_date(item)]
     if valid_dates:
         latest = max(valid_dates)
@@ -333,7 +172,6 @@ def process_and_write(post_items, page, favicon):
         fallback = datetime.now(timezone.utc)
         logging.warning("No valid dates found, using current date as fallback")
 
-    # Apply fallback to items without valid dates
     for item in dedup:
         if not _is_valid_date(item):
             item["published_date"] = fallback.isoformat()
@@ -359,9 +197,8 @@ def process_and_write(post_items, page, favicon):
 
 def main():
     config = load_feeds_config(ORG_KEY)
-    favicon = config.get("favicon") or (
-        config.get("base_url", "").rstrip("/") + "/favicon.ico"
-    )
+    base_url = config.get("base_url", "https://www.anthropic.com")
+    favicon = config.get("favicon") or base_url.rstrip("/") + "/favicon.ico"
 
     for page_key, page in config["pages"].items():
         logging.info("Fetching %s: %s", page["label"], page["url"])
@@ -372,7 +209,7 @@ def main():
             continue
 
         soup = BeautifulSoup(html, "html.parser")
-        entries = extract_entries(soup, page_key, page["url"], html)
+        entries = extract_entries(soup, page_key, base_url, html)
 
         if not entries:
             logging.warning("No entries found for %s", page_key)

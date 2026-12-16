@@ -1,10 +1,10 @@
 """Scrape Sesame AI blog from __NEXT_DATA__ JSON."""
 
 import hashlib
-import json
 import logging
-import re
 from datetime import datetime, timezone
+
+from bs4 import BeautifulSoup
 
 from utils import (
     FEEDS_DIR, setup_logging, ensure_output_dir,
@@ -18,30 +18,41 @@ BASE_URL = "https://www.sesame.com"
 
 
 def extract(html):
-    m = re.search(r'<script id="__NEXT_DATA__"[^>]*type="application/json"[^>]*>(.*?)</script>', html, re.DOTALL)
-    if not m:
-        return []
-    data = json.loads(m.group(1))
-    posts = data.get("props", {}).get("pageProps", {}).get("pageData", {}).get("posts", [])
+    soup = BeautifulSoup(html, "html.parser")
     entries = []
-    for post in posts:
-        slug = post.get("slug", "")
-        title = post.get("title", "")
-        excerpt = post.get("excerpt", "")
-        date_str = post.get("publishedDate", "")
-        if not title or not slug:
+    seen = set()
+    for link in soup.select('a[href^="/journal/"]'):
+        href = link.get("href", "")
+        title = link.get_text(strip=True)
+        if not href or not title or href in seen:
             continue
-        url = f"{BASE_URL}/blog/{slug}"
-        pub = date_str
-        if pub:
+        card = link
+        time_el = None
+        for _ in range(5):
+            card = card.parent
+            if not card:
+                break
+            time_el = card.find("time")
+            if time_el:
+                break
+        if not time_el:
+            continue
+        seen.add(href)
+        summary_el = card.find("p")
+        summary = summary_el.get_text(strip=True) if summary_el else None
+        date_str = time_el.get("datetime", "") or time_el.get_text(strip=True)
+        pub = None
+        for fmt in ("%Y-%m-%d", "%B %d, %Y"):
             try:
-                pub = datetime.strptime(pub, "%Y-%m-%d").replace(tzinfo=timezone.utc).isoformat()
+                pub = datetime.strptime(date_str, fmt).replace(tzinfo=timezone.utc).isoformat()
+                break
             except ValueError:
-                pass
+                continue
+        slug = href.rstrip("/").split("/")[-1]
         item_id = hashlib.md5(f"sesame_blog_{slug}".encode()).hexdigest()
         entries.append(compact({
             "id": item_id, "source": "sesame", "type": "blog",
-            "title": title, "url": url, "summary": excerpt,
+            "title": title, "url": f"{BASE_URL}{href}", "summary": summary,
             "published_date": pub, "organization": "Sesame",
         }))
     return entries

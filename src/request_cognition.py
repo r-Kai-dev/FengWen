@@ -1,12 +1,11 @@
-"""Fetch Cognition blog posts from the Next.js RSC endpoint."""
+"""Fetch Cognition blog posts from the server-rendered blog page."""
 
 import asyncio
 import hashlib
-import json
 import logging
-import re
 from datetime import datetime, timezone
 
+from bs4 import BeautifulSoup
 from curl_cffi.requests import AsyncSession
 
 from utils import (
@@ -18,145 +17,28 @@ setup_logging()
 ensure_output_dir()
 ORG_KEY = "cognition"
 
-RSC_HEADERS = {
-    "RSC": "1",
-    "Next-Router-State-Tree": "%5B%22%22%2C%22%2Fblog%22%2C%22page%22%5D",
-}
-
 
 def _parse_date(date_str: str) -> str:
-    """Convert MM.DD.YY to ISO-8601 date string."""
+    """Normalize a card datetime/date string to ISO-8601."""
+    if not date_str:
+        return datetime.now(timezone.utc).isoformat()
     try:
-        dt = datetime.strptime(date_str.strip(), "%m.%d.%y")
-        return dt.replace(tzinfo=timezone.utc).isoformat()
+        return datetime.fromisoformat(date_str.replace("Z", "+00:00")).isoformat()
     except ValueError:
-        return date_str
-
-
-def _extract_quoted_strings(json_obj, key: str) -> list[str]:
-    """Recursively find all string values for a given key in a nested JSON object."""
-    results = []
-    if isinstance(json_obj, dict):
-        for k, v in json_obj.items():
-            if k == key and isinstance(v, str):
-                results.append(v)
-            results.extend(_extract_quoted_strings(v, key))
-    elif isinstance(json_obj, list):
-        for item in json_obj:
-            results.extend(_extract_quoted_strings(item, key))
-    return results
-
-
-def _parse_li_block(block) -> dict | None:
-    """Parse a parsed JSON ``["$","li",key,{props}]`` block into a post dict."""
-    if not isinstance(block, list) or len(block) < 4:
-        return None
-    if block[0] != "$" or block[1] != "li":
-        return None
-
-    props = block[3] if isinstance(block[3], dict) else {}
-    if not isinstance(props, dict):
-        return None
-
-    hrefs = _extract_quoted_strings(props, "href")
-    href = next((h for h in hrefs if h.startswith("/blog/") and h != "/blog/"), None)
-    if not href:
-        return None
-
-    children_values = _extract_quoted_strings(props, "children")
-    content_values = [v for v in children_values
-                      if v not in ("h2", "span", "p", "li", "h1",
-                                   "div", "ul", "a", "section", "main",
-                                   "01", "02", "03", "04", "05",
-                                   "$undefined")]
-
-    if len(content_values) < 2:
-        return None
-
-    # Find date-like value (MM.DD.YY) to anchor title/summary
-    date_str = ""
-    date_idx = -1
-    for i, v in enumerate(content_values):
-        if re.match(r'^\d{2}\.\d{2}\.\d{2}$', v):
-            date_str = v
-            date_idx = i
-            break
-
-    if date_idx < 0:
-        return None
-
-    title = content_values[date_idx - 1] if date_idx > 0 else ""
-    summary = content_values[date_idx + 1] if date_idx + 1 < len(content_values) else ""
-
-    if not title:
-        return None
-
-    url = f"https://cognition.com{href}"
-    entry_id = hashlib.md5(f"{ORG_KEY}_{href}".encode()).hexdigest()
-    published = _parse_date(date_str)
-
-    return {
-        "title": title,
-        "url": url,
-        "id": entry_id,
-        "published_date": published,
-        "summary": summary,
-        "organization": "Cognition",
-    }
-
-
-def parse_rsc_posts(text: str) -> list[dict]:
-    """Parse Next.js streaming RSC response for blog posts.
-
-    Handles two formats:
-    1. Inline ``["$","li",...]`` blocks anywhere in the text
-    2. Top-level ``XX:["$","li",...]`` component definitions
-    """
-    seen_urls = set()
-    posts = []
-
-    # Find all ["$","li",... blocks via bracket-depth counting
-    marker = '["$","li","'
-    idx = 0
-    while True:
-        idx = text.find(marker, idx)
-        if idx == -1:
-            break
-        # Bracket-count to find the end of the JSON array
-        depth = 0
-        end = idx
-        for i in range(idx, min(idx + 15000, len(text))):
-            if text[i] == "[":
-                depth += 1
-            elif text[i] == "]":
-                depth -= 1
-                if depth == 0:
-                    end = i + 1
-                    break
-        if end == idx:
-            idx += len(marker)
-            continue
-
+        pass
+    for fmt in ("%m.%d.%y", "%Y.%m.%d"):
         try:
-            block = json.loads(text[idx:end])
-        except json.JSONDecodeError:
-            idx += len(marker)
+            return datetime.strptime(date_str.strip(), fmt).replace(
+                tzinfo=timezone.utc
+            ).isoformat()
+        except ValueError:
             continue
-
-        entry = _parse_li_block(block)
-        if entry and entry["url"] not in seen_urls:
-            seen_urls.add(entry["url"])
-            posts.append(entry)
-
-        idx = end
-
-    return posts
+    return date_str
 
 
 async def main():
     config = load_feeds_config(ORG_KEY)
     favicon = config.get("favicon")
-    base_url = config["base_url"]
 
     for page_key, page in config["pages"].items():
         logging.info("Fetching %s: %s", page["label"], page["url"])
@@ -164,17 +46,41 @@ async def main():
             response = await fetch_with_retry(
                 session, page["url"],
                 impersonate="chrome131", timeout=30,
-                headers=RSC_HEADERS,
             )
-            raw_posts = parse_rsc_posts(response.text)
+        soup = BeautifulSoup(response.text, "html.parser")
 
-        if not raw_posts:
+        entries = []
+        seen = set()
+        for a in soup.select('a[href^="/blog/"]'):
+            title_el = a.find(["h1", "h2", "h3"])
+            time_el = a.find("time")
+            if not title_el or not time_el:
+                continue
+            href = a.get("href", "")
+            if not href or href in seen:
+                continue
+            title = title_el.get_text(" ", strip=True)
+            if not title:
+                continue
+            seen.add(href)
+            desc_el = a.find("p")
+            summary = desc_el.get_text(" ", strip=True) if desc_el else None
+            date_str = time_el.get("datetime") or time_el.get_text(strip=True)
+            entries.append(compact({
+                "title": title,
+                "url": f"https://cognition.com{href}",
+                "id": hashlib.md5(f"{ORG_KEY}_{href}".encode()).hexdigest(),
+                "published_date": _parse_date(date_str),
+                "summary": summary,
+                "organization": "Cognition",
+            }))
+
+        if not entries:
             logging.warning("No posts found for %s", page_key)
             continue
 
-        logging.info("Parsed %d entries for %s", len(raw_posts), page_key)
-
-        write_atom_feed(FEEDS_DIR / page["output_file"], raw_posts,
+        logging.info("Parsed %d entries for %s", len(entries), page_key)
+        write_atom_feed(FEEDS_DIR / page["output_file"], entries,
                         feed_title=page["label"],
                         feed_link=page.get("feed_link", page["url"]),
                         feed_icon=favicon)

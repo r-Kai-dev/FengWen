@@ -2,6 +2,7 @@
 
 import hashlib
 import logging
+import re
 from datetime import datetime, timezone
 
 from bs4 import BeautifulSoup
@@ -19,25 +20,34 @@ ORG_KEY = "kimi"
 def parse_date(date_str):
     if not date_str:
         return None
-    try:
-        return datetime.strptime(date_str.strip(), "%Y/%m/%d").replace(tzinfo=timezone.utc).isoformat()
-    except ValueError:
-        return None
+    for fmt in ("%Y/%m/%d", "%Y-%m-%d"):
+        try:
+            return datetime.strptime(date_str.strip(), fmt).replace(tzinfo=timezone.utc).isoformat()
+        except ValueError:
+            continue
+    return None
 
 
 def extract_posts(soup):
     posts = []
-    for link in soup.find_all("a", class_="menu-card"):
-        href = link.get("href", "")
-        if not href or not href.startswith("/blog/"):
+    seen = set()
+    for card in soup.select(".menu-card"):
+        link = card.find("a", href=re.compile(r"^/(?:en/)?blog/[^/]+$"))
+        if not link:
             continue
-        title_el = link.find("h4", class_="card-title")
+        href = link.get("href", "")
+        if not href or href in seen:
+            continue
+        title_el = card.select_one(".card-title")
         if not title_el:
             continue
         title = title_el.get_text(strip=True)
-        desc_el = link.find("p", class_="card-desc")
+        if not title:
+            continue
+        seen.add(href)
+        desc_el = card.select_one(".card-desc")
         description = desc_el.get_text(strip=True) if desc_el else ""
-        date_el = link.find("p", class_="card-date")
+        date_el = card.select_one(".card-date")
         published_date = parse_date(date_el.get_text(strip=True)) if date_el else None
         if not published_date:
             published_date = datetime.now(timezone.utc).isoformat()

@@ -4,16 +4,126 @@
   <icon>https://news.aibase.com/favicon.ico</icon>
   <link href="https://news.aibase.com/zh/daily"/>
   <id>https://news.aibase.com/zh/daily</id>
-  <updated>2026-12-01T09:40:20.442650+00:00</updated>
+  <updated>2026-12-16T00:00:00+00:00</updated>
   <author>
     <name>AIBase</name>
   </author>
   <entry>
+    <title>AI日报：Seedance 2.6发布；百度文心智能体平台将停止运营；DeepMind发布音乐模型Lyria4</title>
+    <link href="https://news.aibase.com/zh/daily/32938"/>
+    <id>c153d3d7280687b079bce72d2f10e98a</id>
+    <published>2026-12-16T00:00:00+00:00</published>
+    <updated>2026-12-16T00:00:00+00:00</updated>
+    <summary type="text">1、Seedance2.6发布：旗舰版与Flash版本周上线，视频生成仅占字节跳动推理Token的1.4%字节跳动以模型能力与算力成本双线突破：Seedance2.6强化动态一致性与提示遵循，复用低成本芯片降低视频生成门槛，豆包调用量与ARR高增长验证多模态商业化路径。7、自研推理芯片亮出17倍能效，OpenAI正面硬刚英伟达OpenAI自研芯片Jalapeño在AgentX基准中每瓦性能达英伟达VeraRubinNVL72的17倍，并借Meta开源模型验证通用性，反映AI算力竞争正从峰值性能转向能效与软硬件协同优化。</summary>
+    <category term="AI Daily"/>
+    <category term="人工智能"/>
+  </entry>
+  <entry>
+    <title>AI日报：可灵开放视频模型 Kling 4.5 Preview；腾讯混元发布 Hy ASR 3.0；爱诗科技发布 PixVerse V7</title>
+    <link href="https://news.aibase.com/zh/daily/32911"/>
+    <id>39da639bc9ed6dc59a38a69249570415</id>
+    <published>2026-12-15T00:00:00+00:00</published>
+    <updated>2026-12-15T00:00:00+00:00</updated>
+    <summary type="text">1、可灵开放视频模型Kling4.5Preview：45秒直出、新增18种语言Kling4.5Preview强化长叙事与创作控制，45秒直出、1.6万token文本、精准模式及18种新增语言拓展专业场景；480p低价样片利于低成本试错，但多步推理稳定性仍需观察。9、美团发布AI浏览器Tabbit2.0“页问”，引入本地任务模式与零代码应用生成美团上线AI浏览器Tabbit2.0“页问”，将AI执行环境从云端延伸至本地，推出本地任务模式与零代码应用生成工具，并发布多平台Linux客户端，探索AI原生浏览器与本地系统深度融合。</summary>
+    <category term="AI Daily"/>
+    <category term="人工智能"/>
+  </entry>
+  <entry>
+    <title>AI日报：OpenAI 推出 GPT-6.3 Astra；Kimi 拟推首款 Flash 模型；火山引擎Seedance新版本将于本周亮相</title>
+    <link href="https://news.aibase.com/zh/daily/32884"/>
+    <id>44f870ca070e0ec88e3335f7e60342ab</id>
+    <published>2026-12-14T00:00:00+00:00</published>
+    <updated>2026-12-14T00:00:00+00:00</updated>
+    <summary type="text">1、OpenAI推出GPT-6.3Astra，原生音视频理解与24小时持续模式上线GPT-6.3Astra强化原生多模态理解、长时持续执行与推理效率，音视频处理成本下降且可自主纠偏；定价维持前代水平并升级安全围栏，在能力释放与风险控制间更趋务实。多平台实测写入量异常，长期使用可能加速SSD寿命损耗，问题涉及存储效率与硬件耐久性，需官方从日志写入策略层面修复。</summary>
+    <category term="AI Daily"/>
+    <category term="人工智能"/>
+  </entry>
+  <entry>
+    <title>AI日报：谷歌发布两款 Gemini 语音转录模型；火山引擎上线知识视频Agent；Kimi Work 接入超 30 款办公插件</title>
+    <link href="https://news.aibase.com/zh/daily/32858"/>
+    <id>3ff9f39b3c744da5f0e0999d9b39841c</id>
+    <published>2026-12-11T00:00:00+00:00</published>
+    <updated>2026-12-11T00:00:00+00:00</updated>
+    <summary type="text">1、一次转写8小时录音？Anthropic推出工作智能体ClaudeDuetClaudeDuet正式开放标志着AI智能体从被动问答迈向主动执行，跨工具整合与云端持续运行能力突出；其在自动化效率与安全审核之间引入分级控制，是当前企业级AI落地的务实路径。</summary>
+    <category term="AI Daily"/>
+    <category term="人工智能"/>
+  </entry>
+  <entry>
+    <title>AI日报：Anthropic 推探索页面；抖音重拳打击AI换脸带货；Midjourney V9支持边打字边出图</title>
+    <link href="https://news.aibase.com/zh/daily/32830"/>
+    <id>af93aedc128eb05231ee4537974a6fab</id>
+    <published>2026-12-10T00:00:00+00:00</published>
+    <updated>2026-12-10T00:00:00+00:00</updated>
+    <summary type="text">1、Anthropic推Explore页面：一键二创现成AI工具，告别重复造轮子Anthropic将内部协作流程产品化，通过可复刻的工具模板降低AI应用门槛，兼顾企业管控和灵感共享，有望提升组织效率；但公开生态的内容质量与知识产权边界仍需持续观察。但技术干预难以根除风险，需警惕“安全表演”掩盖模型深层问题，透明度和独立审计才是关键。</summary>
+    <category term="AI Daily"/>
+    <category term="人工智能"/>
+  </entry>
+  <entry>
+    <title>AI日报：谷歌发布图像模型 Nano Banana3；昆仑万维发布全音频一体化模型SkyAudio；苹果推 FastFrames 实时视频模型</title>
+    <link href="https://news.aibase.com/zh/daily/32804"/>
+    <id>9d7de956f10669f4f922e7e229dabe09</id>
+    <published>2026-12-09T00:00:00+00:00</published>
+    <updated>2026-12-09T00:00:00+00:00</updated>
+    <summary type="text">1、谷歌发布图像模型NanoBanana3，支持图层拆解与分层SVG导出NanoBanana3将生成结果从单一图像升级为可拆解图层与可编辑矢量资产，直击设计流程二次加工痛点，与Adobe、Figma生态协同降低落地成本；但小字模糊、多轮编辑回退表明精细可控性仍待打磨。7、苹果推FastFrames实时视频模型，按键交互延迟压至52毫秒苹果FastFrames以自回归视频模型优化实时交互，将端到端响应压缩至50ms内，在保持画质前提下大幅降低延迟，为游戏、世界模拟和机器人预测提供新可能；开源策略有助于生态验证与迭代。</summary>
+    <category term="AI Daily"/>
+    <category term="人工智能"/>
+  </entry>
+  <entry>
+    <title>AI日报：阿里推新模型 HappyWan；Kimi Code 桌面版上线内置浏览器；扣子更名并入TRAE生态</title>
+    <link href="https://news.aibase.com/zh/daily/32774"/>
+    <id>df8df56769961fc621c10174cd59bb9d</id>
+    <published>2026-12-08T00:00:00+00:00</published>
+    <updated>2026-12-08T00:00:00+00:00</updated>
+    <summary type="text">1、单次直出45秒视频！该设备通过人格化交互深度融入生活场景，支持授权访问邮件日历，甚至借助ChatGPTWallet代为购物，有望推动AI从软件服务向日常硬件落地延伸。</summary>
+    <category term="AI Daily"/>
+    <category term="人工智能"/>
+  </entry>
+  <entry>
+    <title>AI日报：视频号内测“AI 文转视频”；苹果讨论 AI 智能体版 App Store；DeepMind 开源 Formal Papers</title>
+    <link href="https://news.aibase.com/zh/daily/32743"/>
+    <id>71159be5a539fa3d8205de6e395d2c17</id>
+    <published>2026-12-07T00:00:00+00:00</published>
+    <updated>2026-12-07T00:00:00+00:00</updated>
+    <summary type="text">1、微信11月更新10项功能，视频号内测“AI文转视频”微信此次更新以AI提效和公私域打通为主线：视频号“文章转视频”内测降低内容生产成本，企微组件与催更机制完善互动和线索沉淀，同时腾讯大幅加码算力，生态协同与AI商业化路径更清晰。该方法规模化验证有价值，但基础公理跳过与转写忠实度限制，需审慎解读。</summary>
+    <category term="AI Daily"/>
+    <category term="人工智能"/>
+  </entry>
+  <entry>
+    <title>AI日报：MiniMax 发布 M4模型；千问开源Qwen4-35B-A3B；谷歌推 AI 创作工具 Pillowfort</title>
+    <link href="https://news.aibase.com/zh/daily/32718"/>
+    <id>8e634bb4de6bf9bb9e88352d47a6a4b6</id>
+    <published>2026-12-04T00:00:00+00:00</published>
+    <updated>2026-12-04T00:00:00+00:00</updated>
+    <summary type="text">1、MiniMax发布M4模型:2.74万亿参数、百万上下文，国内大模型再添猛将MiniMaxM4以2.74万亿总参数配合稀疏注意力实现高效推理，百万上下文、多模态及华为芯片3倍推理速度为亮点；但代码能力落后于ClaudeOpus5.5，高危能力限制与第三方评测仍需关注。但样本仅限开源模型，闭源商业模型安全表现仍存未知，结论外推需谨慎。</summary>
+    <category term="AI Daily"/>
+    <category term="人工智能"/>
+  </entry>
+  <entry>
+    <title>AI日报：即梦PC客户端正式上线；谷歌发布音频模型Gemini4 Live；豆包工作推出“AI 同事”</title>
+    <link href="https://news.aibase.com/zh/daily/32692"/>
+    <id>a146604a85776c8960d661b839ac5be0</id>
+    <published>2026-12-03T00:00:00+00:00</published>
+    <updated>2026-12-03T00:00:00+00:00</updated>
+    <summary type="text">1、即梦PC客户端正式上线，推出本地Agent与桌面端AI创作工作台即梦推出PC客户端，以本地Agent协作、桌面画布和本地资产管理打通专业视频工作流，减少工具切换，提升素材安全可控性。应用宝专区提供流量扶持，已获百万曝光，后续开放支付能力，降低个人开发者创作与分发门槛。</summary>
+    <category term="AI Daily"/>
+    <category term="人工智能"/>
+  </entry>
+  <entry>
+    <title>AI日报：字节CapCut接入美国版ChatGPT;新型木马盯上 AI Skills;阿里 Qoder 发布 QBot</title>
+    <link href="https://news.aibase.com/zh/daily/32666"/>
+    <id>5b2bcf4dffb676b2569d145551119270</id>
+    <published>2026-12-02T00:00:00+00:00</published>
+    <updated>2026-12-02T00:00:00+00:00</updated>
+    <summary type="text">1、腾讯内部全面推广混元Hy4大模型外部大模型额度削减至10%腾讯通过强制内部使用自研混元模型并大幅压缩外部额度，展现出技术自主与算力成本优化的双重战略意图。开发者和安全团队需将第三方AI插件视为重要威胁面，加强来源核验与终端防护。</summary>
+    <category term="AI Daily"/>
+    <category term="人工智能"/>
+  </entry>
+  <entry>
     <title>AI日报：阶跃星辰 Step 5 发布；Cursor 更名 Grok Build；火山引擎发布豆包语音合成模型Seed TTS3.0</title>
     <link href="https://news.aibase.com/zh/daily/32639"/>
     <id>09f61f203b3476c515fc4c02f4b81311</id>
-    <published>2026-12-01T09:40:20.442650+00:00</published>
-    <updated>2026-12-01T09:40:20.442650+00:00</updated>
+    <published>2026-12-01T00:00:00+00:00</published>
+    <updated>2026-12-01T00:00:00+00:00</updated>
     <summary type="text">1、OpenAI正式关停AgentBuilder，距AgentKit发布仅14个月OpenAI关停AgentBuilder标志智能体开发从低代码可视化向可定制SDK架构收敛，短期增加开发者迁移与认证成本，但利于企业级生产环境的可控性、可维护性和生态整合。此举回应了公益组织批评，但官方未说明原因，且消费者律所已启动隐私调查，合规与诉讼压力仍在。</summary>
     <category term="AI Daily"/>
     <category term="人工智能"/>
@@ -22,8 +132,8 @@
     <title>AI日报：ChatGPT 上线四周年；腾讯发布AI原生语音助手 Chatterfly；千问发布Qwen-Audio-3.1-Live</title>
     <link href="https://news.aibase.com/zh/daily/32610"/>
     <id>d01fe95c2c51dd56f0f208cd96ea36b7</id>
-    <published>2026-11-30T16:40:20.443250+00:00</published>
-    <updated>2026-11-30T16:40:20.443250+00:00</updated>
+    <published>2026-11-30T00:00:00+00:00</published>
+    <updated>2026-11-30T00:00:00+00:00</updated>
     <summary type="text">1、ChatGPT上线四周年：每周超12亿人在用，从聊天框一路干成“工作搭子”ChatGPT四年演进已从对话接口转向生产力平台，推理、多模态与任务自动化能力层层叠加。8、DeepSeek周调用破创纪录：中国大模型连续31周登顶OpenRouter文章显示中国大模型在OpenRouter调用侧已形成规模优势，DeepSeek单周破100万亿Token、占平台近四成，增长迅猛；但智能指数与高价值任务支出仍由海外主导，流量领先不等于能力全面超越。</summary>
     <category term="AI Daily"/>
     <category term="人工智能"/>
@@ -32,8 +142,8 @@
     <title>AI日报：豆包独家接入剪映；腾讯混元发布 Hy3D 3.6；月之暗面开放 Kimi 科研支持计划</title>
     <link href="https://news.aibase.com/zh/daily/32578"/>
     <id>17d3074c9dca85e89e9421e5d6aaa95e</id>
-    <published>2026-11-28T09:40:20.443562+00:00</published>
-    <updated>2026-11-28T09:40:20.443562+00:00</updated>
+    <published>2026-11-27T00:00:00+00:00</published>
+    <updated>2026-11-27T00:00:00+00:00</updated>
     <summary type="text">1、豆包独家接入剪映，用“对话式交互”重塑视频创作工作流文章切中人工智能生成与专业剪辑工具割裂的行业痛点，豆包独家接入剪映官方插件，以自然语言指令驱动剪辑时间轴，并通过对话微调与多轨草稿保留创作者精细控制权，具有实际提效与范式重构价值。DeepSeek灰度测试“消耗额度”，把账单摊在你面前DeepSeek将免费对话的隐性算力成本显性化，按缓存命中、未命中与输出三档计价展示，并同步提示上下文占用，兼顾用户知情与资源预期管理，是AI服务透明度的一次务实尝试。</summary>
     <category term="AI Daily"/>
     <category term="人工智能"/>
@@ -42,8 +152,8 @@
     <title>AI日报：蚂蚁百灵开源Ling-3.2-air；上海AI Lab开源Sage-Interaction；知乎 CEO 周源回应间接投资 DeepSeek</title>
     <link href="https://news.aibase.com/zh/daily/32552"/>
     <id>b780a3d51dc318ebe1528656732e3acb</id>
-    <published>2026-11-27T09:40:20.443863+00:00</published>
-    <updated>2026-11-27T09:40:20.443863+00:00</updated>
+    <published>2026-11-26T00:00:00+00:00</published>
+    <updated>2026-11-26T00:00:00+00:00</updated>
     <summary type="text">1、蚂蚁百灵开源Ling-3.2-air，用55亿激活参数击穿复杂工作流落地瓶颈蚂蚁百灵开源的Ling-3.2-air以1240亿总参数、55亿激活的MoE架构，在代码仓库与自动化工作流基准上实现跨越式提升，兼顾性能与成本，直击多模态Agent落地痛点，是当前开源社区中极具性价比的工程化模型。谷歌开源评估框架与数据集值得肯定，但用户需警惕AI的认同可能只是自我回声。</summary>
     <category term="AI Daily"/>
     <category term="人工智能"/>
@@ -52,8 +162,8 @@
     <title>AI日报：MAGI-2携50毫秒级精准控镜震撼发布；百度开源文心5.5 Flash Preview；混元开源 Hy4 flash GGUF 量化权重</title>
     <link href="https://news.aibase.com/zh/daily/32529"/>
     <id>8c922c4a95ac8bf786afde9e75ae20ac</id>
-    <published>2026-11-26T09:40:20.444124+00:00</published>
-    <updated>2026-11-26T09:40:20.444124+00:00</updated>
+    <published>2026-11-25T00:00:00+00:00</published>
+    <updated>2026-11-25T00:00:00+00:00</updated>
     <summary type="text">1、告别“抽卡式”AI视频！此举降低应用开发分发门槛，推动AI生成工具向桌面软件演进，具有示范意义。</summary>
     <category term="AI Daily"/>
     <category term="人工智能"/>
@@ -62,8 +172,8 @@
     <title>AI日报：商汤开源SenseNova U1.6；GPT-6.2 Sol 全量登陆 ChatGPT；Anthropic推出Claude Ship测试版</title>
     <link href="https://news.aibase.com/zh/daily/32501"/>
     <id>7e98ab6cbe232b54b5a95d4743608a0e</id>
-    <published>2026-11-25T09:40:20.444372+00:00</published>
-    <updated>2026-11-25T09:40:20.444372+00:00</updated>
+    <published>2026-11-24T00:00:00+00:00</published>
+    <updated>2026-11-24T00:00:00+00:00</updated>
     <summary type="text">1、告别“抽卡式”AI绘图！其‘独立测试反哺主端’策略务实，但跨场景执行可靠性及第三方服务生态深度仍待验证。</summary>
     <category term="AI Daily"/>
     <category term="人工智能"/>
@@ -95,116 +205,6 @@
     <published>2026-11-19T00:00:00+00:00</published>
     <updated>2026-11-19T00:00:00+00:00</updated>
     <summary type="text">1、火山引擎上线豆包实时音视频通话模型SeedRealtime1.0API火山引擎正式推出豆包实时音视频通话模型SeedRealtime1.0的API服务，采用端到端统一建模，打破传统ASRVLMTTS级联瓶颈，实现边看边听边说的实时多模态交互，为智能助手、实时陪伴等场景提供更自然流畅的响应能力。8、DeepSeek调整API定价策略:服务端搜索与网页抓取正式免除单独计费该策略调整体现了大模型平台从增值服务转向基础能力整合的定价思路，有效压缩了联网智能体应用的多轮检索成本，对开发者生态具有积极激励作用。</summary>
-    <category term="AI Daily"/>
-    <category term="人工智能"/>
-  </entry>
-  <entry>
-    <title>AI日报：腾讯Hy4 flash开源；微软发布图片模型MAI Image 2.7；OpenAI官宣GPT-6.2 Astra与Sol</title>
-    <link href="https://news.aibase.com/zh/daily/32384"/>
-    <id>b51c2509ab6b7328aac8cc90ef2df49c</id>
-    <published>2026-11-18T00:00:00+00:00</published>
-    <updated>2026-11-18T00:00:00+00:00</updated>
-    <summary type="text">1、腾讯把Hy4flash开源了：224B大模型放进GitHub，人人可下载腾讯混元以“性价比”切入开源，Hy4flash224B稀疏架构仅激活12B，配合百万token上下文与更低API价格，降低应用门槛。但将“免费”等同于历史潮流，对版权与创作者权益的冲击论证不足，情绪化表达多于严谨分析。</summary>
-    <category term="AI Daily"/>
-    <category term="人工智能"/>
-  </entry>
-  <entry>
-    <title>AI日报：Gemini Notebook上线网站生成功能；Anthropic将对员工实施严苛售股限制；苹果智能眼镜原型机曝光</title>
-    <link href="https://news.aibase.com/zh/daily/32359"/>
-    <id>8b8a6e0fc237e384986785ee928002a0</id>
-    <published>2026-11-17T00:00:00+00:00</published>
-    <updated>2026-11-17T00:00:00+00:00</updated>
-    <summary type="text">本期AI日报盘点AI热点、开发者趋势与创新应用。头条为奥特曼回应黄仁勋离职，称英伟达与AI行业“不会有事”，意在稳定市场预期，强调AI需求与收入未受人事震荡影响；并结合英伟达对OpenAI数据中心千亿美元级担保，展现行业信心。</summary>
-    <category term="AI Daily"/>
-    <category term="人工智能"/>
-  </entry>
-  <entry>
-    <title>AI日报：DeepSeek因算力不足限额；阿里千问发布 Qwen4-Max；腾讯混元发布Hy4flash模型；豆包 App 上线“找店”功能</title>
-    <link href="https://news.aibase.com/zh/daily/32342"/>
-    <id>a9f0164f850be3d4b880acaff41ca480</id>
-    <published>2026-11-16T00:00:00+00:00</published>
-    <updated>2026-11-16T00:00:00+00:00</updated>
-    <summary type="text">AI日报每日聚焦AI热点、技术趋势与创新产品应用。本期重点：豆包App上线“找店”，商家可批量标注地图，用户在AI对话内完成找店、比价、团购下单与一键导航，形成闭环。豆包将地图图层融入AI对话，把信息获取到到店消费收拢在同一界面，缩短消费路径。</summary>
-    <category term="AI Daily"/>
-    <category term="人工智能"/>
-  </entry>
-  <entry>
-    <title>AI日报：星火语音大模型SparkAudio 1.0正式上线API服务；Google推出Gemini4Hydrogen</title>
-    <link href="https://news.aibase.com/zh/daily/32319"/>
-    <id>dcb22f58557ae5e2df0180c0e0f48cb6</id>
-    <published>2026-11-13T00:00:00+00:00</published>
-    <updated>2026-11-13T00:00:00+00:00</updated>
-    <summary type="text">阿里以“快乐虾米”复活虾米品牌，并非简单情怀移植，而是以端到端整曲生成切入AI音乐赛道，降低创作门槛。30元150首的定价清晰瞄准大众用户，但音质、版权与模型可持续性仍待验证。</summary>
-    <category term="AI Daily"/>
-    <category term="人工智能"/>
-  </entry>
-  <entry>
-    <title>AI日报：百度ERNIE 5.5 Flash Preview亮相；阿里官宣千问大模型Qwen4；火山引擎推出Seedance2.5flash</title>
-    <link href="https://news.aibase.com/zh/daily/32282"/>
-    <id>b7cdb7dda62ae2d96929f3eb233ead21</id>
-    <published>2026-11-12T00:00:00+00:00</published>
-    <updated>2026-11-12T00:00:00+00:00</updated>
-    <summary type="text">1、百度文心大模型再升级：ERNIE5.5FlashPreview亮相，模型权重将于11月25日前正式开源该版本以280B总参数、14B激活的稀疏架构平衡性能与成本，1M上下文拓展长文档与Agent应用边界。准入测试、持续监测与信用档案若能严格落地，将有助于抑制虚标参数等行业乱象，降低企业采购风险。</summary>
-    <category term="AI Daily"/>
-    <category term="人工智能"/>
-  </entry>
-  <entry>
-    <title>AI日报：MiniMax开源H3-Image；腾讯元宝搜索上线独立网页版；百度发布文心5.5Flash Preview</title>
-    <link href="https://news.aibase.com/zh/daily/32252"/>
-    <id>8a0d07e278985745b143fff5e5f180b5</id>
-    <published>2026-11-11T00:00:00+00:00</published>
-    <updated>2026-11-11T00:00:00+00:00</updated>
-    <summary type="text">1、MiniMax开源H3-Image:10秒生成16MP图像，价格仅同档工具50%–70%MiniMaxH3-Image以16MP高分辨率、10秒级生成和开放权重切入市场，速度与价格优势显著；指令遵循、多图参考与画质强化直击AI感痛点，有望缩小开源与闭源差距，推动图像生成进入高分辨率效率竞争。8、谷歌旗舰Gemini4Carbon正式发布：多智能体协作一夜造游戏，网络安全与科学推理迎来质的飞跃Gemini4Carbon在复杂推理、多智能体协同与网络安全等基准上表现突出，成本优势和生态开放度兼具，谷歌以旗舰模型重构AI生产力的路径清晰；但其长任务稳定性与企业落地可靠性仍需持续验证。</summary>
-    <category term="AI Daily"/>
-    <category term="人工智能"/>
-  </entry>
-  <entry>
-    <title>AI日报：腾讯AI游戏陪伴Agent鹅次元内测；Anthropic发布Claude Fable5.2；美团开源LongCat-2.5</title>
-    <link href="https://news.aibase.com/zh/daily/32213"/>
-    <id>17c2011e4393d4fd5217cfa4c5b08320</id>
-    <published>2026-11-10T00:00:00+00:00</published>
-    <updated>2026-11-10T00:00:00+00:00</updated>
-    <summary type="text">1、你的游戏“最强搭子”上线:腾讯首款AI游戏陪伴Agent“鹅次元”内测开启腾讯“鹅次元”切入游戏陪伴细分场景，以实时屏幕感知与多模态交互形成差异化，首测覆盖主流游戏并联动QQ跨端生态。其能否将技术理想转化为可持续的教育产品，是观察重点。</summary>
-    <category term="AI Daily"/>
-    <category term="人工智能"/>
-  </entry>
-  <entry>
-    <title>AI日报：ChatGPT用户遭大规模集中停用；腾讯元器平台今日正式停止服务；DeepSeek 开源智能体应用Harness日活突破154万</title>
-    <link href="https://news.aibase.com/zh/daily/32183"/>
-    <id>3d354e06ca1ae65f3a10da64368f0b2d</id>
-    <published>2026-11-09T00:00:00+00:00</published>
-    <updated>2026-11-09T00:00:00+00:00</updated>
-    <summary type="text">1、ChatGPT遭大规模集中停用，高价200美元Pro订阅用户也未能幸免此次大规模账号停用事件暴露了AI服务平台在账户风控与用户权益保障之间的失衡。8、未来20万员工将与2000万个AI智能体协同，微软已为其开发专属管理系统纳德拉提出企业未来人机协同的宏大图景，以2000万智能体与20万员工共事类比PC普及，强调AI将重构组织形态；微软已开发智能体开发环境应对管理复杂度，彰显其AI战略的前瞻布局。</summary>
-    <category term="AI Daily"/>
-    <category term="人工智能"/>
-  </entry>
-  <entry>
-    <title>AI日报：Kimi Hosted Agents发布；谷歌发布 Omni 1.2 Flash；淘宝MNN 团队开源 MNN-Pocket-0.3B</title>
-    <link href="https://news.aibase.com/zh/daily/32153"/>
-    <id>fbcdf7e7ddca49eff36024ffec5190ef</id>
-    <published>2026-11-06T00:00:00+00:00</published>
-    <updated>2026-11-06T00:00:00+00:00</updated>
-    <summary type="text">1、月之暗面放大招！但跨平台协同与AI生成内容溯源机制仍需强化，才能遏制黑产复燃。</summary>
-    <category term="AI Daily"/>
-    <category term="人工智能"/>
-  </entry>
-  <entry>
-    <title>AI日报：iOS 27.3 beta正式接入千问；豆包工作首次接入第三方模型；雷军晒小米机器人做家务视频</title>
-    <link href="https://news.aibase.com/zh/daily/32121"/>
-    <id>d1aafcf45fc07ac03ac79e813b777204</id>
-    <published>2026-11-05T00:00:00+00:00</published>
-    <updated>2026-11-05T00:00:00+00:00</updated>
-    <summary type="text">1、iOS27.3beta正式接入阿里千问，替代ChatGPT角色该文报道了苹果iOS27.3beta在中国区将AppleIntelligence的云端大模型由ChatGPT替换为阿里千问，并说明了端云协同机制。8、百度开源2800亿参数文心5.5FlashBase，多项基准测试刷新同尺寸SOTA百度以2800亿总参数/140亿激活的MoE架构开源文心5.5FlashBase，在同尺寸多项基准中刷新SOTA，并围绕效率在注意力、路由、训练目标上实现系统创新，为开发者构建定制化专业模型提供高效底座。</summary>
-    <category term="AI Daily"/>
-    <category term="人工智能"/>
-  </entry>
-  <entry>
-    <title>AI日报：百度发布物理AI世界模型Apollo World；腾讯 Hy4 正式版亮相；阿里云发布AI投研工作台Qovest</title>
-    <link href="https://news.aibase.com/zh/daily/32090"/>
-    <id>033c06850b89b1a854a39f1ad0bdae34</id>
-    <published>2026-11-04T00:00:00+00:00</published>
-    <updated>2026-11-04T00:00:00+00:00</updated>
-    <summary type="text">1、百度首次发布物理AI世界模型ApolloWorld，萝卜快跑近百辆无人车搭载新架构运营百度ApolloWorld将交通参与者建模为自主智能体，单日可虚拟路测约10万公里，用于验证端到端架构安全性，体现L4从实车测试向仿真闭环演进。后续关键是内容持续更新与跨场景规模化复制。</summary>
     <category term="AI Daily"/>
     <category term="人工智能"/>
   </entry>

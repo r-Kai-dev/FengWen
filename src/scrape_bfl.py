@@ -71,26 +71,31 @@ def extract_blog(soup):
 
 def extract_research(soup):
     posts = []
-    for item in soup.find_all("div", class_=lambda c: c and "py-3" in str(c) and "lg:py-7" in str(c) if c else False):
-        title_el = item.find("h3")
+    seen = set()
+    for item in soup.select("a.research-row"):
+        href = item.get("href", "")
+        if not href or href in seen:
+            continue
+        title_el = item.find("h2") or item.find("h3")
         if not title_el:
             continue
         title = title_el.get_text(strip=True)
         if not title:
             continue
+        seen.add(href)
 
         desc_el = item.find("p")
         excerpt = desc_el.get_text(strip=True) if desc_el else None
 
-        date_el = item.find("div", class_=lambda c: c and "tracking-wider" in str(c) if c else False)
-        pub = parse_date(date_el.get_text(strip=True)) if date_el else None
+        time_el = item.find("time")
+        pub = None
+        if time_el:
+            dt = time_el.get("datetime", "")
+            pub = dt if dt else parse_date(time_el.get_text(strip=True))
         if not pub:
             pub = datetime.now(timezone.utc).isoformat()
 
-        link_el = item.find("a", href=re.compile(r"^/research/")) or item.find("a", href=True)
-        href = link_el.get("href", "") if link_el else ""
         url = f"{BASE_URL}{href}" if href.startswith("/") else (href or BASE_URL)
-
         item_id = hashlib.md5(f"bfl_research_{title}_{href}".encode()).hexdigest()
         posts.append(compact({
             "id": item_id, "source": "bfl", "type": "research",

@@ -1,10 +1,10 @@
 """Scrape AlphaSignal news from Next.js RSC payload."""
 
 import hashlib
-import json
 import logging
-import re
 from datetime import datetime, timezone
+
+from bs4 import BeautifulSoup
 
 from utils import (
     FEEDS_DIR, setup_logging, ensure_output_dir,
@@ -18,47 +18,40 @@ BASE_URL = "https://alphasignal.ai"
 
 
 def extract(html):
-    chunks = re.findall(r'self\.__next_f\.push\(\[[0-9]+,\s*"(.*?)"\s*\]\)', html, re.DOTALL)
-    for chunk in chunks:
-        decoded = chunk.encode("utf-8").decode("unicode_escape", errors="replace")
-        if "initialNews" not in decoded:
+    soup = BeautifulSoup(html, "html.parser")
+    entries = []
+    seen = set()
+    for article in soup.find_all("article"):
+        link = article.select_one("a.story-link") or article.find("a", href=True)
+        if not link:
             continue
-        idx = decoded.find("initialNews")
-        json_start = decoded.find("[", idx)
-        if json_start < 0:
+        href = link.get("href", "")
+        if not href or href in seen:
             continue
-        depth, end = 0, json_start
-        for i in range(json_start, len(decoded)):
-            if decoded[i] == "[": depth += 1
-            elif decoded[i] == "]":
-                depth -= 1
-                if depth == 0: end = i + 1; break
-        items = json.loads(decoded[json_start:end])
-        entries = []
-        for item in items:
-            title = item.get("title", "")
-            url = item.get("url", "")
-            subtitle = item.get("subtitle", "")
-            date_str = item.get("publish_time", "")
-            categories = item.get("regular_categories", [])
-            source_name = item.get("name", "")
-            if not title or not url:
-                continue
-            pub = date_str
-            if pub:
-                try:
-                    pub = datetime.fromisoformat(pub.replace("Z", "+00:00")).isoformat()
-                except (ValueError, TypeError):
-                    pass
-            item_id = hashlib.md5(f"alphasignal_news_{url}".encode()).hexdigest()
-            entries.append(compact({
-                "id": item_id, "source": "alphasignal", "type": "news",
-                "title": title, "url": url, "summary": subtitle,
-                "published_date": pub, "categories": categories,
-                "organization": source_name or "AlphaSignal",
-            }))
-        return entries
-    return []
+        title_el = article.find("h2") or link
+        title = title_el.get_text(strip=True)
+        if not title:
+            continue
+        seen.add(href)
+        url = href if href.startswith("http") else f"{BASE_URL}{href}"
+        time_el = article.find("time")
+        pub = time_el.get("datetime") if time_el else None
+        if pub:
+            try:
+                pub = datetime.fromisoformat(pub.replace("Z", "+00:00")).isoformat()
+            except (ValueError, TypeError):
+                pass
+        summary_el = article.find("p", class_=lambda c: c and "words" in str(c)) or article.find("p")
+        summary = summary_el.get_text(strip=True) if summary_el else None
+        source_el = article.find("b")
+        source_name = source_el.get_text(strip=True) if source_el else "AlphaSignal"
+        item_id = hashlib.md5(f"alphasignal_news_{url}".encode()).hexdigest()
+        entries.append(compact({
+            "id": item_id, "source": "alphasignal", "type": "news",
+            "title": title, "url": url, "summary": summary,
+            "published_date": pub, "organization": source_name,
+        }))
+    return entries
 
 
 def main():

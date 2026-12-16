@@ -1,9 +1,10 @@
-"""Scrape Boson AI blog from Next.js RSC payload."""
+"""Scrape Boson AI blog from the server-rendered listing page."""
 
 import hashlib
 import logging
-import re
 from datetime import datetime, timezone
+
+from bs4 import BeautifulSoup
 
 from utils import (
     FEEDS_DIR, setup_logging, ensure_output_dir,
@@ -19,7 +20,10 @@ BASE_URL = "https://www.boson.ai"
 def parse_date(date_str):
     if not date_str:
         return None
-    for fmt in ("%b. %d, %Y", "%B %d, %Y", "%b %d, %Y"):
+    for fmt in (
+        "%Y-%m-%d", "%d %B %Y", "%d %b %Y",
+        "%b. %d, %Y", "%B %d, %Y", "%b %d, %Y",
+    ):
         try:
             return datetime.strptime(date_str.strip(), fmt).replace(tzinfo=timezone.utc).isoformat()
         except ValueError:
@@ -28,31 +32,29 @@ def parse_date(date_str):
 
 
 def extract(html):
-    chunks = re.findall(r'self\.__next_f\.push\(\[[0-9]+,\s*"(.*?)"\s*\]\)', html, re.DOTALL)
-    all_hrefs, all_dates, all_titles = [], [], []
-    for chunk in chunks:
-        decoded = chunk.encode("utf-8").decode("unicode_escape", errors="replace")
-        all_hrefs.extend(re.findall(r'"href":"/blog/([^"]+)"', decoded))
-        all_dates.extend(re.findall(r'"children":"([A-Z][a-z]{2}\.\s*\d{1,2},\s*\d{4})"', decoded))
-        for m in re.finditer(r'"children":"([^"]{15,150}?)"', decoded):
-            text = m.group(1)
-            if not text.startswith(("http", "\\u00a9", "$")) and "className" not in text and "Read More" not in text and "text-boson" not in text and not re.match(r'^[a-f0-9]{20,}$', text) and not text.startswith("Product updates"):
-                all_titles.append(text)
-
+    soup = BeautifulSoup(html, "html.parser")
     posts = []
-    for i, slug in enumerate(all_hrefs):
-        if not slug:
+    seen = set()
+    for a in soup.select('a[href^="/blog/"]'):
+        time_el = a.find("time")
+        if not time_el:
             continue
-        url = f"{BASE_URL}/blog/{slug}"
-        pub = parse_date(all_dates[i]) if i < len(all_dates) else None
-        if not pub:
-            pub = datetime.now(timezone.utc).isoformat()
-        title = all_titles[i] if i < len(all_titles) else slug.replace("-", " ").title()
+        href = a.get("href", "")
+        if not href or href in seen:
+            continue
+        title_el = a.select_one('[class*="title"]') or a.find(["h1", "h2", "h3"])
+        title = title_el.get_text(" ", strip=True) if title_el else ""
+        if not title:
+            continue
+        seen.add(href)
+        slug = href.rstrip("/").split("/")[-1]
+        date_str = time_el.get("datetime") or time_el.get_text(strip=True)
+        pub = parse_date(date_str) or datetime.now(timezone.utc).isoformat()
         item_id = hashlib.md5(f"boson_blog_{slug}".encode()).hexdigest()
         posts.append(compact({
             "id": item_id, "source": "boson", "type": "blog",
-            "title": title, "url": url, "published_date": pub,
-            "organization": "Boson AI",
+            "title": title, "url": f"{BASE_URL}{href}",
+            "published_date": pub, "organization": "Boson AI",
         }))
     return posts
 

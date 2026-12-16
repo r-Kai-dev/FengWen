@@ -32,42 +32,36 @@ def _fetch_deepseek_news(page):
     logging.info("Navigating to %s", BASE_URL)
     page.goto(BASE_URL)
     page.wait_for_timeout(2000)
-    # Click the News sidebar dropdown via JS to avoid Playwright selector
-    # ambiguity between desktop "News" and mobile "Languages" toggle.
-    clicked = page.evaluate('''() => {
-        const links = document.querySelectorAll('a.menu__link--sublist-caret');
-        for (const l of links) {
-            if (l.textContent.trim() === 'News') { l.click(); return true; }
+    # Open the latest news article; its docs sidebar lists the full news archive.
+    href = page.evaluate('''() => {
+        for (const a of document.querySelectorAll('a[href*="/news/news"]')) {
+            const h = a.getAttribute('href') || '';
+            if (/^\\/news\\/news\\d+\\/?$/.test(h)) return h;
         }
-        return false;
+        return null;
     }''')
-    if clicked:
-        logging.info("Clicked News sidebar dropdown")
-        page.wait_for_timeout(1000)
+    if href:
+        target = BASE_URL.rstrip('/') + href
+        logging.info("Opening latest news article: %s", target)
+        page.goto(target)
+        page.wait_for_timeout(1500)
     return page.content()
 
 
 def extract_news(soup):
     items = []
-    news_section = soup.find("a", class_=lambda c: c and "menu__link--sublist-caret" in str(c), string=lambda t: t and "News" in t.strip() if t else False)
-    if not news_section:
-        news_section = soup.find("a", string=lambda t: t and t.strip() == "News" if t else False)
-    if not news_section:
-        return items
-    parent_li = news_section.find_parent("li")
-    if not parent_li:
-        return items
-    news_links = parent_li.select('li a[href^="/news/"]')
-    if not news_links:
-        news_links = soup.select('a[href^="/news/"]')
-    for link in news_links:
+    seen = set()
+    for link in soup.select('a[href^="/news/"]'):
         href = link.get("href", "")
-        text = link.get_text(strip=True)
-        if not text or not href:
-            continue
+        text = link.get_text(" ", strip=True)
         m = re.search(r"(\d{4}/\d{2}/\d{2})$", text)
-        date_str = m.group(1) if m else ""
-        title = text[:-len(date_str)].strip() if date_str else text
+        if not m or href in seen:
+            continue
+        seen.add(href)
+        date_str = m.group(1)
+        title = text[:m.start()].strip()
+        if not title:
+            continue
         pub = parse_date(date_str) or datetime.now(timezone.utc).isoformat()
         url = BASE_URL.rstrip("/") + "/" + href.lstrip("/")
         item_id = hashlib.md5(f"deepseek_news_{title}_{date_str}".encode()).hexdigest()

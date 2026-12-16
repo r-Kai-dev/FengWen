@@ -3,6 +3,7 @@
 import hashlib
 import html as html_mod
 import logging
+import re
 from datetime import datetime, timezone
 
 from bs4 import BeautifulSoup
@@ -28,130 +29,49 @@ def parse_date(date_str):
         return None
 
 
-def extract_featured_articles(soup, all_urls_seen):
-    """Extract featured articles from the two featured sections."""
+def extract_articles(soup):
     entries = []
-
-    # Find the featured articles container — the div that holds all featured sections
-    featured_container = None
-    for h4 in soup.find_all("h4"):
-        if "Featured Articles" in h4.get_text():
-            featured_container = h4.find_parent("div")
-            break
-
-    if not featured_container:
-        logging.warning("Featured Articles container not found")
-        return entries
-
-    # All <a> tags within the featured container that have hrefs
-    for section in featured_container.find_all("section"):
-        for a in section.find_all("a", href=True):
-            href = a.get("href", "")
-            full_url = href if href.startswith("http") else f"{BASE_URL}{href}"
-
-            if full_url in all_urls_seen:
-                continue
-
-            # Title: either <h3> or <p class="foreground-primary ...">
-            title_el = a.find("h3") or a.find("p", class_=lambda c: c and "foreground-primary" in c)
-            if not title_el:
-                continue
-            title = html_mod.unescape(title_el.get_text(strip=True))
-
-            # Category from pill
-            pill = a.find("span", class_=lambda c: c and "pill" in c)
-            cat = pill.get_text(strip=True) if pill else None
-
-            # Date from the font-mono spans — take the first one (or any with date-like format)
-            date_el = a.find("span", class_=lambda c: c and "font-mono" in c)
-            date_str = date_el.get_text(strip=True) if date_el else None
-            pub = parse_date(date_str) or datetime.now(timezone.utc).isoformat()
-
-            item_id = hashlib.md5(f"vals_feat_{title}_{href}".encode()).hexdigest()
-            all_urls_seen.add(full_url)
-
-            entries.append(compact({
-                "id": item_id,
-                "title": title,
-                "url": full_url,
-                "published_date": pub,
-                "categories": [cat] if cat else [],
-                "organization": "Vals AI",
-            }))
-
-    return entries
-
-
-def extract_all_articles(soup, all_urls_seen):
-    """Extract articles from the All Articles list section."""
-    entries = []
-
-    all_section = None
-    for h2 in soup.find_all("h2"):
-        if "All Articles" in h2.get_text():
-            all_section = h2.find_parent("section")
-            break
-
-    if not all_section:
-        logging.warning("All Articles section not found")
-        return entries
-
-    for a in all_section.find_all("a", href=True):
+    seen = set()
+    for a in soup.find_all("a", href=True):
+        classes = " ".join(a.get("class") or [])
+        if "group flex w-full flex-col" not in classes:
+            continue
         href = a.get("href", "")
+        title_el = a.find("h3") or a.find("p", class_=lambda c: c and "foreground-primary" in str(c))
+        if not title_el or not href:
+            continue
+        title = html_mod.unescape(title_el.get_text(" ", strip=True))
+        if not title:
+            continue
+        text = a.get_text(" ", strip=True)
+        m = re.search(r"\b(\d{2}/\d{2}/\d{4})\b", text)
+        if not m:
+            continue
         full_url = href if href.startswith("http") else f"{BASE_URL}{href}"
-
-        if full_url in all_urls_seen:
+        if full_url in seen:
             continue
-
-        # Category from pill
-        pill = a.find("div", class_=lambda c: c and "pill" in c)
-        if not pill:
-            continue
-        cat = pill.get_text(strip=True)
-
-        # Title
-        title_el = a.find("p", class_=lambda c: c and "foreground-primary" in c)
-        if not title_el:
-            continue
-        title = html_mod.unescape(title_el.get_text(strip=True))
-
-        # Author/org badge
-        author_el = a.find("span", class_=lambda c: c and "text-nowrap" in c)
-        author = author_el.get_text(strip=True) if author_el else "Vals AI"
-
-        # Date — the last font-mono span
-        date_els = a.find_all("span", class_=lambda c: c and "font-mono" in c)
-        date_str = date_els[-1].get_text(strip=True) if date_els else None
-        pub = parse_date(date_str) or datetime.now(timezone.utc).isoformat()
-
+        seen.add(full_url)
+        pub = parse_date(m.group(1)) or datetime.now(timezone.utc).isoformat()
         item_id = hashlib.md5(f"vals_article_{title}_{href}".encode()).hexdigest()
-        all_urls_seen.add(full_url)
-
         entries.append(compact({
             "id": item_id,
             "title": title,
             "url": full_url,
             "published_date": pub,
-            "categories": [cat] if cat else [],
-            "organization": author,
+            "organization": "Vals AI",
         }))
-
     return entries
 
 
 def main():
     config = load_feeds_config(ORG_KEY)
     favicon = config.get("favicon")
-    all_urls_seen = set()
 
     for page_key, page in config["pages"].items():
         logging.info("Fetching %s: %s", page["label"], page["url"])
         html = fetch_page(page["url"], impersonate="chrome131")
         soup = BeautifulSoup(html, "html.parser")
-
-        entries = []
-        entries.extend(extract_featured_articles(soup, all_urls_seen))
-        entries.extend(extract_all_articles(soup, all_urls_seen))
+        entries = extract_articles(soup)
 
         if not entries:
             logging.warning("No entries for %s", page_key)

@@ -4,25 +4,155 @@
   <icon>https://fireworks.ai/favicon.ico</icon>
   <link href="https://fireworks.ai/blog"/>
   <id>https://fireworks.ai/blog</id>
-  <updated>2026-10-22T00:00:00+00:00</updated>
+  <updated>2026-12-15T00:00:00+00:00</updated>
   <entry>
-    <title>Heidi trains and deploys NVIDIA Nemotron 3 Ultra on Fireworks</title>
-    <link href="https://fireworks.ai/blog/heidi-trains-and-deploys-nvidia-nemotron-3-ultra-on-fireworks"/>
-    <id>2b988a2026fa5b2725da162f1e199be9</id>
-    <published>2026-10-22T00:00:00+00:00</published>
-    <updated>2026-10-22T00:00:00+00:00</updated>
-    <summary type="text">Heidi post-trained NVIDIA Nemotron 3 Ultra on Fireworks and deploys it on NVIDIA Blackwell. ~54% win rate against the production frontier model with clinicians.</summary>
-    <content type="html">&lt;img src=&quot;https://cdn.sanity.io/images/pv37i0yn/production/ca16777bd118aba1ad63d4446ac16aa32d3ef2a8-3200x1800.png&quot; alt=&quot;Heidi trains and deploys NVIDIA Nemotron 3 Ultra on Fireworks&quot; /&gt;
-&lt;p&gt;Heidi post-trained NVIDIA Nemotron 3 Ultra on Fireworks and deploys it on NVIDIA Blackwell. ~54% win rate against the production frontier model with clinicians.&lt;/p&gt;</content>
+    <title>Stronger protection for API access: IP Allowlist and Workload Identity Federation</title>
+    <link href="https://fireworks.ai/blog/stronger-protection-for-api-access-ip-allowlist-and-workload-identity-federation"/>
+    <id>e9d5aa44ac95cf165ccb941221514511</id>
+    <published>2026-12-15T00:00:00+00:00</published>
+    <updated>2026-12-15T00:00:00+00:00</updated>
+    <summary type="text">This post is part of a continued series on security measures and features at Fireworks. Our customers’ security is our top priority.</summary>
+    <content type="html">&lt;img src=&quot;https://cdn.sanity.io/images/pv37i0yn/horizon/ecc80899adf73f01e5ab3369f4cb1ca0515c494d-2400x1440.png&quot; alt=&quot;Stronger protection for API access: IP Allowlist and Workload Identity Federation&quot; /&gt;
+&lt;p&gt;This post is part of a continued series on security measures and features at Fireworks. Our customers’ security is our top priority.&lt;/p&gt;</content>
   </entry>
   <entry>
-    <title>Muse Spark Open on Fireworks: Meta’s open weights wodel, available on US serverless</title>
+    <title>What Zero Data Retention means at Fireworks</title>
+    <link href="https://fireworks.ai/blog/what-zero-data-retention-means-at-fireworks"/>
+    <id>71f293760a7b837882dd6999e376d6ef</id>
+    <published>2026-12-11T00:00:00+00:00</published>
+    <updated>2026-12-11T00:00:00+00:00</updated>
+    <summary type="text">Zero Data Retention should be a clear commitment. Here is ours: what Fireworks keeps after a request, for how long, and the controls you have.</summary>
+    <content type="html">&lt;img src=&quot;https://cdn.sanity.io/images/pv37i0yn/horizon/8b4ed5218e7ef1c28be9a2af263b2fe856c886be-2400x1440.png&quot; alt=&quot;What Zero Data Retention means at Fireworks&quot; /&gt;
+&lt;p&gt;Zero Data Retention should be a clear commitment. Here is ours: what Fireworks keeps after a request, for how long, and the controls you have.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Hy4 flash keeps pace with closed models on well-specified agent work, at a fraction of the cost</title>
+    <link href="https://fireworks.ai/blog/hy4-flash-keeps-pace-with-closed-models"/>
+    <id>aa56d2fc350c53f030806d78d4c9b0e9</id>
+    <published>2026-12-10T00:00:00+00:00</published>
+    <updated>2026-12-10T00:00:00+00:00</updated>
+    <summary type="text">This study was co-authored with practitioners who built evaluations around their own work: Column Tax, Nimble, Commure, Fleet, HUD, Macroscope, Mercor, Toloka, Novee, Retell AI, and more. We add results from benchmarks from Rogo, Epiq, Sierra, and more, alongside HealthBench Professional and DeepSWE</summary>
+    <content type="html">&lt;img src=&quot;https://cdn.sanity.io/images/pv37i0yn/horizon/c90cf8cc375e4b82862b6c63dfbe946c56d9fd3e-3200x1800.png&quot; alt=&quot;Hy4 flash keeps pace with closed models on well-specified agent work, at a fraction of the cost&quot; /&gt;
+&lt;p&gt;This study was co-authored with practitioners who built evaluations around their own work: Column Tax, Nimble, Commure, Fleet, HUD, Macroscope, Mercor, Toloka, Novee, Retell AI, and more. We add results from benchmarks from Rogo, Epiq, Sierra, and more, alongside HealthBench Professional and DeepSWE v1.1.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Inkling 2 Small: what to target in post-training</title>
+    <link href="https://fireworks.ai/blog/inkling-2-small-what-to-target-in-post-training"/>
+    <id>a8cdc763b1bf804a3671811295d831b8</id>
+    <published>2026-12-10T00:00:00+00:00</published>
+    <updated>2026-12-10T00:00:00+00:00</updated>
+    <summary type="text">Explore Inkling 2 Small’s strengths and potential post-training targets through practitioner-built evaluations. Train it for free on Fireworks through January 7.</summary>
+    <content type="html">&lt;img src=&quot;https://cdn.sanity.io/images/pv37i0yn/horizon/1ed7a088c0ebc95028fe2bb73ff8d542cf978fac-2048x1152.png&quot; alt=&quot;Inkling 2 Small: what to target in post-training&quot; /&gt;
+&lt;p&gt;Explore Inkling 2 Small’s strengths and potential post-training targets through practitioner-built evaluations. Train it for free on Fireworks through January 7.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>No-GPU: Train and serve your own models, pay per token</title>
+    <link href="https://fireworks.ai/blog/no-gpu-train-and-serve-your-own-models"/>
+    <id>e66a5ca3a3afb03949a2ad0c3e929c3a</id>
+    <published>2026-12-09T00:00:00+00:00</published>
+    <updated>2026-12-09T00:00:00+00:00</updated>
+    <summary type="text">Get specialized models into production without thinking about GPUs. Specialized Model Inference lets you test and serve trained adapters on serverless inference, with per-token pricing and no idle serving charge.</summary>
+    <content type="html">&lt;img src=&quot;https://cdn.sanity.io/images/pv37i0yn/horizon/3db97f2ba0ae659b2da45fc246135c8911b5b9c9-2000x1125.webp&quot; alt=&quot;No-GPU: Train and serve your own models, pay per token&quot; /&gt;
+&lt;p&gt;Get specialized models into production without thinking about GPUs. Specialized Model Inference lets you test and serve trained adapters on serverless inference, with per-token pricing and no idle serving charge.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Train Inkling 2 Small and GLM-5.3-Flash for free: Personalize your LLM at scale</title>
+    <link href="https://fireworks.ai/blog/train-inkling-2-small-and-glm-5.3-flash-for-free"/>
+    <id>bf7851bc6130376198b3f6fcf1a2c6dc</id>
+    <published>2026-12-07T00:00:00+00:00</published>
+    <updated>2026-12-07T00:00:00+00:00</updated>
+    <summary type="text">Inkling 2 Small and GLM-5.3-Flash are free to train on Fireworks through January 7. Follow along with our GLM-5.3-Flash experiment using the cookbook and Fireworks training skills for your coding agent.</summary>
+    <content type="html">&lt;img src=&quot;https://cdn.sanity.io/images/pv37i0yn/horizon/a06245afdbe6c93df63b41663b773b343c8c48f5-2400x1260.png&quot; alt=&quot;Train Inkling 2 Small and GLM-5.3-Flash for free: Personalize your LLM at scale&quot; /&gt;
+&lt;p&gt;Inkling 2 Small and GLM-5.3-Flash are free to train on Fireworks through January 7. Follow along with our GLM-5.3-Flash experiment using the cookbook and Fireworks training skills for your coding agent.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Practitioners show where open models are closing the performance gap on real work</title>
+    <link href="https://fireworks.ai/blog/practitioners-show-where-open-models-are-closing-the-performance-gap-on-real-work"/>
+    <id>ba1be63e57295db99e0db28c07b21011</id>
+    <published>2026-12-03T00:00:00+00:00</published>
+    <updated>2026-12-03T00:00:00+00:00</updated>
+    <summary type="text">The Specialized Intelligence Index expands to 134 benchmarks across 20 fields, a one-stop destination for model evals on real work, complete with new ways to compare models, explore the rankings, and track progress over time.</summary>
+    <content type="html">&lt;img src=&quot;https://cdn.sanity.io/images/pv37i0yn/horizon/9e5e089ff8fd27282f12a81d0d4cbf01bbfd7148-2400x1440.png&quot; alt=&quot;Practitioners show where open models are closing the performance gap on real work&quot; /&gt;
+&lt;p&gt;The Specialized Intelligence Index expands to 134 benchmarks across 20 fields, a one-stop destination for model evals on real work, complete with new ways to compare models, explore the rankings, and track progress over time.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>DeepSeek V4.1 Flash 1017 Ultra-fast is now generally available on Fireworks</title>
+    <link href="https://fireworks.ai/blog/ultra-fast-now-generally-available"/>
+    <id>d775c133c40f26c52213af948562785d</id>
+    <published>2026-12-02T00:00:00+00:00</published>
+    <updated>2026-12-02T00:00:00+00:00</updated>
+    <summary type="text">Ultra-fast for DeepSeek V4.1 Flash 1017 is now generally available on Fireworks. Over 1,200 tok/s on the exact same weights, nearly 5x our standard endpoint, tested on real coding-agent work.</summary>
+    <content type="html">&lt;img src=&quot;https://cdn.sanity.io/images/pv37i0yn/horizon/c26a0a619399102bbd78314983ecd75115499bd2-2400x1254.png&quot; alt=&quot;DeepSeek V4.1 Flash 1017 Ultra-fast is now generally available on Fireworks&quot; /&gt;
+&lt;p&gt;Ultra-fast for DeepSeek V4.1 Flash 1017 is now generally available on Fireworks. Over 1,200 tok/s on the exact same weights, nearly 5x our standard endpoint, tested on real coding-agent work.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>The hidden cost of one default AI model</title>
+    <link href="https://fireworks.ai/blog/hidden-cost-of-one-default-ai-model"/>
+    <id>7d71e0ee77e4be8b536a48ba39b3a956</id>
+    <published>2026-11-30T00:00:00+00:00</published>
+    <updated>2026-11-30T00:00:00+00:00</updated>
+    <summary type="text">What could relying on one AI model be costing you? GPT-6 Astra completed the most of 1,259 tasks, yet lower-cost models matched it on 93% of the tasks it solved, and other models completed 42% of the tasks it missed.</summary>
+    <content type="html">&lt;img src=&quot;https://cdn.sanity.io/images/pv37i0yn/horizon/ce8fdb6d041780cc6821b4f688867fb2b3bc83ff-3200x1800.png&quot; alt=&quot;The hidden cost of one default AI model&quot; /&gt;
+&lt;p&gt;What could relying on one AI model be costing you? GPT-6 Astra completed the most of 1,259 tasks, yet lower-cost models matched it on 93% of the tasks it solved, and other models completed 42% of the tasks it missed.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Hy4 flash on Fireworks: Tencent's open model for cost-efficient professional work</title>
+    <link href="https://fireworks.ai/blog/hy4-flash-on-fireworks"/>
+    <id>d31a31a3345ec3462ecf1cd9c73a8eb4</id>
+    <published>2026-11-25T00:00:00+00:00</published>
+    <updated>2026-11-25T00:00:00+00:00</updated>
+    <summary type="text">Hy4 flash, Tencent's open weights model, is now available on Fireworks serverless. It's on the score-cost Pareto frontier for every Specialized Intelligence Index benchmark we ran, and edges out Claude Opus 5.5 on CorporateBench at over 200x less per task.</summary>
+    <content type="html">&lt;img src=&quot;https://cdn.sanity.io/images/pv37i0yn/horizon/f17d89cddc8121fb25eec99646dc89bcae6abad8-1600x900.png&quot; alt=&quot;Hy4 flash on Fireworks: Tencent's open model for cost-efficient professional work&quot; /&gt;
+&lt;p&gt;Hy4 flash, Tencent's open weights model, is now available on Fireworks serverless. It's on the score-cost Pareto frontier for every Specialized Intelligence Index benchmark we ran, and edges out Claude Opus 5.5 on CorporateBench at over 200x less per task.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Should you switch your agents to Kimi K3.1 Pro?</title>
+    <link href="https://fireworks.ai/blog/should-you-switch-your-agents-to-kimi-k3-1-pro"/>
+    <id>e4b3f37df5f4724d96f389b9ca1fa2de</id>
+    <published>2026-11-18T00:00:00+00:00</published>
+    <updated>2026-11-18T00:00:00+00:00</updated>
+    <summary type="text">Kimi K3.1 Pro scores higher than Kimi K3 on 14 of 17 shared benchmarks but regresses on memory creation and contract review. Against Claude Opus 5.5, GPT-6 Astra and GPT-6.1 Sol, the case depends on the workload, and in our routing simulation, pairing it with Opus 5.5 cut model spending by more than</summary>
+    <content type="html">&lt;img src=&quot;https://cdn.sanity.io/images/pv37i0yn/horizon/eb4da59527084554ad29d5ab688d6a71d71ac7ad-1600x900.png&quot; alt=&quot;Should you switch your agents to Kimi K3.1 Pro?&quot; /&gt;
+&lt;p&gt;Kimi K3.1 Pro scores higher than Kimi K3 on 14 of 17 shared benchmarks but regresses on memory creation and contract review. Against Claude Opus 5.5, GPT-6 Astra and GPT-6.1 Sol, the case depends on the workload, and in our routing simulation, pairing it with Opus 5.5 cut model spending by more than half.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>What MiniMax M3.1 Flash reveals about choosing and combining models</title>
+    <link href="https://fireworks.ai/blog/what-minimax-m3-1-flash-reveals-about-choosing-and-combining-models"/>
+    <id>10f26df4009eb8829a5168e817ae21c7</id>
+    <published>2026-11-17T00:00:00+00:00</published>
+    <updated>2026-11-17T00:00:00+00:00</updated>
+    <summary type="text">MiniMax M3.1 Flash’s strongest case is coding, but its value depends on the model you use today. We examine domain benchmarks and simulations to show where switching, retrying or combining models could improve task completion or reduce costs.</summary>
+    <content type="html">&lt;img src=&quot;https://cdn.sanity.io/images/pv37i0yn/horizon/f07f0543da52fdcd7a156ec41ce20aaa7f648e7c-1600x900.png&quot; alt=&quot;What MiniMax M3.1 Flash reveals about choosing and combining models&quot; /&gt;
+&lt;p&gt;MiniMax M3.1 Flash’s strongest case is coding, but its value depends on the model you use today. We examine domain benchmarks and simulations to show where switching, retrying or combining models could improve task completion or reduce costs.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Kimi K3.1 Pro is live on Fireworks</title>
+    <link href="https://fireworks.ai/blog/kimi-k3-1-pro-fireworks"/>
+    <id>03bf263e03b50e49e53346fcb06a251d</id>
+    <published>2026-11-04T00:00:00+00:00</published>
+    <updated>2026-11-04T00:00:00+00:00</updated>
+    <summary type="text">Kimi K3.1 Pro from Moonshot AI is live on Fireworks: more intelligence per dollar, delivered fast. It ranks first of 19 on Sierra’s τ³-Banking in our Specialized Intelligence Index, 8.7 points ahead of Claude Opus 5.5.</summary>
+    <content type="html">&lt;img src=&quot;https://cdn.sanity.io/images/pv37i0yn/horizon/bb3425cf97edeee6c88e61966bb812f976a5e88b-1200x676.png&quot; alt=&quot;Kimi K3.1 Pro is live on Fireworks&quot; /&gt;
+&lt;p&gt;Kimi K3.1 Pro from Moonshot AI is live on Fireworks: more intelligence per dollar, delivered fast. It ranks first of 19 on Sierra’s τ³-Banking in our Specialized Intelligence Index, 8.7 points ahead of Claude Opus 5.5.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Fireworks unveils new products at Forge to help companies build specialized intelligence</title>
+    <link href="https://fireworks.ai/blog/fireworks-unveils-new-products-at-forge-to-help-companies-build-specialized-intelligence"/>
+    <id>46cf436604ef4909da68f7115ca7dac2</id>
+    <published>2026-11-03T00:00:00+00:00</published>
+    <updated>2026-11-03T00:00:00+00:00</updated>
+    <summary type="text">At Forge, Fireworks unveiled new products to help companies build AI around their own expertise, data, and tasks, with faster inference, more model choice, new evaluation and serving capabilities, and greater enterprise control.</summary>
+    <content type="html">&lt;img src=&quot;https://cdn.sanity.io/images/pv37i0yn/horizon/2f7643b534fd6cb6c53165416a9e3b2efc78fe26-1600x900.png&quot; alt=&quot;Fireworks unveils new products at Forge to help companies build specialized intelligence&quot; /&gt;
+&lt;p&gt;At Forge, Fireworks unveiled new products to help companies build AI around their own expertise, data, and tasks, with faster inference, more model choice, new evaluation and serving capabilities, and greater enterprise control.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Muse Spark Open on Fireworks: Meta’s open weights model, available on US serverless</title>
     <link href="https://fireworks.ai/blog/meta-muse-spark-open"/>
-    <id>3ccac16398dc449703b9f570e5265595</id>
+    <id>f54b6eb164cf1c0dfe64fc24f9d54ba5</id>
     <published>2026-10-20T00:00:00+00:00</published>
     <updated>2026-10-20T00:00:00+00:00</updated>
     <summary type="text">Muse Spark Open, an open weights model from Meta, is now available on Fireworks. It ranks first on Vals AI’s leaderboard for Harvey’s Legal Agent Benchmark and beats Claude Opus 5.5 on Rogo’s Big Finance Bench, running on US-only serverless with zero data retention.</summary>
-    <content type="html">&lt;img src=&quot;https://cdn.sanity.io/images/pv37i0yn/production/ce7c3fd6fee91f09efac2a6391bff7e59bcb3c58-1920x1080.png&quot; alt=&quot;Muse Spark Open on Fireworks: Meta’s open weights wodel, available on US serverless&quot; /&gt;
+    <content type="html">&lt;img src=&quot;https://cdn.sanity.io/images/pv37i0yn/horizon/f06cae10f9191c9698bb4c02b3fe9272dd6e5f8d-2400x1440.png&quot; alt=&quot;Muse Spark Open on Fireworks: Meta’s open weights model, available on US serverless&quot; /&gt;
 &lt;p&gt;Muse Spark Open, an open weights model from Meta, is now available on Fireworks. It ranks first on Vals AI’s leaderboard for Harvey’s Legal Agent Benchmark and beats Claude Opus 5.5 on Rogo’s Big Finance Bench, running on US-only serverless with zero data retention.&lt;/p&gt;</content>
   </entry>
   <entry>
@@ -31,9 +161,9 @@
     <id>58e1ba7a5812f903d88deb839f3ed1bc</id>
     <published>2026-10-20T00:00:00+00:00</published>
     <updated>2026-10-20T00:00:00+00:00</updated>
-    <summary type="text">One training pass, better predictions. See how we trained Muse Glimmer to outperform Jev on unseen Kalshi topics, then try the recipe with free SFT through November 30.</summary>
-    <content type="html">&lt;img src=&quot;https://cdn.sanity.io/images/pv37i0yn/production/773a6d38902ebf9ccceeece07ddf0719358b7383-1600x900.png&quot; alt=&quot;Train Muse Glimmer for free: Our recipe for out-betting Jev&quot; /&gt;
-&lt;p&gt;One training pass, better predictions. See how we trained Muse Glimmer to outperform Jev on unseen Kalshi topics, then try the recipe with free SFT through November 30.&lt;/p&gt;</content>
+    <summary type="text">One training pass, better predictions. See how we trained Muse Glimmer to outperform Jev on unseen Kalshi topics, then try the recipe with free SFT, DPO, and RL through December 7.</summary>
+    <content type="html">&lt;img src=&quot;https://cdn.sanity.io/images/pv37i0yn/horizon/046160e9b75e7862d0f8b90c559cf02b9752e61b-2400x1440.png&quot; alt=&quot;Train Muse Glimmer for free: Our recipe for out-betting Jev&quot; /&gt;
+&lt;p&gt;One training pass, better predictions. See how we trained Muse Glimmer to outperform Jev on unseen Kalshi topics, then try the recipe with free SFT, DPO, and RL through December 7.&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>Reinforcement learning: Why alignment of numerics and MoE routing matter</title>
@@ -42,27 +172,17 @@
     <published>2026-09-30T00:00:00+00:00</published>
     <updated>2026-09-30T00:00:00+00:00</updated>
     <summary type="text">Frontier training requires co-optimized training and inference: Fireworks develops and validates the trainer and rollout engine together so teams can scale reinforcement learning with alignment across numerics, kernels, and MoEs.</summary>
-    <content type="html">&lt;img src=&quot;https://cdn.sanity.io/images/pv37i0yn/production/7b339cfc7640fc478883872319bcfcccff9f0f4e-1600x900.png&quot; alt=&quot;Reinforcement learning: Why alignment of numerics and MoE routing matter&quot; /&gt;
+    <content type="html">&lt;img src=&quot;https://cdn.sanity.io/images/pv37i0yn/horizon/60a18b6ed2e443599065ed67b4223dcc4d1807d8-1600x901.png&quot; alt=&quot;Reinforcement learning: Why alignment of numerics and MoE routing matter&quot; /&gt;
 &lt;p&gt;Frontier training requires co-optimized training and inference: Fireworks develops and validates the trainer and rollout engine together so teams can scale reinforcement learning with alignment across numerics, kernels, and MoEs.&lt;/p&gt;</content>
   </entry>
   <entry>
-    <title>Inside Fireworks Multi-region Deployments: One Deployment, Global Scale</title>
+    <title>Inside Fireworks multi-region deployments: One deployment, global scale</title>
     <link href="https://fireworks.ai/blog/multi-region-deployment"/>
-    <id>3703b68747d217bb6a8d8db3f580102b</id>
+    <id>11b154aa12c8ea67ab396bea46b0e5fc</id>
     <published>2026-09-28T00:00:00+00:00</published>
     <updated>2026-09-28T00:00:00+00:00</updated>
-    <summary type="text">Inside Fireworks Multi-region Deployments: One Deployment, Global Scale</summary>
-    <content type="html">&lt;img src=&quot;https://cdn.sanity.io/images/pv37i0yn/production/a514da551cb22a5bbd46130df732108d9ed7abe9-1920x1080.png&quot; alt=&quot;Inside Fireworks Multi-region Deployments: One Deployment, Global Scale&quot; /&gt;</content>
-  </entry>
-  <entry>
-    <title>Introducing FireRouter with Opus</title>
-    <link href="https://fireworks.ai/blog/introducing-firerouter-with-opus"/>
-    <id>9785eee1579f9543c8f61b7608cdf8df</id>
-    <published>2026-09-28T00:00:00+00:00</published>
-    <updated>2026-09-28T00:00:00+00:00</updated>
-    <summary type="text">FireRouter with Opus routes routine turns to open models and keeps Claude Opus 5.5 for the turns that need it. 57% lower cost per session, cache-aware routing.</summary>
-    <content type="html">&lt;img src=&quot;https://cdn.sanity.io/images/pv37i0yn/production/ebbb2eda539457e3d55da072dff138f92a523273-1600x900.png&quot; alt=&quot;Introducing FireRouter with Opus&quot; /&gt;
-&lt;p&gt;FireRouter with Opus routes routine turns to open models and keeps Claude Opus 5.5 for the turns that need it. 57% lower cost per session, cache-aware routing.&lt;/p&gt;</content>
+    <summary type="text">Inside Fireworks multi-region deployments: One deployment, global scale</summary>
+    <content type="html">&lt;img src=&quot;https://cdn.sanity.io/images/pv37i0yn/horizon/ec91e2e9f042560456f4200b232f0d4afa76cd21-1600x901.png&quot; alt=&quot;Inside Fireworks multi-region deployments: One deployment, global scale&quot; /&gt;</content>
   </entry>
   <entry>
     <title>Every byte counts: ARCv3 and the case for cross-region RL</title>
@@ -71,7 +191,7 @@
     <published>2026-09-23T00:00:00+00:00</published>
     <updated>2026-09-23T00:00:00+00:00</updated>
     <summary type="text">Fireworks’ ARCv3 delivers lossless BF16 weight updates nearly 50% smaller than ARCv2, making cross-region reinforcement learning more practical.</summary>
-    <content type="html">&lt;img src=&quot;https://cdn.sanity.io/images/pv37i0yn/production/d2f9aad30ddd0eb83eced35a3e4db9d6bb261a82-1600x900.png&quot; alt=&quot;Every byte counts: ARCv3 and the case for cross-region RL&quot; /&gt;
+    <content type="html">&lt;img src=&quot;https://cdn.sanity.io/images/pv37i0yn/horizon/16dc34fffe57043f702e346408130d0d19bebcbf-1600x901.png&quot; alt=&quot;Every byte counts: ARCv3 and the case for cross-region RL&quot; /&gt;
 &lt;p&gt;Fireworks’ ARCv3 delivers lossless BF16 weight updates nearly 50% smaller than ARCv2, making cross-region reinforcement learning more practical.&lt;/p&gt;</content>
   </entry>
   <entry>
@@ -81,417 +201,295 @@
     <published>2026-09-23T00:00:00+00:00</published>
     <updated>2026-09-23T00:00:00+00:00</updated>
     <summary type="text">Ember-1 is a new specialized model from Fireworks Research that delivers Kimi K3’s quality with 40% fewer tokens. </summary>
-    <content type="html">&lt;img src=&quot;https://cdn.sanity.io/images/pv37i0yn/production/1ae9d150288b660e94ce10c3e6d230f97742f54e-5000x2813.png&quot; alt=&quot;Introducing Ember-1&quot; /&gt;
+    <content type="html">&lt;img src=&quot;https://cdn.sanity.io/images/pv37i0yn/horizon/bb202f910be38678e83aa538cb773dce4d5b066b-1400x788.png&quot; alt=&quot;Introducing Ember-1&quot; /&gt;
 &lt;p&gt;Ember-1 is a new specialized model from Fireworks Research that delivers Kimi K3’s quality with 40% fewer tokens. &lt;/p&gt;</content>
   </entry>
   <entry>
-    <title>Introducing The Specialized Intelligence Index</title>
-    <link href="https://fireworks.ai/blog/introducing-the-specialized-intelligence-index"/>
-    <id>bd1f4a0848481957d54eadc971be6580</id>
+    <title>Introducing the Specialized Intelligence Index</title>
+    <link href="https://fireworks.ai/blog/specialized-intelligence-index-ai-benchmarks"/>
+    <id>db77b0a58d90846e4b46bc33e80f90dd</id>
     <published>2026-09-22T00:00:00+00:00</published>
     <updated>2026-09-22T00:00:00+00:00</updated>
     <summary type="text">Fireworks introduces the Specialized Intelligence Index, a one-stop destination for real-work benchmarks across industries.</summary>
-    <content type="html">&lt;img src=&quot;https://cdn.sanity.io/images/pv37i0yn/production/21dbd3bbf91cc81b500052e6eafc312e7c276333-3200x1800.png&quot; alt=&quot;Introducing The Specialized Intelligence Index&quot; /&gt;
+    <content type="html">&lt;img src=&quot;https://cdn.sanity.io/images/pv37i0yn/horizon/aa412d3f98e9045c362708ff0383355eac1d7092-1200x720.png&quot; alt=&quot;Introducing the Specialized Intelligence Index&quot; /&gt;
 &lt;p&gt;Fireworks introduces the Specialized Intelligence Index, a one-stop destination for real-work benchmarks across industries.&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>The frontier isn’t a model. It’s a router.</title>
-    <link href="https://fireworks.ai/blog/the-frontier-isnt-a-model-its-a-router"/>
-    <id>3d77967b9331e67f8b1e16266b35e9b1</id>
+    <link href="https://fireworks.ai/blog/llm-model-routing-deepswe"/>
+    <id>13f88f6094e0bcb9184b03938935c6a5</id>
     <published>2026-09-21T00:00:00+00:00</published>
     <updated>2026-09-21T00:00:00+00:00</updated>
     <summary type="text">18 models, 113 coding tasks. The best single model gets 74.1% at $6.52. A perfect router gets 97.6% at $1.88.</summary>
-    <content type="html">&lt;img src=&quot;https://cdn.sanity.io/images/pv37i0yn/production/995c9bcc8c8ddb3be4015380119b11e78dd9c516-1600x900.png&quot; alt=&quot;The frontier isn’t a model. It’s a router.&quot; /&gt;
+    <content type="html">&lt;img src=&quot;https://cdn.sanity.io/images/pv37i0yn/horizon/a86f407e323f7089949da90840ce01d70b272cf7-1400x788.png&quot; alt=&quot;The frontier isn’t a model. It’s a router.&quot; /&gt;
 &lt;p&gt;18 models, 113 coding tasks. The best single model gets 74.1% at $6.52. A perfect router gets 97.6% at $1.88.&lt;/p&gt;</content>
   </entry>
   <entry>
-    <title>Phylo brings frontier AI to more scientists with open models on Fireworks</title>
-    <link href="https://fireworks.ai/blog/phylo-brings-frontier-ai-to-more-scientists-with-open-models-on-fireworks"/>
-    <id>5631820bd4f0814ce82d2fd61229294b</id>
-    <published>2026-09-17T00:00:00+00:00</published>
-    <updated>2026-09-17T00:00:00+00:00</updated>
-    <summary type="text">Phylo cut inference cost 60% while doubling users month-on-month, running Biomni Lab's long-horizon biology agents on open models on Fireworks.</summary>
-    <content type="html">&lt;img src=&quot;https://cdn.sanity.io/images/pv37i0yn/production/ad28b63d77cf8d9320b2c469278dcc6624a84006-7680x4320.png&quot; alt=&quot;Phylo brings frontier AI to more scientists with open models on Fireworks&quot; /&gt;
-&lt;p&gt;Phylo cut inference cost 60% while doubling users month-on-month, running Biomni Lab's long-horizon biology agents on open models on Fireworks.&lt;/p&gt;</content>
-  </entry>
-  <entry>
     <title>DeepSeek-V4.1-Flash on Fireworks: Astra-level DeepSWE at 1/15th the cost</title>
-    <link href="https://fireworks.ai/blog/DeepSeek-V4.1-Flash-Astra"/>
-    <id>36e56a05c375d5d918dfbe8d3155cfc6</id>
+    <link href="https://fireworks.ai/blog/deepseek-v4-1-flash-vs-astra-benchmarks"/>
+    <id>7cd31fd9619c721eff749eca1d756190</id>
     <published>2026-09-14T00:00:00+00:00</published>
     <updated>2026-09-14T00:00:00+00:00</updated>
     <summary type="text">DeepSeek-V4.1-Flash hits GPT-6 Astra-level coding accuracy on DeepSWE at $0.43 per task — 15x cheaper. See the full Fireworks benchmark results.</summary>
-    <content type="html">&lt;img src=&quot;https://cdn.sanity.io/images/pv37i0yn/production/8525b92bb52b0ea773f4bd7c93d3a752a732c636-1920x1080.svg&quot; alt=&quot;DeepSeek-V4.1-Flash on Fireworks: Astra-level DeepSWE at 1/15th the cost&quot; /&gt;
+    <content type="html">&lt;img src=&quot;https://cdn.sanity.io/images/pv37i0yn/horizon/7fa03a3aa5abcd21b983877d135ece9902478adb-1600x901.png&quot; alt=&quot;DeepSeek-V4.1-Flash on Fireworks: Astra-level DeepSWE at 1/15th the cost&quot; /&gt;
 &lt;p&gt;DeepSeek-V4.1-Flash hits GPT-6 Astra-level coding accuracy on DeepSWE at $0.43 per task — 15x cheaper. See the full Fireworks benchmark results.&lt;/p&gt;</content>
   </entry>
   <entry>
-    <title>Gen-1 Slides: Opus 5-level decks at a fraction of the cost</title>
-    <link href="https://fireworks.ai/blog/gen-1-slides-opus-5-level-decks-at-a-fraction-of-the-cost"/>
-    <id>5aff531b018386615424a50adab57249</id>
-    <published>2026-09-10T00:00:00+00:00</published>
-    <updated>2026-09-10T00:00:00+00:00</updated>
-    <summary type="text">Genspark partnered with Fireworks Lab to post-train MiniMax M3 into Gen-1 Slides, a model that produces Opus 5-level decks at roughly one-tenth the cost per finished deck. </summary>
-    <content type="html">&lt;img src=&quot;https://cdn.sanity.io/images/pv37i0yn/production/d2bad3f3d6c81b770cde4fe256f9ee2b2b155b72-1600x900.png&quot; alt=&quot;Gen-1 Slides: Opus 5-level decks at a fraction of the cost&quot; /&gt;
-&lt;p&gt;Genspark partnered with Fireworks Lab to post-train MiniMax M3 into Gen-1 Slides, a model that produces Opus 5-level decks at roughly one-tenth the cost per finished deck. &lt;/p&gt;</content>
-  </entry>
-  <entry>
     <title>Making the leap to specialized intelligence</title>
-    <link href="https://fireworks.ai/blog/making-the-leap-to-specialized-intelligence"/>
-    <id>acb2e4f0ec816388827b3257f10f08ea</id>
-    <published>2026-09-10T00:00:00+00:00</published>
-    <updated>2026-09-10T00:00:00+00:00</updated>
+    <link href="https://fireworks.ai/blog/specialized-intelligence-train-your-own-model"/>
+    <id>0edac1091d376bd0b5afdaa813f72d54</id>
+    <published>2026-09-09T00:00:00+00:00</published>
+    <updated>2026-09-09T00:00:00+00:00</updated>
     <summary type="text">The road to building specialized intelligence typically follows four stages from renting the closed frontier to training your own custom models, we walk you through what it takes to get there.</summary>
-    <content type="html">&lt;img src=&quot;https://cdn.sanity.io/images/pv37i0yn/production/8ca016c84dfe98da349b46d99c3fb5e916298e96-1600x900.png&quot; alt=&quot;Making the leap to specialized intelligence&quot; /&gt;
+    <content type="html">&lt;img src=&quot;https://cdn.sanity.io/images/pv37i0yn/horizon/e9fe0e2c3300fd7856f484db3d4607af1bf0a1d2-1600x901.png&quot; alt=&quot;Making the leap to specialized intelligence&quot; /&gt;
 &lt;p&gt;The road to building specialized intelligence typically follows four stages from renting the closed frontier to training your own custom models, we walk you through what it takes to get there.&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>Train past the frontier: Training API now generally available</title>
-    <link href="https://fireworks.ai/blog/train-past-the-frontier-training-api-now-generally-available"/>
-    <id>2c6b3fab666de7fabc76961c0045d038</id>
+    <link href="https://fireworks.ai/blog/training-api-general-availability"/>
+    <id>d262ae637dcdd5632b639ad1b919c0bb</id>
     <published>2026-08-31T00:00:00+00:00</published>
     <updated>2026-08-31T00:00:00+00:00</updated>
-    <summary type="text">Today, Fireworks is announcing the general availability of our Training API and Fireworks Lab, completing three paths designed to help teams build their own specialized intelligence.</summary>
-    <content type="html">&lt;img src=&quot;https://cdn.sanity.io/images/pv37i0yn/production/f5568bf4bd3a16e48c171751dcaa5e323618dea9-1600x900.png&quot; alt=&quot;Train past the frontier: Training API now generally available&quot; /&gt;
-&lt;p&gt;Today, Fireworks is announcing the general availability of our Training API and Fireworks Lab, completing three paths designed to help teams build their own specialized intelligence.&lt;/p&gt;</content>
+    <summary type="text">Today, Fireworks is announcing the general availability of our Training API and Fireworks Labs, completing three paths designed to help teams build their own specialized intelligence.</summary>
+    <content type="html">&lt;img src=&quot;https://cdn.sanity.io/images/pv37i0yn/horizon/0f75f6c8305a7bbdf1302c5697ed7565ab882372-1400x788.png&quot; alt=&quot;Train past the frontier: Training API now generally available&quot; /&gt;
+&lt;p&gt;Today, Fireworks is announcing the general availability of our Training API and Fireworks Labs, completing three paths designed to help teams build their own specialized intelligence.&lt;/p&gt;</content>
   </entry>
   <entry>
-    <title>DeepSeek V4 Pro: Tops SWE-Bench &amp; Cuts Cost per Task by 3x vs. Fable 5</title>
-    <link href="https://fireworks.ai/blog/DeepSeekV4Pro-Fable5"/>
-    <id>fe2db69e38207b6d38426a687e70b688</id>
+    <title>DeepSeek V4 Pro: Tops SWE-Bench &amp; cuts cost per task by 3x vs. Fable 5</title>
+    <link href="https://fireworks.ai/blog/deepseek-v4-pro-vs-fable-5-benchmarks"/>
+    <id>cae0ca452ef45e153c3a276689512ad5</id>
     <published>2026-08-26T01:09:39.750000+00:00</published>
     <updated>2026-08-26T01:09:39.750000+00:00</updated>
-    <summary type="text">DeepSeek V4 Pro: Tops SWE-Bench &amp; Cuts Cost per Task by 3x vs. Fable 5</summary>
-    <content type="html">&lt;img src=&quot;https://cdn.sanity.io/images/pv37i0yn/production/b15943d497068ccdc9fae6b6991d68c6f2e1f553-1920x1080.svg&quot; alt=&quot;DeepSeek V4 Pro: Tops SWE-Bench &amp; Cuts Cost per Task by 3x vs. Fable 5&quot; /&gt;</content>
+    <summary type="text">DeepSeek V4 Pro: Tops SWE-Bench &amp; cuts cost per task by 3x vs. Fable 5</summary>
+    <content type="html">&lt;img src=&quot;https://cdn.sanity.io/images/pv37i0yn/horizon/f47096a0f25bc75aed67f5041e507c7be153ec3a-1600x901.png&quot; alt=&quot;DeepSeek V4 Pro: Tops SWE-Bench &amp; cuts cost per task by 3x vs. Fable 5&quot; /&gt;</content>
   </entry>
   <entry>
-    <title>DeepSeek V4 Pro is Redefining Security Agent Economics</title>
-    <link href="https://fireworks.ai/blog/DeepSeek-V4-Pro-Security"/>
-    <id>6bd1fd0323baa35ef3a3fde973041126</id>
+    <title>DeepSeek V4 Pro is redefining security agent economics</title>
+    <link href="https://fireworks.ai/blog/deepseek-v4-pro-cybergym-security-benchmark"/>
+    <id>04a7ed3d2422b6f59192575a23e95ca2</id>
     <published>2026-08-26T00:42:01.853000+00:00</published>
     <updated>2026-08-26T00:42:01.853000+00:00</updated>
-    <summary type="text">DeepSeek V4 Pro is Redefining Security Agent Economics</summary>
-    <content type="html">&lt;img src=&quot;https://cdn.sanity.io/images/pv37i0yn/production/56a91b9c555658c79f69c6ad01cd14c479955596-1920x1080.svg&quot; alt=&quot;DeepSeek V4 Pro is Redefining Security Agent Economics&quot; /&gt;</content>
+    <summary type="text">DeepSeek V4 Pro is redefining security agent economics</summary>
+    <content type="html">&lt;img src=&quot;https://cdn.sanity.io/images/pv37i0yn/horizon/90d7983e990b6120feb05bc9a24c5080240960ff-1600x901.png&quot; alt=&quot;DeepSeek V4 Pro is redefining security agent economics&quot; /&gt;</content>
   </entry>
   <entry>
-    <title>Post-training Kimi K3 with Harvey for long-horizon legal work</title>
-    <link href="https://fireworks.ai/blog/post-training-kimi-k3-with-harvey-for-long-horizon-legal-work"/>
-    <id>26240d7007ff8ec4e1440b49762db9f8</id>
-    <published>2026-08-26T00:00:00+00:00</published>
-    <updated>2026-08-26T00:00:00+00:00</updated>
-    <summary type="text">Harvey recently announced its first model, Tenet, post-trained in collaboration with Fireworks for long-horizon legal work.</summary>
-    <content type="html">&lt;img src=&quot;https://cdn.sanity.io/images/pv37i0yn/production/03a83820f4a30b93b5a95a5b68ccdf8ce38bc67f-1600x900.png&quot; alt=&quot;Post-training Kimi K3 with Harvey for long-horizon legal work&quot; /&gt;
-&lt;p&gt;Harvey recently announced its first model, Tenet, post-trained in collaboration with Fireworks for long-horizon legal work.&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Can open models carry readable silent signals before they speak? Reproducing J-Lens Readouts on Kimi K3 &amp; Qwen3.5-9B</title>
-    <link href="https://fireworks.ai/blog/J-Lens-Kimi-K3-Qwen"/>
-    <id>3990e533f33fd38fd88d465d8ca8ce98</id>
-    <published>2026-08-12T00:00:00+00:00</published>
-    <updated>2026-08-12T00:00:00+00:00</updated>
-    <summary type="text">Can open models carry readable silent signals before they speak? Reproducing J-Lens Readouts on Kimi K3 &amp; Qwen3.5-9B</summary>
-    <content type="html">&lt;img src=&quot;https://cdn.sanity.io/images/pv37i0yn/production/0c7d947215ecf5c5fcead461b26492c437bcb046-1920x1080.svg&quot; alt=&quot;Can open models carry readable silent signals before they speak? Reproducing J-Lens Readouts on Kimi K3 &amp; Qwen3.5-9B&quot; /&gt;</content>
-  </entry>
-  <entry>
-    <title>Muse Glimmer from Meta on Fireworks: Ideal for your Always-On Agents</title>
-    <link href="https://fireworks.ai/blog/meta-muse-glimmer"/>
-    <id>b834c1663fe20e5ded00adb12adee35f</id>
+    <title>Muse Glimmer from Meta on Fireworks: Ideal for your always-on agents</title>
+    <link href="https://fireworks.ai/blog/meta-muse-glimmer-30b"/>
+    <id>967c809b150b2924af88ba1e395d6803</id>
     <published>2026-08-10T00:00:00+00:00</published>
     <updated>2026-08-10T00:00:00+00:00</updated>
-    <summary type="text">Muse Glimmer from Meta on Fireworks: Ideal for your Always-On Agents</summary>
-    <content type="html">&lt;img src=&quot;https://cdn.sanity.io/images/pv37i0yn/production/7bd2e37fc80e973a06d3012136e6c4dc72771ad1-1906x958.png&quot; alt=&quot;Muse Glimmer from Meta on Fireworks: Ideal for your Always-On Agents&quot; /&gt;</content>
+    <summary type="text">Muse Glimmer from Meta on Fireworks: Ideal for your always-on agents</summary>
+    <content type="html">&lt;img src=&quot;https://cdn.sanity.io/images/pv37i0yn/horizon/402a2db5da2e38c399ebc3bad9e125a17df1439a-1400x788.png&quot; alt=&quot;Muse Glimmer from Meta on Fireworks: Ideal for your always-on agents&quot; /&gt;</content>
   </entry>
   <entry>
     <title>Your AI performance stack is Fireworks + Voyage AI</title>
-    <link href="https://fireworks.ai/blog/voyage-ai-models-now-on-fireworks"/>
-    <id>394a9303a778ab28e1c72815e5a55722</id>
+    <link href="https://fireworks.ai/blog/voyage-ai-embedding-reranking-models"/>
+    <id>520b7644be71b33545c50340e3c7ec2f</id>
     <published>2026-08-05T00:00:00+00:00</published>
     <updated>2026-08-05T00:00:00+00:00</updated>
     <summary type="text">Fireworks is the first and only dedicated inference platform Voyage AI by MongoDB has partnered with. The full Voyage lineup now runs natively on Fireworks: the Voyage 4 family, voyage-multimodal-3.5, and rerank-2.5. </summary>
-    <content type="html">&lt;img src=&quot;https://cdn.sanity.io/images/pv37i0yn/production/dc75af34ca05ad26381f8ea2bd014dbcb76365df-1600x900.png&quot; alt=&quot;Your AI performance stack is Fireworks + Voyage AI&quot; /&gt;
+    <content type="html">&lt;img src=&quot;https://cdn.sanity.io/images/pv37i0yn/horizon/78950e4d1bb67e69badaa0cbb1cddb34bfe8e505-1400x788.png&quot; alt=&quot;Your AI performance stack is Fireworks + Voyage AI&quot; /&gt;
 &lt;p&gt;Fireworks is the first and only dedicated inference platform Voyage AI by MongoDB has partnered with. The full Voyage lineup now runs natively on Fireworks: the Voyage 4 family, voyage-multimodal-3.5, and rerank-2.5. &lt;/p&gt;</content>
   </entry>
   <entry>
-    <title>Three Tests to Run Before You Switch from LoRA to FullFT</title>
-    <link href="https://fireworks.ai/blog/three-tests-to-run-before-you-switch-from-LoRa-to-FullFT"/>
-    <id>6506cd951e58f47ad0d27c5b60af1364</id>
-    <published>2026-07-30T00:00:00+00:00</published>
-    <updated>2026-07-30T00:00:00+00:00</updated>
-    <summary type="text">When Full Fine-Tuning beats LoRA, the adapter may not be the problem. Controlled experiments on Qwen3.5-9B show how data coverage, optimization, and rank can create or close the gap.</summary>
-    <content type="html">&lt;img src=&quot;https://cdn.sanity.io/images/pv37i0yn/production/5efe7534f461f1700c078d38855737c55ebb21f3-1280x768.gif&quot; alt=&quot;Three Tests to Run Before You Switch from LoRA to FullFT&quot; /&gt;
-&lt;p&gt;When Full Fine-Tuning beats LoRA, the adapter may not be the problem. Controlled experiments on Qwen3.5-9B show how data coverage, optimization, and rank can create or close the gap.&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Fine-Tune Your Own Embedding Model for the Price of a Coffee</title>
-    <link href="https://fireworks.ai/blog/fine-tuning-your-own-embeddings-model"/>
-    <id>622ff4742e6ee8cccc04480830c38049</id>
+    <title>Fine-tune your own embedding model for the price of a coffee</title>
+    <link href="https://fireworks.ai/blog/fine-tune-embedding-model"/>
+    <id>2926822540334498a486e9f0f5829426</id>
     <published>2026-07-29T00:34:47.557000+00:00</published>
     <updated>2026-07-29T00:34:47.557000+00:00</updated>
     <summary type="text">How do you get the best possible embeddings for your domain?</summary>
-    <content type="html">&lt;img src=&quot;https://cdn.sanity.io/images/pv37i0yn/production/8dd35b922c42b725539fe6edef8c73ace6567769-1200x675.png&quot; alt=&quot;Fine-Tune Your Own Embedding Model for the Price of a Coffee&quot; /&gt;
+    <content type="html">&lt;img src=&quot;https://cdn.sanity.io/images/pv37i0yn/horizon/192b9187605fdc39566ce87be561c8b40a7104a9-1400x788.png&quot; alt=&quot;Fine-tune your own embedding model for the price of a coffee&quot; /&gt;
 &lt;p&gt;How do you get the best possible embeddings for your domain?&lt;/p&gt;</content>
   </entry>
   <entry>
-    <title>Kimi K3 on Fireworks: Frontier Intelligence You Can Own</title>
-    <link href="https://fireworks.ai/blog/kimik3-on-fireworks"/>
-    <id>b2713466c2cc2762ff0c3df502e6ebe1</id>
+    <title>Kimi K3 on Fireworks: frontier intelligence you can own</title>
+    <link href="https://fireworks.ai/blog/kimi-k3-fireworks"/>
+    <id>855784f71a1e379cdb9012041ebd81a2</id>
     <published>2026-07-27T00:00:00+00:00</published>
     <updated>2026-07-27T00:00:00+00:00</updated>
-    <summary type="text">Kimi K3 on Fireworks: Frontier Intelligence You Can Own</summary>
-    <content type="html">&lt;img src=&quot;https://cdn.sanity.io/images/pv37i0yn/production/dd923d87b1fa31370803bc7ff8598918dac51d66-1920x1080.svg&quot; alt=&quot;Kimi K3 on Fireworks: Frontier Intelligence You Can Own&quot; /&gt;</content>
+    <summary type="text">Kimi K3 on Fireworks: frontier intelligence you can own</summary>
+    <content type="html">&lt;img src=&quot;https://cdn.sanity.io/images/pv37i0yn/horizon/b75c85e2102fa268c452cbb98d7257b273f271c5-1400x788.png&quot; alt=&quot;Kimi K3 on Fireworks: frontier intelligence you can own&quot; /&gt;</content>
   </entry>
   <entry>
-    <title>Fireworks Nexus: Drop-in Open Frontier Intelligence for Teams with Budgets</title>
-    <link href="https://fireworks.ai/blog/fireworks-nexus"/>
-    <id>4bb1688d1035326fe132f41cf3f09541</id>
+    <title>Fireworks Nexus: Drop-in open frontier intelligence for teams with budgets</title>
+    <link href="https://fireworks.ai/blog/fireworks-nexus-open-model-routing"/>
+    <id>19ea94d7a9ba0bc2bed96a6d78e8556a</id>
     <published>2026-07-26T00:00:00+00:00</published>
     <updated>2026-07-26T00:00:00+00:00</updated>
-    <summary type="text">Fireworks Nexus: Drop-in Open Frontier Intelligence for Teams with Budgets</summary>
-    <content type="html">&lt;img src=&quot;https://cdn.sanity.io/images/pv37i0yn/production/7e6006cd11e76534949db70e36936073c6268f55-1600x900.png&quot; alt=&quot;Fireworks Nexus: Drop-in Open Frontier Intelligence for Teams with Budgets&quot; /&gt;</content>
+    <summary type="text">Fireworks Nexus: Drop-in open frontier intelligence for teams with budgets</summary>
+    <content type="html">&lt;img src=&quot;https://cdn.sanity.io/images/pv37i0yn/horizon/186ad76e34576b6cf858e325f726425382351960-1400x788.png&quot; alt=&quot;Fireworks Nexus: Drop-in open frontier intelligence for teams with budgets&quot; /&gt;</content>
   </entry>
   <entry>
-    <title>Make Kimi K3 Yours: LoRA Training on Fireworks</title>
-    <link href="https://fireworks.ai/blog/K3-LoRA-Training"/>
-    <id>12a9b15674e45258188bdb920607dcbb</id>
+    <title>Make Kimi K3 yours: LoRA training on Fireworks</title>
+    <link href="https://fireworks.ai/blog/kimi-k3-lora-fine-tuning"/>
+    <id>5effdbe4974373ad4135ed14d18f256d</id>
     <published>2026-07-26T00:00:00+00:00</published>
     <updated>2026-07-26T00:00:00+00:00</updated>
-    <summary type="text">Make Kimi K3 Yours: LoRA Training on Fireworks</summary>
-    <content type="html">&lt;img src=&quot;https://cdn.sanity.io/images/pv37i0yn/production/a6b0a9744d1e36de3af08c777723e6aee1c87ee9-1920x1080.svg&quot; alt=&quot;Make Kimi K3 Yours: LoRA Training on Fireworks&quot; /&gt;</content>
-  </entry>
-  <entry>
-    <title>Trilogy’s Playbook for Open-Weight Cybersecurity with Kimi K3</title>
-    <link href="https://fireworks.ai/blog/trilogy-coe-playbook-for-cybersecurity"/>
-    <id>0d43328d2ebe47766062bf3db21b7b03</id>
-    <published>2026-07-26T00:00:00+00:00</published>
-    <updated>2026-07-26T00:00:00+00:00</updated>
-    <summary type="text">Trilogy’s new AI Cybersecurity Playbook centers on Kimi K3, leveraging open weights to ensure defenders have reliable, high-volume inference options. By moving beyond closed models, organizations gain the deployment flexibility—from managed endpoints to dedicated capacity—needed to scale security wo</summary>
-    <content type="html">&lt;img src=&quot;https://cdn.sanity.io/images/pv37i0yn/production/79c2a427bfc4edaaf705e224f2bd88b7ad58caaf-1672x941.png&quot; alt=&quot;Trilogy’s Playbook for Open-Weight Cybersecurity with Kimi K3&quot; /&gt;
-&lt;p&gt;Trilogy’s new AI Cybersecurity Playbook centers on Kimi K3, leveraging open weights to ensure defenders have reliable, high-volume inference options. By moving beyond closed models, organizations gain the deployment flexibility—from managed endpoints to dedicated capacity—needed to scale security workflows like repository auditing and alert triage. This approach keeps infrastructure under engineering control while integrating powerful model reasoning directly into the defensive stack.&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Kimi K3 is competitive with Fable; Kimi K3 + Fable is SoTA.</title>
-    <link href="https://fireworks.ai/blog/kimik3-fable"/>
-    <id>018f6383adf760dbab3eb791e268b201</id>
-    <published>2026-07-21T00:00:00+00:00</published>
-    <updated>2026-07-21T00:00:00+00:00</updated>
-    <summary type="text">We ran both Kimi K3 and Fable 5 through ~1,000 agentic benchmark tasks. They tie on the overall top-line numbers, but specialize beneath the surface. K3 outperforms terminal and dev tooling, while Fable leads on web and multi-language tasks. Most importantly, we demonstrate that efficient routing be</summary>
-    <content type="html">&lt;img src=&quot;https://cdn.sanity.io/images/pv37i0yn/production/62f42e6fbde4f1510ca55283cae480522622dbae-2048x1152.png&quot; alt=&quot;Kimi K3 is competitive with Fable; Kimi K3 + Fable is SoTA.&quot; /&gt;
-&lt;p&gt;We ran both Kimi K3 and Fable 5 through ~1,000 agentic benchmark tasks. They tie on the overall top-line numbers, but specialize beneath the surface. K3 outperforms terminal and dev tooling, while Fable leads on web and multi-language tasks. Most importantly, we demonstrate that efficient routing between them improves overall accuracy and dramatically reducing token spend.&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Heidi x Fireworks: Bridging the Gap in Frontier Model Performance</title>
-    <link href="https://fireworks.ai/blog/Heidi-Health"/>
-    <id>eb89d5b4cd9b0cbe7d6a2eb76d94daa1</id>
-    <published>2026-07-20T00:00:00+00:00</published>
-    <updated>2026-07-20T00:00:00+00:00</updated>
-    <summary type="text">Heidi, a leader in ambient AI scribe technology, has partnered with Fireworks to achieve and surpass the quality of proprietary frontier models, delivering faster, more reliable, and cost-effective AI solutions for clinicians.</summary>
-    <content type="html">&lt;img src=&quot;https://cdn.sanity.io/images/pv37i0yn/production/4325ad7a032470ebe7952933531167732917ecae-1600x900.png&quot; alt=&quot;Heidi x Fireworks: Bridging the Gap in Frontier Model Performance&quot; /&gt;
-&lt;p&gt;Heidi, a leader in ambient AI scribe technology, has partnered with Fireworks to achieve and surpass the quality of proprietary frontier models, delivering faster, more reliable, and cost-effective AI solutions for clinicians.&lt;/p&gt;</content>
+    <summary type="text">Make Kimi K3 yours: LoRA training on Fireworks</summary>
+    <content type="html">&lt;img src=&quot;https://cdn.sanity.io/images/pv37i0yn/horizon/4fcba5f9cb691c356b8fdf82c0d628bde0c42361-1400x788.png&quot; alt=&quot;Make Kimi K3 yours: LoRA training on Fireworks&quot; /&gt;</content>
   </entry>
   <entry>
     <title>Announcing our Series D and $1B ARR</title>
-    <link href="https://fireworks.ai/blog/series-d-announcement"/>
-    <id>d55c198393e6d1a654483de8c0b7e126</id>
+    <link href="https://fireworks.ai/blog/fireworks-series-d-funding"/>
+    <id>f1a58153f8f8f3f8a5c6a46e9e831933</id>
     <published>2026-07-15T00:00:00+00:00</published>
     <updated>2026-07-15T00:00:00+00:00</updated>
     <summary type="text">Today, Fireworks announced a $1.505 billion Series D at a $17.5 billion valuation, led by Atreides Management, Index Ventures, and TCV, with participation from Evantic Capital, Lightspeed Venture Partners, Nvidia, 20VC, Bessemer Venture Partners, Menlo Ventures, and others.</summary>
-    <content type="html">&lt;img src=&quot;https://cdn.sanity.io/images/pv37i0yn/production/62785a5b9954d2dd1e18747549cc7e48367ca87f-1600x900.png&quot; alt=&quot;Announcing our Series D and $1B ARR&quot; /&gt;
+    <content type="html">&lt;img src=&quot;https://cdn.sanity.io/images/pv37i0yn/horizon/a194d46c618f00fde6edf97cf2021f79436af93e-1400x788.png&quot; alt=&quot;Announcing our Series D and $1B ARR&quot; /&gt;
 &lt;p&gt;Today, Fireworks announced a $1.505 billion Series D at a $17.5 billion valuation, led by Atreides Management, Index Ventures, and TCV, with participation from Evantic Capital, Lightspeed Venture Partners, Nvidia, 20VC, Bessemer Venture Partners, Menlo Ventures, and others.&lt;/p&gt;</content>
   </entry>
   <entry>
-    <title>Optimizing MiniMax M3 Sparse Attention on NVIDIA Blackwell</title>
-    <link href="https://fireworks.ai/blog/kernel-optimization-for-minimax-m3-on-nvidia-blackwell"/>
-    <id>6f2578a7daae585965290ad743a617a9</id>
-    <published>2026-07-10T00:00:00+00:00</published>
-    <updated>2026-07-10T00:00:00+00:00</updated>
-    <summary type="text">Sparse attention should be cheaper than dense, but M3's data-dependent block selection usually eats the savings. The Fireworks Performance team wrote a KV-stationary kernel for NVIDIA Blackwell that loads each selected KV block once and keeps tensor cores at full 128×128 tiles: ~980 TFLOP/s, 1.9–2.4</summary>
-    <content type="html">&lt;img src=&quot;https://cdn.sanity.io/images/pv37i0yn/production/6803f5fb5e199449992f25717354894b865af6b8-1672x941.png&quot; alt=&quot;Optimizing MiniMax M3 Sparse Attention on NVIDIA Blackwell&quot; /&gt;
-&lt;p&gt;Sparse attention should be cheaper than dense, but M3's data-dependent block selection usually eats the savings. The Fireworks Performance team wrote a KV-stationary kernel for NVIDIA Blackwell that loads each selected KV block once and keeps tensor cores at full 128×128 tiles: ~980 TFLOP/s, 1.9–2.4× a query-stationary baseline and ~1.6× open-source MSA.&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>How Gumloop Scaled Open-Weight Model Usage 7x in 3 Weeks with Fireworks</title>
-    <link href="https://fireworks.ai/blog/gumloop"/>
-    <id>2d9265f7ec0595940bf57a01ec4bec75</id>
-    <published>2026-07-09T15:47:30.659000+00:00</published>
-    <updated>2026-07-09T15:47:30.659000+00:00</updated>
-    <summary type="text">Gumloop scaled its open-weight model usage 7x in three weeks by partnering with Fireworks. By optimizing its agent harness and switching to models like GLM-5.2, Gumloop achieved up to 72% cost savings while maintaining production-level quality and reliability, proving that open-weight models are now</summary>
-    <content type="html">&lt;img src=&quot;https://cdn.sanity.io/images/pv37i0yn/production/f8dd5147ca6bbc74204a20241bbbf05975d89bf9-1600x900.png&quot; alt=&quot;How Gumloop Scaled Open-Weight Model Usage 7x in 3 Weeks with Fireworks&quot; /&gt;
-&lt;p&gt;Gumloop scaled its open-weight model usage 7x in three weeks by partnering with Fireworks. By optimizing its agent harness and switching to models like GLM-5.2, Gumloop achieved up to 72% cost savings while maintaining production-level quality and reliability, proving that open-weight models are now viable for complex, real-world AI workloads.&lt;/p&gt;</content>
-  </entry>
-  <entry>
     <title>Open, frontier, and yours: LangChain Deep Agents on NVIDIA Nemotron 3 Ultra, running on Fireworks</title>
-    <link href="https://fireworks.ai/blog/Open-frontier-and-yours-LangChain-Deep-Agents-on-NVIDIA"/>
-    <id>39b144f04547db5d1439b3fcacc0520f</id>
+    <link href="https://fireworks.ai/blog/langchain-deep-agents-nvidia-nemotron-3-ultra"/>
+    <id>b8b8f053335b242c25f2cee9150eeba8</id>
     <published>2026-07-09T00:00:00+00:00</published>
     <updated>2026-07-09T00:00:00+00:00</updated>
     <summary type="text">What’s New? LangChain has tuned its Deep Agents harness for NVIDIA Nemotron 3 Ultra, achieving benchmark-leading agent performance among open models at 10x lower cost of closed alternatives. That tuned harness ships inside Langchain Deep Agents, and Nemotron 3 Ultra runs on Fireworks with day-zero s</summary>
-    <content type="html">&lt;img src=&quot;https://cdn.sanity.io/images/pv37i0yn/production/94688d12b69c935422616e679977dc07435a0bdc-1600x900.png&quot; alt=&quot;Open, frontier, and yours: LangChain Deep Agents on NVIDIA Nemotron 3 Ultra, running on Fireworks&quot; /&gt;
+    <content type="html">&lt;img src=&quot;https://cdn.sanity.io/images/pv37i0yn/horizon/43ea1146686cf24ca9828bf707c8fca2d7653453-1400x788.png&quot; alt=&quot;Open, frontier, and yours: LangChain Deep Agents on NVIDIA Nemotron 3 Ultra, running on Fireworks&quot; /&gt;
 &lt;p&gt;What’s New? LangChain has tuned its Deep Agents harness for NVIDIA Nemotron 3 Ultra, achieving benchmark-leading agent performance among open models at 10x lower cost of closed alternatives. That tuned harness ships inside Langchain Deep Agents, and Nemotron 3 Ultra runs on Fireworks with day-zero support.&lt;/p&gt;</content>
   </entry>
   <entry>
-    <title>Best Open Source LLMs in 2026</title>
+    <title>Best open source LLMs in 2026</title>
     <link href="https://fireworks.ai/blog/best-open-source-llms"/>
-    <id>6a184991b79a47e1cbcd753ec007641e</id>
+    <id>8c51c93b41d71902c62711050dd2249d</id>
     <published>2026-07-08T00:00:00+00:00</published>
     <updated>2026-07-08T00:00:00+00:00</updated>
     <summary type="text">Open-source LLMs are moving fast in 2026, with new releases closing the gap to frontier performance at a fraction of the cost. This recently refreshed article compares nine leading models across reasoning, coding, multimodality, long context, and licensing. We highlight benchmark leaders like Kimi K</summary>
-    <content type="html">&lt;img src=&quot;https://cdn.sanity.io/images/pv37i0yn/production/9557e447af01a9b49c5ea1393ee212c8bc0d2396-1600x900.png&quot; alt=&quot;Best Open Source LLMs in 2026&quot; /&gt;
+    <content type="html">&lt;img src=&quot;https://cdn.sanity.io/images/pv37i0yn/horizon/d283e2604238f8bf76e88f5429a3d7dff080942a-1400x788.png&quot; alt=&quot;Best open source LLMs in 2026&quot; /&gt;
 &lt;p&gt;Open-source LLMs are moving fast in 2026, with new releases closing the gap to frontier performance at a fraction of the cost. This recently refreshed article compares nine leading models across reasoning, coding, multimodality, long context, and licensing. We highlight benchmark leaders like Kimi K3 and Fireworks-available standouts like GLM 5.2, plus practical guidance for picking the right route.&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>Using GLM 5.2 Fast to deliver one engineer-month in just four days and $218 of tokens</title>
-    <link href="https://fireworks.ai/blog/glm5p2-fast-an-engineering-productivity-story"/>
-    <id>f115d35cb57a7935b2cb19987edd76eb</id>
+    <link href="https://fireworks.ai/blog/glm-5-2-fast-engineering-productivity"/>
+    <id>2e692dcd6dd6d82056a21bd5f95f20f0</id>
     <published>2026-07-07T00:00:00+00:00</published>
     <updated>2026-07-07T00:00:00+00:00</updated>
     <summary type="text">I scoped this GPU capacity management feature at a full engineer-month. On GLM 5.2 Fast through FireConnect and Claude Code, it took four days and $218: four PRs, ~3,000 lines, 34 tests passing, CI green. Here's the workflow, and why fast open models are quietly changing how senior engineers work.</summary>
-    <content type="html">&lt;img src=&quot;https://cdn.sanity.io/images/pv37i0yn/production/464f2580f0af09af532f2445f68e79fe445da572-1672x941.png&quot; alt=&quot;Using GLM 5.2 Fast to deliver one engineer-month in just four days and $218 of tokens&quot; /&gt;
+    <content type="html">&lt;img src=&quot;https://cdn.sanity.io/images/pv37i0yn/horizon/178d15ca766c0b8c35c018376dbbd0a441ea529e-1400x788.png&quot; alt=&quot;Using GLM 5.2 Fast to deliver one engineer-month in just four days and $218 of tokens&quot; /&gt;
 &lt;p&gt;I scoped this GPU capacity management feature at a full engineer-month. On GLM 5.2 Fast through FireConnect and Claude Code, it took four days and $218: four PRs, ~3,000 lines, 34 tests passing, CI green. Here's the workflow, and why fast open models are quietly changing how senior engineers work.&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>GLM 5.2 Fast is live on Fireworks</title>
-    <link href="https://fireworks.ai/blog/glm-5p2-fast"/>
-    <id>8d5b0eabab35947cd96c832af3b05072</id>
+    <link href="https://fireworks.ai/blog/glm-5-2-fast-inference"/>
+    <id>5fdce624a1b7c0da1ee97a55286ea51e</id>
     <published>2026-06-30T00:00:00+00:00</published>
     <updated>2026-06-30T00:00:00+00:00</updated>
     <summary type="text">GLM 5.2 Fast is live on Fireworks today. Across multiple 3rd party benchmarks, Fireworks consistently delivers the fastest throughput among all API inference providers. ~2x our own Standard path, on shared serverless endpoint, available for everyone, with no reserved GPUs.</summary>
-    <content type="html">&lt;img src=&quot;https://cdn.sanity.io/images/pv37i0yn/production/052adc94966ba1e17fe62ff4f70bcc383fa06d02-2295x1083.png&quot; alt=&quot;GLM 5.2 Fast is live on Fireworks&quot; /&gt;
+    <content type="html">&lt;img src=&quot;https://cdn.sanity.io/images/pv37i0yn/horizon/475e072e54cbae371ead5e55e461d9cf07fe6a86-1400x788.png&quot; alt=&quot;GLM 5.2 Fast is live on Fireworks&quot; /&gt;
 &lt;p&gt;GLM 5.2 Fast is live on Fireworks today. Across multiple 3rd party benchmarks, Fireworks consistently delivers the fastest throughput among all API inference providers. ~2x our own Standard path, on shared serverless endpoint, available for everyone, with no reserved GPUs.&lt;/p&gt;</content>
   </entry>
   <entry>
-    <title>Cursor Composer 2 + Fireworks</title>
-    <link href="https://fireworks.ai/blog/Cursor-Composer-2"/>
-    <id>8f9403a7690d999f364d03c95fced37e</id>
-    <published>2026-06-26T00:00:00+00:00</published>
-    <updated>2026-06-26T00:00:00+00:00</updated>
-    <summary type="text">Cursor built a coding model optimized for software engineering by combining continual pre-training, reinforcement learning, and production feedback.</summary>
-    <content type="html">&lt;img src=&quot;https://cdn.sanity.io/images/pv37i0yn/production/221830e7e8be2cebabe225c6f982170d20cb65d1-1600x900.png&quot; alt=&quot;Cursor Composer 2 + Fireworks&quot; /&gt;
-&lt;p&gt;Cursor built a coding model optimized for software engineering by combining continual pre-training, reinforcement learning, and production feedback.&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>How Factory Grew Open Model Usage 2-3x in Six Months on Fireworks</title>
-    <link href="https://fireworks.ai/blog/Factory"/>
-    <id>2160eb39020039ae1f55f7a52f7231be</id>
-    <published>2026-06-26T00:00:00+00:00</published>
-    <updated>2026-06-26T00:00:00+00:00</updated>
-    <summary type="text">Factory is proving that agentic software development only works at scale when teams can swap models instantly without breaking production. By standardizing on Fireworks for day-zero open model access and consistent performance, they cut costs to 6–20% of frontier levels while keeping their “Droids” </summary>
-    <content type="html">&lt;img src=&quot;https://cdn.sanity.io/images/pv37i0yn/production/683e232562d65925a892a2e16108b45223fb9640-1600x900.png&quot; alt=&quot;How Factory Grew Open Model Usage 2-3x in Six Months on Fireworks&quot; /&gt;
-&lt;p&gt;Factory is proving that agentic software development only works at scale when teams can swap models instantly without breaking production. By standardizing on Fireworks for day-zero open model access and consistent performance, they cut costs to 6–20% of frontier levels while keeping their “Droids” reliable as new models ship&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Frontier AI at a fraction of the cost: open-source workers with a closed-source advisor</title>
-    <link href="https://fireworks.ai/blog/frontier-open-source-worker-with-closed-source-advisor"/>
-    <id>f5974a8328264f020e1a756b3d85dd90</id>
-    <published>2026-06-24T00:00:00+00:00</published>
-    <updated>2026-06-24T00:00:00+00:00</updated>
-    <summary type="text">This latest research memo introduces a &quot;worker-advisor&quot; architecture that pairs efficient open-source models with a single, skeptical &quot;frontier&quot; advisor. The simple setup consistently beats a closed-source only model across coding, terminal, and legal tasks, at a fraction of the cost. Explore the de</summary>
-    <content type="html">&lt;img src=&quot;https://cdn.sanity.io/images/pv37i0yn/production/b6a13cfc8a6eae2a643af73c962772c3d490b206-1672x941.png&quot; alt=&quot;Frontier AI at a fraction of the cost: open-source workers with a closed-source advisor&quot; /&gt;
-&lt;p&gt;This latest research memo introduces a &quot;worker-advisor&quot; architecture that pairs efficient open-source models with a single, skeptical &quot;frontier&quot; advisor. The simple setup consistently beats a closed-source only model across coding, terminal, and legal tasks, at a fraction of the cost. Explore the details by checking out our open-source cookbook today.
-&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Frontier-lab Training Infrastructure, Available Now as a Managed Service for GLM 5.2</title>
-    <link href="https://fireworks.ai/blog/frontier-lab-training-infrastructure-as-a-service"/>
-    <id>4722b2bbce9760635de97479daf17549</id>
+    <title>Frontier-lab training infrastructure, available now as a managed service for GLM 5.2</title>
+    <link href="https://fireworks.ai/blog/frontier-rl-training-infrastructure-glm-5-2"/>
+    <id>b4ebfdfbe217a566b97ea2bf1657bedb</id>
     <published>2026-06-24T00:00:00+00:00</published>
     <updated>2026-06-24T00:00:00+00:00</updated>
     <summary type="text">The infrastructure that makes reinforcement learning converge on a frontier model has always been locked inside the top labs. Batch invariance, zero-KLD train/serve alignment, and fast RL rollouts are now available as a managed service on Fireworks, starting with GLM 5.2.</summary>
-    <content type="html">&lt;img src=&quot;https://cdn.sanity.io/images/pv37i0yn/production/81185ffb66371843af41e754c1abc09fa8df3dd7-1774x887.png&quot; alt=&quot;Frontier-lab Training Infrastructure, Available Now as a Managed Service for GLM 5.2&quot; /&gt;
+    <content type="html">&lt;img src=&quot;https://cdn.sanity.io/images/pv37i0yn/horizon/9a9aa2624739f315619e7e0df775466f0d347eaf-1400x788.png&quot; alt=&quot;Frontier-lab training infrastructure, available now as a managed service for GLM 5.2&quot; /&gt;
 &lt;p&gt;The infrastructure that makes reinforcement learning converge on a frontier model has always been locked inside the top labs. Batch invariance, zero-KLD train/serve alignment, and fast RL rollouts are now available as a managed service on Fireworks, starting with GLM 5.2.&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>GLM 5.2 is live on Fireworks inference, day zero.</title>
-    <link href="https://fireworks.ai/blog/glm-5p2"/>
-    <id>bb19a8a1447b0307c95c9ac607de87bc</id>
+    <link href="https://fireworks.ai/blog/glm-5-2-api"/>
+    <id>ef61b5d7541d1ea9b99438a419a8ed2d</id>
     <published>2026-06-16T00:00:00+00:00</published>
     <updated>2026-06-16T00:00:00+00:00</updated>
     <summary type="text">GLM 5.2 is live on Fireworks inference, day zero.</summary>
-    <content type="html">&lt;img src=&quot;https://cdn.sanity.io/images/pv37i0yn/production/e407c50524c8c01c3c07e10161fca58df1508706-1800x600.png&quot; alt=&quot;GLM 5.2 is live on Fireworks inference, day zero.&quot; /&gt;</content>
+    <content type="html">&lt;img src=&quot;https://cdn.sanity.io/images/pv37i0yn/horizon/2ce946890ea82338597a8af1d3fe54fa24483364-1400x788.png&quot; alt=&quot;GLM 5.2 is live on Fireworks inference, day zero.&quot; /&gt;</content>
   </entry>
   <entry>
     <title>Fireworks is moving to prepaid billing on July 1st</title>
-    <link href="https://fireworks.ai/blog/billing-migration-to-prepaid"/>
-    <id>49e7542ce470c4cb2884f22d10f59383</id>
+    <link href="https://fireworks.ai/blog/fireworks-prepaid-billing"/>
+    <id>a95a9a2d24d9b0c5c6105560625e53df</id>
     <published>2026-06-15T00:00:00+00:00</published>
     <updated>2026-06-15T00:00:00+00:00</updated>
     <summary type="text">Fireworks is moving to prepaid billing on July 1st</summary>
-    <content type="html">&lt;img src=&quot;https://cdn.sanity.io/images/pv37i0yn/production/9557e447af01a9b49c5ea1393ee212c8bc0d2396-1600x900.png&quot; alt=&quot;Fireworks is moving to prepaid billing on July 1st&quot; /&gt;</content>
+    <content type="html">&lt;img src=&quot;https://cdn.sanity.io/images/pv37i0yn/horizon/c35ee266fc62f682ab96682d1ee992d3620b0c2a-1400x788.png&quot; alt=&quot;Fireworks is moving to prepaid billing on July 1st&quot; /&gt;</content>
   </entry>
   <entry>
-    <title>Kimi K2.7 Code on Fireworks: Better Agents, Lower Cost per Task, Available Day-0</title>
-    <link href="https://fireworks.ai/blog/kimi-k2p7-code"/>
-    <id>3501af5b08e5503acdaab80b27ee147e</id>
+    <title>Kimi K2.7 Code on Fireworks: better agents, lower cost per task, available day-0</title>
+    <link href="https://fireworks.ai/blog/kimi-k2-7-code-agentic-coding"/>
+    <id>4da6fa3eb956be62c7a89b6d86938d69</id>
     <published>2026-06-12T21:31:15.832000+00:00</published>
     <updated>2026-06-12T21:31:15.832000+00:00</updated>
     <summary type="text">Fireworks is live with day-0 support for Kimi K2.7 Code, the latest model in the frontier K2 series of models by Moonshot AI. Optimized for agentic coding, it delivers higher benchmark scores while using 30% fewer reasoning tokens. This efficiency means faster, more cost-effective workflows for your</summary>
-    <content type="html">&lt;img src=&quot;https://cdn.sanity.io/images/pv37i0yn/production/6c92e2f6a776cafa92b05759d3712bf71b3fe1d5-2172x724.png&quot; alt=&quot;Kimi K2.7 Code on Fireworks: Better Agents, Lower Cost per Task, Available Day-0&quot; /&gt;
+    <content type="html">&lt;img src=&quot;https://cdn.sanity.io/images/pv37i0yn/horizon/72984389c4fe325a3ada4c9f246c0ae0c8027951-1400x788.png&quot; alt=&quot;Kimi K2.7 Code on Fireworks: better agents, lower cost per task, available day-0&quot; /&gt;
 &lt;p&gt;Fireworks is live with day-0 support for Kimi K2.7 Code, the latest model in the frontier K2 series of models by Moonshot AI. Optimized for agentic coding, it delivers higher benchmark scores while using 30% fewer reasoning tokens. This efficiency means faster, more cost-effective workflows for your coding tasks. Start integrating Kimi K2.7 Code on the Fireworks platform today.&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>MiniMax M3 is live: long context + native multimodality at 1/20th the price</title>
-    <link href="https://fireworks.ai/blog/minimax-m3-launch"/>
-    <id>6f47fcb9c7934cb536c7d79862f62110</id>
+    <link href="https://fireworks.ai/blog/minimax-m3"/>
+    <id>4218d2bb72bdb4c8977e92937a58bea9</id>
     <published>2026-06-12T00:00:00+00:00</published>
     <updated>2026-06-12T00:00:00+00:00</updated>
     <summary type="text">MiniMax M3 is live on Fireworks, and it transforms what open-weight models can be used to accomplish. One model. One million tokens of context. Frontier coding that runs autonomously for hours. Native image and video understanding. And the fastest M3 inference available, anywhere. Whether you're bui</summary>
-    <content type="html">&lt;img src=&quot;https://cdn.sanity.io/images/pv37i0yn/production/4782e4aa3e80d4c26b6213dbe43ef6e1c40da005-1942x809.png&quot; alt=&quot;MiniMax M3 is live: long context + native multimodality at 1/20th the price&quot; /&gt;
+    <content type="html">&lt;img src=&quot;https://cdn.sanity.io/images/pv37i0yn/horizon/0ae204fe8a40d85518334bd2c51c9bbb4a21ebdd-1400x788.png&quot; alt=&quot;MiniMax M3 is live: long context + native multimodality at 1/20th the price&quot; /&gt;
 &lt;p&gt;MiniMax M3 is live on Fireworks, and it transforms what open-weight models can be used to accomplish. One model. One million tokens of context. Frontier coding that runs autonomously for hours. Native image and video understanding. And the fastest M3 inference available, anywhere. Whether you're building long-horizon agents, multimodal pipelines, or full-repo coding workflows, M3 on Fireworks is ready for production. Start building today.&lt;/p&gt;</content>
   </entry>
   <entry>
-    <title>Qwen 3.7 Plus on Fireworks: Run it today.</title>
-    <link href="https://fireworks.ai/blog/qwen-3p7-plus"/>
-    <id>d7642cdea96313a915bafc476d096f9b</id>
+    <title>Qwen 3.7 Plus on Fireworks: run it today.</title>
+    <link href="https://fireworks.ai/blog/qwen-3-7-plus-api"/>
+    <id>dff3ee2e1c6c9b0afa308a8051b2a5a1</id>
     <published>2026-06-12T00:00:00+00:00</published>
     <updated>2026-06-12T00:00:00+00:00</updated>
     <summary type="text">Experience the raw power of Qwen 3.7 Plus directly on Fireworks, the world’s leading high-performance inference provider. While others offer simple API routing, Fireworks delivers genuine, independent infrastructure for Alibaba’s flagship frontier model. By leveraging our proprietary FireAttention e</summary>
-    <content type="html">&lt;img src=&quot;https://cdn.sanity.io/images/pv37i0yn/production/1052dda5ceacc35ff75696729147134b6293c136-1672x941.png&quot; alt=&quot;Qwen 3.7 Plus on Fireworks: Run it today.&quot; /&gt;
+    <content type="html">&lt;img src=&quot;https://cdn.sanity.io/images/pv37i0yn/horizon/cac054b1432f492c5f82f7ff3190ba189ff920f3-1400x788.png&quot; alt=&quot;Qwen 3.7 Plus on Fireworks: run it today.&quot; /&gt;
 &lt;p&gt;Experience the raw power of Qwen 3.7 Plus directly on Fireworks, the world’s leading high-performance inference provider. While others offer simple API routing, Fireworks delivers genuine, independent infrastructure for Alibaba’s flagship frontier model. By leveraging our proprietary FireAttention engine—optimized with mxfp8 quantization and MoE-specific kernels—we extract the maximum tokens per second at the lowest possible latency, ensuring your production workloads remain fast, reliable, and secure.&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>NVIDIA Nemotron 3 Ultra is live on Fireworks, day zero</title>
-    <link href="https://fireworks.ai/blog/nemotron-3-ultra"/>
-    <id>dba053245323e050bfac25291ca34c9a</id>
+    <link href="https://fireworks.ai/blog/nvidia-nemotron-3-ultra"/>
+    <id>e335b943a251b167a79b461382fafc47</id>
     <published>2026-06-04T00:00:00+00:00</published>
     <updated>2026-06-04T00:00:00+00:00</updated>
     <summary type="text">Run NVIDIA Nemotron 3 Ultra today. Optimize autonomous agents with 1M context and frontier reasoning. Day-zero support on the fastest infrastructure.</summary>
-    <content type="html">&lt;img src=&quot;https://cdn.sanity.io/images/pv37i0yn/production/c574ee6c6b5d2fa968962753c1272753c726217a-923x530.png&quot; alt=&quot;NVIDIA Nemotron 3 Ultra is live on Fireworks, day zero&quot; /&gt;
+    <content type="html">&lt;img src=&quot;https://cdn.sanity.io/images/pv37i0yn/horizon/3a82c2c96adb81cc2621a29a0dc5cb47575eea8a-1400x788.png&quot; alt=&quot;NVIDIA Nemotron 3 Ultra is live on Fireworks, day zero&quot; /&gt;
 &lt;p&gt;Run NVIDIA Nemotron 3 Ultra today. Optimize autonomous agents with 1M context and frontier reasoning. Day-zero support on the fastest infrastructure.&lt;/p&gt;</content>
   </entry>
   <entry>
-    <title>How Harvey &amp; Fireworks Beat Closed Source on Cost + Quality</title>
-    <link href="https://fireworks.ai/blog/open-source-agents-frontier-advisors"/>
-    <id>263a0158c95db4725db477a831e4c0dd</id>
-    <published>2026-06-03T00:00:00+00:00</published>
-    <updated>2026-06-03T00:00:00+00:00</updated>
-    <summary type="text">Combining an open-source agent harness, frontier tool use, and Fireworks-native post-training lifts performance through system-level orchestration.</summary>
-    <content type="html">&lt;img src=&quot;https://cdn.sanity.io/images/pv37i0yn/production/13fab3e8b7c7495e0fa284daba2fbc904639f2a8-1600x900.png&quot; alt=&quot;How Harvey &amp; Fireworks Beat Closed Source on Cost + Quality&quot; /&gt;
-&lt;p&gt;Combining an open-source agent harness, frontier tool use, and Fireworks-native post-training lifts performance through system-level orchestration.&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Trilogy Validates Open-Weight AI Models for Enterprise AI Workloads with Fireworks</title>
-    <link href="https://fireworks.ai/blog/Trilogy"/>
-    <id>747ac3c8b5353a74ab548ccf1ad78d19</id>
-    <published>2026-06-01T00:00:00+00:00</published>
-    <updated>2026-06-01T00:00:00+00:00</updated>
-    <summary type="text">Trilogy’s AI Center of Excellence evaluated open-weight models as rising inference costs and operational constraints limited scalable deployment across enterprise AI workloads. Fireworks provided a unified inference layer for evaluation and early production testing, enabling validation of open-weigh</summary>
-    <content type="html">&lt;img src=&quot;https://cdn.sanity.io/images/pv37i0yn/production/17b1df72c0a40bc31e5c78dc2e3be130478217a3-1600x900.png&quot; alt=&quot;Trilogy Validates Open-Weight AI Models for Enterprise AI Workloads with Fireworks&quot; /&gt;
-&lt;p&gt;Trilogy’s AI Center of Excellence evaluated open-weight models as rising inference costs and operational constraints limited scalable deployment across enterprise AI workloads. Fireworks provided a unified inference layer for evaluation and early production testing, enabling validation of open-weight models under enterprise-scale latency, cost, and throughput requirements.&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Agents Don't Fail on Intelligence. They Fail on Execution.</title>
-    <link href="https://fireworks.ai/blog/agent-execution-tax"/>
-    <id>f2076f42a95d0156b989cea35bbea06c</id>
+    <title>Agents don't fail on intelligence. They fail on execution.</title>
+    <link href="https://fireworks.ai/blog/agent-execution-tax-browser-agent-benchmark"/>
+    <id>7235ec637c536904570a786ad6093843</id>
     <published>2026-05-20T00:00:00+00:00</published>
     <updated>2026-05-20T00:00:00+00:00</updated>
-    <summary type="text">Agents Don't Fail on Intelligence. They Fail on Execution.</summary>
-    <content type="html">&lt;img src=&quot;https://cdn.sanity.io/images/pv37i0yn/production/33b89db7947f0c695d59260209525961a7ca4a44-1600x900.png&quot; alt=&quot;Agents Don't Fail on Intelligence. They Fail on Execution.&quot; /&gt;</content>
+    <summary type="text">Agents don't fail on intelligence. They fail on execution.</summary>
+    <content type="html">&lt;img src=&quot;https://cdn.sanity.io/images/pv37i0yn/horizon/521daa2841c42b765f5000a3902d7be24310d2e6-1400x788.png&quot; alt=&quot;Agents don't fail on intelligence. They fail on execution.&quot; /&gt;</content>
   </entry>
   <entry>
-    <title>Best Open Source LLMs of May 2026: We Reviewed 7 Models</title>
-    <link href="https://fireworks.ai/blog/best-open-source-llms-may-2026"/>
-    <id>1749cb3202768f4e2a95fe9cfbf9b665</id>
+    <title>Best open source LLMs of May 2026: we reviewed 7 models</title>
+    <link href="https://fireworks.ai/blog/best-open-source-llms-compared"/>
+    <id>4384095625a8bef84a02547081d690fe</id>
     <published>2026-05-19T00:00:00+00:00</published>
     <updated>2026-05-19T00:00:00+00:00</updated>
-    <summary type="text">Best Open Source LLMs of May 2026: We Reviewed 7 Models</summary>
-    <content type="html">&lt;img src=&quot;https://cdn.sanity.io/images/pv37i0yn/production/9557e447af01a9b49c5ea1393ee212c8bc0d2396-1600x900.png&quot; alt=&quot;Best Open Source LLMs of May 2026: We Reviewed 7 Models&quot; /&gt;</content>
+    <summary type="text">Best open source LLMs of May 2026: we reviewed 7 models</summary>
+    <content type="html">&lt;img src=&quot;https://cdn.sanity.io/images/pv37i0yn/horizon/ccfe9862d679b3edf05a1f19ea3d8a27591d6907-1400x788.png&quot; alt=&quot;Best open source LLMs of May 2026: we reviewed 7 models&quot; /&gt;</content>
+  </entry>
+  <entry>
+    <title>DeepSeek V4 Pro: validating frontier models for production</title>
+    <link href="https://fireworks.ai/blog/deepseek-v4-pro-production-validation"/>
+    <id>574ea8b25cc23967aacde3c97e33c968</id>
+    <published>2026-04-27T00:00:00+00:00</published>
+    <updated>2026-04-27T00:00:00+00:00</updated>
+    <summary type="text">DeepSeek V4 Pro: validating frontier models for production</summary>
+    <content type="html">&lt;img src=&quot;https://cdn.sanity.io/images/pv37i0yn/horizon/2f1994904135e3c48f8b01aa1e608c01d352dd95-1400x788.png&quot; alt=&quot;DeepSeek V4 Pro: validating frontier models for production&quot; /&gt;</content>
+  </entry>
+  <entry>
+    <title>How we fixed prompt injection for all models on Fireworks</title>
+    <link href="https://fireworks.ai/blog/prevent-prompt-injection-safe-tokenization"/>
+    <id>ae868c36d1be17437df1ffc0873154c6</id>
+    <published>2026-04-24T00:00:00+00:00</published>
+    <updated>2026-04-24T00:00:00+00:00</updated>
+    <summary type="text">How we fixed prompt injection for all models on Fireworks</summary>
+    <content type="html">&lt;img src=&quot;https://cdn.sanity.io/images/pv37i0yn/horizon/15d20fa17dc8f319203e98c27901c0105de7ff67-1400x788.png&quot; alt=&quot;How we fixed prompt injection for all models on Fireworks&quot; /&gt;</content>
+  </entry>
+  <entry>
+    <title>Claude Code pricing: plans, API costs, and how to lower your bill</title>
+    <link href="https://fireworks.ai/blog/claude-code-pricing"/>
+    <id>bfe14ada814efe31ba1a3a8225955617</id>
+    <published>2026-04-23T00:00:00+00:00</published>
+    <updated>2026-04-23T00:00:00+00:00</updated>
+    <summary type="text">Compare Claude Code costs across Pro, Max, Team, Enterprise, and API usage, then learn how Fireworks can lower model costs for supported workflows.</summary>
+    <content type="html">&lt;img src=&quot;https://cdn.sanity.io/images/pv37i0yn/horizon/c35ee266fc62f682ab96682d1ee992d3620b0c2a-1400x788.png&quot; alt=&quot;Claude Code pricing: plans, API costs, and how to lower your bill&quot; /&gt;
+&lt;p&gt;Compare Claude Code costs across Pro, Max, Team, Enterprise, and API usage, then learn how Fireworks can lower model costs for supported workflows.&lt;/p&gt;</content>
   </entry>
 </feed>

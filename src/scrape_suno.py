@@ -1,10 +1,11 @@
 """Scrape Suno blog from Next.js RSC payload."""
 
 import hashlib
-import json
 import logging
 import re
 from datetime import datetime, timezone
+
+from bs4 import BeautifulSoup
 
 from utils import (
     FEEDS_DIR, setup_logging, ensure_output_dir,
@@ -18,41 +19,46 @@ BASE_URL = "https://suno.com"
 
 
 def extract(html):
-    chunks = re.findall(r'self\.__next_f\.push\(\[[0-9]+,\s*"(.*?)"\s*\]\)', html, re.DOTALL)
-    for chunk in chunks:
-        decoded = chunk.encode("utf-8").decode("unicode_escape", errors="replace")
-        if '"posts"' not in decoded:
+    soup = BeautifulSoup(html, "html.parser")
+    entries = []
+    seen = set()
+    for article in soup.find_all("article"):
+        link = article.find("a", href=re.compile(r"^/blog/[^/]+$"))
+        title_el = article.find(["h1", "h2", "h3"])
+        time_el = article.find("time")
+        if not link or not title_el or not time_el:
             continue
-        m = re.search(r'"posts":\s*(\[.*?\])\s*\}', decoded, re.DOTALL)
-        if not m:
+        href = link.get("href", "")
+        slug = href.split("/blog/", 1)[1].strip("/")
+        if not slug or slug in seen:
             continue
-        posts = json.loads(m.group(1))
-        entries = []
-        for post in posts:
-            title = post.get("title", "")
-            slug_obj = post.get("slug", {})
-            slug = slug_obj.get("current", "") if isinstance(slug_obj, dict) else str(slug_obj or "")
-            excerpt = post.get("excerpt", "")
-            date_str = post.get("publishedAt", "")
-            tags = post.get("tags", [])
-            if not title or not slug:
-                continue
-            url = f"{BASE_URL}/blog/{slug}"
-            pub = date_str
-            if pub:
-                try:
-                    pub = datetime.fromisoformat(pub.replace("Z", "+00:00")).isoformat()
-                except (ValueError, TypeError):
-                    pass
-            item_id = hashlib.md5(f"suno_blog_{slug}".encode()).hexdigest()
-            entries.append(compact({
-                "id": item_id, "source": "suno", "type": "blog",
-                "title": title, "url": url, "summary": excerpt,
-                "published_date": pub, "categories": tags or [],
-                "organization": "Suno",
-            }))
-        return entries
-    return []
+        title = title_el.get_text(strip=True)
+        if not title:
+            continue
+        seen.add(slug)
+        category_el = article.find("a", href=re.compile(r"^/blog/category/"))
+        category = category_el.get_text(strip=True) if category_el else None
+        summary = None
+        for p in article.find_all("p"):
+            text = p.get_text(strip=True)
+            if len(text) > 30 and text != title and not text.startswith("By "):
+                summary = text
+                break
+        date_str = time_el.get("datetime") or time_el.get_text(strip=True)
+        pub = date_str
+        try:
+            pub = datetime.fromisoformat(date_str.replace("Z", "+00:00")).isoformat()
+        except (ValueError, TypeError):
+            pass
+        url = f"{BASE_URL}/blog/{slug}"
+        item_id = hashlib.md5(f"suno_blog_{slug}".encode()).hexdigest()
+        entries.append(compact({
+            "id": item_id, "source": "suno", "type": "blog",
+            "title": title, "url": url, "summary": summary,
+            "published_date": pub, "categories": [category] if category else [],
+            "organization": "Suno",
+        }))
+    return entries
 
 
 def main():

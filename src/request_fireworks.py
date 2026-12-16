@@ -18,7 +18,7 @@ ensure_output_dir()
 ORG_KEY = "fireworks"
 
 PROJECT_ID = "pv37i0yn"
-DATASET = "production"
+DATASET = "horizon"
 API_VERSION = "v2022-03-07"
 SANITY_CDN = f"https://{PROJECT_ID}.apicdn.sanity.io/{API_VERSION}/data/query/{DATASET}"
 

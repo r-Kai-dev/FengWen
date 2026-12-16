@@ -4,15 +4,168 @@
   <icon>https://runwayml.com/icon.png</icon>
   <link href="https://runwayml.com/research/publications"/>
   <id>https://runwayml.com/research/publications</id>
-  <updated>2026-07-19T00:00:00+00:00</updated>
+  <updated>2026-11-30T00:00:00+00:00</updated>
   <author>
     <name>Runway</name>
   </author>
   <entry>
+    <title>Real-Time, Interactive Video Generation</title>
+    <link href="https://dl.acm.org/doi/full/10.1145/3829334.3849472"/>
+    <id>6e9de63c7ebd62fb695939820195db08</id>
+    <published>2026-11-30T00:00:00+00:00</published>
+    <updated>2026-11-30T00:00:00+00:00</updated>
+    <summary type="text">Today’s video models work in stages: you prompt, you wait, you receive a finished clip. We believe instant generation is where video models are headed. Here we present our research on real-time video generation, which optimises time-to-first-frame and streams video as it is generated.</summary>
+  </entry>
+  <entry>
+    <title>Praxis-1: From Video Pretraining to Robot Control</title>
+    <link href="https://runwayml.com/research/praxis-1-video-pretraining-to-robot-control"/>
+    <id>b8ee396aeaba4bfd54bfbe526a967f45</id>
+    <published>2026-11-11T00:00:00+00:00</published>
+    <updated>2026-11-11T00:00:00+00:00</updated>
+    <summary type="text">With Praxis-1, we turn a 27B-parameter video foundation model into an open weight world model that predicts the future in short chunks. A small action expert reads the video model’s internal state as it imagines what comes next. Each time the robot acts, Praxis-1 predicts both what the scene will look like and the motion that will get it there. Praxis-1 fine-tuned on DROID is the top world action model and the top open-source robot foundation model on the RoboLab-120 leaderboard. On a real Franka arm it achieves a competitive success rate against the previous state-of-the-art world action model.</summary>
+  </entry>
+  <entry>
+    <title>Runway Characters: Serving a 57B Video Diffusion Transformer for Real-Time Conversation</title>
+    <link href="https://arxiv.org/abs/2611.05642"/>
+    <id>40ed77b1ba478003afa5e3eb9c93ee1a</id>
+    <published>2026-11-03T00:00:00+00:00</published>
+    <updated>2026-11-03T00:00:00+00:00</updated>
+    <summary type="text">Conversational video characters must generate video as fast as it plays, for one user at a time: at 24 fps, a sustained 166.7 ms per four-frame chunk at batch size one, with only a few chunks of buffering. We describe the system behind Runway Characters, which serves a ≈57B-parameter autoregressive video diffusion transformer (four denoising passes per chunk) at 704×1088 and 24 fps on four H100 GPUs with a voice agent in the loop.</summary>
+  </entry>
+  <entry>
+    <title>GWM Worlds 2</title>
+    <link href="https://runwayml.com/research/introducing-gwm-worlds-2"/>
+    <id>88116c2c5369909f727072533ecf0bda</id>
+    <published>2026-09-03T00:00:00+00:00</published>
+    <updated>2026-09-03T00:00:00+00:00</updated>
+    <summary type="text">GWM Worlds 2 turns high-fidelity video and audio generation into real-time interactive simulation. You define a world — its environment, subjects, visual style, physical rules and ambience — then steer it with free-form text actions and continuous camera motion, generating continuous 720p video at 24 fps and audio at 48,000 Hz that responds to your inputs as you explore. A research preview extending GWM Worlds with generated audio and rich subject and scene control.</summary>
+  </entry>
+  <entry>
+    <title>Solaris: Towards Interfaces That Are Generated, Not Coded</title>
+    <link href="https://arxiv.org/abs/2609.00776"/>
+    <id>1541360f3dbaddd4c23824642d71bf9b</id>
+    <published>2026-09-01T00:00:00+00:00</published>
+    <updated>2026-09-01T00:00:00+00:00</updated>
+    <summary type="text">Digital interfaces are traditionally implemented through intermediate representations such as code, requiring their appearance and behavior to be specified in advance. We introduce Solaris, an interface world model that instead generates an interactive UI directly, frame by frame, in response to user actions. Solaris treats mouse interactions as conditioning signals and autoregressively synthesizes the resulting visual state at interactive speeds. To enable real-time generation while maintaining visual coherence over extended interactions, we combine autoregressive frame generation with few-step distillation and training on the model's own outputs.</summary>
+  </entry>
+  <entry>
     <title>Runway Characters: Real-Time Expressive AI Characters from a Single Image</title>
-    <link href="https://runway.com/research/publications"/>
+    <link href="https://dl.acm.org/doi/10.1145/3799821.3820914"/>
     <id>71343dcc2b857fe13a3a53512fe05ff0</id>
     <published>2026-07-19T00:00:00+00:00</published>
     <updated>2026-07-19T00:00:00+00:00</updated>
+    <summary type="text">Runway Characters transforms a single reference image of any style, from photorealistic human to cartoon mascot, to a real-time conversational video agent. The system produces audio-synchronized facial animation — including lip-sync, gaze dynamics, head movement and secondary motion — from the conditioned audio and the reference image at 24fps in HD resolution. Runway Characters generates the frames autoregressively and has an effective 37 milliseconds of model time per frame. The server-side turn-around from when the user stops speaking to when the character starts responding is 1.75 seconds. The real-time conversational characters represent a novel step towards real-time simulation of human conversational presence.</summary>
+  </entry>
+  <entry>
+    <title>Autoregressive-to-Diffusion Vision Language Models</title>
+    <link href="https://runwayml.com/research/autoregressive-to-diffusion-vlms"/>
+    <id>beeb49cef84f67f2ae70b4aa560aeeb4</id>
+    <published>2025-09-24T00:00:00+00:00</published>
+    <updated>2025-09-24T00:00:00+00:00</updated>
+    <summary type="text">We develop a state-of-the-art diffusion vision language model, Autoregressive-to-Diffusion (A2D), by adapting an existing autoregressive vision language model for parallel diffusion decoding. Our approach makes it easy to unlock the speed-quality trade-off of diffusion language models without training from scratch, by leveraging existing pretrained autoregressive models.</summary>
+  </entry>
+  <entry>
+    <title>Runway Game Worlds</title>
+    <link href="https://runwayml.com/research/runway-game-worlds"/>
+    <id>73d16648a0c74b8dd81b94c263913ec4</id>
+    <published>2025-08-21T00:00:00+00:00</published>
+    <updated>2025-08-21T00:00:00+00:00</updated>
+    <summary type="text">Over the last few months, we have been working on research and products that are moving us closer toward a future where you will be able to explore any character, story or world in real time. The Runway Game Worlds Beta is an early exploration of this research that employs novel uses of AI for non-linear narrative experiences, all generated in real time with personalized stories, characters and multi-modal media generation. At launch, you can play from a series of preset Game Worlds or create a Game World of your own.</summary>
+  </entry>
+  <entry>
+    <title>Dual-Process Image Generation</title>
+    <link href="https://arxiv.org/abs/2506.01955"/>
+    <id>1111ab344f7ee56deabbeebb1b987354</id>
+    <published>2025-06-02T00:00:00+00:00</published>
+    <updated>2025-06-02T00:00:00+00:00</updated>
+    <summary type="text">Prior methods for controlling image generation are limited in their ability to be taught new tasks. In contrast, vision-language models, or VLMs, can learn tasks in-context and produce the correct outputs for a given input. We propose a dual-process distillation scheme that allows feed-forward image generators to learn new tasks from deliberative VLMs. Our scheme uses a VLM to rate the generated images and backpropagates this gradient to update the weights of the image generator. Our general framework enables a wide variety of new control tasks through the same text-and-image based interface. We showcase a handful of applications of this technique for different types of control signals, such as commonsense inferences and visual prompts. With our method, users can implement multimodal controls for properties such as color palette, line weight, horizon position, and relative depth within a matter of minutes.</summary>
+  </entry>
+  <entry>
+    <title>StochasticSplats: Stochastic Rasterization for Sorting-Free 3D Gaussian Splatting</title>
+    <link href="https://arxiv.org/abs/2503.24366"/>
+    <id>cc41755bf9fddf7f95f7433792da1668</id>
+    <published>2025-03-31T00:00:00+00:00</published>
+    <updated>2025-03-31T00:00:00+00:00</updated>
+    <summary type="text">3D Gaussian splatting (3DGS) is a popular radiance field method, with many application-specific extensions. Most variants rely on the same core algorithm: depth-sorting of Gaussian splats then rasterizing in primitive order. This ensures correct alpha compositing, but can cause rendering artifacts due to built-in approximations. Moreover, for a fixed representation, sorted rendering offers little control over render cost and visual fidelity. For example, and counter-intuitively, rendering a lower-resolution image is not necessarily faster. In this work, we address the above limitations by combining 3D Gaussian splatting with stochastic rasterization. Concretely, we leverage an unbiased Monte Carlo estimator of the volume rendering equation. This removes the need for sorting, and allows for accurate 3D blending of overlapping Gaussians. The number of Monte Carlo samples further imbues 3DGS with a way to trade off computation time and quality. We implement our method using OpenGL shaders, enabling efficient rendering on modern GPU hardware. At a reasonable visual quality, our method renders more than four times faster than sorted rasterization.</summary>
+  </entry>
+  <entry>
+    <title>Progressive Prompt Detailing for Improved Alignment in Text-to-Image Generative Models</title>
+    <link href="https://arxiv.org/abs/2503.17794"/>
+    <id>44e9a71413ea247feb98c71bb5776a3c</id>
+    <published>2025-03-22T00:00:00+00:00</published>
+    <updated>2025-03-22T00:00:00+00:00</updated>
+    <summary type="text">Text-to-image generative models often struggle with long prompts detailing complex scenes, diverse objects with distinct visual characteristics and spatial relationships. In this work, we propose SCoPE (Scheduled interpolation of Coarse-to-fine Prompt Embeddings), a training-free method to improve text-to-image alignment by progressively refining the input prompt in a coarse-to-fine-grained manner. Given a detailed input prompt, we first decompose it into multiple sub-prompts which evolve from describing broad scene layout to highly intricate details. During inference, we interpolate between these sub-prompts and thus progressively introduce finer-grained details into the generated image. Our training-free plug-and-play approach significantly enhances prompt alignment, achieves an average improvement of up to +4% in Visual Question Answering (VQA) scores over the Stable Diffusion baselines on 85% of the prompts from the GenAI-Bench dataset.</summary>
+  </entry>
+  <entry>
+    <title>What's in a Latent? Leveraging Diffusion Latent Space for Domain Generalization</title>
+    <link href="https://arxiv.org/abs/2503.06698"/>
+    <id>86722b21e64041f3add4f4259b441208</id>
+    <published>2025-03-09T00:00:00+00:00</published>
+    <updated>2025-03-09T00:00:00+00:00</updated>
+    <summary type="text">Domain Generalization aims to develop models that can generalize to novel and unseen data distributions. In this work, we study how model architectures and pre-training objectives impact feature richness and propose a method to effectively leverage them for domain generalization. Specifically, given a pre-trained feature space, we first discover latent domain structures, referred to as pseudo-domains, that capture domain-specific variations in an unsupervised manner. Next, we augment existing classifiers with these complementary pseudo-domain representations making them more amenable to diverse unseen test domains. We analyze how different pre-training feature spaces differ in the domain-specific variances they capture. Our empirical studies reveal that features from diffusion models excel at separating domains in the absence of explicit domain labels and capture nuanced domain-specific information. On 5 datasets, we show that our very simple framework improves generalization to unseen domains by a maximum test accuracy improvement of over 4% compared to the standard baseline Empirical Risk Minimization (ERM). Crucially, our method outperforms most algorithms that access domain labels during training.</summary>
+  </entry>
+  <entry>
+    <title>Concept Steerers: Leveraging K-Sparse Autoencoders for Controllable Generations</title>
+    <link href="https://arxiv.org/abs/2501.19066"/>
+    <id>2c262256ab36f5d904289eb5a70bdac9</id>
+    <published>2025-01-31T00:00:00+00:00</published>
+    <updated>2025-01-31T00:00:00+00:00</updated>
+    <summary type="text">Despite the remarkable progress in text-to-image generative models, they are prone to adversarial attacks and inadvertently generate unsafe, unethical content. Existing approaches often rely on fine-tuning models to remove specific concepts, which is computationally expensive, lack scalability, and/or compromise generation quality. In this work, we propose a novel framework leveraging k-sparse autoencoders (k-SAEs) to enable efficient and interpretable concept manipulation in diffusion models. Specifically, we first identify interpretable monosemantic concepts in the latent space of text embeddings and leverage them to precisely steer the generation away or towards a given concept (e.g., nudity) or to introduce a new concept (e.g., photographic style). Through extensive experiments, we demonstrate that our approach is very simple, requires no retraining of the base model nor LoRA adapters, does not compromise the generation quality, and is robust to adversarial prompt manipulations. Our method yields an improvement of 20.01% in unsafe concept removal, is effective in style manipulation, and is ∼5x faster than current state-of-the-art.</summary>
+  </entry>
+  <entry>
+    <title>Revelio: Interpreting and leveraging semantic information in diffusion models</title>
+    <link href="https://arxiv.org/abs/2411.16725"/>
+    <id>93c4f72a49aa1e849cf5308db331535d</id>
+    <published>2024-11-23T00:00:00+00:00</published>
+    <updated>2024-11-23T00:00:00+00:00</updated>
+    <summary type="text">We study rich visual semantic information is represented within various layers and denoising timesteps of different diffusion architectures. We uncover monosemantic interpretable features by leveraging k-sparse autoencoders (k-SAE). We substantiate our mechanistic interpretations via transfer learning using light-weight classifiers on off-the-shelf diffusion models' features. On datasets, we demonstrate the effectiveness of diffusion features for representation learning. We provide in-depth analysis of how different diffusion architectures, pre-training datasets, and language model conditioning impacts visual representation granularity, inductive biases, and transfer learning capabilities. Our work is a critical step towards deepening interpretability of black-box diffusion models. Code and visualizations available at: https://github.com/revelio-diffusion/revelio</summary>
+  </entry>
+  <entry>
+    <title>General World Models</title>
+    <link href="https://runwayml.com/research/introducing-general-world-models"/>
+    <id>e0432d415dc9cb1cd8560a1f7dd476fa</id>
+    <published>2023-12-11T00:00:00+00:00</published>
+    <updated>2023-12-11T00:00:00+00:00</updated>
+    <summary type="text">We believe the next major advancement in AI will come from systems that understand the visual world and its dynamics, which is why we're starting a new long-term research effort around what we call general world models. A world model is an AI system that builds an internal representation of an environment, and uses it to simulate future events within that environment. Research in world models has so far been focused on very limited and controlled settings, either in toy simulated worlds or narrow contexts such as driving. The aim of general world models is to represent and simulate the wide range of situations and interactions encountered in the real world — which means generating consistent maps of an environment, supporting navigation and interaction within it, and capturing the dynamics not just of the world but of its inhabitants.</summary>
+  </entry>
+  <entry>
+    <title>Mitigating stereotypical biases in text to image generative systems</title>
+    <link href="https://arxiv.org/abs/2310.06904"/>
+    <id>dbd143c7b29c92ac56bfb447bc22abd2</id>
+    <published>2023-10-10T00:00:00+00:00</published>
+    <updated>2023-10-10T00:00:00+00:00</updated>
+    <summary type="text">State-of-the-art generative text-to-image models are known to exhibit social biases and over-represent certain groups like people of perceived lighter skin tones and men in their outcomes. In this work, we propose a method to mitigate such biases and ensure that the outcomes are fair across different groups of people. We do this by finetuning text-to-image models on synthetic data that varies in perceived skin tones and genders constructed from diverse text prompts. These text prompts are constructed from multiplicative combinations of ethnicities, genders, professions, age groups, and so on, resulting in diverse synthetic data. Our diversity finetuned (DFT) model improves the group fairness metric by 150% for perceived skin tone and 97.7% for perceived gender. Compared to baselines, DFT models generate more people with perceived darker skin tone and more women. To foster open research, we will release all text prompts and code to generate training images.</summary>
+  </entry>
+  <entry>
+    <title>Structure and Content-Guided Video Synthesis with Diffusion Models</title>
+    <link href="https://arxiv.org/abs/2302.03011"/>
+    <id>276fe59f883104df637cb6bb180a7137</id>
+    <published>2023-02-06T00:00:00+00:00</published>
+    <updated>2023-02-06T00:00:00+00:00</updated>
+    <summary type="text">Text-guided generative diffusion models unlock powerful image creation and editing tools. While these have been extended to video generation, current approaches that edit the content of existing footage while retaining structure require expensive re-training for every input or rely on error-prone propagation of image edits across frames. In this work, we present a structure and content-guided video diffusion model that edits videos based on visual or textual descriptions of the desired output. Conflicts between user-provided content edits and structure representations occur due to insufficient disentanglement between the two aspects. As a solution, we show that training on monocular depth estimates with varying levels of detail provides control over structure and content fidelity. Our model is trained jointly on images and videos which also exposes explicit control of temporal consistency through a novel guidance method. Our experiments demonstrate a wide variety of successes; fine-grained control over output characteristics, customization based on a few reference images, and a strong user preference towards results by our model.</summary>
+  </entry>
+  <entry>
+    <title>Towards unified keyframe propagation models</title>
+    <link href="https://arxiv.org/abs/2205.09731"/>
+    <id>8cd7220ff34a0333e124ed095e5e6290</id>
+    <published>2022-05-19T00:00:00+00:00</published>
+    <updated>2022-05-19T00:00:00+00:00</updated>
+    <summary type="text">Many video editing tasks such as rotoscoping or object removal require the propagation of context across frames. While transformers and other attention-based approaches that aggregate features globally have demonstrated great success at propagating object masks from keyframes to the whole video, they struggle to propagate high-frequency details such as textures faithfully. We hypothesize that this is due to an inherent bias of global attention towards low-frequency features. To overcome this limitation, we present a two-stream approach, where high-frequency features interact locally and low-frequency features interact globally. The global interaction stream remains robust in difficult situations such as large camera motions, where explicit alignment fails. The local interaction stream propagates high-frequency details through deformable feature aggregation and, informed by the global interaction stream, learns to detect and correct errors of the deformation field. We evaluate our two-stream approach for inpainting tasks, where experiments show that it improves both the propagation of features within a single frame as required for image inpainting, as well as their propagation from keyframes to target frames. Applied to video inpainting, our approach leads to 44% and 26% improvements in FID and LPIPS scores.</summary>
+  </entry>
+  <entry>
+    <title>High-Resolution Image Synthesis with Latent Diffusion Models</title>
+    <link href="https://arxiv.org/abs/2112.10752"/>
+    <id>f0febfdf84c1c13f16d5a1552cc61e3c</id>
+    <published>2021-12-20T00:00:00+00:00</published>
+    <updated>2021-12-20T00:00:00+00:00</updated>
+    <summary type="text">By decomposing the image formation process into a sequential application of denoising autoencoders, diffusion models (DMs) achieve state-of-the-art synthesis results on image data and beyond. Additionally, their formulation allows for a guiding mechanism to control the image generation process without retraining. However, since these models typically operate directly in pixel space, optimization of powerful DMs often consumes hundreds of GPU days and inference is expensive due to sequential evaluations. To enable DM training on limited computational resources while retaining their quality and flexibility, we apply them in the latent space of powerful pretrained autoencoders. In contrast to previous work, training diffusion models on such a representation allows for the first time to reach a near-optimal point between complexity reduction and detail preservation, greatly boosting visual fidelity. By introducing cross-attention layers into the model architecture, we turn diffusion models into powerful and flexible generators for general conditioning inputs such as text or bounding boxes and high-resolution synthesis becomes possible in a convolutional manner. Our latent diffusion models (LDMs) achieve a new state of the art for image inpainting and highly competitive performance on various tasks, including unconditional image generation, semantic scene synthesis, and super-resolution, while significantly reducing computational requirements compared to pixel-based DMs.</summary>
+  </entry>
+  <entry>
+    <title>Soundify: Matching sound effects to video</title>
+    <link href="https://arxiv.org/abs/2112.09726"/>
+    <id>b0a93ba0fceb267341cc90a37251c9ac</id>
+    <published>2021-12-17T00:00:00+00:00</published>
+    <updated>2021-12-17T00:00:00+00:00</updated>
+    <summary type="text">In the art of video editing, sound helps add character to an object and immerse the viewer within a space. Through formative interviews with professional editors (N=10), we found that the task of adding sounds to video can be challenging. This paper presents Soundify, a system that assists editors in matching sounds to video. Given a video, Soundify identifies matching sounds, synchronizes the sounds to the video, and dynamically adjusts panning and volume to create spatial audio. In a human evaluation study (N=889), we show that Soundify is capable of matching sounds to video out-of-the-box for a diverse range of audio categories. In a within-subjects expert study (N=12), we demonstrate the usefulness of Soundify in helping video editors match sounds to video with lighter workload, reduced task completion time, and improved usability.</summary>
   </entry>
 </feed>

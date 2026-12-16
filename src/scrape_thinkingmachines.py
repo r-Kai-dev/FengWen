@@ -20,7 +20,7 @@ BASE_URL = "https://thinkingmachines.ai"
 def parse_date(date_str):
     if not date_str:
         return None
-    for fmt in ("%B %d, %Y", "%b %d, %Y"):
+    for fmt in ("%B %d, %Y", "%b %d, %Y", "%Y-%m-%d"):
         try:
             return datetime.strptime(date_str.strip(), fmt).replace(tzinfo=timezone.utc).isoformat()
         except ValueError:
@@ -38,8 +38,10 @@ def extract_posts(soup):
         if not title_el:
             continue
         title = title_el.get_text(strip=True)
-        date_el = item.select_one("time.desktop-time")
-        pub = parse_date(date_el.get_text(strip=True)) if date_el else None
+        date_el = item.select_one("time")
+        pub = None
+        if date_el:
+            pub = parse_date(date_el.get("datetime", "")) or parse_date(date_el.get_text(strip=True))
         if not pub:
             pub = datetime.now(timezone.utc).isoformat()
 

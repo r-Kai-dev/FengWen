@@ -39,26 +39,26 @@ def parse_datetime_attr(dt_str):
 
 def extract_posts(soup):
     posts = []
-    cards = []
-    for article in soup.find_all("article", attrs={"data-sentry-component": "PostCard"}):
-        src = article.get("data-sentry-source-file", "")
-        if src in ("PostCardLarge.tsx", "PostCard.tsx"):
-            cards.append(article)
-    for article in soup.find_all("article", attrs={"data-sentry-component": "PostCardSmall"}):
-        cards.append(article)
-
-    for article in cards:
-        title_el = article.find("h2")
-        if not title_el:
-            continue
-        title = title_el.get_text(strip=True)
-
+    seen = set()
+    for article in soup.find_all("article"):
         main_link = article.find("a", href=re.compile(r"^/the-batch/(?!tag/)"))
         if not main_link:
             continue
-        url = f"https://www.deeplearning.ai{main_link['href']}"
+        href = main_link.get("href", "")
+        if not href or href in seen:
+            continue
+        title_el = article.find("h2") or article.find("h3")
+        title = main_link.get("aria-label", "").strip()
+        if not title and title_el:
+            title = title_el.get_text(strip=True)
+        if not title:
+            continue
+        seen.add(href)
+        url = f"https://www.deeplearning.ai{href}"
 
-        desc_el = article.find("div", class_=lambda c: c and "line-clamp-3" in c)
+        desc_el = article.find("p", class_=lambda c: c and "line-clamp" in str(c))
+        if not desc_el:
+            desc_el = next((p for p in article.find_all("p") if len(p.get_text(strip=True)) > 20), None)
         description = desc_el.get_text(strip=True) if desc_el else ""
 
         pub = None
@@ -66,10 +66,11 @@ def extract_posts(soup):
         if time_el:
             pub = parse_datetime_attr(time_el.get("datetime", ""))
         if not pub:
-            tag_link = article.find("a", href=re.compile(r"^/the-batch/tag/"))
-            if tag_link:
+            text = article.get_text(" ", strip=True)
+            m = re.search(r"([A-Z][a-z]{2} \d{1,2}, \d{4})", text)
+            if m:
                 try:
-                    pub = datetime.strptime(tag_link.get_text(strip=True), "%b %d, %Y").replace(tzinfo=timezone.utc).isoformat()
+                    pub = datetime.strptime(m.group(1), "%b %d, %Y").replace(tzinfo=timezone.utc).isoformat()
                 except ValueError:
                     pass
         if not pub:

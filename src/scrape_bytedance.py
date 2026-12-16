@@ -32,6 +32,28 @@ ORGANIZATION = "ByteDance Seed"
 #  JSON extraction
 # ═══════════════════════════════════════════════════════════════════
 
+def _fetch_blog_articles(count=20):
+    """Fetch blog articles from the site's JSON API (page is client-rendered)."""
+    import urllib.parse
+    articles = []
+    page_token = ""
+    while len(articles) < 100:
+        params = {"article_type": 2, "count": count, "order_desc": "true"}
+        if page_token:
+            params["page_token"] = page_token
+        url = (
+            "https://seed.bytedance.com/api/get_article_list_v2?"
+            + urllib.parse.urlencode(params)
+        )
+        data = json.loads(fetch_page(url, impersonate="chrome131"))
+        batch = data.get("sub_article_list", [])
+        articles.extend(batch)
+        if not data.get("has_more") or not data.get("next_page_token"):
+            break
+        page_token = data["next_page_token"]
+    return articles
+
+
 def _extract_article_list(html):
     """Extract the article_list JSON array from the SSR HTML payload."""
     marker = '"article_list":'
@@ -152,17 +174,23 @@ def main():
     for page_key, page in config["pages"].items():
         logging.info("Fetching %s: %s", page["label"], page["url"])
 
-        try:
-            html = fetch_page(page["url"], impersonate="chrome131")
-        except Exception as exc:
-            logging.error("Failed to fetch %s: %s", page["url"], exc)
-            continue
-
-        try:
-            articles = _extract_article_list(html)
-        except (ValueError, json.JSONDecodeError) as exc:
-            logging.error("Failed to extract article_list: %s", exc)
-            continue
+        if page_key == "blog":
+            try:
+                articles = _fetch_blog_articles()
+            except Exception as exc:
+                logging.error("Failed to fetch blog API: %s", exc)
+                continue
+        else:
+            try:
+                html = fetch_page(page["url"], impersonate="chrome131")
+            except Exception as exc:
+                logging.error("Failed to fetch %s: %s", page["url"], exc)
+                continue
+            try:
+                articles = _extract_article_list(html)
+            except (ValueError, json.JSONDecodeError) as exc:
+                logging.error("Failed to extract article_list: %s", exc)
+                continue
 
         if page_key == "blog":
             builder = _build_blog_entry

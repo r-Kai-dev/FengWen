@@ -41,7 +41,7 @@ def _build_trending_item(item_data, item_type):
         "title": item_id, "description": "<br/>".join(description_parts),
         "summary": summary,
         "url": f"https://huggingface.co/datasets/{item_id}" if item_type == "dataset" else f"https://huggingface.co/{item_id}",
-        "published_date": created_at or datetime.now(timezone.utc).isoformat(),
+        "published_date": created_at or repo_data.get("lastModified") or datetime.now(timezone.utc).isoformat(),
         "categories": [pipeline_tag] if pipeline_tag else [],
         "metadata": {"author": author, "item_name": item_name, "downloads": downloads,
                      "likes": likes, "last_modified": repo_data.get("lastModified", ""),

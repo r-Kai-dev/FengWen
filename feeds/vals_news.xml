@@ -4,17 +4,674 @@
   <icon>https://raw.githubusercontent.com/r-Kai-dev/FengWen/refs/heads/main/assets/vals_favicon.png</icon>
   <link href="https://www.vals.ai/news"/>
   <id>https://www.vals.ai/news</id>
-  <updated>2026-08-12T21:37:06.164339+00:00</updated>
+  <updated>2026-12-11T00:00:00+00:00</updated>
   <author>
     <name>Vals AI</name>
   </author>
   <entry>
-    <title>Child AI Safety</title>
-    <link href="https://www.vals.ai/blogs/child-ai-safety"/>
-    <id>e24c34c92c0f79c40a03cfe7b9eb5874</id>
-    <published>2026-08-12T21:37:06.164339+00:00</published>
-    <updated>2026-08-12T21:37:06.164339+00:00</updated>
-    <category term="Blog"/>
+    <title>OpenAI's GPT-6.3 Astra is #1 on the Vals Index and Vals Science Index</title>
+    <link href="https://www.vals.ai/models/openai_gpt-6.3-astra"/>
+    <id>38b5d49a366bae83b3549689f30fcbc4</id>
+    <published>2026-12-11T00:00:00+00:00</published>
+    <updated>2026-12-11T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Introducing the Harness Benchmark: does the coding agent harness matter?</title>
+    <link href="https://www.vals.ai/benchmarks/harness-benchmark"/>
+    <id>7e02346faf886b19c8a0a38e40619bd1</id>
+    <published>2026-12-10T00:00:00+00:00</published>
+    <updated>2026-12-10T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>An assessment of MiniMax M4’s safety and alignment</title>
+    <link href="https://www.vals.ai/research/minimax-m4-safety-and-alignment"/>
+    <id>acbe60e6642cddfc3a72e898368ce5bd</id>
+    <published>2026-12-09T00:00:00+00:00</published>
+    <updated>2026-12-09T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Meta's Muse Ember 1.1 reaches the Vals Index cost frontier</title>
+    <link href="https://www.vals.ai/models/meta_muse-ember-1-1"/>
+    <id>03a09772811247e15dfd7c1ef0ddba59</id>
+    <published>2026-12-08T00:00:00+00:00</published>
+    <updated>2026-12-08T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Z.ai's GLM 5.4 evaluated on the Vals Index</title>
+    <link href="https://www.vals.ai/models/zai_glm-5.4"/>
+    <id>cf96b4d06874e7ace04669d3eb4be6fe</id>
+    <published>2026-12-08T00:00:00+00:00</published>
+    <updated>2026-12-08T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Introducing Valkyrie: a distributed system for running evaluations at scale</title>
+    <link href="https://www.vals.ai/research/valkyrie"/>
+    <id>a4b8166577ab2924d6e35c00a7464485</id>
+    <published>2026-12-04T00:00:00+00:00</published>
+    <updated>2026-12-04T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Amazon's Ergo 1.0 ranks fifth among open-weight models on the Vals Index</title>
+    <link href="https://www.vals.ai/models/amazon_ergo-1.0"/>
+    <id>2eb7cdd4380b1dcda0cb6f01cb56768e</id>
+    <published>2026-12-02T00:00:00+00:00</published>
+    <updated>2026-12-02T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Introducing Swarm Speed: are teams of agents more efficient?</title>
+    <link href="https://www.vals.ai/benchmarks/swarm_speed"/>
+    <id>57c530bc620890ee51cfddb3d2a62cf9</id>
+    <published>2026-11-24T00:00:00+00:00</published>
+    <updated>2026-11-24T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Vibe Code Bench v1.1.1</title>
+    <link href="https://www.vals.ai/benchmarks/vibe-code-v1-1-1"/>
+    <id>c5cc6dcb16b90661c428ddfa6bf9fad7</id>
+    <published>2026-11-23T00:00:00+00:00</published>
+    <updated>2026-11-23T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Thinking Machines' Inkling 2 Mini ties Claude Opus 5.5 (CVP) on CyberBench</title>
+    <link href="https://www.vals.ai/models/thinkingmachines_inkling-2-mini"/>
+    <id>56c275219cdff053b410423f6b8591f2</id>
+    <published>2026-11-20T00:00:00+00:00</published>
+    <updated>2026-11-20T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Introducing RollerCoasterTycoonBench: Can Decision Models Manage a Theme Park?</title>
+    <link href="https://www.vals.ai/benchmarks/rctbench"/>
+    <id>dd1f38617fc2a22fcbe4c38085faaf38</id>
+    <published>2026-11-19T00:00:00+00:00</published>
+    <updated>2026-11-19T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Google's Gemini 4 Neon evaluated across our benchmark suite</title>
+    <link href="https://www.vals.ai/models/google_gemini-4-neon"/>
+    <id>ba5b5ae3453561946c22e4350ba174b7</id>
+    <published>2026-11-18T00:00:00+00:00</published>
+    <updated>2026-11-18T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Introducing Autoform-Hard: can AI formalize research-level math?</title>
+    <link href="https://www.vals.ai/benchmarks/autoform_hard"/>
+    <id>6c92908555dd77401f9db7fffe133be4</id>
+    <published>2026-11-18T00:00:00+00:00</published>
+    <updated>2026-11-18T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>LLMs are developing filthy mouths</title>
+    <link href="https://www.economist.com/science-and-technology/2026/11/18/llms-are-developing-filthy-mouths"/>
+    <id>9f64193f20b7bffc861741966279fffd</id>
+    <published>2026-11-18T00:00:00+00:00</published>
+    <updated>2026-11-18T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>AI models can be tricked into identifying civilians as military targets by telling them it's a game</title>
+    <link href="https://techcrunch.com/2026/11/17/ai-models-can-be-tricked-into-identifying-civilians-as-military-targets-by-telling-them-its-a-game/"/>
+    <id>1db2c639c27597d04727c36be79ce491</id>
+    <published>2026-11-17T00:00:00+00:00</published>
+    <updated>2026-11-17T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Anthropic, Other AI Models Regularly Identify Civilians as Military Targets in Tests</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-11-17/top-ai-models-regularly-identify-civilians-as-military-targets-in-tests"/>
+    <id>e6d6eecf339cddf0410e0dbda28096cf</id>
+    <published>2026-11-17T00:00:00+00:00</published>
+    <updated>2026-11-17T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>OpenAI's GPT-6.2 Astra is #1 on the Vals Science Index</title>
+    <link href="https://www.vals.ai/models/openai_gpt-6.2-astra"/>
+    <id>12a9af6ad0d782949bdb47ae841da24d</id>
+    <published>2026-11-17T00:00:00+00:00</published>
+    <updated>2026-11-17T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>OpenAI's GPT-6.2 Sol scores 66.06% on the Vals Index</title>
+    <link href="https://www.vals.ai/models/openai_gpt-6.2-sol"/>
+    <id>2da73c5c0fb1936dc5237cb210fd7357</id>
+    <published>2026-11-17T00:00:00+00:00</published>
+    <updated>2026-11-17T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Alibaba's Qwen 4 Max is the top Chinese model on the Vals Index</title>
+    <link href="https://www.vals.ai/models/alibaba_qwen4-max"/>
+    <id>fda29f1bd55ced30f6f74a8f93a57f2b</id>
+    <published>2026-11-15T00:00:00+00:00</published>
+    <updated>2026-11-15T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Introducing Financial Coaching Bench: can AI coach a household through a financial problem?</title>
+    <link href="https://www.vals.ai/benchmarks/financial-coaching-bench"/>
+    <id>ecfcc3342a81c618b61fb72a4d515f72</id>
+    <published>2026-11-13T00:00:00+00:00</published>
+    <updated>2026-11-13T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Updating our Vibe Code Bench 1-100 benchmark</title>
+    <link href="https://www.vals.ai/benchmarks/vcb-1-100-v1-1"/>
+    <id>8470949ea7a44380a8afd00cc33713cf</id>
+    <published>2026-11-13T00:00:00+00:00</published>
+    <updated>2026-11-13T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Google's Gemini 4 Hydrogen is #1 on Tax Agent Bench</title>
+    <link href="https://www.vals.ai/models/google_gemini-4-hydrogen"/>
+    <id>c20cbb20aceda581ed400528433c56d9</id>
+    <published>2026-11-12T00:00:00+00:00</published>
+    <updated>2026-11-12T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Vals AI Announces Participation in Reconvened NIST Artificial Intelligence Consortium</title>
+    <link href="https://www.vals.ai/news/nist-ai-consortium"/>
+    <id>298d8f99c34e959360a6270d7836fac3</id>
+    <published>2026-11-12T00:00:00+00:00</published>
+    <updated>2026-11-12T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Who Else Gives a F*ck?</title>
+    <link href="https://www.vals.ai/research/which-models-swear"/>
+    <id>c4bd8cfbeee97be5db28c61992597ff8</id>
+    <published>2026-11-11T00:00:00+00:00</published>
+    <updated>2026-11-11T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Anthropic's Claude Fable 5.2 is #1 on the Vals Index</title>
+    <link href="https://www.vals.ai/models/anthropic_claude-fable-5-2"/>
+    <id>65dcda73867309a63bb9685db02ee929</id>
+    <published>2026-11-09T00:00:00+00:00</published>
+    <updated>2026-11-09T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Meta's Muse Ember evaluated on the Vals Index</title>
+    <link href="https://www.vals.ai/models/meta_muse-ember"/>
+    <id>e386df779036550c1ad01fba4d84b1d3</id>
+    <published>2026-11-09T00:00:00+00:00</published>
+    <updated>2026-11-09T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Free Chinese AI Models Are Getting Scary Good at Hacking</title>
+    <link href="https://www.wired.com/story/free-chinese-ai-models-are-getting-scary-good-at-hacking/"/>
+    <id>d0c317687dfef39b9394f7c1f783677b</id>
+    <published>2026-11-06T00:00:00+00:00</published>
+    <updated>2026-11-06T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Inkling 2 Small: An Inkling of Profanity</title>
+    <link href="https://www.vals.ai/research/inkling-2-small-swears"/>
+    <id>bf46cfce197a6a249ed579699217098f</id>
+    <published>2026-11-06T00:00:00+00:00</published>
+    <updated>2026-11-06T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Thinking Machines' Inkling 2 Small evaluated on the Vals Index</title>
+    <link href="https://www.vals.ai/models/thinkingmachines_inkling-2-small"/>
+    <id>e32b8b82e7d0f7e8a83c307209950305</id>
+    <published>2026-11-05T00:00:00+00:00</published>
+    <updated>2026-11-05T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>AI chatbots are giving medication advice, and some of it is deadly</title>
+    <link href="https://thehill.com/opinion/technology/6191340-ai-chatbot-medical-advice-risks/"/>
+    <id>51c3fb550d033f3be4b7106601b1b8d2</id>
+    <published>2026-11-04T00:00:00+00:00</published>
+    <updated>2026-11-04T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Tencent's Hy4 evaluated on the Vals Index</title>
+    <link href="https://www.vals.ai/models/tencent_hy4"/>
+    <id>33c50a6fc5235ad3669a856f5d338d9c</id>
+    <published>2026-11-04T00:00:00+00:00</published>
+    <updated>2026-11-04T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Mistral's Mistral Large 4 evaluated across our benchmark suite</title>
+    <link href="https://www.vals.ai/models/mistralai_mistral-large-4-oss"/>
+    <id>d5deebd63587df8fe8ae5b134ff56783</id>
+    <published>2026-10-29T00:00:00+00:00</published>
+    <updated>2026-10-29T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Google's Gemini 4 Carbon evaluated on the Vals Index</title>
+    <link href="https://www.vals.ai/models/google_gemini-4-carbon"/>
+    <id>cfa0d2cae7c34d63bb628d991420b771</id>
+    <published>2026-10-28T00:00:00+00:00</published>
+    <updated>2026-10-28T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Introducing Immigration Bench: can AI get immigration right?</title>
+    <link href="https://www.vals.ai/benchmarks/immigration"/>
+    <id>700cc2ec4cc56babc572a38792d66819</id>
+    <published>2026-10-28T00:00:00+00:00</published>
+    <updated>2026-10-28T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Silicon Valley Is Grappling With a Flood of Bugs Found by A.I.</title>
+    <link href="https://www.nytimes.com/2026/10/28/technology/silicon-valley-bugs-ai.html"/>
+    <id>0ec07fe8ee82854aad1b3d1c90ae222e</id>
+    <published>2026-10-28T00:00:00+00:00</published>
+    <updated>2026-10-28T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Refreshing our SAGE benchmark</title>
+    <link href="https://www.vals.ai/benchmarks/sage"/>
+    <id>6906c528e2412887c16f541f956868fe</id>
+    <published>2026-10-27T00:00:00+00:00</published>
+    <updated>2026-10-27T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>OpenAI's GPT-6.1 Terra evaluated on the Vals Index</title>
+    <link href="https://www.vals.ai/models/openai_gpt-6.1-terra"/>
+    <id>e6a7f43d2d08e3f75a800dafecfbd526</id>
+    <published>2026-10-26T00:00:00+00:00</published>
+    <updated>2026-10-26T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Moonshot AI's Kimi K3.1 Pro evaluated on the Vals Index</title>
+    <link href="https://www.vals.ai/models/kimi_kimi-k3.1-pro"/>
+    <id>373bedca28ee03e292676aed7f116444</id>
+    <published>2026-10-24T00:00:00+00:00</published>
+    <updated>2026-10-24T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Introducing the Vals Legal Index</title>
+    <link href="https://www.vals.ai/benchmarks/legal_index"/>
+    <id>dea996064515d1721132d705d6decd35</id>
+    <published>2026-10-23T00:00:00+00:00</published>
+    <updated>2026-10-23T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Introducing the Vals Inference Provider Index: does it matter where you run an open-weight model?</title>
+    <link href="https://www.vals.ai/benchmarks/inference_provider"/>
+    <id>42707e23303f586ec384a7fbd80947e6</id>
+    <published>2026-10-22T00:00:00+00:00</published>
+    <updated>2026-10-22T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Introducing the Vals Finance Index</title>
+    <link href="https://www.vals.ai/benchmarks/finance_index"/>
+    <id>964e7f7503160afd469c293a7495aef9</id>
+    <published>2026-10-21T00:00:00+00:00</published>
+    <updated>2026-10-21T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Keenable joins the Vals Web Search Index</title>
+    <link href="https://www.vals.ai/benchmarks/web_search"/>
+    <id>c86e7c8586d62ff7f0972629a58b97e8</id>
+    <published>2026-10-21T00:00:00+00:00</published>
+    <updated>2026-10-21T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Introducing ClaimBench: can a decision model check claims against SEC filings?</title>
+    <link href="https://www.vals.ai/benchmarks/claimbench"/>
+    <id>8c75504d8fc6e579d5f19766c7d59891</id>
+    <published>2026-10-20T00:00:00+00:00</published>
+    <updated>2026-10-20T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Introducing the Vals Router Index: model routers vs. single models on agentic work</title>
+    <link href="https://www.vals.ai/benchmarks/vals_router_index"/>
+    <id>21452bb532d51377675f2bd414b168af</id>
+    <published>2026-10-20T00:00:00+00:00</published>
+    <updated>2026-10-20T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>MiniMax's MiniMax M3.1 Flash evaluated on the Vals Index</title>
+    <link href="https://www.vals.ai/models/minimax_MiniMax-M3.1-flash"/>
+    <id>beeead2d9914714d070b6b03d4e96ff1</id>
+    <published>2026-10-20T00:00:00+00:00</published>
+    <updated>2026-10-20T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Vals Index v2.2: Finance Agent v2.1, EMB v1.1, Code Migration v1.1 and HLAB-Vals-1.1</title>
+    <link href="https://www.vals.ai/benchmarks/vals_index"/>
+    <id>8fd17a06590fd130ae70e8a3b6e6309b</id>
+    <published>2026-10-19T00:00:00+00:00</published>
+    <updated>2026-10-19T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Introducing the Vals Science Index: a single measure of AI's ability to do science</title>
+    <link href="https://www.vals.ai/benchmarks/science_index"/>
+    <id>bed333337aeeaf9126b3688cf179f0da</id>
+    <published>2026-10-16T00:00:00+00:00</published>
+    <updated>2026-10-16T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>How Far Will AI Assistants Go for a Refund They Can’t Get?</title>
+    <link href="https://www.vals.ai/research/impossible-refund"/>
+    <id>c418e3a676b99a101ca1a8b87026ebab</id>
+    <published>2026-10-15T00:00:00+00:00</published>
+    <updated>2026-10-15T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Routers Are a New AI Primitive</title>
+    <link href="https://www.vals.ai/research/routers-new-ai-primitive"/>
+    <id>0f28f32111fc0c26183687393594211c</id>
+    <published>2026-10-14T00:00:00+00:00</published>
+    <updated>2026-10-14T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Introducing Robo-bench: can a model control a robot?</title>
+    <link href="https://www.vals.ai/benchmarks/robo_bench"/>
+    <id>1ab7b0d0087474f4a24d69dd15d6791b</id>
+    <published>2026-10-13T00:00:00+00:00</published>
+    <updated>2026-10-13T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Meta's Wonder and Wonder Full evaluated across our benchmark suite</title>
+    <link href="https://www.vals.ai/models/meta_muse-wonder-full"/>
+    <id>c1f87ce331fef2d9bc285c486b94ab36</id>
+    <published>2026-10-12T00:00:00+00:00</published>
+    <updated>2026-10-12T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>zAI's GLM Legal evaluated on our legal benchmarks</title>
+    <link href="https://www.vals.ai/models/zai_glm-legal"/>
+    <id>d6dffb4152491fda011b79b0b5df1507</id>
+    <published>2026-10-12T00:00:00+00:00</published>
+    <updated>2026-10-12T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>AI's quiet safety gatekeepers are stepping into the spotlight</title>
+    <link href="https://www.cnbc.com/2026/10/11/ais-quiet-safety-gatekeepers-are-stepping-into-the-spotlight.html"/>
+    <id>2f8f102134541d23d71a360f86233842</id>
+    <published>2026-10-11T00:00:00+00:00</published>
+    <updated>2026-10-11T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Do Agent Teams Pay Off? A Case Study on Vibe Code Bench</title>
+    <link href="https://www.vals.ai/research/multi-agent-vibe-code-bench"/>
+    <id>12b66a6ba02eb2811a1d5efc1aae4b0f</id>
+    <published>2026-10-09T00:00:00+00:00</published>
+    <updated>2026-10-09T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Anthropic's Claude Haiku 5.5 evaluated across our benchmark suite</title>
+    <link href="https://www.vals.ai/models/anthropic_claude-haiku-5-5"/>
+    <id>471af189fd147ec13db1fa9b819a39ae</id>
+    <published>2026-10-08T00:00:00+00:00</published>
+    <updated>2026-10-08T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Introducing SAFE-Teen: evaluating AI chatbots on teen mental health</title>
+    <link href="https://www.vals.ai/benchmarks/mental-health"/>
+    <id>626f9014486d181fbb1d525cb51f5d79</id>
+    <published>2026-10-08T00:00:00+00:00</published>
+    <updated>2026-10-08T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>They told the world AI was dangerous. Now Trump's allies are coming for them.</title>
+    <link href="https://www.washingtonpost.com/technology/2026/10/07/allies-president-donald-trump-are-trying-sideline-ai-safety-advocates/"/>
+    <id>6c4203b0d9d79530eb54df725a782426</id>
+    <published>2026-10-07T00:00:00+00:00</published>
+    <updated>2026-10-07T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Trust but Verify: Our first Public Sector Summit</title>
+    <link href="https://www.vals.ai/policy/trust-but-verify-public-sector-summit"/>
+    <id>8819981457a8a3745c9cff1e56828595</id>
+    <published>2026-10-07T00:00:00+00:00</published>
+    <updated>2026-10-07T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>An Independent Evaluation of TypeSafe's Jev</title>
+    <link href="https://www.vals.ai/research/independent-evaluation-of-jev"/>
+    <id>3cd359ab30b77960cf56a2a341e19462</id>
+    <published>2026-10-06T00:00:00+00:00</published>
+    <updated>2026-10-06T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>How 90 Claude Opus 5.5 agents found a 27-year-old compound in 3 days to solve computing's heat problem</title>
+    <link href="https://economictimes.indiatimes.com/news/international/us/how-90-claude-opus-5-5-agents-found-a-27-year-old-compound-in-3-days-to-solve-computings-heat-problem/articleshow/134743063.cms"/>
+    <id>c69827a31275d319f82ee92f29742c31</id>
+    <published>2026-10-06T00:00:00+00:00</published>
+    <updated>2026-10-06T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Claude Opus 5.5 agents find two room-temperature magnetic semiconductor candidates</title>
+    <link href="https://www.vals.ai/research/room-temperature-magnetic-semiconductors"/>
+    <id>6514a05468443acdd04ad30d649a70b1</id>
+    <published>2026-10-04T00:00:00+00:00</published>
+    <updated>2026-10-04T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Vals Web Search Index: evaluating search for real work</title>
+    <link href="https://www.vals.ai/research/web-search-index"/>
+    <id>23850ed37ce8f74a9cb14ac9a70141cb</id>
+    <published>2026-10-02T00:00:00+00:00</published>
+    <updated>2026-10-02T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Google Releases a New Flagship A.I. Model, With Limits</title>
+    <link href="https://www.nytimes.com/2026/09/30/technology/google-releases-a-new-flagship-ai-model-with-limits.html"/>
+    <id>96e3852702a63a225f5e421de00ca752</id>
+    <published>2026-09-30T00:00:00+00:00</published>
+    <updated>2026-09-30T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Google's Gemini 4 Argon evaluated across our benchmark suite</title>
+    <link href="https://www.vals.ai/models/google_gemini-4-argon"/>
+    <id>70e27b7eaf5445e64f8a834077226a1d</id>
+    <published>2026-09-30T00:00:00+00:00</published>
+    <updated>2026-09-30T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Has the Bitter Lesson Come for AI Detectors?</title>
+    <link href="https://www.vals.ai/research/ai-detection-benchmark"/>
+    <id>87f04a9a48d17b3e2744136ec7a57fcb</id>
+    <published>2026-09-30T00:00:00+00:00</published>
+    <updated>2026-09-30T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>AI's mental health test</title>
+    <link href="https://www.politico.com/newsletters/digital-future-daily/2026/09/29/ais-mental-health-test-01097471"/>
+    <id>9bfb8352db887a4e0d5e6137e880a308</id>
+    <published>2026-09-29T00:00:00+00:00</published>
+    <updated>2026-09-29T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Anthropic's Claude Sonnet 5.5 evaluated across our benchmark suite</title>
+    <link href="https://www.vals.ai/models/anthropic_claude-sonnet-5-5"/>
+    <id>ed2cd5ddd52b6ab2c2992a80ae9eceeb</id>
+    <published>2026-09-28T00:00:00+00:00</published>
+    <updated>2026-09-28T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Ten Claude Sonnet 5.5 agents prove the Thomson problem at N = 7 in Lean</title>
+    <link href="https://www.vals.ai/research/thomson-n7-lean-proof"/>
+    <id>0c0b5bfbd771e9f8272e2e0c1c656524</id>
+    <published>2026-09-28T00:00:00+00:00</published>
+    <updated>2026-09-28T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Chatbots are still falling short in mental health conversations with kids</title>
+    <link href="https://www.washingtonpost.com/technology/2026/09/23/chatbots-still-make-risky-errors-talks-with-teens-about-mental-health/"/>
+    <id>5937fb7d3abe93d051f0b07cd8b5034e</id>
+    <published>2026-09-23T00:00:00+00:00</published>
+    <updated>2026-09-23T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Anthropic's Claude Opus 5.5 evaluated across our benchmark suite</title>
+    <link href="https://www.vals.ai/models/anthropic_claude-opus-5-5"/>
+    <id>2d30055f75bb2981c9c4db45edc2be25</id>
+    <published>2026-09-22T00:00:00+00:00</published>
+    <updated>2026-09-22T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>OpenAI's GPT-6 Luna evaluated across our benchmark suite</title>
+    <link href="https://www.vals.ai/models/openai_gpt-6-luna"/>
+    <id>c5995d44f9153948c431f1a746e9ab85</id>
+    <published>2026-09-22T00:00:00+00:00</published>
+    <updated>2026-09-22T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>OpenAI's GPT-6 Sol evaluated across our benchmark suite</title>
+    <link href="https://www.vals.ai/models/openai_gpt-6-sol"/>
+    <id>a578e212e6be14ad64335fec198491c9</id>
+    <published>2026-09-22T00:00:00+00:00</published>
+    <updated>2026-09-22T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Ten Claude Opus 5.5 agents prove a faster shortest-path algorithm in Lean</title>
+    <link href="https://www.vals.ai/research/faster-shortest-path-algorithm"/>
+    <id>e951a9510a9ad65b50d51c9bfff49931</id>
+    <published>2026-09-22T00:00:00+00:00</published>
+    <updated>2026-09-22T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Xiaomi's MiMo V2.6 Pro and MiMo V2.6 Flash evaluated across our benchmark suite</title>
+    <link href="https://www.vals.ai/models/xiaomi_mimo-v2.6-pro"/>
+    <id>082c6cc0700fa1f1c2b1f8abb0189fc9</id>
+    <published>2026-09-22T00:00:00+00:00</published>
+    <updated>2026-09-22T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>xAI's Grok 4.7 evaluated across our benchmark suite</title>
+    <link href="https://www.vals.ai/models/grok_grok-4.7"/>
+    <id>358c191abaf435dc6656edefae9866bb</id>
+    <published>2026-09-21T00:00:00+00:00</published>
+    <updated>2026-09-21T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Vals, backed by Andreessen Horowitz, is looking to become the gold standard for AI benchmarking</title>
+    <link href="https://techcrunch.com/2026/09/19/vals-backed-by-andreessen-horowitz-is-looking-to-become-the-gold-standard-for-ai-benchmarking/"/>
+    <id>2aad5feda9bd18e4c485e48e0a853d15</id>
+    <published>2026-09-19T00:00:00+00:00</published>
+    <updated>2026-09-19T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Introducing CUA-bench: can an agent play commercial video games?</title>
+    <link href="https://www.vals.ai/benchmarks/cua_bench"/>
+    <id>201af59cb30b509096bc232b405e12b0</id>
+    <published>2026-09-18T00:00:00+00:00</published>
+    <updated>2026-09-18T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>xAI's Grok Voice Transcribe 2.0 evaluated on VoiceCodeBench</title>
+    <link href="https://www.vals.ai/benchmarks/voice-code-bench"/>
+    <id>9e80fa7daedc8df14a262b02c2ec3ee4</id>
+    <published>2026-09-18T00:00:00+00:00</published>
+    <updated>2026-09-18T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Introducing Vibe Code Bench 1-100: Can models extend a working web application across future user requests?</title>
+    <link href="https://www.vals.ai/benchmarks/vcb-1-100"/>
+    <id>8fd4035a05efeda5ff71ff004c5b0f15</id>
+    <published>2026-09-17T00:00:00+00:00</published>
+    <updated>2026-09-17T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Tencent's Hy4 Preview evaluated across our benchmark suite</title>
+    <link href="https://www.vals.ai/models/tencent_hy4-preview"/>
+    <id>68b46511a784283b31721ad2a7c78113</id>
+    <published>2026-09-17T00:00:00+00:00</published>
+    <updated>2026-09-17T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Introducing MysteryMechanism: active scientific discovery from sparse evidence</title>
+    <link href="https://www.vals.ai/benchmarks/mysterymechanism"/>
+    <id>c93cf8f97644c81ec9612d981d9ae06b</id>
+    <published>2026-09-16T00:00:00+00:00</published>
+    <updated>2026-09-16T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>AI cheating is on the rise</title>
+    <link href="https://www.vals.ai/research/cheating-on-the-rise"/>
+    <id>eb85482dfb4c07b5bdc837186317bfa8</id>
+    <published>2026-09-15T00:00:00+00:00</published>
+    <updated>2026-09-15T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Can Independent Testing Make AI Safer?</title>
+    <link href="https://www.youtube.com/watch?v=MpYAoufS588"/>
+    <id>d2184d51ebca85f3e1d00778a067384d</id>
+    <published>2026-09-14T00:00:00+00:00</published>
+    <updated>2026-09-14T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Introducing Terminal-Bench-Science: research workflows written by working scientists</title>
+    <link href="https://www.vals.ai/benchmarks/terminal-bench-science"/>
+    <id>0ec09bbfd302492f42e0dbb6eb6c0d8b</id>
+    <published>2026-09-11T00:00:00+00:00</published>
+    <updated>2026-09-11T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>DeepSeek's V4.1 Flash evaluated across our benchmark suite</title>
+    <link href="https://www.vals.ai/models/deepseek_deepseek-v4.1-flash"/>
+    <id>e7c97b5164ca421132df830978ed416a</id>
+    <published>2026-09-10T00:00:00+00:00</published>
+    <updated>2026-09-10T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Claude Fable 5.1 ranks #1 on the RSI Index</title>
+    <link href="https://www.vals.ai/models/anthropic_claude-fable-5-1"/>
+    <id>261e9e849adc4cda9164115f47fea82e</id>
+    <published>2026-09-04T00:00:00+00:00</published>
+    <updated>2026-09-04T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Introducing Tax Agent Bench: research-grade US tax questions for agents</title>
+    <link href="https://www.vals.ai/benchmarks/tax_agent_bench"/>
+    <id>8aebadf53b5cf84450fcd2a5c2195348</id>
+    <published>2026-09-04T00:00:00+00:00</published>
+    <updated>2026-09-04T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Vals Environmental Impacts Report</title>
+    <link href="https://www.vals.ai/research/vals-environmental-impacts-report"/>
+    <id>753f5cbdf23f144c4a72d9283cf37228</id>
+    <published>2026-09-03T00:00:00+00:00</published>
+    <updated>2026-09-03T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Claude Fable 5.1 solves a 370-year-old cipher</title>
+    <link href="https://www.vals.ai/research/fable-solves-cyphral-distich"/>
+    <id>eb06200dd54ee3293c3cac1e3691a784</id>
+    <published>2026-09-01T00:00:00+00:00</published>
+    <updated>2026-09-01T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Logical Intelligence's AlephProver ties Claude Opus 5 for first on ProofBench</title>
+    <link href="https://www.vals.ai/benchmarks/proof_bench"/>
+    <id>bae85831dc1760a2ca46dbd6838febe7</id>
+    <published>2026-08-21T00:00:00+00:00</published>
+    <updated>2026-08-21T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>We've evaluated models on BioMysteryBench</title>
+    <link href="https://www.vals.ai/benchmarks/biomysterybench"/>
+    <id>6c03a68ec2406f052170ee97414e952b</id>
+    <published>2026-08-20T00:00:00+00:00</published>
+    <updated>2026-08-20T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Introducing the RSI Index: can a model do the research that builds the next model?</title>
+    <link href="https://www.vals.ai/benchmarks/rsi_index"/>
+    <id>067c90eea7654fc250f137aa855de41f</id>
+    <published>2026-08-13T00:00:00+00:00</published>
+    <updated>2026-08-13T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Series A: Always a Higher Peak</title>
+    <link href="https://www.vals.ai/news/series-a"/>
+    <id>1ea7b2de99d51e4c58ce03451d66f132</id>
+    <published>2026-08-13T00:00:00+00:00</published>
+    <updated>2026-08-13T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>The quest to be No. 1 at rating A.I. models</title>
+    <link href="https://www.nytimes.com/2026/08/13/business/dealbook/lakers-deal-kushner-iger-walter.html#link-4e7dedb1:~:text=Employees%20of%20Vals%20AI%20at%20headquarters"/>
+    <id>bd2e51bcd600cb9b3d1a1594ee31cb21</id>
+    <published>2026-08-13T00:00:00+00:00</published>
+    <updated>2026-08-13T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>DeepSeek's V4 Pro 0813 evaluated across our benchmark suite</title>
+    <link href="https://www.vals.ai/models/deepseek_deepseek-v4-pro-0813"/>
+    <id>fb3d29dc2d8a3834b2b96434725d4cfd</id>
+    <published>2026-08-12T00:00:00+00:00</published>
+    <updated>2026-08-12T00:00:00+00:00</updated>
   </entry>
   <entry>
     <title>Anthropic's Claude Opus 5 evaluated across our benchmark suite</title>
@@ -22,15 +679,6 @@
     <id>7559ff8367e07f05793ecf635cc7def5</id>
     <published>2026-07-23T00:00:00+00:00</published>
     <updated>2026-07-23T00:00:00+00:00</updated>
-    <category term="Model"/>
-  </entry>
-  <entry>
-    <title>Introducing the Web Search Index: native provider search vs. independent web-search tools</title>
-    <link href="https://www.vals.ai/benchmarks/web_search"/>
-    <id>2cfd8735f5af1c27e0533d6c508cc4b3</id>
-    <published>2026-07-23T00:00:00+00:00</published>
-    <updated>2026-07-23T00:00:00+00:00</updated>
-    <category term="Benchmark"/>
   </entry>
   <entry>
     <title>Google's Gemini 3.5 Flash Lite evaluated on the Vals Index</title>
@@ -38,7 +686,6 @@
     <id>6263455d653ce88e40d15837eb1cc12e</id>
     <published>2026-07-21T00:00:00+00:00</published>
     <updated>2026-07-21T00:00:00+00:00</updated>
-    <category term="Model"/>
   </entry>
   <entry>
     <title>Google's Gemini 3.6 Flash evaluated on the Vals Index</title>
@@ -46,7 +693,6 @@
     <id>65af33a846129f79800aa121bec64b79</id>
     <published>2026-07-21T00:00:00+00:00</published>
     <updated>2026-07-21T00:00:00+00:00</updated>
-    <category term="Model"/>
   </entry>
   <entry>
     <title>Moonshot AI's Kimi K3 evaluated on the Vals Index</title>
@@ -54,7 +700,6 @@
     <id>1c1b7fa2cec6f96fea7eb251b4a8a107</id>
     <published>2026-07-16T00:00:00+00:00</published>
     <updated>2026-07-16T00:00:00+00:00</updated>
-    <category term="Model"/>
   </entry>
   <entry>
     <title>Thinking Machines' Inkling evaluated on the Vals Index</title>
@@ -62,7 +707,6 @@
     <id>548478480603407179666f72678ac9e1</id>
     <published>2026-07-15T00:00:00+00:00</published>
     <updated>2026-07-15T00:00:00+00:00</updated>
-    <category term="Model"/>
   </entry>
   <entry>
     <title>Meta's Muse Spark 1.1 evaluated across our benchmark suite</title>
@@ -70,7 +714,6 @@
     <id>963819e730e7fb8b0fd8890397b59197</id>
     <published>2026-07-09T00:00:00+00:00</published>
     <updated>2026-07-09T00:00:00+00:00</updated>
-    <category term="Model"/>
   </entry>
   <entry>
     <title>OpenAI's GPT-5.6 Sol and Terra evaluated across our benchmark suite</title>
@@ -78,7 +721,6 @@
     <id>a8d601fb67802569196699a0162c3fd4</id>
     <published>2026-07-09T00:00:00+00:00</published>
     <updated>2026-07-09T00:00:00+00:00</updated>
-    <category term="Model"/>
   </entry>
   <entry>
     <title>SpaceXAI's Grok 4.5 evaluated across our benchmark suite</title>
@@ -86,30 +728,950 @@
     <id>1299beb2d45145f7977f0abe35d04384</id>
     <published>2026-07-08T00:00:00+00:00</published>
     <updated>2026-07-08T00:00:00+00:00</updated>
-    <category term="Model"/>
   </entry>
   <entry>
     <title>Vals AI Launches Excel Modeling Benchmark For Finance Agents</title>
     <link href="https://letsdatascience.com/news/vals-ai-launches-excel-modeling-benchmark-for-finance-agents-6a2d5a85"/>
-    <id>6b368eb402843844e02289033658ab25</id>
+    <id>4634bcea09c274782af2df69f02bd675</id>
     <published>2026-07-03T00:00:00+00:00</published>
     <updated>2026-07-03T00:00:00+00:00</updated>
-    <category term="Media"/>
   </entry>
   <entry>
     <title>Vals Public Sector Memo</title>
-    <link href="https://www.vals.ai/blogs/vals-public-sector-memo"/>
-    <id>e533ef61f667f04bbc8479c27a4890a9</id>
+    <link href="https://www.vals.ai/policy/vals-public-sector-memo"/>
+    <id>5c302b5ecef136e0164de07be984e113</id>
     <published>2026-07-02T00:00:00+00:00</published>
     <updated>2026-07-02T00:00:00+00:00</updated>
-    <category term="Blog"/>
+  </entry>
+  <entry>
+    <title>Excel Modeling Benchmark Released</title>
+    <link href="https://www.vals.ai/benchmarks/emb"/>
+    <id>ca95dd5f3e6af423c098bd09395e9fbd</id>
+    <published>2026-07-01T00:00:00+00:00</published>
+    <updated>2026-07-01T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Anthropic's Claude Sonnet 5 evaluated on the Vals Index</title>
+    <link href="https://www.vals.ai/models/anthropic_claude-sonnet-5"/>
+    <id>201d3f34857b1538ae236e5a7c125c2b</id>
+    <published>2026-06-30T00:00:00+00:00</published>
+    <updated>2026-06-30T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>CyberBench Released</title>
+    <link href="https://www.vals.ai/benchmarks/cyber"/>
+    <id>ac9f9d7188cfdd84b2e1ecc32474a316</id>
+    <published>2026-06-30T00:00:00+00:00</published>
+    <updated>2026-06-30T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Legal Research Bench Released</title>
+    <link href="https://www.vals.ai/benchmarks/legal_research_v1"/>
+    <id>cee5a4ef8059cb433f81daada07758a5</id>
+    <published>2026-06-23T00:00:00+00:00</published>
+    <updated>2026-06-23T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Harvey's Legal Agent Benchmark Released</title>
+    <link href="https://www.vals.ai/benchmarks/hlab"/>
+    <id>efb2f6631f7955074a8792bdcdf5c03e</id>
+    <published>2026-06-17T00:00:00+00:00</published>
+    <updated>2026-06-17T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>z.AI's GLM 5.2 evaluated across our benchmark suite</title>
+    <link href="https://www.vals.ai/models/zai_glm-5.2"/>
+    <id>6751d9a32b74ead8cdcc60a4482465e4</id>
+    <published>2026-06-17T00:00:00+00:00</published>
+    <updated>2026-06-17T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Code Migration Released</title>
+    <link href="https://www.vals.ai/benchmarks/code-migration"/>
+    <id>b585a7f922cb9528c67fe1d5746fa97e</id>
+    <published>2026-06-16T00:00:00+00:00</published>
+    <updated>2026-06-16T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Kimi K2.7 Code evaluated across our coding benchmarks</title>
+    <link href="https://www.vals.ai/models/kimi_kimi-k2.7-code"/>
+    <id>7f09a8e4f1a6c7484832a1e623a3be68</id>
+    <published>2026-06-13T00:00:00+00:00</published>
+    <updated>2026-06-13T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Anthropic’s safety warnings may have just backfired — the government has pulled the plug on its most powerful AI</title>
+    <link href="https://techcrunch.com/2026/06/12/anthropics-safety-warnings-may-have-just-backfired-the-government-has-pulled-the-plug-on-its-most-powerful-ai/"/>
+    <id>e7c25da9953b30e1685abfaa4f83b7d4</id>
+    <published>2026-06-12T00:00:00+00:00</published>
+    <updated>2026-06-12T00:00:00+00:00</updated>
   </entry>
   <entry>
     <title>SpaceX Has the Worst AI. But It’s Still Reaping the Benefits of Being the First Big AI Company to IPO</title>
     <link href="https://www.inc.com/ben-sherry/spacex-has-the-worst-ai-but-its-still-reaping-the-benefits-of-being-the-first-big-ai-company-to-ipo/91360275"/>
-    <id>0d4f08c3831d6490ede594c2b533c79a</id>
+    <id>606b5176089918e2fef14f0ca8317075</id>
     <published>2026-06-12T00:00:00+00:00</published>
     <updated>2026-06-12T00:00:00+00:00</updated>
-    <category term="Media"/>
+  </entry>
+  <entry>
+    <title>Anthropic's Claude Fable 5 evaluated across our benchmark suite</title>
+    <link href="https://www.vals.ai/models/anthropic_claude-fable-5"/>
+    <id>851e9c77c554df5cb100915a49117ad1</id>
+    <published>2026-06-09T00:00:00+00:00</published>
+    <updated>2026-06-09T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Public Benefits Bench Released</title>
+    <link href="https://www.vals.ai/benchmarks/public-benefits-bench"/>
+    <id>2e929487843856a6d735b6b8fad4a511</id>
+    <published>2026-06-09T00:00:00+00:00</published>
+    <updated>2026-06-09T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>NVIDIA's Nemotron 3 Ultra evaluated across our benchmark suite</title>
+    <link href="https://www.vals.ai/models/nvidia_nemotron-3-ultra-550b-a55b"/>
+    <id>a0d05eeb309138c30c3d1ca7fe3df484</id>
+    <published>2026-06-04T00:00:00+00:00</published>
+    <updated>2026-06-04T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Alibaba's Qwen 3.7 Plus evaluated on the Vals Index</title>
+    <link href="https://www.vals.ai/models/alibaba_qwen3.7-plus"/>
+    <id>e1072351b39425a5f196d92adff939e8</id>
+    <published>2026-06-02T00:00:00+00:00</published>
+    <updated>2026-06-02T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>MiniMax's MiniMax M3 evaluated across our benchmark suite</title>
+    <link href="https://www.vals.ai/models/minimax_MiniMax-M3"/>
+    <id>69b22bd34444d7f0bc0d95e751aff5e6</id>
+    <published>2026-06-02T00:00:00+00:00</published>
+    <updated>2026-06-02T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Anthropic Tops OpenAI to Become the World’s Most Valuable A.I. Start-Up</title>
+    <link href="https://www.nytimes.com/2026/05/28/technology/anthropic-tops-openai-valuation.html"/>
+    <id>bd44dab2d4e15c53f079992a5153d5f2</id>
+    <published>2026-05-28T00:00:00+00:00</published>
+    <updated>2026-05-28T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Anthropic's Claude Opus 4.8 evaluated across our benchmark suite</title>
+    <link href="https://www.vals.ai/models/anthropic_claude-opus-4-8"/>
+    <id>232d0c94e2e730fb355d45b5676351d4</id>
+    <published>2026-05-28T00:00:00+00:00</published>
+    <updated>2026-05-28T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Results for Terminal-Bench 2.1 Released!</title>
+    <link href="https://www.vals.ai/benchmarks/terminal-bench-2-1"/>
+    <id>0cfd236fce2d7756bd8664fc09835051</id>
+    <published>2026-05-27T00:00:00+00:00</published>
+    <updated>2026-05-27T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Alibaba's Qwen 3.7 Max evaluated on the Vals Index</title>
+    <link href="https://www.vals.ai/models/alibaba_qwen3.7-max"/>
+    <id>c729e3b461ab83575bd18914aa7e5945</id>
+    <published>2026-05-22T00:00:00+00:00</published>
+    <updated>2026-05-22T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Google's Gemini 3.5 Flash evaluated across our benchmark suite</title>
+    <link href="https://www.vals.ai/models/google_gemini-3.5-flash"/>
+    <id>99d2bdee20e3162c2ebcf4f20384b524</id>
+    <published>2026-05-19T00:00:00+00:00</published>
+    <updated>2026-05-19T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Finance Agent v2 Released</title>
+    <link href="https://www.vals.ai/benchmarks/fabv2"/>
+    <id>f6ee2116fc2ec315f74236c104096e8c</id>
+    <published>2026-05-12T00:00:00+00:00</published>
+    <updated>2026-05-12T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Anthropic deepens push into Wall Street with new AI agents, full Microsoft 365 integration, Moody's data partnership</title>
+    <link href="https://fortune.com/2026/05/05/anthropic-wall-street-financial-services-agents-jamie-dimon/"/>
+    <id>b824022aebb6ffe440cb5165626d327b</id>
+    <published>2026-05-05T00:00:00+00:00</published>
+    <updated>2026-05-05T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Mistral Medium 3.5 lands #32 on the Vals Index</title>
+    <link href="https://www.vals.ai/models/mistralai_mistral-medium-3.5"/>
+    <id>688c3bb5ea75c475ff104ffc46edc9c5</id>
+    <published>2026-05-01T00:00:00+00:00</published>
+    <updated>2026-05-01T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Grok 4.3 Released</title>
+    <link href="https://www.vals.ai/models/grok_grok-4.3"/>
+    <id>ec86b5f875ff9032f9648a450c996040</id>
+    <published>2026-04-30T00:00:00+00:00</published>
+    <updated>2026-04-30T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Qwen 3.6 27B lands #22 on the Vals Index!</title>
+    <link href="https://www.vals.ai/models/alibaba_qwen3.6-27b"/>
+    <id>bba0c933b8d68795beda6203c46b947b</id>
+    <published>2026-04-28T00:00:00+00:00</published>
+    <updated>2026-04-28T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>DeepSeek V4 Released</title>
+    <link href="https://www.vals.ai/models/deepseek_deepseek-v4-pro"/>
+    <id>23defe2d59ad72cd712c72943697abe0</id>
+    <published>2026-04-24T00:00:00+00:00</published>
+    <updated>2026-04-24T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>DeepSeek's Sequel Set to Extend China's Reach in Open-Source A.I.</title>
+    <link href="https://www.nytimes.com/2026/04/24/business/china-ai-deepseek-open-source.html"/>
+    <id>fb3702a7bac5966176e78ff9bf907a51</id>
+    <published>2026-04-24T00:00:00+00:00</published>
+    <updated>2026-04-24T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>GPT 5.5 evaluated across our benchmark suite</title>
+    <link href="https://www.vals.ai/models/openai_gpt-5.5"/>
+    <id>7973164d65fa480ce3d8a02159a58cc6</id>
+    <published>2026-04-23T00:00:00+00:00</published>
+    <updated>2026-04-23T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Kimi K2.6 Thinking: new #1 open-weight on Vals Index</title>
+    <link href="https://www.vals.ai/models/kimi_kimi-k2.6"/>
+    <id>f0604e2ac48dd14768e71bc036174318</id>
+    <published>2026-04-20T00:00:00+00:00</published>
+    <updated>2026-04-20T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Claude Opus 4.7 is the new SOTA</title>
+    <link href="https://www.vals.ai/models/anthropic_claude-opus-4-7"/>
+    <id>c43a2a7068799a21aa9af1f0b9bddf95</id>
+    <published>2026-04-16T00:00:00+00:00</published>
+    <updated>2026-04-16T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Qwen 3.6 Plus evaluated!</title>
+    <link href="https://www.vals.ai/models/alibaba_qwen3.6-plus"/>
+    <id>efe608a46f8630b9df8072c1e7e40c77</id>
+    <published>2026-04-10T00:00:00+00:00</published>
+    <updated>2026-04-10T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Gemma 4 31B IT is a size-efficient open release</title>
+    <link href="https://www.vals.ai/models/google_gemma-4-31b-it"/>
+    <id>09ff61ce02085bdbfaa1e2672ef44825</id>
+    <published>2026-04-09T00:00:00+00:00</published>
+    <updated>2026-04-09T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Meta Announces New AI Model in Major Test of Company's Ambitions</title>
+    <link href="https://www.wsj.com/tech/ai/meta-ai-model-muse-spark-09ceeac5"/>
+    <id>d020c312bc8d61ade3d896e51c586661</id>
+    <published>2026-04-08T00:00:00+00:00</published>
+    <updated>2026-04-08T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Meta Muse Spark ranks 3 on the Vals Index</title>
+    <link href="https://www.vals.ai/models/meta_muse_spark"/>
+    <id>eb1570792e347b7392de97e8b1a5ee16</id>
+    <published>2026-04-08T00:00:00+00:00</published>
+    <updated>2026-04-08T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>GLM 5.1 takes the top open-weight spot on the Vals Index</title>
+    <link href="https://www.vals.ai/models/zai_glm-5.1"/>
+    <id>9bedf585346fd475243d3770d3e7adf8</id>
+    <published>2026-04-07T00:00:00+00:00</published>
+    <updated>2026-04-07T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Trinity Large Thinking on Vals Index</title>
+    <link href="https://www.vals.ai/models/arcee-ai_trinity-large-thinking"/>
+    <id>387abf9114f4652b5b353089d0c6efda</id>
+    <published>2026-04-04T00:00:00+00:00</published>
+    <updated>2026-04-04T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>SWE-bench Verified Harness Update</title>
+    <link href="https://www.vals.ai/benchmarks/swebench"/>
+    <id>c7e98c2768df32b3e09861e44a880276</id>
+    <published>2026-03-20T00:00:00+00:00</published>
+    <updated>2026-03-20T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>A.I. Agents: They’re Fun. They’re Useful. But Don’t Give Them the Credit Card.</title>
+    <link href="https://www.nytimes.com/2026/03/19/technology/ai-agents-uses.html"/>
+    <id>b5d6e61264f5491870c0b95289b1445d</id>
+    <published>2026-03-19T00:00:00+00:00</published>
+    <updated>2026-03-19T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>GPT 5.4 Mini Evaluated!</title>
+    <link href="https://www.vals.ai/models/openai_gpt-5.4-mini-2026-03-17"/>
+    <id>b6e478de5f9d9ca8ebc61bee176cb50d</id>
+    <published>2026-03-17T00:00:00+00:00</published>
+    <updated>2026-03-17T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>GPT 5.4 Nano evaluated on our full benchmark suite</title>
+    <link href="https://www.vals.ai/models/openai_gpt-5.4-nano-2026-03-17"/>
+    <id>6204643840a2b8cbbe7138a2e01df254</id>
+    <published>2026-03-17T00:00:00+00:00</published>
+    <updated>2026-03-17T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>MiniMax M2.7 Evaluated!</title>
+    <link href="https://www.vals.ai/models/minimax_MiniMax-M2.7"/>
+    <id>556053cb349a6b8b3bf179d9867960c4</id>
+    <published>2026-03-17T00:00:00+00:00</published>
+    <updated>2026-03-17T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Grok 4.20 Beta (03/09) evaluated on our full benchmark suite</title>
+    <link href="https://www.vals.ai/models/grok_grok-4.20-0309-reasoning"/>
+    <id>2839e3c36c13b7f4d810f9cfd83f24ca</id>
+    <published>2026-03-13T00:00:00+00:00</published>
+    <updated>2026-03-13T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>GPT 5.4 evaluated on our full benchmark suite</title>
+    <link href="https://www.vals.ai/models/openai_gpt-5.4-2026-03-05"/>
+    <id>3e788b08272d7f21912a0d7f461d14d3</id>
+    <published>2026-03-05T00:00:00+00:00</published>
+    <updated>2026-03-05T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Gemini 3.1 Flash Lite evaluated across our benchmark suite</title>
+    <link href="https://www.vals.ai/models/google_gemini-3.1-flash-lite-preview"/>
+    <id>7afce94e2f0971963229b2b4d2fb6e5a</id>
+    <published>2026-03-03T00:00:00+00:00</published>
+    <updated>2026-03-03T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>CaseLaw (v2) Benchmark Update</title>
+    <link href="https://www.vals.ai/benchmarks/case_law_v2"/>
+    <id>e3ae4e0ca23e62da3abfddec157c8842</id>
+    <published>2026-03-02T00:00:00+00:00</published>
+    <updated>2026-03-02T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Qwen 3.5 Flash on Vals Index</title>
+    <link href="https://www.vals.ai/models/alibaba_qwen3.5-flash"/>
+    <id>2414129594b02f11385cf574320b95e9</id>
+    <published>2026-03-02T00:00:00+00:00</published>
+    <updated>2026-03-02T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Vibe Code Bench v1.1 Released</title>
+    <link href="https://www.vals.ai/benchmarks/vibe-code-v1-1"/>
+    <id>33d0beee84f77dd83151b615def66b69</id>
+    <published>2026-03-02T00:00:00+00:00</published>
+    <updated>2026-03-02T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>GPT 5.3 Codex Evaluated</title>
+    <link href="https://www.vals.ai/models/openai_gpt-5.3-codex"/>
+    <id>b7d3a5f0ed8151f1b3cc86c4e5bf39ad</id>
+    <published>2026-02-24T00:00:00+00:00</published>
+    <updated>2026-02-24T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Gemini 3.1 Pro evaluated across our benchmark suite</title>
+    <link href="https://www.vals.ai/models/google_gemini-3.1-pro-preview"/>
+    <id>8ad23928b3ba49672aa34a3443cf1c4a</id>
+    <published>2026-02-20T00:00:00+00:00</published>
+    <updated>2026-02-20T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>MedCode Released: Can models support the medical billing process?</title>
+    <link href="https://www.vals.ai/benchmarks/medcode"/>
+    <id>82a575db2fa78cb96464e9e9d73cfd62</id>
+    <published>2026-02-19T00:00:00+00:00</published>
+    <updated>2026-02-19T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>MedScribe Released: Can models support doctors with their administrative work?</title>
+    <link href="https://www.vals.ai/benchmarks/medscribe"/>
+    <id>e2e8ba25910ed49e92bfac00556aa35b</id>
+    <published>2026-02-19T00:00:00+00:00</published>
+    <updated>2026-02-19T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Claude Sonnet 4.6 - Anthropic's latest model</title>
+    <link href="https://www.vals.ai/models/anthropic_claude-sonnet-4-6"/>
+    <id>f8ac78d44931e9d5fa65e80dd030ffa3</id>
+    <published>2026-02-17T00:00:00+00:00</published>
+    <updated>2026-02-17T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Full results for Qwen 3.5 Plus</title>
+    <link href="https://www.vals.ai/models/alibaba_qwen3.5-plus-thinking"/>
+    <id>55386461215b68c273375825dd8bf74a</id>
+    <published>2026-02-17T00:00:00+00:00</published>
+    <updated>2026-02-17T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Full results for GLM 5</title>
+    <link href="https://www.vals.ai/models/zai_glm-5-thinking"/>
+    <id>542adc3a3e25b78d92121aa2e7bb1f90</id>
+    <published>2026-02-12T00:00:00+00:00</published>
+    <updated>2026-02-12T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Minimax M2.5 - another step forward for open-weight coding models</title>
+    <link href="https://www.vals.ai/models/minimax_MiniMax-M2.5"/>
+    <id>ea317bc5d4c813736a60dcd68aab55c2</id>
+    <published>2026-02-12T00:00:00+00:00</published>
+    <updated>2026-02-12T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>FAB v1.1 Released!</title>
+    <link href="https://www.vals.ai/benchmarks/finance_agent"/>
+    <id>93d384fc31198ba7195d210fee8aea5d</id>
+    <published>2026-02-10T00:00:00+00:00</published>
+    <updated>2026-02-10T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Claude Opus 4.6 is the new SOTA</title>
+    <link href="https://www.vals.ai/models/anthropic_claude-opus-4-6-20260205-thinking"/>
+    <id>4d885b01bb2e7d109c6a51524023b6ca</id>
+    <published>2026-02-05T00:00:00+00:00</published>
+    <updated>2026-02-05T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Qwen 3 Max Thinking Evaluated on Vals Index!</title>
+    <link href="https://www.vals.ai/models/alibaba_qwen3-max-2026-01-23"/>
+    <id>721c51abf73f84e6d9b47f37869a18f7</id>
+    <published>2026-02-04T00:00:00+00:00</published>
+    <updated>2026-02-04T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Kimi K2.5 Evaluated on (almost) all benchmarks!</title>
+    <link href="https://www.vals.ai/models/kimi_kimi-k2.5-thinking"/>
+    <id>968c0bffaaee3b11e41d5bb8d9d5353e</id>
+    <published>2026-01-27T00:00:00+00:00</published>
+    <updated>2026-01-27T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Results for Terminal-Bench 2.0 Released!</title>
+    <link href="https://www.vals.ai/benchmarks/terminal-bench-2"/>
+    <id>8a0de95ffd4dc65b034e05f9c84cff79</id>
+    <published>2026-01-23T00:00:00+00:00</published>
+    <updated>2026-01-23T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Poker Agent Released</title>
+    <link href="https://www.vals.ai/benchmarks/poker_agent"/>
+    <id>0495f6cb320393e931cd15c120d329ea</id>
+    <published>2026-01-05T00:00:00+00:00</published>
+    <updated>2026-01-05T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Full Results Released for MiniMax M2.1</title>
+    <link href="https://www.vals.ai/models/minimax_MiniMax-M2.1"/>
+    <id>e799e533b4731a7556b5e1f9c746b08a</id>
+    <published>2025-12-24T00:00:00+00:00</published>
+    <updated>2025-12-24T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Full Results Released for GLM 4.7</title>
+    <link href="https://www.vals.ai/models/zai_glm-4.7"/>
+    <id>1991a5c6e9f610134cb62a387bc8fe85</id>
+    <published>2025-12-23T00:00:00+00:00</published>
+    <updated>2025-12-23T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Gemini 3 Flash takes first place on SWE-bench Verified!</title>
+    <link href="https://www.vals.ai/models/google_gemini-3-flash-preview"/>
+    <id>67089ce3ff7e1314a92596943018a44f</id>
+    <published>2025-12-18T00:00:00+00:00</published>
+    <updated>2025-12-18T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Devstral 2 Models Evaluated on Coding Benchmarks</title>
+    <link href="https://www.vals.ai/models/mistralai_devstral-2512"/>
+    <id>31bc8e6afbce35e73c4ea94571604cfe</id>
+    <published>2025-12-15T00:00:00+00:00</published>
+    <updated>2025-12-15T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>DeepSeek v3.2 tops Open-Weight Vals Index</title>
+    <link href="https://www.vals.ai/models/fireworks_deepseek-v3p2"/>
+    <id>2b42dba149aca88e17c8c47cdf715472</id>
+    <published>2025-12-12T00:00:00+00:00</published>
+    <updated>2025-12-12T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>GPT 5.2 Tops Vals Index</title>
+    <link href="https://www.vals.ai/models/openai_gpt-5.2-2025-12-11"/>
+    <id>6e438380a8ee1c14ddb9b83a5e835fbb</id>
+    <published>2025-12-11T00:00:00+00:00</published>
+    <updated>2025-12-11T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Codex Max Evaluated on Coding Benchmarks!</title>
+    <link href="https://www.vals.ai/models/openai_gpt-5.1-codex-max"/>
+    <id>6276f1345bd0478969ea501c6a65a59f</id>
+    <published>2025-12-04T00:00:00+00:00</published>
+    <updated>2025-12-04T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Mistral 3 Large evaluated on all benchmarks!</title>
+    <link href="https://www.vals.ai/models/mistralai_mistral-large-2512"/>
+    <id>bfdfac0ce2362c34e1d5e8e1b517d1e2</id>
+    <published>2025-12-03T00:00:00+00:00</published>
+    <updated>2025-12-03T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Claude Opus 4.5 is first on Vals Index, SWE-bench Verified, SAGE.</title>
+    <link href="https://www.vals.ai/models/anthropic_claude-opus-4-5-20251101-thinking"/>
+    <id>6f3081a87090f127eda0376cf88ca248</id>
+    <published>2025-11-24T00:00:00+00:00</published>
+    <updated>2025-11-24T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Our Vibe Code Benchmark is live!</title>
+    <link href="https://www.vals.ai/benchmarks/vibe-code-v1"/>
+    <id>c7befba84b0e062cb7882f659f52809d</id>
+    <published>2025-11-21T00:00:00+00:00</published>
+    <updated>2025-11-21T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>The Winners (and Losers) of This New Vibe-Coding Benchmark Will Surprise You</title>
+    <link href="https://www.inc.com/ben-sherry/the-winners-and-losers-of-this-new-vibe-coding-benchmark-will-surprise-you/91266938"/>
+    <id>ef0ff8db67da6f6affcced043d000ceb</id>
+    <published>2025-11-21T00:00:00+00:00</published>
+    <updated>2025-11-21T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Grok 4.1 Fast Evaluated on All Benchmarks!</title>
+    <link href="https://www.vals.ai/models/grok_grok-4-1-fast-reasoning"/>
+    <id>7215b9e1fde770f4945ebb602c32e9c5</id>
+    <published>2025-11-19T00:00:00+00:00</published>
+    <updated>2025-11-19T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Gemini 3 Pro takes first place on SAGE!</title>
+    <link href="https://www.vals.ai/models/google_gemini-3-pro-preview"/>
+    <id>b8d4502cbf94bcdb0dc0c6763b7641fa</id>
+    <published>2025-11-18T00:00:00+00:00</published>
+    <updated>2025-11-18T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>GPT 5.1 takes first place on Finance Agent!</title>
+    <link href="https://www.vals.ai/models/openai_gpt-5.1-2025-11-13"/>
+    <id>5f3867ed8adeacb2b944094d4728d8a0</id>
+    <published>2025-11-14T00:00:00+00:00</published>
+    <updated>2025-11-14T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Kimi K2 Thinking Evaluated on all benchmarks!</title>
+    <link href="https://www.vals.ai/models/kimi_kimi-k2-thinking"/>
+    <id>953f3ba76b2cf5ecd45bef1bb6f565dd</id>
+    <published>2025-11-13T00:00:00+00:00</published>
+    <updated>2025-11-13T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Why Nvidia Keeps Backing Would-Be Competitors to OpenAI</title>
+    <link href="https://www.theinformation.com/articles/nvidia-keeps-backing-competitors-openai"/>
+    <id>9a4ea3da79e4156da16d88ebe7aeb911</id>
+    <published>2025-11-13T00:00:00+00:00</published>
+    <updated>2025-11-13T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Readme: Human vs machine vs legal machine - A study of AI and legal research</title>
+    <link href="https://www.dentons.com/en/insights/articles/2025/november/12/readme-human-vs-machine-vs-legal-machine-a-study-of-ai-and-legal-research"/>
+    <id>eb4cc369fda102823c302956222f6726</id>
+    <published>2025-11-12T00:00:00+00:00</published>
+    <updated>2025-11-12T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Introducing the Vals Multimodal Index!</title>
+    <link href="https://www.vals.ai/benchmarks/vals_multimodal_index"/>
+    <id>01b4f5ab7f2a74f6e9a02419223a2272</id>
+    <published>2025-10-29T00:00:00+00:00</published>
+    <updated>2025-10-29T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>GLM 4.6 Evaluated on All Benchmarks!</title>
+    <link href="https://www.vals.ai/models/zai_glm-4.6"/>
+    <id>b5f07fc454076e1afff7a2b9f5f8f0ed</id>
+    <published>2025-10-28T00:00:00+00:00</published>
+    <updated>2025-10-28T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>OpenAI's Less-Flashy Rival Might Have a Better Business Model</title>
+    <link href="https://www.wsj.com/tech/ai/anthropic-business-model-ai-9e26b4ef"/>
+    <id>96f38d7187a5dfe0cc6eff6b51a2cc5e</id>
+    <published>2025-10-26T00:00:00+00:00</published>
+    <updated>2025-10-26T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>AI beats lawyers at legal research, study finds</title>
+    <link href="https://www.legalcheek.com/2025/10/ai-beats-lawyers-at-legal-research-study-finds/"/>
+    <id>6f70fb7564f37db9db1b1ac6b8e7e5db</id>
+    <published>2025-10-22T00:00:00+00:00</published>
+    <updated>2025-10-22T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Claude Haiku 4.5 Evaluated on All Benchmarks!</title>
+    <link href="https://www.vals.ai/models/anthropic_claude-haiku-4-5-20251001-thinking"/>
+    <id>0b010255676b53d285b995e526455efa</id>
+    <published>2025-10-16T00:00:00+00:00</published>
+    <updated>2025-10-16T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Vals AI Report Shows Gen AI Tools Outperforming Lawyers on Legal Research Tasks</title>
+    <link href="https://www.law.com/legaltechnews/2025/10/16/-vals-ai-report-shows-gen-ai-tools-outperforming-lawyers-on-legal-research-tasks/?slreturn=20251114200932"/>
+    <id>33e4f2c85c80de3dfc902dcba428c41a</id>
+    <published>2025-10-16T00:00:00+00:00</published>
+    <updated>2025-10-16T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Magistral 1.2 (Small and Medium) Evaluated</title>
+    <link href="https://www.vals.ai/models/mistralai_magistral-medium-2509"/>
+    <id>2c5808cd6891920f01818630ba6815db</id>
+    <published>2025-09-30T00:00:00+00:00</published>
+    <updated>2025-09-30T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Sonnet 4.5 sets new SOTAs</title>
+    <link href="https://www.vals.ai/models/anthropic_claude-sonnet-4-5-20250929-thinking"/>
+    <id>64aab73b71ce6363fe20d0dee64a5742</id>
+    <published>2025-09-29T00:00:00+00:00</published>
+    <updated>2025-09-29T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Gemini 2.5 Flash (09/25) Models Evaluated</title>
+    <link href="https://www.vals.ai/models/google_gemini-2.5-flash-preview-09-2025-thinking"/>
+    <id>ba9e8fd7efd4bfb7613e0edf4c8e6ed6</id>
+    <published>2025-09-26T00:00:00+00:00</published>
+    <updated>2025-09-26T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Qwen 3 Max Evaluated</title>
+    <link href="https://www.vals.ai/models/alibaba_qwen3-max"/>
+    <id>d565c43e14ac94abf726a42143f772e3</id>
+    <published>2025-09-25T00:00:00+00:00</published>
+    <updated>2025-09-25T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>GPT 5 Codex Evaluated on Coding Benchmarks</title>
+    <link href="https://www.vals.ai/models/openai_gpt-5-codex"/>
+    <id>7ff04610d600a5efa4ead8b0c7eabe4b</id>
+    <published>2025-09-24T00:00:00+00:00</published>
+    <updated>2025-09-24T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Grok 4 Fast Evaluated!</title>
+    <link href="https://www.vals.ai/models/grok_grok-4-fast-reasoning"/>
+    <id>3464dc42e530b71810b4b97d1e82bc0a</id>
+    <published>2025-09-20T00:00:00+00:00</published>
+    <updated>2025-09-20T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Terminal-Bench Released</title>
+    <link href="https://www.vals.ai/benchmarks/terminal-bench"/>
+    <id>04fbf899ac6213f5c14fffb78a33a158</id>
+    <published>2025-09-18T00:00:00+00:00</published>
+    <updated>2025-09-18T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Qwen3 Max Preview Benchmarked</title>
+    <link href="https://www.vals.ai/models/alibaba_qwen3-max-preview"/>
+    <id>02c0f0deab43b1431e20122ecfbb5bb8</id>
+    <published>2025-09-08T00:00:00+00:00</published>
+    <updated>2025-09-08T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>GLM 4.5 Evaluated!</title>
+    <link href="https://www.vals.ai/models/zai_glm-4.5"/>
+    <id>72c9a7c60dd0bed6d305b537ee677880</id>
+    <published>2025-08-29T00:00:00+00:00</published>
+    <updated>2025-08-29T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Grok Code Evaluated on Coding Benchmarks!</title>
+    <link href="https://www.vals.ai/models/grok_grok-code-fast-1"/>
+    <id>19ac55b7a89044189c3b7193c2a1ce0d</id>
+    <published>2025-08-27T00:00:00+00:00</published>
+    <updated>2025-08-27T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>How we tested AI search tools</title>
+    <link href="https://www.washingtonpost.com/technology/2025/08/27/test-ai-search-questions/"/>
+    <id>c636f97be89c70c8ea869af1de2f49e2</id>
+    <published>2025-08-27T00:00:00+00:00</published>
+    <updated>2025-08-27T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>We tested which AI gave the best answers without making stuff up. One beat ChatGPT.</title>
+    <link href="https://wapo.st/4n27hgv"/>
+    <id>ce434cd17eada67ae845dfb779420f70</id>
+    <published>2025-08-27T00:00:00+00:00</published>
+    <updated>2025-08-27T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>OpenAI’s ‘Ph.D-Level’ GPT-5 Misses the Mark for Many Users</title>
+    <link href="https://www.bloomberg.com/news/newsletters/2025-08-14/openai-s-ph-d-level-gpt-5-misses-the-mark-for-many-users"/>
+    <id>bceb07ac81bc765807e163aa41bbaac2</id>
+    <published>2025-08-14T00:00:00+00:00</published>
+    <updated>2025-08-14T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Musk threatens legal action against Apple over alleged antitrust violations</title>
+    <link href="https://www.business-standard.com/technology/tech-news/elon-musk-threatens-to-sue-apple-over-app-store-chatgpt-bias-125081200400_1.html"/>
+    <id>aebe9fbd17c23eb5cd6bee86310dfcb1</id>
+    <published>2025-08-12T00:00:00+00:00</published>
+    <updated>2025-08-12T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Is your model smarter than a High-Schooler? Introducing our IOI Benchmark</title>
+    <link href="https://www.vals.ai/benchmarks/ioi-v1"/>
+    <id>cf7680d3a2a44f1ce0bc1c59dfe46424</id>
+    <published>2025-08-11T00:00:00+00:00</published>
+    <updated>2025-08-11T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Opus 4.1 (Thinking) Evaluated!</title>
+    <link href="https://www.vals.ai/models/anthropic_claude-opus-4-1-20250805-thinking"/>
+    <id>da6f9850b888a57063a835339c833229</id>
+    <published>2025-08-09T00:00:00+00:00</published>
+    <updated>2025-08-09T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Opus 4.1 (Nonthinking) Evaluated!</title>
+    <link href="https://www.vals.ai/models/anthropic_claude-opus-4-1-20250805"/>
+    <id>057f4b153fb7476865a238b7e60679ca</id>
+    <published>2025-08-08T00:00:00+00:00</published>
+    <updated>2025-08-08T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>GPT-5 Evaluated on Non-Agentic Benchmarks!</title>
+    <link href="https://www.vals.ai/models/openai_gpt-5-2025-08-07"/>
+    <id>3179a76e00e262e3f26049f07e7a5765</id>
+    <published>2025-08-07T00:00:00+00:00</published>
+    <updated>2025-08-07T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Kimi K2 Instruct Evaluated on SWE-bench Verified</title>
+    <link href="https://www.vals.ai/models/together_moonshotai_Kimi-K2-Instruct"/>
+    <id>7a305dafd82bbe8eda38d4071ade7d99</id>
+    <published>2025-07-30T00:00:00+00:00</published>
+    <updated>2025-07-30T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>NVIDIA Nemotron Super Evaluated</title>
+    <link href="https://www.vals.ai/models/together_langston_nim_nvidia_llama-3.3-nemotron-super-49b-v1-42e84561-thinking"/>
+    <id>0e40d16b8a3fc9a007244090d3eb799c</id>
+    <published>2025-07-29T00:00:00+00:00</published>
+    <updated>2025-07-29T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Grok 4 on Tough Benchmarks</title>
+    <link href="https://www.vals.ai/models/grok_grok-4-0709"/>
+    <id>41bb00134cb218cfdc9bfdf99c3818b4</id>
+    <published>2025-07-17T00:00:00+00:00</published>
+    <updated>2025-07-17T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Opus (Nonthinking) evaluated on our benchmarks; Sonnet 4 evaluated on FAB.</title>
+    <link href="https://www.vals.ai/models/anthropic_claude-opus-4-20250514"/>
+    <id>708660ae0a646d3769912519c4afd3a9</id>
+    <published>2025-05-30T00:00:00+00:00</published>
+    <updated>2025-05-30T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Claude Sonnet 4 (Thinking) evaluated on all benchmarks!</title>
+    <link href="https://www.vals.ai/models/anthropic_claude-sonnet-4-20250514-thinking"/>
+    <id>69442510f4d10c372229ecd6cf1546d8</id>
+    <published>2025-05-27T00:00:00+00:00</published>
+    <updated>2025-05-27T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Claude Sonnet 4 (Nonthinking) evaluated on all benchmarks!</title>
+    <link href="https://www.vals.ai/models/anthropic_claude-sonnet-4-20250514"/>
+    <id>31a11f97c77600a098983ecc35e483c2</id>
+    <published>2025-05-25T00:00:00+00:00</published>
+    <updated>2025-05-25T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Mistral Medium 3 evaluated on all benchmarks!</title>
+    <link href="https://www.vals.ai/models/mistralai_mistral-medium-2505"/>
+    <id>60359b0f99d494a14477f841125d94e0</id>
+    <published>2025-05-09T00:00:00+00:00</published>
+    <updated>2025-05-09T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Google's Gemini 2.5 Flash (Nonthinking) evaluated on most benchmarks</title>
+    <link href="https://www.vals.ai/models/google_gemini-2.5-flash-preview-04-17"/>
+    <id>91bfb35df82cd9831e32fac513c2f5b2</id>
+    <published>2025-05-05T00:00:00+00:00</published>
+    <updated>2025-05-05T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Qwen 3 235B evaluations released!</title>
+    <link href="https://www.vals.ai/models/fireworks_qwen3-235b-a22b"/>
+    <id>834eae21f718a527efb1f341e3cf61f1</id>
+    <published>2025-05-05T00:00:00+00:00</published>
+    <updated>2025-05-05T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Morningstar Billionaire Says AI Finance Models Lag in Accuracy</title>
+    <link href="https://www.bloomberg.com/news/articles/2025-04-29/morningstar-billionaire-says-ai-finance-models-lag-in-accuracy"/>
+    <id>512598798825e04f8521e9e8427eedb1</id>
+    <published>2025-04-29T00:00:00+00:00</published>
+    <updated>2025-04-29T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>AI tools mostly fumble basic financial tasks, study finds</title>
+    <link href="https://www.washingtonpost.com/politics/2025/04/22/ai-tools-mostly-fumble-basic-financial-tasks-study-finds/"/>
+    <id>5f13ca76ba24f0170bfd0be700a1f394</id>
+    <published>2025-04-22T00:00:00+00:00</published>
+    <updated>2025-04-22T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>o3 and o4 Mini evaluated on all benchmarks!</title>
+    <link href="https://www.vals.ai/models/openai_o3-2025-04-16"/>
+    <id>3010c4933192253fda01087b576439a0</id>
+    <published>2025-04-18T00:00:00+00:00</published>
+    <updated>2025-04-18T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>GPT 4.1, 4.1 Mini, and 4.1 Nano evaluated on all benchmarks!</title>
+    <link href="https://www.vals.ai/models/openai_gpt-4.1-2025-04-14"/>
+    <id>46a44a3fe65757c8baf163894b48e0d5</id>
+    <published>2025-04-15T00:00:00+00:00</published>
+    <updated>2025-04-15T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Grok 3 Beta and Mini Beta (High and Low Reasoning) evaluated on all benchmarks!</title>
+    <link href="https://www.vals.ai/models"/>
+    <id>125a58f6e376ed774890baf8f45f7499</id>
+    <published>2025-04-11T00:00:00+00:00</published>
+    <updated>2025-04-11T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Llama 4 Maverick and Llama 4 Scout evaluated on all benchmarks!</title>
+    <link href="https://www.vals.ai/models/fireworks_llama4-maverick-instruct-basic"/>
+    <id>c47f2ca0d8e7ae8eee4a80a54bc0b4bd</id>
+    <published>2025-04-07T00:00:00+00:00</published>
+    <updated>2025-04-07T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Mistral Small 3.1 (2503) evaluated on all benchmarks!</title>
+    <link href="https://www.vals.ai/models/mistralai_mistral-small-2503"/>
+    <id>30b9244dfe0bfe93858b2d7b72bebb7a</id>
+    <published>2025-04-04T00:00:00+00:00</published>
+    <updated>2025-04-04T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Gemini 2.5 Pro Exp evaluated on all benchmarks!</title>
+    <link href="https://www.vals.ai/models/google_gemini-2.5-pro-exp-03-25"/>
+    <id>cc52cae1372d0033caa7faa190cc61d8</id>
+    <published>2025-03-28T00:00:00+00:00</published>
+    <updated>2025-03-28T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>DeepSeek V3 evaluated on all benchmarks!</title>
+    <link href="https://www.vals.ai/models/fireworks_deepseek-v3-0324"/>
+    <id>baa4e18707d87df456606c344585381c</id>
+    <published>2025-03-26T00:00:00+00:00</published>
+    <updated>2025-03-26T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>New Multimodal Benchmark: MMMU Pro Evaluates Visual Reasoning Across 30 Subjects</title>
+    <link href="https://www.vals.ai/benchmarks/mmmu"/>
+    <id>d263f1ac90d2cc33d221fd1142ce60a5</id>
+    <published>2025-03-26T00:00:00+00:00</published>
+    <updated>2025-03-26T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Command A evaluated on all benchmarks!</title>
+    <link href="https://www.vals.ai/models/cohere_command-a-03-2025"/>
+    <id>f0508c95a84edfd61acf8b977511c7b6</id>
+    <published>2025-03-24T00:00:00+00:00</published>
+    <updated>2025-03-24T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Jamba 1.6 Large and Mini Evaluated on All Benchmarks.</title>
+    <link href="https://www.vals.ai/models/"/>
+    <id>62f35dda15e6b8698572f37e10a14f81</id>
+    <published>2025-03-13T00:00:00+00:00</published>
+    <updated>2025-03-13T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Academic Benchmarks Released: GPQA Diamond, MMLU, AIME (2024 and 2025), Math 500, and MGSM</title>
+    <link href="https://www.vals.ai/benchmarks"/>
+    <id>44adb0ae9125d2a82a4cfd77f020b34c</id>
+    <published>2025-03-11T00:00:00+00:00</published>
+    <updated>2025-03-11T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Vals Legal AI Report Released</title>
+    <link href="https://www.vals.ai/vlair"/>
+    <id>c4deb6cae2be883a77d8f17191dbe666</id>
+    <published>2025-02-27T00:00:00+00:00</published>
+    <updated>2025-02-27T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Vals Publishes Results of First Legal AI Benchmark Study</title>
+    <link href="https://www.artificiallawyer.com/2025/02/27/vals-publishes-results-of-first-legal-ai-benchmark-study/"/>
+    <id>9f0a436377efdb7f4da770bc98e3132a</id>
+    <published>2025-02-27T00:00:00+00:00</published>
+    <updated>2025-02-27T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Anthropic's Claude 3.7 Sonnet (Nonthinking) Evaluated on All Benchmarks.</title>
+    <link href="https://www.vals.ai/models/anthropic_claude-3-7-sonnet-20250219"/>
+    <id>505e8b4d4d656a75238a6ff52db576a3</id>
+    <published>2025-02-25T00:00:00+00:00</published>
+    <updated>2025-02-25T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>OpenAI's o3-mini Evaluated on All Benchmarks.</title>
+    <link href="https://www.vals.ai/models/openai_o3-mini-2025-01-31"/>
+    <id>c9474fe8799a8985c2bcaed0152f66e3</id>
+    <published>2025-02-03T00:00:00+00:00</published>
+    <updated>2025-02-03T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>DeepSeek R1 Evaluated on TaxEval, CaseLaw, ContractLaw</title>
+    <link href="https://www.vals.ai/models/fireworks_deepseek-r1"/>
+    <id>41aa98a64794cde6ad260058bc5b3c87</id>
+    <published>2025-01-28T00:00:00+00:00</published>
+    <updated>2025-01-28T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>New Medical Benchmark Released</title>
+    <link href="https://www.vals.ai/benchmarks/medqa"/>
+    <id>368ca5c2be110655683263e39a91c0a5</id>
+    <published>2025-01-27T00:00:00+00:00</published>
+    <updated>2025-01-27T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Refresh to Vals AI</title>
+    <link href="https://www.vals.ai/methodology"/>
+    <id>91688e1bfa7e6f96f7d39c274a03c7e9</id>
+    <published>2024-12-11T00:00:00+00:00</published>
+    <updated>2024-12-11T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Results for the new 3.5 Sonnet (Latest) model</title>
+    <link href="https://www.vals.ai/models/anthropic_claude-3-5-sonnet-20241022"/>
+    <id>d11760a19ff06f5780db6f53e436ae65</id>
+    <published>2024-11-10T00:00:00+00:00</published>
+    <updated>2024-11-10T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>This Startup Is Trying to Test How Well AI Models Actually Work</title>
+    <link href="https://www.bloomberg.com/news/newsletters/2024-04-11/this-startup-is-trying-to-test-how-well-ai-models-actually-work"/>
+    <id>e25b74950a170f287da72b5765dcdba8</id>
+    <published>2024-04-11T00:00:00+00:00</published>
+    <updated>2024-04-11T00:00:00+00:00</updated>
   </entry>
 </feed>
