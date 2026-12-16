@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T20:58:33.721495+00:00",
+  "generated_at": "2026-12-16T21:11:15.313743+00:00",
   "feeds": {
     "anthropic_news.xml": {
       "output_file": "anthropic_news.xml",
@@ -69,7 +69,7 @@
     },
     "github_trending-since-daily.xml": {
       "output_file": "github_trending-since-daily.xml",
-      "entry_count": 11,
+      "entry_count": 12,
       "newest_date": "2026-12-16",
       "oldest_date": "2026-12-16",
       "age_days": 0,
@@ -87,7 +87,7 @@
     },
     "github_trending-since-weekly.xml": {
       "output_file": "github_trending-since-weekly.xml",
-      "entry_count": 17,
+      "entry_count": 18,
       "newest_date": "2026-12-16",
       "oldest_date": "2026-12-16",
       "age_days": 0,
@@ -123,7 +123,7 @@
     },
     "github_trends.xml": {
       "output_file": "github_trends.xml",
-      "entry_count": 40,
+      "entry_count": 44,
       "newest_date": "2026-12-16",
       "oldest_date": "2026-12-16",
       "age_days": 0,
@@ -378,9 +378,9 @@
     "resemble_resources.xml": {
       "output_file": "resemble_resources.xml",
       "entry_count": 12,
-      "newest_date": "2026-12-15",
-      "oldest_date": "2026-11-26",
-      "age_days": 1,
+      "newest_date": "2026-12-16",
+      "oldest_date": "2026-12-01",
+      "age_days": 0,
       "issues": [],
       "status": "healthy",
       "name": "Resemble AI",
@@ -541,10 +541,10 @@
     },
     "lmsys_blog.xml": {
       "output_file": "lmsys_blog.xml",
-      "entry_count": 158,
-      "newest_date": "2026-12-11",
+      "entry_count": 159,
+      "newest_date": "2026-12-16",
       "oldest_date": "2023-03-30",
-      "age_days": 5,
+      "age_days": 0,
       "issues": [],
       "status": "healthy",
       "name": "LMSYS",
@@ -1081,10 +1081,10 @@
     },
     "scalelabs_blog.xml": {
       "output_file": "scalelabs_blog.xml",
-      "entry_count": 38,
-      "newest_date": "2026-12-15",
+      "entry_count": 39,
+      "newest_date": "2026-12-16",
       "oldest_date": "2025-11-17",
-      "age_days": 1,
+      "age_days": 0,
       "issues": [],
       "status": "healthy",
       "name": "Scale Labs",
@@ -1097,10 +1097,10 @@
     },
     "scalelabs_papers.xml": {
       "output_file": "scalelabs_papers.xml",
-      "entry_count": 95,
-      "newest_date": "2026-12-10",
+      "entry_count": 96,
+      "newest_date": "2026-12-16",
       "oldest_date": "2020-11-27",
-      "age_days": 6,
+      "age_days": 0,
       "issues": [],
       "status": "healthy",
       "name": "Scale Labs",

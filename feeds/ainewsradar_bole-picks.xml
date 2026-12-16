@@ -4,44 +4,94 @@
   <icon>https://learnprompt.github.io/ai-news-radar/assets/logo.svg</icon>
   <link href="https://learnprompt.github.io/ai-news-radar/data/daily-brief.json"/>
   <id>https://learnprompt.github.io/ai-news-radar/data/daily-brief.json</id>
-  <updated>2026-12-16T08:04:29.701895+00:00</updated>
+  <updated>2026-12-16T14:49:35+00:00</updated>
   <author>
     <name>AI News Radar</name>
   </author>
+  <entry>
+    <title>通过 REST API 下载 GitHub Enterprise Server 许可证 / Download GitHub Enterprise Server licenses with the REST API</title>
+    <link href="https://blog.github.com/changelog/2026-12-16-ghes-metered-license-apis-ga"/>
+    <id>bc11d1c4f09ffe76313ab311f99ae567</id>
+    <published>2026-12-16T14:49:35+00:00</published>
+    <updated>2026-12-16T14:49:35+00:00</updated>
+    <summary type="text">Score: 0.841\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
+    <category term="官方更新"/>
+    <category term="official_source"/>
+    <category term="high_ai_relevance"/>
+    <category term="high_importance"/>
+    <category term="official"/>
+  </entry>
+  <entry>
+    <title>国内首个!WorkBuddy 企业版上线 AICC（机密计算）模型，为高敏数据办公提供安全保障</title>
+    <link href="https://www.aibase.com/news/32939"/>
+    <id>9e0cc228b5e19a13b172780213b9753d</id>
+    <published>2026-12-16T12:29:16.729441+00:00</published>
+    <updated>2026-12-16T12:29:16.729441+00:00</updated>
+    <summary type="text">Score: 0.759\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
+    <category term="行业动态"/>
+    <category term="high_ai_relevance"/>
+    <category term="high_importance"/>
+    <category term="industry"/>
+  </entry>
+  <entry>
+    <title>明文密钥躺本地，AI 智能体跑出 40 美元账单</title>
+    <link href="https://www.aibase.com/news/32940"/>
+    <id>ff12ed4eef26ceff670190fabba6529c</id>
+    <published>2026-12-16T12:29:16.729441+00:00</published>
+    <updated>2026-12-16T12:29:16.729441+00:00</updated>
+    <summary type="text">Score: 0.759\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
+    <category term="行业动态"/>
+    <category term="high_ai_relevance"/>
+    <category term="high_importance"/>
+    <category term="industry"/>
+  </entry>
+  <entry>
+    <title>索尼公开两项 AI 光追专利，画质与帧率有望双兼顾</title>
+    <link href="https://www.aibase.com/news/32941"/>
+    <id>5fdd6c14eee1f1aeddf75d9693abb2e6</id>
+    <published>2026-12-16T12:29:16.729441+00:00</published>
+    <updated>2026-12-16T12:29:16.729441+00:00</updated>
+    <summary type="text">Score: 0.759\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
+    <category term="行业动态"/>
+    <category term="high_ai_relevance"/>
+    <category term="high_importance"/>
+    <category term="industry"/>
+  </entry>
+  <entry>
+    <title>Hugging Face Memo Series</title>
+    <link href="https://huggingface.co/blog/huggingface/hugging-face-memo-series-security"/>
+    <id>174d82cf0b3a7089e984a370b4ceb3bf</id>
+    <published>2026-12-16T12:20:44+00:00</published>
+    <updated>2026-12-16T12:20:44+00:00</updated>
+    <summary type="text">Score: 0.851\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
+    <category term="官方更新"/>
+    <category term="official_source"/>
+    <category term="high_ai_relevance"/>
+    <category term="high_importance"/>
+    <category term="official"/>
+  </entry>
+  <entry>
+    <title>代码仓库每周定时 AI 扫描 / Weekly scheduled AI scans for repositories</title>
+    <link href="https://blog.github.com/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview"/>
+    <id>c53f66deb71fa47aa396c4788f2b5cf6</id>
+    <published>2026-12-16T11:50:25+00:00</published>
+    <updated>2026-12-16T11:50:25+00:00</updated>
+    <summary type="text">Score: 0.834\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
+    <category term="官方更新"/>
+    <category term="official_source"/>
+    <category term="high_ai_relevance"/>
+    <category term="high_importance"/>
+    <category term="official"/>
+  </entry>
   <entry>
     <title>20 分钟拼回碎纸文件，GPT-6.3 Astra 再秀惊人能力</title>
     <link href="https://www.aibase.com/news/32933"/>
     <id>1279f9b75c3c4b2a68c94cda1396c98b</id>
     <published>2026-12-16T08:04:29.701895+00:00</published>
     <updated>2026-12-16T08:04:29.701895+00:00</updated>
-    <summary type="text">Score: 0.768\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
+    <summary type="text">Score: 0.748\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
     <category term="行业动态"/>
     <category term="high_ai_relevance"/>
-    <category term="high_importance"/>
-    <category term="industry"/>
-  </entry>
-  <entry>
-    <title>Seedance 2.6发布：旗舰版与Flash版本周上线，视频生成仅占字节跳动推理Token的1.4%</title>
-    <link href="https://www.aibase.com/news/32934"/>
-    <id>640bc4a40e69339361f95d6505ad32c3</id>
-    <published>2026-12-16T08:04:29.701895+00:00</published>
-    <updated>2026-12-16T08:04:29.701895+00:00</updated>
-    <summary type="text">Score: 0.768\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
-    <category term="行业动态"/>
-    <category term="high_ai_relevance"/>
-    <category term="high_importance"/>
-    <category term="industry"/>
-  </entry>
-  <entry>
-    <title>只要传统搜索不要 AI 回答，芝加哥与波士顿学区出手屏蔽</title>
-    <link href="https://www.aibase.com/news/32932"/>
-    <id>fab7ae2e924013fc5be184b475874ff5</id>
-    <published>2026-12-16T08:04:29.701895+00:00</published>
-    <updated>2026-12-16T08:04:29.701895+00:00</updated>
-    <summary type="text">Score: 0.768\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
-    <category term="行业动态"/>
-    <category term="high_ai_relevance"/>
-    <category term="high_importance"/>
     <category term="industry"/>
   </entry>
   <entry>
@@ -50,7 +100,7 @@
     <id>242bd4c02c1272b166f9f4c8db863cd7</id>
     <published>2026-12-16T02:20:04+00:00</published>
     <updated>2026-12-16T02:20:04+00:00</updated>
-    <summary type="text">Score: 0.830\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
+    <summary type="text">Score: 0.812\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
     <category term="官方更新"/>
     <category term="official_source"/>
     <category term="high_ai_relevance"/>
@@ -63,7 +113,33 @@
     <id>05cea9bf612097b22900082e61f114bc</id>
     <published>2026-12-16T02:12:13+00:00</published>
     <updated>2026-12-16T02:12:13+00:00</updated>
-    <summary type="text">Score: 0.829\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
+    <summary type="text">Score: 0.811\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
+    <category term="官方更新"/>
+    <category term="official_source"/>
+    <category term="high_ai_relevance"/>
+    <category term="high_importance"/>
+    <category term="official"/>
+  </entry>
+  <entry>
+    <title>Deutsche Telekom如何将对话转化为连接 / How Deutsche Telekom turns conversation into connection</title>
+    <link href="https://openai.com/business/customer-stories/deutsche-telekom-iaw"/>
+    <id>344aa284953e3c68ea8c58fd4f51e105</id>
+    <published>2026-12-16T00:00:00+00:00</published>
+    <updated>2026-12-16T00:00:00+00:00</updated>
+    <summary type="text">Score: 0.815\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
+    <category term="官方更新"/>
+    <category term="official_source"/>
+    <category term="high_ai_relevance"/>
+    <category term="high_importance"/>
+    <category term="official"/>
+  </entry>
+  <entry>
+    <title>tokenizers v1.0.0：更快、更准、全覆盖。 / tokenizers v1.0.0: Faster. Correct. Everywhere.</title>
+    <link href="https://huggingface.co/blog/tokenizers-v1-release"/>
+    <id>99739f1d519a82b479a7110596a9c120</id>
+    <published>2026-12-16T00:00:00+00:00</published>
+    <updated>2026-12-16T00:00:00+00:00</updated>
+    <summary type="text">Score: 0.823\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
     <category term="官方更新"/>
     <category term="official_source"/>
     <category term="high_ai_relevance"/>
@@ -76,7 +152,7 @@
     <id>a10438ba002b60c64b2df40b22417c84</id>
     <published>2026-12-15T21:59:30+00:00</published>
     <updated>2026-12-15T21:59:30+00:00</updated>
-    <summary type="text">Score: 0.828\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
+    <summary type="text">Score: 0.811\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
     <category term="官方更新"/>
     <category term="official_source"/>
     <category term="high_ai_relevance"/>
@@ -89,20 +165,7 @@
     <id>bd7349e5730e148ae69d5591701365db</id>
     <published>2026-12-15T21:31:11+00:00</published>
     <updated>2026-12-15T21:31:11+00:00</updated>
-    <summary type="text">Score: 0.827\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
-    <category term="官方更新"/>
-    <category term="official_source"/>
-    <category term="high_ai_relevance"/>
-    <category term="high_importance"/>
-    <category term="official"/>
-  </entry>
-  <entry>
-    <title>GitHub Enterprise Cloud 现已支持在印度和巴西的数据驻留 / GitHub Enterprise Cloud with data residency in India and Brazil is generally available</title>
-    <link href="https://blog.github.com/changelog/2026-12-15-github-enterprise-cloud-with-data-residency-in-brazil-is-generally-available"/>
-    <id>8c10bbcaed0b538cc2616b0284c013e7</id>
-    <published>2026-12-15T21:10:27+00:00</published>
-    <updated>2026-12-15T21:10:27+00:00</updated>
-    <summary type="text">Score: 0.824\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
+    <summary type="text">Score: 0.810\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
     <category term="官方更新"/>
     <category term="official_source"/>
     <category term="high_ai_relevance"/>
@@ -115,7 +178,7 @@
     <id>89096e592fbab24a5cf3a0caa1489ed1</id>
     <published>2026-12-15T18:01:30+00:00</published>
     <updated>2026-12-15T18:01:30+00:00</updated>
-    <summary type="text">Score: 0.811\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
+    <summary type="text">Score: 0.795\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
     <category term="官方更新"/>
     <category term="official_source"/>
     <category term="high_ai_relevance"/>
@@ -128,7 +191,7 @@
     <id>808a35c75b1e33d04340a73f40e57780</id>
     <published>2026-12-15T18:00:53+00:00</published>
     <updated>2026-12-15T18:00:53+00:00</updated>
-    <summary type="text">Score: 0.837\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
+    <summary type="text">Score: 0.821\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
     <category term="官方更新"/>
     <category term="official_source"/>
     <category term="high_ai_relevance"/>
@@ -141,7 +204,7 @@
     <id>9c9a12ef9393db7004e03f4447a244a5</id>
     <published>2026-12-15T18:00:00+00:00</published>
     <updated>2026-12-15T18:00:00+00:00</updated>
-    <summary type="text">Score: 0.811\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
+    <summary type="text">Score: 0.795\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
     <category term="官方更新"/>
     <category term="official_source"/>
     <category term="high_ai_relevance"/>
@@ -154,7 +217,7 @@
     <id>667770e3022561b1e4ca5498050744c6</id>
     <published>2026-12-15T18:00:00+00:00</published>
     <updated>2026-12-15T18:00:00+00:00</updated>
-    <summary type="text">Score: 0.819\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
+    <summary type="text">Score: 0.803\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
     <category term="官方更新"/>
     <category term="official_source"/>
     <category term="high_ai_relevance"/>
@@ -167,9 +230,10 @@
     <id>2d9141efd92346e3ae3996ff358af4d1</id>
     <published>2026-12-15T18:00:00+00:00</published>
     <updated>2026-12-15T18:00:00+00:00</updated>
-    <summary type="text">Score: 0.819\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
+    <summary type="text">Score: 0.828\nSources: 2 (Official AI Updates)\nImportance: 官方更新</summary>
     <category term="官方更新"/>
     <category term="official_source"/>
+    <category term="multi_source"/>
     <category term="high_ai_relevance"/>
     <category term="high_importance"/>
     <category term="official"/>
@@ -180,7 +244,7 @@
     <id>680417f611f38b904f9fa8b7717eee63</id>
     <published>2026-12-15T17:30:00+00:00</published>
     <updated>2026-12-15T17:30:00+00:00</updated>
-    <summary type="text">Score: 0.818\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
+    <summary type="text">Score: 0.802\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
     <category term="官方更新"/>
     <category term="official_source"/>
     <category term="high_ai_relevance"/>
@@ -193,72 +257,7 @@
     <id>3589942897aff5831a01af7f2655d8ca</id>
     <published>2026-12-15T16:00:00+00:00</published>
     <updated>2026-12-15T16:00:00+00:00</updated>
-    <summary type="text">Score: 0.815\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
-    <category term="官方更新"/>
-    <category term="official_source"/>
-    <category term="high_ai_relevance"/>
-    <category term="high_importance"/>
-    <category term="official"/>
-  </entry>
-  <entry>
-    <title>Ash 用 8 GB 的 Jetson 驱动真实机械臂，技能在仿真中学会 / Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation</title>
-    <link href="https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm"/>
-    <id>71c56dc4f936c222a45af411978afbc3</id>
-    <published>2026-12-15T15:47:52+00:00</published>
-    <updated>2026-12-15T15:47:52+00:00</updated>
-    <summary type="text">Score: 0.828\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
-    <category term="官方更新"/>
-    <category term="official_source"/>
-    <category term="high_ai_relevance"/>
-    <category term="high_importance"/>
-    <category term="official"/>
-  </entry>
-  <entry>
-    <title>构建稳健且领域适配的表格基础模型 / Building Robust and Domain-Adapted Tabular Foundation Models</title>
-    <link href="https://huggingface.co/blog/ibm-research/rad-tfm"/>
-    <id>d3bf872ed4a1f818ab9f5c4eed8c86e9</id>
-    <published>2026-12-15T15:13:08+00:00</published>
-    <updated>2026-12-15T15:13:08+00:00</updated>
-    <summary type="text">Score: 0.821\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
-    <category term="官方更新"/>
-    <category term="official_source"/>
-    <category term="high_ai_relevance"/>
-    <category term="high_importance"/>
-    <category term="official"/>
-  </entry>
-  <entry>
-    <title>新数据揭示科学家实际如何使用AI / How scientists really use AI, according to new data</title>
-    <link href="https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026"/>
-    <id>07b545d7adb137e90b5ae3514874446e</id>
-    <published>2026-12-15T15:00:00+00:00</published>
-    <updated>2026-12-15T15:00:00+00:00</updated>
-    <summary type="text">Score: 0.805\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
-    <category term="官方更新"/>
-    <category term="official_source"/>
-    <category term="high_ai_relevance"/>
-    <category term="high_importance"/>
-    <category term="official"/>
-  </entry>
-  <entry>
-    <title>从 6000 万次 AI 交互中学到的 3 件事 / 3 things we learned from 60 million AI interactions</title>
-    <link href="https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026"/>
-    <id>d63c5297a3b3b02badff9f759f87bc81</id>
-    <published>2026-12-15T14:00:00+00:00</published>
-    <updated>2026-12-15T14:00:00+00:00</updated>
-    <summary type="text">Score: 0.803\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
-    <category term="官方更新"/>
-    <category term="official_source"/>
-    <category term="high_ai_relevance"/>
-    <category term="high_importance"/>
-    <category term="official"/>
-  </entry>
-  <entry>
-    <title>Gemini Decision 2：一款前沿决策模型 / Gemini Decision 2: A frontier decision model</title>
-    <link href="https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model"/>
-    <id>1c924cd13d7735f2e8271a2579277f16</id>
-    <published>2026-12-15T09:55:26+00:00</published>
-    <updated>2026-12-15T09:55:26+00:00</updated>
-    <summary type="text">Score: 0.803\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
+    <summary type="text">Score: 0.799\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
     <category term="官方更新"/>
     <category term="official_source"/>
     <category term="high_ai_relevance"/>

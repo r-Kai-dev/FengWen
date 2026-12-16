@@ -4,10 +4,19 @@
   <icon>https://www.lmsys.org/images/logo-v2.png</icon>
   <link href="https://lmsys.org/blog"/>
   <id>https://lmsys.org/blog</id>
-  <updated>2026-12-11T00:00:00+00:00</updated>
+  <updated>2026-12-16T00:00:00+00:00</updated>
   <author>
     <name>LMSYS</name>
   </author>
+  <entry>
+    <title>Efficient GLM-5.3-Flash-MXFP4 Serving on H200: Turning Memory Savings into Throughput</title>
+    <link href="https://lmsys.org/blog/2026-12-16-glm53-mxfp4-h200"/>
+    <id>2c51a743d4f49ab65e28cb0e17574542</id>
+    <published>2026-12-16T00:00:00+00:00</published>
+    <updated>2026-12-16T00:00:00+00:00</updated>
+    <summary type="text">MXFP4 compresses MoE expert weights, freeing GPU memory for long-context inference. In matched deployments with four GPUs each for prefill (P) and decode (D), GLM-5.3-Flash-MXFP4 reduces target-model GPU memory usage by roughly 40% compared with the FP8 model released by Z.ai.</summary>
+    <category term="blog"/>
+  </entry>
   <entry>
     <title>Generative Retrieval in SGLang: Production-Scale Constrained Beam Search</title>
     <link href="https://lmsys.org/blog/2026-12-11-sglang-generative-retrieval"/>
