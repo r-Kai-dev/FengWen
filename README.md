@@ -87,6 +87,7 @@ Each created link is a Github raw xml file URL. You can import them directly in 
 | [Anthropic News](https://www.anthropic.com/news) | [anthropic_news.xml](https://raw.githubusercontent.com/r-Kai-dev/FengWen/refs/heads/main/feeds/anthropic_news.xml) | Created |
 | [Anthropic Research](https://www.anthropic.com/research) | [anthropic_research.xml](https://raw.githubusercontent.com/r-Kai-dev/FengWen/refs/heads/main/feeds/anthropic_research.xml) | Created |
 | [Anthropic Engineering Blog](https://www.anthropic.com/engineering) | [anthropic_engineering.xml](https://raw.githubusercontent.com/r-Kai-dev/FengWen/refs/heads/main/feeds/anthropic_engineering.xml) | Created |
+| [Anthropic (combined)](https://www.anthropic.com/) | [anthropic_all.xml](https://raw.githubusercontent.com/r-Kai-dev/FengWen/refs/heads/main/feeds/anthropic_all.xml) | Created |
 | [xAI News](https://x.ai/news) | [x-ai_news.xml](https://raw.githubusercontent.com/r-Kai-dev/FengWen/refs/heads/main/feeds/x-ai_news.xml) | Created |
 | [Meta AI Blog](https://ai.meta.com/blog) | [meta_blog.xml](https://raw.githubusercontent.com/r-Kai-dev/FengWen/refs/heads/main/feeds/meta_blog.xml) | Created |
 | [Kimi Blog](https://www.kimi.com/blog) | [kimi_blog.xml](https://raw.githubusercontent.com/r-Kai-dev/FengWen/refs/heads/main/feeds/kimi_blog.xml) | Created |

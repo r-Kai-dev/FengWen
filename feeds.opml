@@ -2,7 +2,7 @@
 <opml version="2.0" xmlns:fw="https://github.com/r-Kai-dev/FengWen">
   <head>
     <title>Feng Wen (风闻) — AI/Tech News Feeds</title>
-    <dateCreated>2026-12-16T20:58:11Z</dateCreated>
+    <dateCreated>2026-12-16T21:16:10Z</dateCreated>
     <ownerName>Feng Wen</ownerName>
   </head>
   <body>
@@ -67,6 +67,7 @@
       <outline text="Anthropic News" title="Anthropic News" type="rss" xmlUrl="https://raw.githubusercontent.com/r-Kai-dev/FengWen/refs/heads/main/feeds/anthropic_news.xml" htmlUrl="https://www.anthropic.com/news" fw:type="created"/>
       <outline text="Anthropic Research" title="Anthropic Research" type="rss" xmlUrl="https://raw.githubusercontent.com/r-Kai-dev/FengWen/refs/heads/main/feeds/anthropic_research.xml" htmlUrl="https://www.anthropic.com/research" fw:type="created"/>
       <outline text="Anthropic Engineering Blog" title="Anthropic Engineering Blog" type="rss" xmlUrl="https://raw.githubusercontent.com/r-Kai-dev/FengWen/refs/heads/main/feeds/anthropic_engineering.xml" htmlUrl="https://www.anthropic.com/engineering" fw:type="created"/>
+      <outline text="Anthropic (combined)" title="Anthropic (combined)" type="rss" xmlUrl="https://raw.githubusercontent.com/r-Kai-dev/FengWen/refs/heads/main/feeds/anthropic_all.xml" htmlUrl="https://www.anthropic.com/" fw:type="created"/>
       <outline text="xAI News" title="xAI News" type="rss" xmlUrl="https://raw.githubusercontent.com/r-Kai-dev/FengWen/refs/heads/main/feeds/x-ai_news.xml" htmlUrl="https://x.ai/news" fw:type="created"/>
       <outline text="Meta AI Blog" title="Meta AI Blog" type="rss" xmlUrl="https://raw.githubusercontent.com/r-Kai-dev/FengWen/refs/heads/main/feeds/meta_blog.xml" htmlUrl="https://ai.meta.com/blog" fw:type="created"/>
       <outline text="Kimi Blog" title="Kimi Blog" type="rss" xmlUrl="https://raw.githubusercontent.com/r-Kai-dev/FengWen/refs/heads/main/feeds/kimi_blog.xml" htmlUrl="https://www.kimi.com/blog" fw:type="created"/>

@@ -200,7 +200,10 @@ def main():
     base_url = config.get("base_url", "https://www.anthropic.com")
     favicon = config.get("favicon") or base_url.rstrip("/") + "/favicon.ico"
 
+    all_entries = []
     for page_key, page in config["pages"].items():
+        if page.get("combined"):
+            continue
         logging.info("Fetching %s: %s", page["label"], page["url"])
         try:
             html = fetch_page(page["url"], impersonate="chrome131")
@@ -216,6 +219,14 @@ def main():
             continue
 
         process_and_write(entries, page, favicon)
+        all_entries.extend(entries)
+
+    for page_key, page in config["pages"].items():
+        if not page.get("combined") or not all_entries:
+            continue
+        # Deduplicate overlapping articles across the per-section pages by entry ID.
+        combined = list({item.get("id", item["url"]): item for item in all_entries}.values())
+        process_and_write(combined, page, favicon)
 
 
 if __name__ == "__main__":

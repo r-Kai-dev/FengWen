@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T21:11:15.313743+00:00",
+  "generated_at": "2026-12-16T21:16:11.049920+00:00",
   "feeds": {
     "anthropic_news.xml": {
       "output_file": "anthropic_news.xml",
@@ -47,6 +47,22 @@
       "page_key": "engineering",
       "page_label": "Anthropic Engineering Blog",
       "page_url": "https://www.anthropic.com/engineering",
+      "org_key": "anthropic"
+    },
+    "anthropic_all.xml": {
+      "output_file": "anthropic_all.xml",
+      "entry_count": 75,
+      "newest_date": "2026-12-16",
+      "oldest_date": "2025-06-18",
+      "age_days": 0,
+      "issues": [],
+      "status": "healthy",
+      "name": "Anthropic",
+      "strategy": "scrape",
+      "category": "Labs",
+      "page_key": "all",
+      "page_label": "Anthropic (combined)",
+      "page_url": "https://www.anthropic.com/",
       "org_key": "anthropic"
     },
     "x-ai_news.xml": {
@@ -2044,8 +2060,8 @@
     }
   },
   "summary": {
-    "total": 129,
-    "healthy": 49,
+    "total": 130,
+    "healthy": 50,
     "warning": 19,
     "error": 0,
     "unchecked": 61

@@ -25,6 +25,13 @@
           "label": "Anthropic Engineering Blog",
           "url": "https://www.anthropic.com/engineering",
           "output_file": "anthropic_engineering.xml"
+        },
+        {
+          "key": "all",
+          "label": "Anthropic (combined)",
+          "url": "https://www.anthropic.com/",
+          "output_file": "anthropic_all.xml",
+          "combined": true
         }
       ]
     },
