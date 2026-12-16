@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T21:16:11.049920+00:00",
+  "generated_at": "2026-12-16T21:26:51.603840+00:00",
   "feeds": {
     "anthropic_news.xml": {
       "output_file": "anthropic_news.xml",
@@ -738,7 +738,7 @@
       "entry_count": 102,
       "newest_date": "2026-12-01",
       "oldest_date": "2025-05-14",
-      "age_days": 14,
+      "age_days": 15,
       "issues": [],
       "status": "healthy",
       "name": "Groq",
@@ -1142,6 +1142,22 @@
       "page_label": "Fireworks AI Blog",
       "page_url": "https://fireworks.ai/blog",
       "org_key": "fireworks"
+    },
+    "dapenti_tugua.xml": {
+      "output_file": "dapenti_tugua.xml",
+      "entry_count": 30,
+      "newest_date": "2026-12-16",
+      "oldest_date": "2026-11-16",
+      "age_days": 0,
+      "issues": [],
+      "status": "healthy",
+      "name": "喷嚏图卦",
+      "strategy": "request",
+      "category": "Daily",
+      "page_key": "tugua",
+      "page_label": "喷嚏图卦",
+      "page_url": "https://www.dapenti.com/blog/member-channel.asp?channel=tugua",
+      "org_key": "dapenti"
     },
     "OpenAI News": {
       "output_file": null,
@@ -1818,21 +1834,6 @@
         "unchecked_official"
       ]
     },
-    "喷嚏图卦": {
-      "output_file": null,
-      "name": "喷嚏图卦",
-      "xml_url": "https://rsshub.rssforever.com/dapenti/tugua",
-      "html_url": "https://www.dapenti.com/blog/blog.asp?name=xilei&subjectid=70",
-      "category": "Daily",
-      "status": "unchecked",
-      "entry_count": null,
-      "newest_date": null,
-      "oldest_date": null,
-      "age_days": null,
-      "issues": [
-        "unchecked_official"
-      ]
-    },
     "Slashdot": {
       "output_file": null,
       "name": "Slashdot",
@@ -2061,9 +2062,9 @@
   },
   "summary": {
     "total": 130,
-    "healthy": 50,
+    "healthy": 51,
     "warning": 19,
     "error": 0,
-    "unchecked": 61
+    "unchecked": 60
   }
 }

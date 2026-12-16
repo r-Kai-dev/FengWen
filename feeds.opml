@@ -2,7 +2,7 @@
 <opml version="2.0" xmlns:fw="https://github.com/r-Kai-dev/FengWen">
   <head>
     <title>Feng Wen (风闻) — AI/Tech News Feeds</title>
-    <dateCreated>2026-12-16T21:16:10Z</dateCreated>
+    <dateCreated>2026-12-16T21:26:51Z</dateCreated>
     <ownerName>Feng Wen</ownerName>
   </head>
   <body>
@@ -40,9 +40,9 @@
     </outline>
     <outline text="Daily" title="Daily">
       <outline text="AIbase Daily (中文)" title="AIbase Daily (中文)" type="rss" xmlUrl="https://raw.githubusercontent.com/r-Kai-dev/FengWen/refs/heads/main/feeds/aibase_zh-daily.xml" htmlUrl="https://news.aibase.com/zh/daily" fw:type="created"/>
+      <outline text="喷嚏图卦" title="喷嚏图卦" type="rss" xmlUrl="https://raw.githubusercontent.com/r-Kai-dev/FengWen/refs/heads/main/feeds/dapenti_tugua.xml" htmlUrl="https://www.dapenti.com/blog/member-channel.asp?channel=tugua" fw:type="created"/>
       <outline text="Latent Space" title="Latent Space" type="rss" xmlUrl="https://www.latent.space/feed" htmlUrl="https://www.latent.space/" fw:type="official"/>
       <outline text="ReadHub 每日早报" title="ReadHub 每日早报" type="rss" xmlUrl="https://readhub.cn/daily/rss" htmlUrl="https://readhub.cn/daily" fw:type="official"/>
-      <outline text="喷嚏图卦" title="喷嚏图卦" type="rss" xmlUrl="https://rsshub.rssforever.com/dapenti/tugua" htmlUrl="https://www.dapenti.com/blog/blog.asp?name=xilei&amp;subjectid=70" fw:type="official"/>
     </outline>
     <outline text="Eval" title="Eval">
       <outline text="Artificial Analysis Articles" title="Artificial Analysis Articles" type="rss" xmlUrl="https://raw.githubusercontent.com/r-Kai-dev/FengWen/refs/heads/main/feeds/artificial_analysis_articles.xml" htmlUrl="https://artificialanalysis.ai/articles" fw:type="created"/>

@@ -51,9 +51,9 @@ Each created link is a Github raw xml file URL. You can import them directly in 
 | Original Website | Feed | Type |
 |------------------|------|------|
 | [AIbase Daily (中文)](https://news.aibase.com/zh/daily) | [aibase_zh-daily.xml](https://raw.githubusercontent.com/r-Kai-dev/FengWen/refs/heads/main/feeds/aibase_zh-daily.xml) | Created |
+| [喷嚏图卦](https://www.dapenti.com/blog/member-channel.asp?channel=tugua) | [dapenti_tugua.xml](https://raw.githubusercontent.com/r-Kai-dev/FengWen/refs/heads/main/feeds/dapenti_tugua.xml) | Created |
 | [Latent Space](https://www.latent.space/) | [Latent Space Feed](https://www.latent.space/feed) | Official |
 | [ReadHub 每日早报](https://readhub.cn/daily) | [ReadHub 每日早报 Feed](https://readhub.cn/daily/rss) | Official |
-| [喷嚏图卦](https://www.dapenti.com/blog/blog.asp?name=xilei&subjectid=70) | [喷嚏图卦 Feed](https://rsshub.rssforever.com/dapenti/tugua) | Official |
 
 
 ## Eval

@@ -950,6 +950,23 @@
           "output_file": "fireworks_blog.xml"
         }
       ]
+    },
+    {
+      "org_key": "dapenti",
+      "name": "喷嚏图卦",
+      "strategy": "request",
+      "base_url": "https://www.dapenti.com",
+      "favicon": "https://www.dapenti.com/blog/assets/icons/favicon.ico",
+      "category": "Daily",
+      "pages": [
+        {
+          "key": "tugua",
+          "label": "喷嚏图卦",
+          "url": "https://www.dapenti.com/blog/member-channel.asp?channel=tugua",
+          "output_file": "dapenti_tugua.xml",
+          "limit": 30
+        }
+      ]
     }
   ],
   "official": [
@@ -1221,12 +1238,6 @@
       "name": "ReadHub 每日早报",
       "xmlUrl": "https://readhub.cn/daily/rss",
       "htmlUrl": "https://readhub.cn/daily",
-      "category": "Daily"
-    },
-    {
-      "name": "喷嚏图卦",
-      "xmlUrl": "https://rsshub.rssforever.com/dapenti/tugua",
-      "htmlUrl": "https://www.dapenti.com/blog/blog.asp?name=xilei&subjectid=70",
       "category": "Daily"
     },
     {
