@@ -4,17 +4,17 @@
   <icon>https://learnprompt.github.io/ai-news-radar/assets/logo.svg</icon>
   <link href="https://learnprompt.github.io/ai-news-radar/data/daily-brief.json"/>
   <id>https://learnprompt.github.io/ai-news-radar/data/daily-brief.json</id>
-  <updated>2026-12-16T14:49:35+00:00</updated>
+  <updated>2026-12-16T21:58:26+00:00</updated>
   <author>
     <name>AI News Radar</name>
   </author>
   <entry>
-    <title>通过 REST API 下载 GitHub Enterprise Server 许可证 / Download GitHub Enterprise Server licenses with the REST API</title>
-    <link href="https://blog.github.com/changelog/2026-12-16-ghes-metered-license-apis-ga"/>
-    <id>bc11d1c4f09ffe76313ab311f99ae567</id>
-    <published>2026-12-16T14:49:35+00:00</published>
-    <updated>2026-12-16T14:49:35+00:00</updated>
-    <summary type="text">Score: 0.841\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
+    <title>GitHub CLI：新登录默认使用会过期的 Token / GitHub CLI: Expiring tokens by default for new sign-ins</title>
+    <link href="https://blog.github.com/changelog/2026-12-16-github-cli-expiring-tokens-by-default-for-new-logins-ga"/>
+    <id>d81c77c9b2e8cd3e5fe75c3cee165962</id>
+    <published>2026-12-16T21:58:26+00:00</published>
+    <updated>2026-12-16T21:58:26+00:00</updated>
+    <summary type="text">Score: 0.840\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
     <category term="官方更新"/>
     <category term="official_source"/>
     <category term="high_ai_relevance"/>
@@ -22,15 +22,130 @@
     <category term="official"/>
   </entry>
   <entry>
+    <title>Enterprise 团队现已支持最多 15,000 名成员 / Enterprise teams now support up to 15,000 members</title>
+    <link href="https://blog.github.com/changelog/2026-12-16-enterprise-teams-now-support-up-to-15000-members"/>
+    <id>189017b9afcc0c17a390d7e8ab8f98c5</id>
+    <published>2026-12-16T21:24:56+00:00</published>
+    <updated>2026-12-16T21:24:56+00:00</updated>
+    <summary type="text">Score: 0.839\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
+    <category term="官方更新"/>
+    <category term="official_source"/>
+    <category term="high_ai_relevance"/>
+    <category term="high_importance"/>
+    <category term="official"/>
+  </entry>
+  <entry>
+    <title>用 Gemini Live 1 和 Gemini Live Duplex 1 拓展自然对话的前沿 / Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1</title>
+    <link href="https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1"/>
+    <id>ca3fcc89a30efa2c5b86bd1e1ca9a461</id>
+    <published>2026-12-16T20:03:38+00:00</published>
+    <updated>2026-12-16T20:03:38+00:00</updated>
+    <summary type="text">Score: 0.843\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
+    <category term="官方更新"/>
+    <category term="official_source"/>
+    <category term="high_ai_relevance"/>
+    <category term="high_importance"/>
+    <category term="official"/>
+  </entry>
+  <entry>
+    <title>通过 REST API 将代码扫描告警指派给 agentic 自动修复 / Assign code scanning alerts to agentic autofix via REST API</title>
+    <link href="https://blog.github.com/changelog/2026-12-16-assign-code-scanning-alerts-to-agentic-autofix-with-github-rest-api"/>
+    <id>7381118ed678d40e16402d2ad1e485ae</id>
+    <published>2026-12-16T19:42:21+00:00</published>
+    <updated>2026-12-16T19:42:21+00:00</updated>
+    <summary type="text">Score: 0.835\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
+    <category term="官方更新"/>
+    <category term="official_source"/>
+    <category term="high_ai_relevance"/>
+    <category term="high_importance"/>
+    <category term="official"/>
+  </entry>
+  <entry>
+    <title>如何利用评估让 GitHub Copilot 更有效 / How to use evals to make GitHub Copilot more effective</title>
+    <link href="https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective"/>
+    <id>58e7487569b9ae3d97fa6db5c7a02cbd</id>
+    <published>2026-12-16T17:31:44+00:00</published>
+    <updated>2026-12-16T17:31:44+00:00</updated>
+    <summary type="text">Score: 0.843\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
+    <category term="官方更新"/>
+    <category term="official_source"/>
+    <category term="high_ai_relevance"/>
+    <category term="high_importance"/>
+    <category term="official"/>
+  </entry>
+  <entry>
+    <title>GitHub Copilot 应用中的 MCP Apps / MCP Apps in the GitHub Copilot app</title>
+    <link href="https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview"/>
+    <id>6f5eed629b93f48e77e32f777bd369ea</id>
+    <published>2026-12-16T16:50:08+00:00</published>
+    <updated>2026-12-16T16:50:08+00:00</updated>
+    <summary type="text">Score: 0.844\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
+    <category term="官方更新"/>
+    <category term="official_source"/>
+    <category term="high_ai_relevance"/>
+    <category term="high_importance"/>
+    <category term="official"/>
+  </entry>
+  <entry>
+    <title>GitHub Enterprise Importer 新增 IP 范围 / New IP ranges for GitHub Enterprise Importer</title>
+    <link href="https://blog.github.com/changelog/2026-12-16-adding-new-github-enterprise-importer-gei-ip-ranges-to-support-gc-cus-02-traffic"/>
+    <id>fdb0d76d9ca59e4f7d6a0efc39da6f33</id>
+    <published>2026-12-16T16:11:41+00:00</published>
+    <updated>2026-12-16T16:11:41+00:00</updated>
+    <summary type="text">Score: 0.826\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
+    <category term="官方更新"/>
+    <category term="official_source"/>
+    <category term="high_ai_relevance"/>
+    <category term="high_importance"/>
+    <category term="official"/>
+  </entry>
+  <entry>
+    <title>借助 Gemini Titanium 提升前沿网络防御能力 / Advancing frontier cyber defense with Gemini Titanium</title>
+    <link href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense"/>
+    <id>ca93e270a800c489304765c6d374aad7</id>
+    <published>2026-12-16T16:00:00+00:00</published>
+    <updated>2026-12-16T16:00:00+00:00</updated>
+    <summary type="text">Score: 0.859\nSources: 2 (Official AI Updates)\nImportance: 官方更新</summary>
+    <category term="官方更新"/>
+    <category term="official_source"/>
+    <category term="multi_source"/>
+    <category term="high_ai_relevance"/>
+    <category term="high_importance"/>
+    <category term="official"/>
+  </entry>
+  <entry>
+    <title>通过 REST API 下载 GitHub Enterprise Server 许可证 / Download GitHub Enterprise Server licenses with the REST API</title>
+    <link href="https://blog.github.com/changelog/2026-12-16-ghes-metered-license-apis-ga"/>
+    <id>bc11d1c4f09ffe76313ab311f99ae567</id>
+    <published>2026-12-16T14:49:35+00:00</published>
+    <updated>2026-12-16T14:49:35+00:00</updated>
+    <summary type="text">Score: 0.823\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
+    <category term="官方更新"/>
+    <category term="official_source"/>
+    <category term="high_ai_relevance"/>
+    <category term="high_importance"/>
+    <category term="official"/>
+  </entry>
+  <entry>
+    <title>Adobe将允许Photoshop和Lightroom用户关闭生成式AI功能 / Adobe will let Photoshop and Lightroom users turn off generative AI</title>
+    <link href="https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai"/>
+    <id>6a121939b9c05455a8c34c702cbd296c</id>
+    <published>2026-12-16T14:00:00+00:00</published>
+    <updated>2026-12-16T14:00:00+00:00</updated>
+    <summary type="text">Score: 0.626\nSources: 2 (Curated Media)\nImportance: 值得关注</summary>
+    <category term="值得关注"/>
+    <category term="multi_source"/>
+    <category term="watch"/>
+  </entry>
+  <entry>
     <title>国内首个!WorkBuddy 企业版上线 AICC（机密计算）模型，为高敏数据办公提供安全保障</title>
     <link href="https://www.aibase.com/news/32939"/>
     <id>9e0cc228b5e19a13b172780213b9753d</id>
     <published>2026-12-16T12:29:16.729441+00:00</published>
     <updated>2026-12-16T12:29:16.729441+00:00</updated>
-    <summary type="text">Score: 0.759\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
+    <summary type="text">Score: 0.741\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
     <category term="行业动态"/>
     <category term="high_ai_relevance"/>
-    <category term="high_importance"/>
     <category term="industry"/>
   </entry>
   <entry>
@@ -39,10 +154,9 @@
     <id>ff12ed4eef26ceff670190fabba6529c</id>
     <published>2026-12-16T12:29:16.729441+00:00</published>
     <updated>2026-12-16T12:29:16.729441+00:00</updated>
-    <summary type="text">Score: 0.759\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
+    <summary type="text">Score: 0.741\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
     <category term="行业动态"/>
     <category term="high_ai_relevance"/>
-    <category term="high_importance"/>
     <category term="industry"/>
   </entry>
   <entry>
@@ -51,19 +165,18 @@
     <id>5fdd6c14eee1f1aeddf75d9693abb2e6</id>
     <published>2026-12-16T12:29:16.729441+00:00</published>
     <updated>2026-12-16T12:29:16.729441+00:00</updated>
-    <summary type="text">Score: 0.759\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
+    <summary type="text">Score: 0.741\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
     <category term="行业动态"/>
     <category term="high_ai_relevance"/>
-    <category term="high_importance"/>
     <category term="industry"/>
   </entry>
   <entry>
-    <title>Hugging Face Memo Series</title>
+    <title>Hugging Face 备忘系列 / Hugging Face Memo Series</title>
     <link href="https://huggingface.co/blog/huggingface/hugging-face-memo-series-security"/>
     <id>174d82cf0b3a7089e984a370b4ceb3bf</id>
     <published>2026-12-16T12:20:44+00:00</published>
     <updated>2026-12-16T12:20:44+00:00</updated>
-    <summary type="text">Score: 0.851\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
+    <summary type="text">Score: 0.833\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
     <category term="官方更新"/>
     <category term="official_source"/>
     <category term="high_ai_relevance"/>
@@ -76,7 +189,7 @@
     <id>c53f66deb71fa47aa396c4788f2b5cf6</id>
     <published>2026-12-16T11:50:25+00:00</published>
     <updated>2026-12-16T11:50:25+00:00</updated>
-    <summary type="text">Score: 0.834\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
+    <summary type="text">Score: 0.816\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
     <category term="官方更新"/>
     <category term="official_source"/>
     <category term="high_ai_relevance"/>
@@ -89,36 +202,21 @@
     <id>1279f9b75c3c4b2a68c94cda1396c98b</id>
     <published>2026-12-16T08:04:29.701895+00:00</published>
     <updated>2026-12-16T08:04:29.701895+00:00</updated>
-    <summary type="text">Score: 0.748\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
+    <summary type="text">Score: 0.732\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
     <category term="行业动态"/>
     <category term="high_ai_relevance"/>
     <category term="industry"/>
   </entry>
   <entry>
-    <title>密钥扫描新增 Datadog 和 Siemens 检测器 / Secret scanning adds detectors for Datadog and Siemens</title>
-    <link href="https://blog.github.com/changelog/2026-12-15-new-secret-scanning-alerts-for-datadog-and-siemens-ga"/>
-    <id>242bd4c02c1272b166f9f4c8db863cd7</id>
-    <published>2026-12-16T02:20:04+00:00</published>
-    <updated>2026-12-16T02:20:04+00:00</updated>
-    <summary type="text">Score: 0.812\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
-    <category term="官方更新"/>
-    <category term="official_source"/>
+    <title>Seedance 2.6发布：旗舰版与Flash版本周上线，视频生成仅占字节跳动推理Token的1.4%</title>
+    <link href="https://www.aibase.com/news/32934"/>
+    <id>640bc4a40e69339361f95d6505ad32c3</id>
+    <published>2026-12-16T08:04:29.701895+00:00</published>
+    <updated>2026-12-16T08:04:29.701895+00:00</updated>
+    <summary type="text">Score: 0.732\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
+    <category term="行业动态"/>
     <category term="high_ai_relevance"/>
-    <category term="high_importance"/>
-    <category term="official"/>
-  </entry>
-  <entry>
-    <title>按需密钥扫描功能扩展至 VS Code Chat / On-demand secret scanning expands to VS Code Chat</title>
-    <link href="https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat"/>
-    <id>05cea9bf612097b22900082e61f114bc</id>
-    <published>2026-12-16T02:12:13+00:00</published>
-    <updated>2026-12-16T02:12:13+00:00</updated>
-    <summary type="text">Score: 0.811\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
-    <category term="官方更新"/>
-    <category term="official_source"/>
-    <category term="high_ai_relevance"/>
-    <category term="high_importance"/>
-    <category term="official"/>
+    <category term="industry"/>
   </entry>
   <entry>
     <title>Deutsche Telekom如何将对话转化为连接 / How Deutsche Telekom turns conversation into connection</title>
@@ -126,7 +224,20 @@
     <id>344aa284953e3c68ea8c58fd4f51e105</id>
     <published>2026-12-16T00:00:00+00:00</published>
     <updated>2026-12-16T00:00:00+00:00</updated>
-    <summary type="text">Score: 0.815\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
+    <summary type="text">Score: 0.800\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
+    <category term="官方更新"/>
+    <category term="official_source"/>
+    <category term="high_ai_relevance"/>
+    <category term="high_importance"/>
+    <category term="official"/>
+  </entry>
+  <entry>
+    <title>How Brex is testing Daybreak to speed up security reviews</title>
+    <link href="https://openai.com/business/customer-stories/brex-daybreak-security-reviews"/>
+    <id>b9f753bf679f164d4c7651cf4ffc7ab9</id>
+    <published>2026-12-16T00:00:00+00:00</published>
+    <updated>2026-12-16T00:00:00+00:00</updated>
+    <summary type="text">Score: 0.800\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
     <category term="官方更新"/>
     <category term="official_source"/>
     <category term="high_ai_relevance"/>
@@ -139,125 +250,7 @@
     <id>99739f1d519a82b479a7110596a9c120</id>
     <published>2026-12-16T00:00:00+00:00</published>
     <updated>2026-12-16T00:00:00+00:00</updated>
-    <summary type="text">Score: 0.823\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
-    <category term="官方更新"/>
-    <category term="official_source"/>
-    <category term="high_ai_relevance"/>
-    <category term="high_importance"/>
-    <category term="official"/>
-  </entry>
-  <entry>
-    <title>GitHub Copilot 模型将于 2026 年 12 月 14 日弃用 / GitHub Copilot models deprecated on December 14, 2026</title>
-    <link href="https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026"/>
-    <id>a10438ba002b60c64b2df40b22417c84</id>
-    <published>2026-12-15T21:59:30+00:00</published>
-    <updated>2026-12-15T21:59:30+00:00</updated>
-    <summary type="text">Score: 0.811\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
-    <category term="官方更新"/>
-    <category term="official_source"/>
-    <category term="high_ai_relevance"/>
-    <category term="high_importance"/>
-    <category term="official"/>
-  </entry>
-  <entry>
-    <title>Kimi K3.1 Pro 现已在 GitHub Copilot 上线 / Kimi K3.1 Pro is now available in GitHub Copilot</title>
-    <link href="https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot"/>
-    <id>bd7349e5730e148ae69d5591701365db</id>
-    <published>2026-12-15T21:31:11+00:00</published>
-    <updated>2026-12-15T21:31:11+00:00</updated>
-    <summary type="text">Score: 0.810\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
-    <category term="官方更新"/>
-    <category term="official_source"/>
-    <category term="high_ai_relevance"/>
-    <category term="high_importance"/>
-    <category term="official"/>
-  </entry>
-  <entry>
-    <title>Lyria 4：让音乐生成进化为共创 / Lyria 4: Evolving music generation into co-production</title>
-    <link href="https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production"/>
-    <id>89096e592fbab24a5cf3a0caa1489ed1</id>
-    <published>2026-12-15T18:01:30+00:00</published>
-    <updated>2026-12-15T18:01:30+00:00</updated>
-    <summary type="text">Score: 0.795\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
-    <category term="官方更新"/>
-    <category term="official_source"/>
-    <category term="high_ai_relevance"/>
-    <category term="high_importance"/>
-    <category term="official"/>
-  </entry>
-  <entry>
-    <title>NVIDIA Kumo-Labs Tabular Language Prediction Model 让 LLM 具备表格上下文学习能力 / NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs</title>
-    <link href="https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model"/>
-    <id>808a35c75b1e33d04340a73f40e57780</id>
-    <published>2026-12-15T18:00:53+00:00</published>
-    <updated>2026-12-15T18:00:53+00:00</updated>
-    <summary type="text">Score: 0.821\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
-    <category term="官方更新"/>
-    <category term="official_source"/>
-    <category term="high_ai_relevance"/>
-    <category term="high_importance"/>
-    <category term="official"/>
-  </entry>
-  <entry>
-    <title>Google Flow 中更实用的创作 Agent / A more helpful creative agent in Google Flow</title>
-    <link href="https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview"/>
-    <id>9c9a12ef9393db7004e03f4447a244a5</id>
-    <published>2026-12-15T18:00:00+00:00</published>
-    <updated>2026-12-15T18:00:00+00:00</updated>
-    <summary type="text">Score: 0.795\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
-    <category term="官方更新"/>
-    <category term="official_source"/>
-    <category term="high_ai_relevance"/>
-    <category term="high_importance"/>
-    <category term="official"/>
-  </entry>
-  <entry>
-    <title>The judgement bubble</title>
-    <link href="https://openai.com/index/the-judgement-bubble"/>
-    <id>667770e3022561b1e4ca5498050744c6</id>
-    <published>2026-12-15T18:00:00+00:00</published>
-    <updated>2026-12-15T18:00:00+00:00</updated>
-    <summary type="text">Score: 0.803\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
-    <category term="官方更新"/>
-    <category term="official_source"/>
-    <category term="high_ai_relevance"/>
-    <category term="high_importance"/>
-    <category term="official"/>
-  </entry>
-  <entry>
-    <title>动态 Weird Machine 编程 / Dynamic Weird Machine Programming</title>
-    <link href="https://openai.com/index/dynamic-weird-machine-programming"/>
-    <id>2d9141efd92346e3ae3996ff358af4d1</id>
-    <published>2026-12-15T18:00:00+00:00</published>
-    <updated>2026-12-15T18:00:00+00:00</updated>
-    <summary type="text">Score: 0.828\nSources: 2 (Official AI Updates)\nImportance: 官方更新</summary>
-    <category term="官方更新"/>
-    <category term="official_source"/>
-    <category term="multi_source"/>
-    <category term="high_ai_relevance"/>
-    <category term="high_importance"/>
-    <category term="official"/>
-  </entry>
-  <entry>
-    <title>Gemini 4 如何帮助科学家加速研究 / How Gemini 4 is helping scientists accelerate their research</title>
-    <link href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science"/>
-    <id>680417f611f38b904f9fa8b7717eee63</id>
-    <published>2026-12-15T17:30:00+00:00</published>
-    <updated>2026-12-15T17:30:00+00:00</updated>
-    <summary type="text">Score: 0.802\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
-    <category term="官方更新"/>
-    <category term="official_source"/>
-    <category term="high_ai_relevance"/>
-    <category term="high_importance"/>
-    <category term="official"/>
-  </entry>
-  <entry>
-    <title>GitHub Copilot Fusion 如何在编码 Agent 任务中节省能耗 / How GitHub Copilot Fusion can save energy on coding agent tasks</title>
-    <link href="https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks"/>
-    <id>3589942897aff5831a01af7f2655d8ca</id>
-    <published>2026-12-15T16:00:00+00:00</published>
-    <updated>2026-12-15T16:00:00+00:00</updated>
-    <summary type="text">Score: 0.799\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
+    <summary type="text">Score: 0.808\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
     <category term="官方更新"/>
     <category term="official_source"/>
     <category term="high_ai_relevance"/>
