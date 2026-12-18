@@ -4,10 +4,32 @@
   <icon>https://www.perplexity.ai/favicon.ico</icon>
   <link href="https://www.perplexity.ai/hub/blog"/>
   <id>https://www.perplexity.ai/hub/blog</id>
-  <updated>2026-12-16T00:00:00+00:00</updated>
+  <updated>2026-12-17T00:00:00+00:00</updated>
   <author>
     <name>Perplexity AI</name>
   </author>
+  <entry>
+    <title>A guide to how AI-powered software factories work, what they cost to build and run, and how Shopify, Stripe, and Spotify use them in production.</title>
+    <link href="https://www.perplexity.ai/hub/blog/software-factory"/>
+    <id>71abb2c6608a2ebb2dc43509f30e8f21</id>
+    <published>2026-12-17T00:00:00+00:00</published>
+    <updated>2026-12-17T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Architectural lessons for the next generation of agent harnesses.</title>
+    <link href="https://www.perplexity.ai/hub/blog/intelligence-architecture"/>
+    <id>94bb511c16d82f38a5246e42646f5b59</id>
+    <published>2026-12-17T00:00:00+00:00</published>
+    <updated>2026-12-17T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Introducing Perplexity for Engineering</title>
+    <link href="https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering"/>
+    <id>b99fa45b89b6cc657410d52e9a5f5d63</id>
+    <published>2026-12-17T00:00:00+00:00</published>
+    <updated>2026-12-17T00:00:00+00:00</updated>
+    <summary type="text">A coding agent that switches frontier models mid-task, runs on any machine, and keeps working after the laptop closes.</summary>
+  </entry>
   <entry>
     <title>How we train, evaluate, and use a specialized decision model for security detection and agent monitoring.</title>
     <link href="https://www.perplexity.ai/hub/blog/perplexity-guardian-1-decider-for-cybersecurity"/>
@@ -59,35 +81,6 @@
     <updated>2026-12-14T00:00:00+00:00</updated>
   </entry>
   <entry>
-    <title>An overview of tokenmaxxing—the short-lived corporate trend of maximizing AI token consumption—why major tech companies pulled back, and how businesses are shifting toward value-oriented AI.</title>
-    <link href="https://www.perplexity.ai/hub/blog/tokenmaxxing"/>
-    <id>ca47300bdfc8d3d73c7a7376ac79d819</id>
-    <published>2026-12-11T00:00:00+00:00</published>
-    <updated>2026-12-11T00:00:00+00:00</updated>
-  </entry>
-  <entry>
-    <title>Agents in the Agent API can now use a Chromium browser to reach pages that search and fetch can't, reading them as text.</title>
-    <link href="https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api"/>
-    <id>97201532ab96eb30e240c94d58b26c88</id>
-    <published>2026-12-10T00:00:00+00:00</published>
-    <updated>2026-12-10T00:00:00+00:00</updated>
-  </entry>
-  <entry>
-    <title>Learn what MCP resources are, how they differ from tools and prompts, their core architecture and protocol methods, and when to use them.</title>
-    <link href="https://www.perplexity.ai/hub/blog/mcp-resources"/>
-    <id>37a126aa62ddaaf38eda38c46d449bf9</id>
-    <published>2026-12-10T00:00:00+00:00</published>
-    <updated>2026-12-10T00:00:00+00:00</updated>
-  </entry>
-  <entry>
-    <title>Teammates now work together, and with your whole team</title>
-    <link href="https://www.perplexity.ai/hub/blog/multiplayer-teammates"/>
-    <id>48dd5c916eefd2d322fdf6982a266251</id>
-    <published>2026-12-09T00:00:00+00:00</published>
-    <updated>2026-12-09T00:00:00+00:00</updated>
-    <summary type="text">Bring colleagues and multiple Perplexity Teammates into one shared Project to edit deliverables and move work forward.</summary>
-  </entry>
-  <entry>
     <title>How Perplexity uses agents to triage alerts, patch vulnerabilities, and contain threats with human approval.</title>
     <link href="https://www.perplexity.ai/hub/blog/how-perplexity-defends-at-machine-speed"/>
     <id>73cc116d2963c8db29e79b42fb97e2d4</id>
@@ -107,12 +100,5 @@
     <id>5242e6d9e3507c299c2df1754b7e2713</id>
     <published>2026-11-18T00:00:00+00:00</published>
     <updated>2026-11-18T00:00:00+00:00</updated>
-  </entry>
-  <entry>
-    <title>Our mission and research agenda in advancing autonomous discovery.</title>
-    <link href="https://www.perplexity.ai/hub/blog/introducing-perplexity-frontier-research"/>
-    <id>9ddc2ed810c22311a75878a96a40d7c4</id>
-    <published>2026-11-16T00:00:00+00:00</published>
-    <updated>2026-11-16T00:00:00+00:00</updated>
   </entry>
 </feed>

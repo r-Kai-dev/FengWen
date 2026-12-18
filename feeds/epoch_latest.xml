@@ -4,10 +4,19 @@
   <icon>https://epoch.ai/favicon.svg</icon>
   <link href="https://epoch.ai/latest"/>
   <id>https://epoch.ai/latest</id>
-  <updated>2026-12-16T00:00:00+00:00</updated>
+  <updated>2026-12-17T00:00:00+00:00</updated>
   <author>
     <name>Epoch AI</name>
   </author>
+  <entry>
+    <title>GPT-6.3 Astra beats average human players in Slay the Spire 2's Dread Mode, but trails the top human</title>
+    <link href="https://epoch.ai/data-insights/slay-the-spire-2-dread-mode"/>
+    <id>6414042fe62d7fcf7f69a11bc59368b6</id>
+    <published>2026-12-17T00:00:00+00:00</published>
+    <updated>2026-12-17T00:00:00+00:00</updated>
+    <summary type="text">GPT-6.3 Astra wins 17% of Dread Mode runs, against 35% for the best human player we found and 6.1% for a broader human sample. We break down AI and human play on Slay the Spire 2's hardest mode.</summary>
+    <category term="Data Insight"/>
+  </entry>
   <entry>
     <title>Testing the limits of inference scaling for research mathematics</title>
     <link href="https://epoch.ai/publications/inference-scaling-research-mathematics"/>
@@ -87,15 +96,6 @@
     <published>2026-11-18T00:00:00+00:00</published>
     <updated>2026-11-18T00:00:00+00:00</updated>
     <summary type="text">Our Inference Performance Index and chip sales data show agentic inference capacity grew nearly twice as much as 8-bit compute.</summary>
-    <category term="Data Insight"/>
-  </entry>
-  <entry>
-    <title>Anthropic’s compute spending is increasing by 4x per year, outpacing OpenAI’s 3x</title>
-    <link href="https://epoch.ai/data-insights/anthropic-openai-compute-spend-growth"/>
-    <id>def4c89c2bc3b26d806da6490f9df74d</id>
-    <published>2026-11-18T00:00:00+00:00</published>
-    <updated>2026-11-18T00:00:00+00:00</updated>
-    <summary type="text">Anthropic spent nearly $10 billion on compute and infrastructure in the third quarter of 2026, or close to $40 billion on an annualized basis, up from just $433 million in 2023.</summary>
     <category term="Data Insight"/>
   </entry>
 </feed>

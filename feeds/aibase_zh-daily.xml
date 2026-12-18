@@ -4,10 +4,20 @@
   <icon>https://news.aibase.com/favicon.ico</icon>
   <link href="https://news.aibase.com/zh/daily"/>
   <id>https://news.aibase.com/zh/daily</id>
-  <updated>2026-12-16T00:00:00+00:00</updated>
+  <updated>2026-12-17T00:00:00+00:00</updated>
   <author>
     <name>AIBase</name>
   </author>
+  <entry>
+    <title>AI日报：腾讯混元发布Hy Image3.5；HappyWan上线4K模式；Meta 发布 Muse Video 2</title>
+    <link href="https://news.aibase.com/zh/daily/32965"/>
+    <id>3ebf0eaa97417ef489681218bb92aca4</id>
+    <published>2026-12-17T00:00:00+00:00</published>
+    <updated>2026-12-17T00:00:00+00:00</updated>
+    <summary type="text">1、腾讯混元发布HyImage3.5:综合能力较preview提升超30%，2K图0.20元/张腾讯混元HyImage3.5以可控编辑与多轮一致性为核心，新增透明生成、组图生成、视觉指代等能力，盲测综合提升超30%，多轮一致性提升近50%；API定价0.20元/张，同梯队最低，已上线多应用。当前仍处测试阶段，功能限定注册登录，但已覆盖全部套餐并支持22款插件，展现其构建身份入口的初步意图。</summary>
+    <category term="AI Daily"/>
+    <category term="人工智能"/>
+  </entry>
   <entry>
     <title>AI日报：Seedance 2.6发布；百度文心智能体平台将停止运营；DeepMind发布音乐模型Lyria4</title>
     <link href="https://news.aibase.com/zh/daily/32938"/>
@@ -195,16 +205,6 @@
     <published>2026-11-20T00:00:00+00:00</published>
     <updated>2026-11-20T00:00:00+00:00</updated>
     <summary type="text">1、ChatGPT语音输入大升级：上线实时听写功能，取消10分钟限制并全平台陆续推送OpenAI为ChatGPT新增实时听写功能，实现边说边转写并支持即时修改，大幅降低语音输入等待时间；同时取消10分钟限制，提升可靠性，且覆盖全平台，显著优化了语音交互体验，值得肯定。项目处于早期，最早明年底推出，与OpenAI、Anthropic、Meta等展开竞争，市场格局进一步升温。</summary>
-    <category term="AI Daily"/>
-    <category term="人工智能"/>
-  </entry>
-  <entry>
-    <title>AI日报：火山上线SeedRealtime 1.0 API；腾讯大幅削减元宝投入；OpenAI首款AI硬件或年底出货</title>
-    <link href="https://news.aibase.com/zh/daily/32414"/>
-    <id>110cdb61b656a2223d08da8858fcd991</id>
-    <published>2026-11-19T00:00:00+00:00</published>
-    <updated>2026-11-19T00:00:00+00:00</updated>
-    <summary type="text">1、火山引擎上线豆包实时音视频通话模型SeedRealtime1.0API火山引擎正式推出豆包实时音视频通话模型SeedRealtime1.0的API服务，采用端到端统一建模，打破传统ASRVLMTTS级联瓶颈，实现边看边听边说的实时多模态交互，为智能助手、实时陪伴等场景提供更自然流畅的响应能力。8、DeepSeek调整API定价策略:服务端搜索与网页抓取正式免除单独计费该策略调整体现了大模型平台从增值服务转向基础能力整合的定价思路，有效压缩了联网智能体应用的多轮检索成本，对开发者生态具有积极激励作用。</summary>
     <category term="AI Daily"/>
     <category term="人工智能"/>
   </entry>
