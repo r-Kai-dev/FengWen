@@ -4,88 +4,168 @@
   <icon>https://alphasignal.ai/images/favicon.png</icon>
   <link href="https://alphasignal.ai/"/>
   <id>https://alphasignal.ai/</id>
-  <updated>2026-12-18T23:08:25.003000+00:00</updated>
+  <updated>2026-12-19T22:43:48+00:00</updated>
   <author>
     <name>AlphaSignal</name>
   </author>
   <entry>
-    <title>PolyStrata Runs 35B AI Models on 8 GB Consumer GPUs</title>
-    <link href="https://alphasignal.ai/repo/polystrata-runs-35b-ai-models-on-8-gb-consumer-gpus"/>
-    <id>c15410314d5252da64ddc40c30b61921</id>
-    <published>2026-12-18T23:08:25.003000+00:00</published>
-    <updated>2026-12-18T23:08:25.003000+00:00</updated>
-    <summary type="text">PolyStrata bundles twelve large models with a one-click installer, custom inference engine, and OpenAI/Anthropic API, hitting 100 tok/s on an 8 GB laptop.</summary>
+    <title>NVIDIA's Open-Source NOCA Locks Down AI Agents Hitting 88% on OSWorld</title>
+    <link href="https://alphasignal.ai/news/nvidia-s-open-source-noca-locks-down-ai-agents-hitting-88-on-osworld"/>
+    <id>1510c654818c72438e3b0d778ad76ab2</id>
+    <published>2026-12-19T22:43:48+00:00</published>
+    <updated>2026-12-19T22:43:48+00:00</updated>
+    <summary type="text">NVIDIA open-sources NOCA, a research harness that enforces five deterministic safeguards around computer-use agents without sacrificing benchmark scores.</summary>
   </entry>
   <entry>
-    <title>Thinking Machines' TinkerBench Pushes AI Agents to Fine-Tune Models 29x Cheaper</title>
-    <link href="https://alphasignal.ai/news/thinking-machines-tinkerbench-pushes-ai-agents-to-fine-tune-models-29x-cheaper"/>
-    <id>8da5672ac8ab6fb3300462aafe0f890f</id>
-    <published>2026-12-18T22:32:38+00:00</published>
-    <updated>2026-12-18T22:32:38+00:00</updated>
-    <summary type="text">Thinking Machines launches TinkerBench, a 20-task benchmark that scores coding agents on their ability to fine-tune small models end-to-end on Tinker.</summary>
+    <title>Unsloth Squeezes Meta's Muse Glimmer 1.5 Into a 24 GB Consumer GPU</title>
+    <link href="https://alphasignal.ai/model/unsloth-squeezes-meta-s-muse-glimmer-1-5-into-a-24-gb-consumer-gpu"/>
+    <id>4f8ef97ec2ed31d9a00926dde8da14d9</id>
+    <published>2026-12-19T22:13:31.653000+00:00</published>
+    <updated>2026-12-19T22:13:31.653000+00:00</updated>
+    <summary type="text">Unsloth AI·1h</summary>
   </entry>
   <entry>
-    <title>Thinking Machines' TinkerBench Challenges Coding Agents to Fine-Tune Models end to End</title>
-    <link href="https://alphasignal.ai/news/thinking-machines-tinkerbench-challenges-coding-agents-to-fine-tune-models-end"/>
-    <id>de422b558e10f2334dcecab97decd2ec</id>
-    <published>2026-12-18T22:32:26+00:00</published>
-    <updated>2026-12-18T22:32:26+00:00</updated>
-    <summary type="text">A new benchmark grades AI coding agents on how well they can fine-tune small models end-to-end on Tinker, with top agents producing models 25x cheaper than frontier baselines.</summary>
+    <title>Oxford Finds 83.5% of Civitai's Purged Deepfake Models Survived as Mirrors</title>
+    <link href="https://alphasignal.ai/paper/oxford-finds-83-5-of-civitai-s-purged-deepfake-models-survived-as-mirrors"/>
+    <id>8fd21e3c2ec6cfe8cdd31eedaf181615</id>
+    <published>2026-12-19T21:12:32.187000+00:00</published>
+    <updated>2026-12-19T21:12:32.187000+00:00</updated>
+    <summary type="text">AlphaSignal·2h</summary>
   </entry>
   <entry>
-    <title>OpenAI Agents Write Etched's Sohu Chip to 97% Peak Speed in 28 Hours</title>
-    <link href="https://alphasignal.ai/news/openai-agents-write-etched-s-sohu-chip-to-97-peak-speed-in-28-hours"/>
-    <id>fc955275b36c293b374cf1f16c3cfb56</id>
-    <published>2026-12-18T22:30:17+00:00</published>
-    <updated>2026-12-18T22:30:17+00:00</updated>
-    <summary type="text">OpenAI models wrote a Gated MLA kernel for Etched's custom chip in 28 hours, hitting 97% of the hardware's theoretical performance ceiling.</summary>
+    <title>SOLRICKS Builds a Community Upscaler to Fix MiniMax H3's Missing 2K Pass</title>
+    <link href="https://alphasignal.ai/model/solricks-builds-a-community-upscaler-to-fix-minimax-h3-s-missing-2k-pass"/>
+    <id>7576b30c00bc2ca3d9236b8e439b4ee8</id>
+    <published>2026-12-19T20:12:26.004000+00:00</published>
+    <updated>2026-12-19T20:12:26.004000+00:00</updated>
+    <summary type="text">AlphaSignal·3h</summary>
   </entry>
   <entry>
-    <title>AAAI-27 Paper Shows Industrial AI Reads Sensor Influence Before Mastering Exact Slopes</title>
-    <link href="https://alphasignal.ai/paper/aaai-27-paper-shows-industrial-ai-reads-sensor-influence-before-mastering-exact"/>
-    <id>b08508710d21a938ce3a49782a11bd45</id>
-    <published>2026-12-18T22:08:21.285000+00:00</published>
-    <updated>2026-12-18T22:08:21.285000+00:00</updated>
-    <summary type="text">A new bilinear Koopman predictor exposes signed, delayed influence of each sensor and actuator in closed form, with provable recovery rates.</summary>
+    <title>Google's Antigravity Turns a Text Prompt Into a Full App Theme</title>
+    <link href="https://alphasignal.ai/news/google-s-antigravity-turns-a-text-prompt-into-a-full-app-theme"/>
+    <id>cc40b53427e5442a91be46302bd67dd9</id>
+    <published>2026-12-19T19:43:48+00:00</published>
+    <updated>2026-12-19T19:43:48+00:00</updated>
+    <summary type="text">Google Antigravity·3h</summary>
   </entry>
   <entry>
-    <title>Meta's Muse Glimmer 1.5 Beats Trillion-Parameter Models at Local Coding</title>
-    <link href="https://alphasignal.ai/news/meta-s-muse-glimmer-1-5-beats-trillion-parameter-models-at-local-coding"/>
-    <id>79e1b895e0ce96155cf124edc455143f</id>
-    <published>2026-12-18T21:32:41+00:00</published>
-    <updated>2026-12-18T21:32:41+00:00</updated>
-    <summary type="text">Meta's 30B dense open-weights model scores 31 on Intelligence Index v5.1, topping the sub-50B open class and some trillion-parameter rivals.</summary>
+    <title>OpenDesign TV Puts Coding Agents in Charge of Short-Form Video for 10x Less</title>
+    <link href="https://alphasignal.ai/repo/opendesign-tv-puts-coding-agents-in-charge-of-short-form-video-for-10x-less"/>
+    <id>a0b6846c6ce722766a3fcb2a824569c2</id>
+    <published>2026-12-19T19:12:05.845000+00:00</published>
+    <updated>2026-12-19T19:12:05.845000+00:00</updated>
+    <summary type="text">OpenDesign TV is an open-source, local-first studio that drives short-form video production from inside coding agents like Codex and Claude Code.</summary>
   </entry>
   <entry>
-    <title>OpenAI's GPT-Live-1.2 Tops Voice Agent Benchmark With 89.1% Score</title>
-    <link href="https://alphasignal.ai/news/openai-s-gpt-live-1-2-tops-voice-agent-benchmark-with-89-1-score"/>
-    <id>e4abb84b0545280c8161e59e7f4eb293</id>
-    <published>2026-12-18T21:32:16+00:00</published>
-    <updated>2026-12-18T21:32:16+00:00</updated>
-    <summary type="text">OpenAI's GPT-Live-1.2 (Astra, high) tops the 𝜏-Voice 2.0 voice-agent benchmark at 89.1%, lifting agentic performance nearly 9 points over the prior Astra medium release.</summary>
+    <title>UW Builds Hearing Aids That Silence Voices Beyond 2 Meters</title>
+    <link href="https://alphasignal.ai/paper/uw-builds-hearing-aids-that-silence-voices-beyond-2-meters"/>
+    <id>93dba226db1409a0650b68cef3c02608</id>
+    <published>2026-12-19T18:12:04.520000+00:00</published>
+    <updated>2026-12-19T18:12:04.520000+00:00</updated>
+    <summary type="text">A University of Washington prototype hearing aid pair uses on-device neural nets to quiet voices beyond a chosen radius, even co-located ones.</summary>
   </entry>
   <entry>
-    <title>Meta's Muse Glimmer 1.5 Brings a 30B Coding Agent to Your Laptop</title>
-    <link href="https://alphasignal.ai/news/meta-s-muse-glimmer-1-5-brings-a-30b-coding-agent-to-your-laptop"/>
-    <id>d6f243412df924b7656d7a5c0944fb55</id>
-    <published>2026-12-18T21:16:08+00:00</published>
-    <updated>2026-12-18T21:16:08+00:00</updated>
-    <summary type="text">Meta's 30B dense multimodal model runs on a single consumer GPU, ships under Apache 2.0, and tops larger open-weights competitors on agentic benchmarks.</summary>
+    <title>AtomicChat Strips Muse Glimmer 1.5's Refusals Down to Zero With One Edit</title>
+    <link href="https://alphasignal.ai/model/atomicchat-strips-muse-glimmer-1-5-s-refusals-down-to-zero-with-one-edit"/>
+    <id>6b7eb5c8922f0176cf351c288bba3eec</id>
+    <published>2026-12-19T17:11:53.633000+00:00</published>
+    <updated>2026-12-19T17:11:53.633000+00:00</updated>
+    <summary type="text">AtomicChat shipped an abliterated GGUF build of Meta's new Muse Glimmer 1.5 30B that strips refusals while keeping MMLU intact.</summary>
   </entry>
   <entry>
-    <title>Hugging Face Rebuilds FlashAttention-2 Into a One-Line GPU Speed Boost</title>
-    <link href="https://alphasignal.ai/model/hugging-face-rebuilds-flashattention-2-into-a-one-line-gpu-speed-boost"/>
-    <id>c0a676c015cfa120e87f5721805aa041</id>
-    <published>2026-12-18T21:08:14.209000+00:00</published>
-    <updated>2026-12-18T21:08:14.209000+00:00</updated>
-    <summary type="text">Hugging Face's kernels library now ships FlashAttention-2 as a prebuilt, versioned Hub artifact that drops into Transformers with one argument.</summary>
+    <title>Anime4K Brings Real-Time 4K Anime Upscaling to Any GPU in 5ms</title>
+    <link href="https://alphasignal.ai/repo/anime4k-brings-real-time-4k-anime-upscaling-to-any-gpu-in-5ms"/>
+    <id>a311a73cfd015b81cfc97bf9b323635c</id>
+    <published>2026-12-19T16:11:38.683000+00:00</published>
+    <updated>2026-12-19T16:11:38.683000+00:00</updated>
+    <summary type="text">A 21K-star GLSL shader pack upscales 1080p anime to 4K in real time, hitting single-digit milliseconds per frame on consumer GPUs.</summary>
   </entry>
   <entry>
-    <title>Google's Cogentic Cracks Eight Math Problems Unsolved Since 1971</title>
-    <link href="https://alphasignal.ai/news/google-s-cogentic-cracks-eight-math-problems-unsolved-since-1971"/>
-    <id>cdb7a192137ce96c9f320dba93b7ea9f</id>
-    <published>2026-12-18T20:51:24+00:00</published>
-    <updated>2026-12-18T20:51:24+00:00</updated>
-    <summary type="text">Google Research unveiled Cogentic, a Gemini-powered multi-agent system that cracked decades-old open problems across number theory, game theory, and complexity.</summary>
+    <title>Oxford's MADS Runs a 38,219-Agent Economy on Neural Network Gradients</title>
+    <link href="https://alphasignal.ai/paper/oxford-s-mads-runs-a-38-219-agent-economy-on-neural-network-gradients"/>
+    <id>5f88dd1cde67c0d478b3538ddfd2699a</id>
+    <published>2026-12-19T13:11:05.157000+00:00</published>
+    <updated>2026-12-19T13:11:05.157000+00:00</updated>
+    <summary type="text">Oxford researchers extend differentiable simulation to multi-agent economies, calibrating an 84-parameter French model thousands of times faster than the previous benchmark.</summary>
+  </entry>
+  <entry>
+    <title>NVIDIA's Cascade-3 Beats Larger Coding Agents With Only 3B Active Parameters</title>
+    <link href="https://alphasignal.ai/model/nvidia-s-cascade-3-beats-larger-coding-agents-with-only-3b-active-parameters"/>
+    <id>95f9797e24ef4dc2fdf2e52753faf873</id>
+    <published>2026-12-19T10:10:15.431000+00:00</published>
+    <updated>2026-12-19T10:10:15.431000+00:00</updated>
+    <summary type="text">NVIDIA drops a 30B Mixture-of-Experts model with just 3B active params that pushes open-weight agentic coding into frontier territory.</summary>
+  </entry>
+  <entry>
+    <title>OpenCode Adds Kimi K3.1 Pro Fast for Faster Terminal Coding</title>
+    <link href="https://alphasignal.ai/news/opencode-adds-kimi-k3-1-pro-fast-for-faster-terminal-coding"/>
+    <id>f577aa9dc511fb1e799ae094232f0dd5</id>
+    <published>2026-12-19T07:44:16+00:00</published>
+    <updated>2026-12-19T07:44:16+00:00</updated>
+    <summary type="text">The terminal coding agent now routes to two speed-tuned variants of Moonshot's Kimi K3.1 Pro and Zhipu's GLM-5.3 through its own API.</summary>
+  </entry>
+  <entry>
+    <title>Anthropic's Rattle Brings Formal Proof Guarantees to AI-Generated Systems Code</title>
+    <link href="https://alphasignal.ai/repo/anthropic-s-rattle-brings-formal-proof-guarantees-to-ai-generated-systems-code"/>
+    <id>8c20e32e0835609aa2dcf4994fa81038</id>
+    <published>2026-12-19T07:09:39.019000+00:00</published>
+    <updated>2026-12-19T07:09:39.019000+00:00</updated>
+    <summary type="text">Anthropic quietly dropped Rattle, a Rust-like dependently typed language whose proofs follow your program all the way down to x86 bytes.</summary>
+  </entry>
+  <entry>
+    <title>Prime Intellect's INTELLECT-4 Runs 284B Open Coding Agents on 13B Active Compute</title>
+    <link href="https://alphasignal.ai/news/prime-intellect-s-intellect-4-runs-284b-open-coding-agents-on-13b-active-compute"/>
+    <id>8d5fcf72ea8e1db4c6a061de02af9bd0</id>
+    <published>2026-12-19T04:18:43+00:00</published>
+    <updated>2026-12-19T04:18:43+00:00</updated>
+    <summary type="text">Prime Intellect's new 284B MoE is natively trained as a recursive language model, writing Python in a persistent kernel to orchestrate sub-agents across million-token tasks.</summary>
+  </entry>
+  <entry>
+    <title>ETH Zurich's CineAudioGen Teaches AI to Split Film Audio Like a Pro Mixer</title>
+    <link href="https://alphasignal.ai/paper/eth-zurich-s-cineaudiogen-teaches-ai-to-split-film-audio-like-a-pro-mixer"/>
+    <id>6b388a17b143c68dc170ea729b151b2e</id>
+    <published>2026-12-19T04:08:57.186000+00:00</published>
+    <updated>2026-12-19T04:08:57.186000+00:00</updated>
+    <summary type="text">ETH Zurich researchers built a pipeline that bakes dialogue ducking into synthetic film audio, fixing a quiet flaw in every cinematic separation dataset.</summary>
+  </entry>
+  <entry>
+    <title>Mia-AiLab Squeezes DeepSeek V4.1 Flash Into 2.9-Bit for Local Deployment</title>
+    <link href="https://alphasignal.ai/model/mia-ailab-squeezes-deepseek-v4-1-flash-into-2-9-bit-for-local-deployment"/>
+    <id>c27be7cc68c43e6aac68a6bf1f7582e5</id>
+    <published>2026-12-19T03:08:51.270000+00:00</published>
+    <updated>2026-12-19T03:08:51.270000+00:00</updated>
+    <summary type="text">A community 2.9-bit EXL3 quant squeezes DeepSeek's 106B multimodal agent model into 199 GiB with 97% token agreement versus the original weights.</summary>
+  </entry>
+  <entry>
+    <title>Gradiated Opens grad to Turn Production Logs Into Deployable AI Adapters</title>
+    <link href="https://alphasignal.ai/repo/gradiated-opens-grad-to-turn-production-logs-into-deployable-ai-adapters"/>
+    <id>e6b6f32839f4164bebb36d8c8d917af9</id>
+    <published>2026-12-19T02:08:45.166000+00:00</published>
+    <updated>2026-12-19T02:08:45.166000+00:00</updated>
+    <summary type="text">Gradiated released grad, an MIT-licensed post-training stack that turns production traces into task-specific LoRAs, routers, cartridges, and embedding models with cost caps and verified artifacts.</summary>
+  </entry>
+  <entry>
+    <title>Meta's Muse Glimmer 1.5 Runs Offline on One GPU With 74% Coding Score</title>
+    <link href="https://alphasignal.ai/news/meta-s-muse-glimmer-1-5-runs-offline-on-one-gpu-with-74-coding-score"/>
+    <id>4940daf22249e7af56b6866fe7b2656b</id>
+    <published>2026-12-19T02:08:16+00:00</published>
+    <updated>2026-12-19T02:08:16+00:00</updated>
+    <summary type="text">Meta's new 30B open-weight model targets single-GPU laptops, delivering agentic and coding benchmarks previously reserved for frontier-scale systems.</summary>
+  </entry>
+  <entry>
+    <title>107,078 Runs Show Checkpoint Rules Quietly Distort Molecular AI Results</title>
+    <link href="https://alphasignal.ai/paper/107-078-runs-show-checkpoint-rules-quietly-distort-molecular-ai-results"/>
+    <id>6e68a07e8cc26663c5d08976532bb327</id>
+    <published>2026-12-19T01:08:40.369000+00:00</published>
+    <updated>2026-12-19T01:08:40.369000+00:00</updated>
+    <summary type="text">A 107,078-trajectory study by researchers at SISSA finds that how you pick the checkpoint can outweigh learning rate, optimizer, and batch size in molecular ML.</summary>
+  </entry>
+  <entry>
+    <title>Perplexity Adds Gemini Helium, Beating Claude Opus 5.5 at 32% Lower Cost</title>
+    <link href="https://alphasignal.ai/news/perplexity-adds-gemini-helium-beating-claude-opus-5-5-at-32-lower-cost"/>
+    <id>769291777248612ec726fa4d95cc093b</id>
+    <published>2026-12-19T00:42:02+00:00</published>
+    <updated>2026-12-19T00:42:02+00:00</updated>
+    <summary type="text">Perplexity just wired Google's new Helium model into Search and Computer, claiming it beats Claude Opus 5.5 on a hard reasoning benchmark at a third less cost.</summary>
   </entry>
 </feed>
