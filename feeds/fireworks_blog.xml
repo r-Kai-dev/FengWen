@@ -4,7 +4,17 @@
   <icon>https://fireworks.ai/favicon.ico</icon>
   <link href="https://fireworks.ai/blog"/>
   <id>https://fireworks.ai/blog</id>
-  <updated>2026-12-16T00:00:00+00:00</updated>
+  <updated>2026-12-18T00:00:00+00:00</updated>
+  <entry>
+    <title>Data Retention Controls &amp; Inference and Dedicated Training Location</title>
+    <link href="https://fireworks.ai/blog/data-retention-controls-and-inference-and-dedicated-training-location"/>
+    <id>378657a6cfb76b669ad195e0ddf6a519</id>
+    <published>2026-12-18T00:00:00+00:00</published>
+    <updated>2026-12-18T00:00:00+00:00</updated>
+    <summary type="text">Enforce data retention and processing location policies across your Fireworks account.</summary>
+    <content type="html">&lt;img src=&quot;https://cdn.sanity.io/images/pv37i0yn/horizon/d783d1e71ee5862215c38e1f5e78bcb2fcd26696-2400x1440.png&quot; alt=&quot;Data Retention Controls &amp; Inference and Dedicated Training Location&quot; /&gt;
+&lt;p&gt;Enforce data retention and processing location policies across your Fireworks account.&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>MiniMax M4 brings strong price-performance for professional work to Fireworks</title>
     <link href="https://fireworks.ai/blog/minimax-m4-fireworks"/>
@@ -482,14 +492,5 @@
     <updated>2026-04-27T00:00:00+00:00</updated>
     <summary type="text">DeepSeek V4 Pro: validating frontier models for production</summary>
     <content type="html">&lt;img src=&quot;https://cdn.sanity.io/images/pv37i0yn/horizon/2f1994904135e3c48f8b01aa1e608c01d352dd95-1400x788.png&quot; alt=&quot;DeepSeek V4 Pro: validating frontier models for production&quot; /&gt;</content>
-  </entry>
-  <entry>
-    <title>How we fixed prompt injection for all models on Fireworks</title>
-    <link href="https://fireworks.ai/blog/prevent-prompt-injection-safe-tokenization"/>
-    <id>ae868c36d1be17437df1ffc0873154c6</id>
-    <published>2026-04-24T00:00:00+00:00</published>
-    <updated>2026-04-24T00:00:00+00:00</updated>
-    <summary type="text">How we fixed prompt injection for all models on Fireworks</summary>
-    <content type="html">&lt;img src=&quot;https://cdn.sanity.io/images/pv37i0yn/horizon/15d20fa17dc8f319203e98c27901c0105de7ff67-1400x788.png&quot; alt=&quot;How we fixed prompt injection for all models on Fireworks&quot; /&gt;</content>
   </entry>
 </feed>

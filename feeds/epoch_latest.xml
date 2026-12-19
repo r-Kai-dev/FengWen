@@ -4,10 +4,19 @@
   <icon>https://epoch.ai/favicon.svg</icon>
   <link href="https://epoch.ai/latest"/>
   <id>https://epoch.ai/latest</id>
-  <updated>2026-12-17T00:00:00+00:00</updated>
+  <updated>2026-12-18T00:00:00+00:00</updated>
   <author>
     <name>Epoch AI</name>
   </author>
+  <entry>
+    <title>Evidence of distillation in AI models' outputs</title>
+    <link href="https://epoch.ai/publications/evidence-of-distillation"/>
+    <id>8ff52e8eeaefb3706bb2ebe089ff2cb8</id>
+    <published>2026-12-18T00:00:00+00:00</published>
+    <updated>2026-12-18T00:00:00+00:00</updated>
+    <summary type="text">Across 131 models, Kimi K3 and GLM-5.3 write most like Claude Fable 5, while ByteDance models resemble only each other in writing.</summary>
+    <category term="Report"/>
+  </entry>
   <entry>
     <title>GPT-6.3 Astra beats average human players in Slay the Spire 2's Dread Mode, but trails the top human</title>
     <link href="https://epoch.ai/data-insights/slay-the-spire-2-dread-mode"/>
@@ -87,15 +96,6 @@
     <published>2026-12-03T00:00:00+00:00</published>
     <updated>2026-12-03T00:00:00+00:00</updated>
     <summary type="text">US adults identify AI-generated images from early Midjourney models about 71% of the time, but only 54% of the time for models released since 2025.</summary>
-    <category term="Data Insight"/>
-  </entry>
-  <entry>
-    <title>Agentic inference capacity grew 4.6× in a year, versus 2.6× for compute capacity</title>
-    <link href="https://epoch.ai/data-insights/agentic-inference-capacity-growth"/>
-    <id>2c4aef9840305586e34cfe9461edd1c9</id>
-    <published>2026-11-18T00:00:00+00:00</published>
-    <updated>2026-11-18T00:00:00+00:00</updated>
-    <summary type="text">Our Inference Performance Index and chip sales data show agentic inference capacity grew nearly twice as much as 8-bit compute.</summary>
     <category term="Data Insight"/>
   </entry>
 </feed>
