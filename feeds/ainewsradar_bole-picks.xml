@@ -4,151 +4,107 @@
   <icon>https://learnprompt.github.io/ai-news-radar/assets/logo.svg</icon>
   <link href="https://learnprompt.github.io/ai-news-radar/data/daily-brief.json"/>
   <id>https://learnprompt.github.io/ai-news-radar/data/daily-brief.json</id>
-  <updated>2026-12-19T17:41:33+00:00</updated>
+  <updated>2026-12-20T19:52:05+00:00</updated>
   <author>
     <name>AI News Radar</name>
   </author>
   <entry>
-    <title>Manifold 开源 Chicane，帮助抵御 AI 驱动的攻击 / Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks</title>
-    <link href="https://www.manifold.security/blog/chicane-open-source-web-decoy"/>
-    <id>600d9ce6a3bda0e59c4df2c2e037f300</id>
-    <published>2026-12-19T17:41:33+00:00</published>
-    <updated>2026-12-19T17:41:33+00:00</updated>
-    <summary type="text">Score: 0.539\nSources: 2 (TechURLs)\nImportance: 值得关注</summary>
+    <title>我搞到了所有人 Gemini 对话标题的实时信息流 / I Got a Live Feed of Everyone's Gemini Chat Titles</title>
+    <link href="https://paul.koeck.dev/writeups/gemini-chat-titles"/>
+    <id>f5b0f108f1d2fc68fdd9003249aa86ed</id>
+    <published>2026-12-20T19:52:05+00:00</published>
+    <updated>2026-12-20T19:52:05+00:00</updated>
+    <summary type="text">Score: 0.544\nSources: 2 (Zeli)\nImportance: 值得关注</summary>
     <category term="值得关注"/>
     <category term="multi_source"/>
     <category term="watch"/>
   </entry>
   <entry>
-    <title>Mitnc——MIT 许可证，适用于所有人，Anthropic 除外</title>
-    <link href="https://github.com/the-shop/mitnc"/>
-    <id>099b710e9de61b25b52ba26d8a2820f4</id>
-    <published>2026-12-19T16:14:51+00:00</published>
-    <updated>2026-12-19T16:14:51+00:00</updated>
-    <summary type="text">Score: 0.587\nSources: 4 (Buzzing)\nImportance: 多源热议</summary>
+    <title>Ask HN: AI的未来？</title>
+    <link href="https://news.ycombinator.com/item?id=50977135"/>
+    <id>bae52ec17aeb6fcd371ab707b48795ca</id>
+    <published>2026-12-20T14:12:38+00:00</published>
+    <updated>2026-12-20T14:12:38+00:00</updated>
+    <summary type="text">Score: 0.570\nSources: 3 (Buzzing)\nImportance: 多源热议</summary>
     <category term="多源热议"/>
     <category term="multi_source"/>
     <category term="multi_source"/>
   </entry>
   <entry>
-    <title>大家都在离开 Anthropic，Claude 已经不可信 [视频] / Everyone Is Leaving Anthropic Claude cannot be trusted [video]</title>
-    <link href="https://www.youtube.com/watch?v=WBFmvjLVSio"/>
-    <id>599912ec93c14aeee4b1294ba1e11886</id>
-    <published>2026-12-19T16:08:32+00:00</published>
-    <updated>2026-12-19T16:08:32+00:00</updated>
-    <summary type="text">Score: 0.542\nSources: 2 (TechURLs)\nImportance: 值得关注</summary>
+    <title>SnailSploit/Claude-Red — claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.</title>
+    <link href="https://github.com/SnailSploit/Claude-Red"/>
+    <id>c1673b27cab3a97fb6cb459748191389</id>
+    <published>2026-12-20T14:09:32.398000+00:00</published>
+    <updated>2026-12-20T14:09:32.398000+00:00</updated>
+    <summary type="text">Score: 0.579\nSources: 2 (GitHub Trending)\nImportance: 值得关注</summary>
     <category term="值得关注"/>
     <category term="multi_source"/>
     <category term="watch"/>
   </entry>
   <entry>
-    <title>Anthropic 正在成为对科学自由最大的威胁之一</title>
-    <link href="https://twitter.com/mark_k/status/2134189805395120497"/>
-    <id>0501bfbc7be5f7cff97513a72152e9fa</id>
-    <published>2026-12-19T14:06:24+00:00</published>
-    <updated>2026-12-19T14:06:24+00:00</updated>
-    <summary type="text">Score: 0.559\nSources: 3 (Buzzing)\nImportance: 多源热议</summary>
-    <category term="多源热议"/>
-    <category term="multi_source"/>
-    <category term="multi_source"/>
-  </entry>
-  <entry>
-    <title>DeepSeek-V4.1-Flash-1214——开放权重的 1M 上下文模型，支持并行工具调用 / DeepSeek-V4.1-Flash-1214 — Open-weight 1M-context model with parallel tool execution</title>
-    <link href="https://www.producthunt.com/products/deepseek"/>
-    <id>3a13bcf4b84c5e24e60c2fbd71e2ecfe</id>
-    <published>2026-12-19T13:45:07.952000+00:00</published>
-    <updated>2026-12-19T13:45:07.952000+00:00</updated>
+    <title>Morgen MCP — 问问 Claude 或 ChatGPT，规划好你的一天 / Morgen MCP — Plan your day by asking Claude or ChatGPT</title>
+    <link href="https://www.producthunt.com/products/morgen"/>
+    <id>4a943c3a6421fdc828be7b722b3ebb31</id>
+    <published>2026-12-20T14:07:09.976000+00:00</published>
+    <updated>2026-12-20T14:07:09.976000+00:00</updated>
     <summary type="text">Score: 0.594\nSources: 2 (Product Hunt)\nImportance: 值得关注</summary>
     <category term="值得关注"/>
     <category term="multi_source"/>
     <category term="watch"/>
   </entry>
   <entry>
-    <title>前员工称，OpenAI 和 Anthropic 将取胜置于安全之上</title>
-    <link href="https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety"/>
-    <id>1b3293b55e9d54b4d3c6910bc83b53e5</id>
-    <published>2026-12-19T13:39:22+00:00</published>
-    <updated>2026-12-19T13:39:22+00:00</updated>
-    <summary type="text">Score: 0.561\nSources: 3 (Buzzing)\nImportance: 多源热议</summary>
+    <title>阻止 Anthropic 访问你的网站</title>
+    <link href="https://github.com/LEXUGE/robotic"/>
+    <id>6aea74d7a7358f6e7ce22132a5569f21</id>
+    <published>2026-12-20T12:37:23+00:00</published>
+    <updated>2026-12-20T12:37:23+00:00</updated>
+    <summary type="text">Score: 0.553\nSources: 3 (Buzzing)\nImportance: 多源热议</summary>
     <category term="多源热议"/>
     <category term="multi_source"/>
     <category term="multi_source"/>
   </entry>
   <entry>
-    <title>0x4m4/hexstrike-ai — HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.</title>
-    <link href="https://github.com/0x4m4/hexstrike-ai"/>
-    <id>16ee67d3fcbc860767162b9ec8ca6411</id>
-    <published>2026-12-19T10:46:36.833272+00:00</published>
-    <updated>2026-12-19T10:46:36.833272+00:00</updated>
-    <summary type="text">Score: 0.604\nSources: 2 (GitHub Trending)\nImportance: 值得关注</summary>
+    <title>在AI时代，档案馆还能保持开放吗？ / Can Archives Remain Open in the Age of AI?</title>
+    <link href="https://publicseminar.org/2026/12/archives-in-the-age-of-ai"/>
+    <id>d40fa7474c84fd2f4401c05dc43112b9</id>
+    <published>2026-12-20T07:51:46+00:00</published>
+    <updated>2026-12-20T07:51:46+00:00</updated>
+    <summary type="text">Score: 0.516\nSources: 2 (TechURLs)\nImportance: 值得关注</summary>
     <category term="值得关注"/>
     <category term="multi_source"/>
     <category term="watch"/>
   </entry>
   <entry>
-    <title>HiveForensics-AI/knolo-core — The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.</title>
-    <link href="https://github.com/HiveForensics-AI/knolo-core"/>
-    <id>2cb208ffdddf2edcabc7b103f10dc44e</id>
-    <published>2026-12-19T10:46:36.833272+00:00</published>
-    <updated>2026-12-19T10:46:36.833272+00:00</updated>
-    <summary type="text">Score: 0.571\nSources: 2 (GitHub Trending)\nImportance: 值得关注</summary>
+    <title>最便宜/最快的无审查 DeepSeek v4.1 1214 Flash – 812 token/s</title>
+    <link href="https://compute.cheap/models/deepseek-v4-1-flash"/>
+    <id>abcd36ab285b451aac5391af1a1c2de9</id>
+    <published>2026-12-20T02:44:21+00:00</published>
+    <updated>2026-12-20T02:44:21+00:00</updated>
+    <summary type="text">Score: 0.510\nSources: 2 (Buzzing)\nImportance: 值得关注</summary>
     <category term="值得关注"/>
     <category term="multi_source"/>
     <category term="watch"/>
   </entry>
   <entry>
-    <title>Show HN: ML News – 专注机器学习相关内容的 Hacker News / Show HN: ML News – Hacker News for machine learning related content</title>
-    <link href="https://mlnews.fyi"/>
-    <id>6d8d36654bf41e24e6c12922aaf47039</id>
-    <published>2026-12-19T07:25:36+00:00</published>
-    <updated>2026-12-19T07:25:36+00:00</updated>
-    <summary type="text">Score: 0.515\nSources: 2 (TechURLs)\nImportance: 值得关注</summary>
-    <category term="值得关注"/>
-    <category term="multi_source"/>
-    <category term="watch"/>
-  </entry>
-  <entry>
-    <title>扩大我们在人工智能研究方面的保障措施</title>
-    <link href="https://www.anthropic.com/news/expanding-safeguards-ai-research"/>
-    <id>b0af2b49bc24b8318255a9f3b662cdf3</id>
-    <published>2026-12-19T01:45:19+00:00</published>
-    <updated>2026-12-19T01:45:19+00:00</updated>
-    <summary type="text">Score: 0.533\nSources: 3 (Buzzing)\nImportance: 多源热议</summary>
+    <title>别按 Claude API 的费率付费</title>
+    <link href="https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html"/>
+    <id>f01de804a08cd440053b5e830b6f6936</id>
+    <published>2026-12-19T22:47:07+00:00</published>
+    <updated>2026-12-19T22:47:07+00:00</updated>
+    <summary type="text">Score: 0.523\nSources: 3 (Buzzing)\nImportance: 多源热议</summary>
     <category term="多源热议"/>
     <category term="multi_source"/>
     <category term="multi_source"/>
   </entry>
   <entry>
-    <title>Anthropic 已验证的 Rattle 解析器中的三个漏洞</title>
-    <link href="https://modulovalue.com/blog/bugs-in-a-verified-parser"/>
-    <id>1c68de21db06347b21041946fb4646b9</id>
-    <published>2026-12-18T23:17:24+00:00</published>
-    <updated>2026-12-18T23:17:24+00:00</updated>
-    <summary type="text">Score: 0.526\nSources: 3 (Buzzing)\nImportance: 多源热议</summary>
-    <category term="多源热议"/>
-    <category term="multi_source"/>
-    <category term="multi_source"/>
-  </entry>
-  <entry>
-    <title>Muse Glimmer 1.5发布30B本地开源模型，强化智能体与编程能力</title>
-    <link href="https://dev.meta.ai/models/muse-glimmer"/>
-    <id>d7d67d28450ead546d32176d1ae3219c</id>
-    <published>2026-12-18T21:24:54+00:00</published>
-    <updated>2026-12-18T21:24:54+00:00</updated>
-    <summary type="text">Score: 0.498\nSources: 2 (Buzzing)\nImportance: 值得关注</summary>
+    <title>取消 Claude，保持 AI 研究开放</title>
+    <link href="https://dumpclaude.com"/>
+    <id>c27ef358ecac07bbaff9f0b725ac0086</id>
+    <published>2026-12-19T21:29:21+00:00</published>
+    <updated>2026-12-19T21:29:21+00:00</updated>
+    <summary type="text">Score: 0.496\nSources: 2 (Buzzing)\nImportance: 值得关注</summary>
     <category term="值得关注"/>
     <category term="multi_source"/>
     <category term="watch"/>
-  </entry>
-  <entry>
-    <title>我今天从 Google 辞职了。我领导 AI 可解释性团队已有 3 年。</title>
-    <link href="https://twitter.com/NeelNanda5/status/2134011578966216936"/>
-    <id>b4e4118b6074647b8335ec840aa3fe7e</id>
-    <published>2026-12-18T20:30:37+00:00</published>
-    <updated>2026-12-18T20:30:37+00:00</updated>
-    <summary type="text">Score: 0.520\nSources: 3 (Buzzing)\nImportance: 多源热议</summary>
-    <category term="多源热议"/>
-    <category term="multi_source"/>
-    <category term="multi_source"/>
   </entry>
 </feed>
