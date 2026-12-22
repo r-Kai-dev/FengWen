@@ -4,10 +4,32 @@
   <icon>https://www.perplexity.ai/favicon.ico</icon>
   <link href="https://www.perplexity.ai/hub/blog"/>
   <id>https://www.perplexity.ai/hub/blog</id>
-  <updated>2026-12-18T00:00:00+00:00</updated>
+  <updated>2026-12-21T00:00:00+00:00</updated>
   <author>
     <name>Perplexity AI</name>
   </author>
+  <entry>
+    <title>A guide to LLM evaluation metrics across eight categories, showing how to choose the right measures for RAG and agents, avoid misleading aggregate scores, and build an evaluation scorecard.</title>
+    <link href="https://www.perplexity.ai/hub/blog/llm-evaluation-metrics"/>
+    <id>405f75a1d9cf0e081465fcdfeb53eb64</id>
+    <published>2026-12-21T00:00:00+00:00</published>
+    <updated>2026-12-21T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Improving the Perplexity Search API</title>
+    <link href="https://www.perplexity.ai/hub/blog/improving-perplexity-search-api"/>
+    <id>959ba0201aa8a263dbddd81bf45e208e</id>
+    <published>2026-12-21T00:00:00+00:00</published>
+    <updated>2026-12-21T00:00:00+00:00</updated>
+    <summary type="text">Our fastest and most accurate web search API yet, pushing the frontier across quality, latency, and cost.</summary>
+  </entry>
+  <entry>
+    <title>Keep year-end deals moving, track budget decisions, and prep for January without spending the holidays in your inbox.</title>
+    <link href="https://www.perplexity.ai/hub/blog/give-the-executive-assistant-teammate-the-holiday-shift"/>
+    <id>fd745b38ba2355565da032f7cc5c7eae</id>
+    <published>2026-12-21T00:00:00+00:00</published>
+    <updated>2026-12-21T00:00:00+00:00</updated>
+  </entry>
   <entry>
     <title>Compare 11 of the best web search APIs for AI agents—including Perplexity, Exa, Tavily, Parallel, Linkup, You.com, Brave, SerpApi, Serper, Firecrawl, and TinyFish—across features, return formats, and pricing.</title>
     <link href="https://www.perplexity.ai/hub/blog/best-search-api"/>
@@ -59,14 +81,6 @@
     <updated>2026-12-16T00:00:00+00:00</updated>
   </entry>
   <entry>
-    <title>Hydra: Scaling multi-agent reinforcement learning for research</title>
-    <link href="https://www.perplexity.ai/hub/blog/hydra-multi-agent-rl-for-research"/>
-    <id>6c7879166d32f64c8d27a57ffe1fd421</id>
-    <published>2026-12-16T00:00:00+00:00</published>
-    <updated>2026-12-16T00:00:00+00:00</updated>
-    <summary type="text">Training multi-agent systems for open-ended research on the live web</summary>
-  </entry>
-  <entry>
     <title>Run a CrowdStrike Falcon sensor inside Perplexity Computer sandboxes and review each agent session in the Falcon console your security team already uses.</title>
     <link href="https://www.perplexity.ai/hub/blog/crowdstrike-falcon-adds-sandbox-visibility"/>
     <id>cda9904b2801b33eeb74d481f5d10d5a</id>
@@ -74,18 +88,11 @@
     <updated>2026-12-16T00:00:00+00:00</updated>
   </entry>
   <entry>
-    <title>Compare 9 top no-code AI agent builders—including features, pricing, and how each works—plus an 8-question checklist to pick the right tool for your team.</title>
-    <link href="https://www.perplexity.ai/hub/blog/no-code-ai-agent-builder"/>
-    <id>2fbb526bbf271c7abecf7ced36233de3</id>
-    <published>2026-12-15T00:00:00+00:00</published>
-    <updated>2026-12-15T00:00:00+00:00</updated>
-  </entry>
-  <entry>
-    <title>On agentic tasks, a strong model that hands simpler subtasks to an efficient model can score higher at lower cost than a router picking between the same two models.</title>
-    <link href="https://www.perplexity.ai/hub/blog/collaboration-beats-routing"/>
-    <id>c06d9e230dff42dfd464dd3a5eaf4f57</id>
-    <published>2026-12-14T00:00:00+00:00</published>
-    <updated>2026-12-14T00:00:00+00:00</updated>
+    <title>Training multi-agent systems for open-ended research on the live web</title>
+    <link href="https://www.perplexity.ai/hub/blog/hydra-multi-agent-rl-for-research"/>
+    <id>6c7879166d32f64c8d27a57ffe1fd421</id>
+    <published>2026-12-16T00:00:00+00:00</published>
+    <updated>2026-12-16T00:00:00+00:00</updated>
   </entry>
   <entry>
     <title>How Perplexity uses agents to triage alerts, patch vulnerabilities, and contain threats with human approval.</title>

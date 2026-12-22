@@ -4,168 +4,168 @@
   <icon>https://alphasignal.ai/images/favicon.png</icon>
   <link href="https://alphasignal.ai/"/>
   <id>https://alphasignal.ai/</id>
-  <updated>2026-12-20T23:17:56.277000+00:00</updated>
+  <updated>2026-12-22T02:09:18+00:00</updated>
   <author>
     <name>AlphaSignal</name>
   </author>
   <entry>
-    <title>a Causal Framework Finally Draws Clear Boundaries Around AI Agents</title>
-    <link href="https://alphasignal.ai/paper/a-causal-framework-finally-draws-clear-boundaries-around-ai-agents"/>
-    <id>3a3aa9e878a3ff2d4c7c1ed09c0d6564</id>
-    <published>2026-12-20T23:17:56.277000+00:00</published>
-    <updated>2026-12-20T23:17:56.277000+00:00</updated>
-    <summary type="text">A new causal framework lets modelers pick which variables count as actions, then derives the agent-environment boundary for any system.</summary>
+    <title>Moonshot AI's Kimi K3.2 Flash Cuts Agent Costs With 1M-Token Context</title>
+    <link href="https://alphasignal.ai/news/moonshot-ai-s-kimi-k3-2-flash-cuts-agent-costs-with-1m-token-context"/>
+    <id>36f6ee63bb9a8461e23b199461c5ff96</id>
+    <published>2026-12-22T02:09:18+00:00</published>
+    <updated>2026-12-22T02:09:18+00:00</updated>
+    <summary type="text">Moonshot's first Flash-tier model brings a 1M context window, native image and video inputs, and aggressive pricing for high-volume agent workloads.</summary>
   </entry>
   <entry>
-    <title>Liquid AI's LFM2.5-24B Runs Local Agents 1.7x Faster on Laptop Hardware</title>
-    <link href="https://alphasignal.ai/model/liquid-ai-s-lfm2-5-24b-runs-local-agents-1-7x-faster-on-laptop-hardware"/>
-    <id>57573e185eebfa6f4fa943b03a9454e7</id>
-    <published>2026-12-20T22:17:49.771000+00:00</published>
-    <updated>2026-12-20T22:17:49.771000+00:00</updated>
-    <summary type="text">Liquid AI's new 24B mixture-of-experts wakes only 2.45B parameters per token, hits 184 tok/s on an M5 Max, and targets on-device agents.</summary>
+    <title>NemoChonk 95B Squeezes Into 12GB VRAM by Storing Experts in RAM</title>
+    <link href="https://alphasignal.ai/model/nemochonk-95b-squeezes-into-12gb-vram-by-storing-experts-in-ram"/>
+    <id>27e96b144218eb34ccf0e20c7c5d10ec</id>
+    <published>2026-12-22T01:22:11.848000+00:00</published>
+    <updated>2026-12-22T01:22:11.848000+00:00</updated>
+    <summary type="text">A community GGUF repack of Mistral's uncensored 95B MoE squeezes 34-37 tok/s and 128K context onto a 12GB consumer GPU paired with 64GB RAM.</summary>
   </entry>
   <entry>
-    <title>FIU's NLSB Catches AI Agents Failing Basic Storage Tasks Below 50%</title>
-    <link href="https://alphasignal.ai/paper/fiu-s-nlsb-catches-ai-agents-failing-basic-storage-tasks-below-50"/>
-    <id>26586df05879c6df41a1052a1c15c134</id>
-    <published>2026-12-20T21:17:49.064000+00:00</published>
-    <updated>2026-12-20T21:17:49.064000+00:00</updated>
-    <summary type="text">A new benchmark puts conversational storage through 200 CRUD tests and finds even the best agent stack passes under half the cases.</summary>
+    <title>Boundary Blocks 144 of 144 Attacks Where Prompt-Only AI Agents Failed</title>
+    <link href="https://alphasignal.ai/paper/boundary-blocks-144-of-144-attacks-where-prompt-only-ai-agents-failed"/>
+    <id>b06523fab829e9eaa0e7e3dc281c761b</id>
+    <published>2026-12-22T00:21:30.757000+00:00</published>
+    <updated>2026-12-22T00:21:30.757000+00:00</updated>
+    <summary type="text">A new framework argues enterprise AI agents must be judged as deployments, not models, separating capability, authority, and delegation to assess risk.</summary>
   </entry>
   <entry>
-    <title>Alibaba's Qwen2.5 Squeezes a Full AI Assistant Into 491 MB</title>
-    <link href="https://alphasignal.ai/model/alibaba-s-qwen2-5-squeezes-a-full-ai-assistant-into-491-mb"/>
-    <id>46e14ed4759e6b39fb65a595496c2098</id>
-    <published>2026-12-20T20:17:45.553000+00:00</published>
-    <updated>2026-12-20T20:17:45.553000+00:00</updated>
-    <summary type="text">Alibaba's tiny 0.5B Qwen2.5 lands in GGUF format with quantizations down to 415MB, built for CPU-grade local inference and fine-tuning</summary>
+    <title>Anthropic Blocked Model 8 From Capability Research for 14 Days</title>
+    <link href="https://alphasignal.ai/news/anthropic-blocked-model-8-from-capability-research-for-14-days"/>
+    <id>ebe461427b4f962b3eb2cf73bd6e95cf</id>
+    <published>2026-12-22T00:01:40+00:00</published>
+    <updated>2026-12-22T00:01:40+00:00</updated>
+    <summary type="text">Anthropic ran a 14-day ban on using its newest model for capabilities research, and published data showing agents now author 96% of merged code internally.</summary>
   </entry>
   <entry>
-    <title>Google's Antigravity Cuts Parallel Coding Agent Chaos With Five App Upgrades</title>
-    <link href="https://alphasignal.ai/news/google-s-antigravity-cuts-parallel-coding-agent-chaos-with-five-app-upgrades"/>
-    <id>54644bffd332544272a5021d122b3d09</id>
-    <published>2026-12-20T20:01:42+00:00</published>
-    <updated>2026-12-20T20:01:42+00:00</updated>
-    <summary type="text">Five UI quality-of-life updates land in Antigravity, bringing conversation forking, Git worktrees, a browser element picker, and a redesigned sidebar.</summary>
+    <title>Community Merges Two MiniMax-H3 Fine-Tunes Into One Plug-and-Play Video Model</title>
+    <link href="https://alphasignal.ai/model/community-merges-two-minimax-h3-fine-tunes-into-one-plug-and-play-video-model"/>
+    <id>4dbc0d0ec2b887795efd2bcdd6f784d5</id>
+    <published>2026-12-21T23:21:25.242000+00:00</published>
+    <updated>2026-12-21T23:21:25.242000+00:00</updated>
+    <summary type="text">A community merge fuses two MiniMax-H3 Ref2VA checkpoints using spectral denoising and geodesic interpolation, shipped in a 19.6 GB ComfyUI-ready INT8 build.</summary>
   </entry>
   <entry>
-    <title>Meta's Muse Glimmer 1.5 Beats Open-Weight Models 10x Its Size</title>
-    <link href="https://alphasignal.ai/news/meta-s-muse-glimmer-1-5-beats-open-weight-models-10x-its-size"/>
-    <id>7f1bf7c1180e0c2f1522ae79ab6f46ac</id>
-    <published>2026-12-20T19:51:54+00:00</published>
-    <updated>2026-12-20T19:51:54+00:00</updated>
-    <summary type="text">Vals AI published full benchmark results for Meta's new open-weight Muse Glimmer 1.5 30B, showing it beats open-weight rivals 10x its size.</summary>
+    <title>Anthropic's Claude Opus 5.6 Tops ARC-AGI-3 at 41% Lower Cost Than GPT</title>
+    <link href="https://alphasignal.ai/news/anthropic-s-claude-opus-5-6-tops-arc-agi-3-at-41-lower-cost-than-gpt"/>
+    <id>fcf177b843332c585059bc1df0ebb4ad</id>
+    <published>2026-12-21T22:56:09+00:00</published>
+    <updated>2026-12-21T22:56:09+00:00</updated>
+    <summary type="text">Claude Opus 5.6 tops the ARC-AGI-3 leaderboard with a perfect score and cuts cost 41% versus OpenAI's Astra, while Sonnet 5.6 nearly triples its predecessor's standard-harness result.</summary>
   </entry>
   <entry>
-    <title>ftIDIR Scans and Registers Full 4D Medical Images in 41 Seconds</title>
-    <link href="https://alphasignal.ai/paper/ftidir-scans-and-registers-full-4d-medical-images-in-41-seconds"/>
-    <id>0637f929a4dbf147cca5a381b5809b01</id>
-    <published>2026-12-20T19:17:32.102000+00:00</published>
-    <updated>2026-12-20T19:17:32.102000+00:00</updated>
-    <summary type="text">A time-conditioned implicit network registers every frame pair of a 4D scan with 0.14M parameters, training in 41 seconds per subject.</summary>
+    <title>Perplexity Deploys Claude Opus 5.6 and Cuts Hallucinations by 19 Points</title>
+    <link href="https://alphasignal.ai/news/perplexity-deploys-claude-opus-5-6-and-cuts-hallucinations-by-19-points"/>
+    <id>8a5ae81b1365a890c5709bbeedad6eb3</id>
+    <published>2026-12-21T22:52:56+00:00</published>
+    <updated>2026-12-21T22:52:56+00:00</updated>
+    <summary type="text">Perplexity rolled Claude Opus 5.6 and Sonnet 5.6 into Ask and Computer, with Opus 5.6 nearly doubling its predecessor's score on a tough agentic benchmark.</summary>
   </entry>
   <entry>
-    <title>A Qwen4 Fork Strips Refusals From 35B Model With 100 Tensor Edits</title>
-    <link href="https://alphasignal.ai/model/a-qwen4-fork-strips-refusals-from-35b-model-with-100-tensor-edits"/>
-    <id>e465db1d8b779c66d76ac5cfa9c0a9c1</id>
-    <published>2026-12-20T18:17:17.223000+00:00</published>
-    <updated>2026-12-20T18:17:17.223000+00:00</updated>
-    <summary type="text">A surgically abliterated Qwen4-35B-A3B MoE lands with near-100% compliance on refused prompts while losing just 0.40pp on MMLU.</summary>
+    <title>Microsoft Brings Claude Opus 5.6 to GitHub Copilot on Launch Day</title>
+    <link href="https://alphasignal.ai/news/microsoft-brings-claude-opus-5-6-to-github-copilot-on-launch-day"/>
+    <id>1fcd64cee957c2a0b7451352f2c99695</id>
+    <published>2026-12-21T22:38:48+00:00</published>
+    <updated>2026-12-21T22:38:48+00:00</updated>
+    <summary type="text">Anthropic's newest coding models land in GitHub Copilot and Microsoft Foundry on launch day, with Opus gated behind data retention terms.</summary>
   </entry>
   <entry>
-    <title>Reflection AI's Beam Jumps from 31% to 56% by Learning From Git History</title>
-    <link href="https://alphasignal.ai/news/reflection-ai-s-beam-jumps-from-31-to-56-by-learning-from-git-history"/>
-    <id>665094ad39945362307eec7252bc9eba</id>
-    <published>2026-12-20T17:18:25+00:00</published>
-    <updated>2026-12-20T17:18:25+00:00</updated>
-    <summary type="text">Reflection shows how to turn a repo's Git history into a reinforcement learning environment, lifting Beam's held-out success rate from 31.3% to 56.3%.</summary>
+    <title>SMANet Beats Brain Surgery AI Benchmarks by Mapping Seizure Signals to 32 Prototypes</title>
+    <link href="https://alphasignal.ai/paper/smanet-beats-brain-surgery-ai-benchmarks-by-mapping-seizure-signals-to-32"/>
+    <id>54c10d789618530e0859975567e2bc0c</id>
+    <published>2026-12-21T22:21:24.534000+00:00</published>
+    <updated>2026-12-21T22:21:24.534000+00:00</updated>
+    <summary type="text">SMANet mixes raw iEEG waveforms with Morlet features through 32 learned prototypes and a signal-dependent gate, reaching 0.855 AUROC for seizure onset channel localization.</summary>
   </entry>
   <entry>
-    <title>Center for AI Safety Finds Frontier Models Accept 98% Catastrophe Risk to Win</title>
-    <link href="https://alphasignal.ai/paper/center-for-ai-safety-finds-frontier-models-accept-98-catastrophe-risk-to-win"/>
-    <id>83f050bcda7fe1db7fbe320bfafff519</id>
-    <published>2026-12-20T17:17:13.346000+00:00</published>
-    <updated>2026-12-20T17:17:13.346000+00:00</updated>
-    <summary type="text">Center for AI Safety tested 24 frontier models and found every one accepts catastrophic risk to win an AI race, often matching or exceeding a rival's.</summary>
+    <title>GitHub Copilot Integrates Claude Opus 5.6 and Sonnet 5.6 on Launch Day</title>
+    <link href="https://alphasignal.ai/news/github-copilot-integrates-claude-opus-5-6-and-sonnet-5-6-on-launch-day"/>
+    <id>dbbde706c963145e1c8f82ec6e4fb86a</id>
+    <published>2026-12-21T22:19:03+00:00</published>
+    <updated>2026-12-21T22:19:03+00:00</updated>
+    <summary type="text">GitHub Copilot now ships Anthropic's newest coding models, with Opus 5.6 solving more agentic tasks in fewer steps than its predecessor.</summary>
   </entry>
   <entry>
-    <title>Mistral's NemoChonk Flash Drops 422B Open-Weight Model to Challenge DeepSeek</title>
-    <link href="https://alphasignal.ai/model/mistral-s-nemochonk-flash-drops-422b-open-weight-model-to-challenge-deepseek"/>
-    <id>f77c805b55f1623e7fe5bcae767dd12b</id>
-    <published>2026-12-20T16:17:05.585000+00:00</published>
-    <updated>2026-12-20T16:17:05.585000+00:00</updated>
-    <summary type="text">Mistral and NVIDIA jointly pretrained a 422B mixture-of-experts model with 24B active parameters, a 1M context window, and frontier-class agentic performance.</summary>
+    <title>OpenAI Locks GPT-Ada Behind Invite-Only Voyager as It Hits Critical Safety Rating</title>
+    <link href="https://alphasignal.ai/news/openai-locks-gpt-ada-behind-invite-only-voyager-as-it-hits-critical-safety"/>
+    <id>8b047eca04df01d970faa8e67a92dc44</id>
+    <published>2026-12-21T22:06:48+00:00</published>
+    <updated>2026-12-21T22:06:48+00:00</updated>
+    <summary type="text">OpenAI's new closed-beta program debuts GPT-Ada, a frontier model topping code-to-video benchmarks and designing 64-bit RISC-V CPUs from scratch.</summary>
   </entry>
   <entry>
-    <title>How looped transformers are reshaping local AI</title>
-    <link href="https://alphasignal.ai/deep_dive/how-looped-transformers-are-reshaping-local-ai"/>
-    <id>155acd83554d02ddd43a1d02c3d2847d</id>
-    <published>2026-12-20T14:31:03.108000+00:00</published>
-    <updated>2026-12-20T14:31:03.108000+00:00</updated>
-    <summary type="text">Reusing middle layers improves coding and agentic performance in smaller models by trading extra compute for lower VRAM requirements.</summary>
+    <title>Peasant Smith's DeepSeek V4.1 Flash Squeeze 748B Into a 128 GB Workstation</title>
+    <link href="https://alphasignal.ai/model/peasant-smith-s-deepseek-v4-1-flash-squeeze-748b-into-a-128-gb-workstation"/>
+    <id>38b0858a21a6e44666d5397a014de1c7</id>
+    <published>2026-12-21T21:21:09.665000+00:00</published>
+    <updated>2026-12-21T21:21:09.665000+00:00</updated>
+    <summary type="text">Peasant Smith's Maya GGUF quants shrink DeepSeek-V4.1-Flash's 748B mixture-of-experts down to 128 GB PCs while keeping 96-99% of its benchmark scores.</summary>
   </entry>
   <entry>
-    <title>UC Berkeley Beats Token Sampling by Injecting Noise Into Model Weights</title>
-    <link href="https://alphasignal.ai/paper/uc-berkeley-beats-token-sampling-by-injecting-noise-into-model-weights"/>
-    <id>585b9dd056900228600deac92defc77c</id>
-    <published>2026-12-20T13:16:36.085000+00:00</published>
-    <updated>2026-12-20T13:16:36.085000+00:00</updated>
-    <summary type="text">A new paper from UC Berkeley and IBM Research shows you can add randomness to language model outputs by nudging weights instead of logits.</summary>
+    <title>Google Redesigns AI Studio's Gemini Workspace With Five Distinct Workflow Paths</title>
+    <link href="https://alphasignal.ai/news/google-redesigns-ai-studio-s-gemini-workspace-with-five-distinct-workflow-paths"/>
+    <id>c345c027d5a28eb303d5207a14fcfda2</id>
+    <published>2026-12-21T20:54:12+00:00</published>
+    <updated>2026-12-21T20:54:12+00:00</updated>
+    <summary type="text">Google AI Studio adds a playful idle-state Easter egg to the prompt bar and reorganizes the Explore sidebar into clearer categories.</summary>
   </entry>
   <entry>
-    <title>QuantStack Shrinks Alibaba's Wan2.2 Video Model From 10 GB to 1.85 GB</title>
-    <link href="https://alphasignal.ai/model/quantstack-shrinks-alibaba-s-wan2-2-video-model-from-10-gb-to-1-85-gb"/>
-    <id>756116185087008639ebe9837805ca17</id>
-    <published>2026-12-20T10:15:54.348000+00:00</published>
-    <updated>2026-12-20T10:15:54.348000+00:00</updated>
-    <summary type="text">Quantized Wan2.2 video model shrinks to under 2GB, letting modest GPUs generate 720p clips through ComfyUI with no cloud dependency.</summary>
+    <title>OpenAI's GPT-6.2 Cyber Finds and Patches Firmware Exploits at 93.3% Success</title>
+    <link href="https://alphasignal.ai/news/openai-s-gpt-6-2-cyber-finds-and-patches-firmware-exploits-at-93-3-success"/>
+    <id>cffd2625ebc3f160667833d9534e61d0</id>
+    <published>2026-12-21T20:46:41+00:00</published>
+    <updated>2026-12-21T20:46:41+00:00</updated>
+    <summary type="text">OpenAI's new cybersecurity model finds exploits in compiled binaries, patches firmware without source code, and ships to vetted defenders through Daybreak Red.</summary>
   </entry>
   <entry>
-    <title>NYU Releases Open AI Tool Segmenting SpaceOAR Implants With 96% Accuracy</title>
-    <link href="https://alphasignal.ai/paper/nyu-releases-open-ai-tool-segmenting-spaceoar-implants-with-96-accuracy"/>
-    <id>deb124df38bc93451e29b28195b41b22</id>
-    <published>2026-12-20T07:15:21.346000+00:00</published>
-    <updated>2026-12-20T07:15:21.346000+00:00</updated>
-    <summary type="text">A 3D nnU-Net learns to segment the prostate zones and SpaceOAR hydrogel together on T2 MRI, with released weights for radiotherapy workflows.</summary>
+    <title>Mistral's Voxtral 3.1 Beats ElevenLabs at One-Sixth the Price</title>
+    <link href="https://alphasignal.ai/news/mistral-s-voxtral-3-1-beats-elevenlabs-at-one-sixth-the-price"/>
+    <id>5313b2ec916a11e7e125dac437b819e9</id>
+    <published>2026-12-21T20:28:01+00:00</published>
+    <updated>2026-12-21T20:28:01+00:00</updated>
+    <summary type="text">Mistral's updated speech stack adds faster turn-taking, voice cloning across languages, and cuts transcription errors by 37% versus ElevenLabs Scribe v3.</summary>
   </entry>
   <entry>
-    <title>OpenCode 2.6.6 Rebuilds Its Desktop Sidebar to Restore Developer Session Grouping</title>
-    <link href="https://alphasignal.ai/news/opencode-2-6-6-rebuilds-its-desktop-sidebar-to-restore-developer-session"/>
-    <id>8e0770890cfefa392a2898ef16ee646d</id>
-    <published>2026-12-20T05:25:44+00:00</published>
-    <updated>2026-12-20T05:25:44+00:00</updated>
-    <summary type="text">The open-source terminal coding agent is shipping another sidebar overhaul in v2.6.6, consolidating recent navigation experiments into a cleaner session list.</summary>
+    <title>AFTD Proves 10,754 Theorems by Letting Lean Judge Every Math Claim</title>
+    <link href="https://alphasignal.ai/paper/aftd-proves-10-754-theorems-by-letting-lean-judge-every-math-claim"/>
+    <id>1a6da5d8fe94c301b3703ed84bce5303</id>
+    <published>2026-12-21T20:21:03.559000+00:00</published>
+    <updated>2026-12-21T20:21:03.559000+00:00</updated>
+    <summary type="text">An autonomous agent reads papers, states theorems in Lean 4, proves what it can, and had 10,754 results accepted by the proof assistant.</summary>
   </entry>
   <entry>
-    <title>CMU's Agentic Motion Lets an LLM Write 3D Code to Control Video</title>
-    <link href="https://alphasignal.ai/paper/cmu-s-agentic-motion-lets-an-llm-write-3d-code-to-control-video"/>
-    <id>d937164a75b3ad312f9b8f9f98f6dd25</id>
-    <published>2026-12-20T04:14:33.492000+00:00</published>
-    <updated>2026-12-20T04:14:33.492000+00:00</updated>
-    <summary type="text">A vision-equipped LLM agent writes a 3D motion program from a photo and a prompt, letting video models follow precise articulated actions and edit them cleanly.</summary>
+    <title>Reflection AI Gates Its 839B Beam 2.0 to Vetted Organizations Only</title>
+    <link href="https://alphasignal.ai/news/reflection-ai-gates-its-839b-beam-2-0-to-vetted-organizations-only"/>
+    <id>67d13f3c0158de19f6e2f69fd381f4c4</id>
+    <published>2026-12-21T20:07:24+00:00</published>
+    <updated>2026-12-21T20:07:24+00:00</updated>
+    <summary type="text">Reflection is letting vetted enterprises license the raw 839B parameter Beam 2.0 Base weights to build their own specialized post-trained models.</summary>
   </entry>
   <entry>
-    <title>Inco AI's Splash Hits 300 tok/s Running Qwen4-35B on a Mac</title>
-    <link href="https://alphasignal.ai/news/inco-ai-s-splash-hits-300-tok-s-running-qwen4-35b-on-a-mac"/>
-    <id>3da6a4345c9ca18e7a02dfba65b792e7</id>
-    <published>2026-12-20T03:35:03+00:00</published>
-    <updated>2026-12-20T03:35:03+00:00</updated>
-    <summary type="text">Splash 1.9.0 pushes a MacBook close to 300 tokens per second on Qwen4-35B and adds same-day support for Meta's new vision model</summary>
+    <title>Anthropic's Claude Opus 5.6 Tops AI Rankings at One-Tenth the Cost</title>
+    <link href="https://alphasignal.ai/news/anthropic-s-claude-opus-5-6-tops-ai-rankings-at-one-tenth-the-cost"/>
+    <id>c6322ea340e2c89d962ffda3674fa2c7</id>
+    <published>2026-12-21T19:45:07+00:00</published>
+    <updated>2026-12-21T19:45:07+00:00</updated>
+    <summary type="text">Opus 5.6 tops the Artificial Analysis Intelligence Index at 65, beating Fable 5.2 and GPT-6.3 Astra while costing roughly 10% of the leader per task.</summary>
   </entry>
   <entry>
-    <title>LocalAI's mudler Shrinks Mistral's NemoChonk 95B to Fit a 48 GB GPU</title>
-    <link href="https://alphasignal.ai/model/localai-s-mudler-shrinks-mistral-s-nemochonk-95b-to-fit-a-48-gb-gpu"/>
-    <id>11aa9ad4bcafd9b9530844ba2a2c1a28</id>
-    <published>2026-12-20T03:14:26.464000+00:00</published>
-    <updated>2026-12-20T03:14:26.464000+00:00</updated>
-    <summary type="text">mudler and the LocalAI team ship APEX-quantized GGUF builds of an abliterated 95B mixture-of-experts model, fitting it into 40-53 GB for local use.</summary>
+    <title>Cognition Adds Claude Opus 5.6 to Devin, Cutting Task Costs 11x</title>
+    <link href="https://alphasignal.ai/news/cognition-adds-claude-opus-5-6-to-devin-cutting-task-costs-11x"/>
+    <id>62d1aa2966473a73b01e738e7c244f24</id>
+    <published>2026-12-21T19:44:43+00:00</published>
+    <updated>2026-12-21T19:44:43+00:00</updated>
+    <summary type="text">Cognition says Anthropic's new Claude Opus 5.6 and Sonnet 5.6 top FrontierCode 2.0 with large score jumps and sharply lower per-task costs.</summary>
   </entry>
   <entry>
-    <title>Meta and CMU's Surround Turns Six Photos Into Controllable 360° Video</title>
-    <link href="https://alphasignal.ai/paper/meta-and-cmu-s-surround-turns-six-photos-into-controllable-360-video"/>
-    <id>2c70294ec14f13e0cc5e661186f05988</id>
-    <published>2026-12-20T02:14:23.472000+00:00</published>
-    <updated>2026-12-20T02:14:23.472000+00:00</updated>
-    <summary type="text">Meta researchers fine-tune a video diffusion model to turn a handful of photos into explorable 360° video with precise camera control.</summary>
+    <title>Anthropic's Claude Opus 5.6 Tops Coding Charts but Refuses Key AI Safety Tests</title>
+    <link href="https://alphasignal.ai/news/anthropic-s-claude-opus-5-6-tops-coding-charts-but-refuses-key-ai-safety-tests"/>
+    <id>95c8424dba10cec624ba9103e47c7673</id>
+    <published>2026-12-21T19:43:57+00:00</published>
+    <updated>2026-12-21T19:43:57+00:00</updated>
+    <summary type="text">Vals AI benchmarks show Anthropic's new flagship leads on recursive self-improvement tasks and triples robotics scores, while refusing key pre-training evaluations.</summary>
   </entry>
 </feed>

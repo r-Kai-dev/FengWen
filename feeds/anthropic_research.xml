@@ -4,16 +4,23 @@
   <icon>https://www.anthropic.com/favicon.ico</icon>
   <link href="https://www.anthropic.com/research"/>
   <id>https://www.anthropic.com/research</id>
-  <updated>2026-12-17T00:00:00+00:00</updated>
+  <updated>2026-12-21T00:00:00+00:00</updated>
   <author>
     <name>Anthropic</name>
   </author>
   <entry>
-    <title>Evidence from scaling agents at Anthropic</title>
-    <link href="https://www.anthropic.com/institute/scaling-agents"/>
-    <id>1d9654afa489df7b52e905c4e470c9f1</id>
-    <published>2026-12-17T00:00:00+00:00</published>
-    <updated>2026-12-17T00:00:00+00:00</updated>
+    <title>How AI is changing AI research</title>
+    <link href="https://www.anthropic.com/research/ai-changing-ai-research"/>
+    <id>a699302fc6aaa08a4e2990e76b4e1709</id>
+    <published>2026-12-21T00:00:00+00:00</published>
+    <updated>2026-12-21T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Sharing our current approach to aligning Claude</title>
+    <link href="https://www.anthropic.com/research/aligning-claude"/>
+    <id>484a26717b4768937d7953b960b13269</id>
+    <published>2026-12-21T00:00:00+00:00</published>
+    <updated>2026-12-21T00:00:00+00:00</updated>
   </entry>
   <entry>
     <title>Progress on FlashProve: New features and improved efficiency</title>
@@ -33,6 +40,13 @@
     <title>Anthropic Economic Index report: Undercurrents</title>
     <link href="https://www.anthropic.com/research/economic-index-december-2026-report"/>
     <id>da7be6a89f5760b0f38ce0573f4811bb</id>
+    <published>2026-12-15T00:00:00+00:00</published>
+    <updated>2026-12-15T00:00:00+00:00</updated>
+  </entry>
+  <entry>
+    <title>Evidence from scaling agents at Anthropic</title>
+    <link href="https://www.anthropic.com/institute/scaling-agents"/>
+    <id>1d9654afa489df7b52e905c4e470c9f1</id>
     <published>2026-12-15T00:00:00+00:00</published>
     <updated>2026-12-15T00:00:00+00:00</updated>
   </entry>
@@ -147,19 +161,5 @@
     <id>580e5506aceb9f847989b6bc13b7f354</id>
     <published>2026-11-05T00:00:00+00:00</published>
     <updated>2026-11-05T00:00:00+00:00</updated>
-  </entry>
-  <entry>
-    <title>Investigating vault particles with Claude</title>
-    <link href="https://www.anthropic.com/research/investigating-vault-particles-with-claude"/>
-    <id>d7e32680d68059f81782f0d6bc356ca5</id>
-    <published>2026-11-04T00:00:00+00:00</published>
-    <updated>2026-11-04T00:00:00+00:00</updated>
-  </entry>
-  <entry>
-    <title>Progress on provable inference for large language models</title>
-    <link href="https://www.anthropic.com/research/provable-inference"/>
-    <id>1661402ab9d177aa9acd6c1e502ee17e</id>
-    <published>2026-11-02T00:00:00+00:00</published>
-    <updated>2026-11-02T00:00:00+00:00</updated>
   </entry>
 </feed>
