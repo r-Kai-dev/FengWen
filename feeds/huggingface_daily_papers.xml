@@ -4,14 +4,24 @@
   <icon>https://huggingface.co/favicon.ico</icon>
   <link href="https://huggingface.co/papers"/>
   <id>https://huggingface.co/papers</id>
-  <updated>2026-12-14T19:00:00.000Z</updated>
+  <updated>2026-12-20T19:00:00.000Z</updated>
+  <entry>
+    <title>Self-Managing Agent Teams Achieve Collective Intelligence</title>
+    <link href="https://arxiv.org/abs/2612.34628"/>
+    <id>171ad4371bba2eba42365175a1069f46</id>
+    <published>2026-12-20T19:00:00.000Z</published>
+    <updated>2026-12-20T19:00:00.000Z</updated>
+    <summary type="text">Teams of language model agents promise Collective Intelligence: achieving together what independent agents cannot at the same cost. For a team, intelligence lies as much in organizing the work as in d... \u00b7 Upvotes: 176 \u00b7 Authors: Xinglang Zhang, Hang Li, Donglin Bai</summary>
+    <category term="research"/>
+    <category term="paper"/>
+  </entry>
   <entry>
     <title>Unlimited SVG Works: Trace On - Projection of Visual Worlds into SVG-Anything</title>
     <link href="https://arxiv.org/abs/2612.24780"/>
     <id>0135044c592ea83b9f666db7726a8229</id>
     <published>2026-12-14T19:00:00.000Z</published>
     <updated>2026-12-14T19:00:00.000Z</updated>
-    <summary type="text">We introduce Unlimited SVG, a 3B Mixture-of-Experts (MoE) model with 0.5B active parameters that projects complex visual worlds into structured SVG representations. To achieve this, our approach deliv... \u00b7 Upvotes: 11 \u00b7 GitHub Stars: 5933 \u00b7 Authors: Fanfan Liu, Youyang Yin, Mingxin Huang</summary>
+    <summary type="text">We introduce Unlimited SVG, a 3B Mixture-of-Experts (MoE) model with 0.5B active parameters that projects complex visual worlds into structured SVG representations. To achieve this, our approach deliv... \u00b7 Upvotes: 11 \u00b7 GitHub Stars: 5959 \u00b7 Authors: Fanfan Liu, Youyang Yin, Mingxin Huang</summary>
     <category term="research"/>
     <category term="paper"/>
   </entry>
@@ -21,7 +31,7 @@
     <id>00f06011ca2dc953a32e9bcb6d0ed619</id>
     <published>2026-12-13T19:00:00.000Z</published>
     <updated>2026-12-13T19:00:00.000Z</updated>
-    <summary type="text">Can plain pretrained visual encoders master 360^circ panoramic geometry through latent prediction alone? On a sphere, 3D camera rotation neither occludes surfaces nor depends on scene depth: every vie... \u00b7 Upvotes: 285 \u00b7 GitHub Stars: 1224 \u00b7 Authors: Yao Zhang, Shijie Lian, Bin Yu</summary>
+    <summary type="text">Can plain pretrained visual encoders master 360^circ panoramic geometry through latent prediction alone? On a sphere, 3D camera rotation neither occludes surfaces nor depends on scene depth: every vie... \u00b7 Upvotes: 286 \u00b7 GitHub Stars: 1264 \u00b7 Authors: Yao Zhang, Shijie Lian, Bin Yu</summary>
     <category term="research"/>
     <category term="paper"/>
   </entry>
@@ -41,17 +51,17 @@
     <id>eacb455bc2bed6971019bca2ee96b3c5</id>
     <published>2026-12-10T19:00:00.000Z</published>
     <updated>2026-12-10T19:00:00.000Z</updated>
-    <summary type="text">While research on multi-agent systems has shown their potential to handle increasingly complex tasks, we aim to provide a research infrastructure for finding the scaling laws of agents, which we hypot... \u00b7 Upvotes: 41 \u00b7 GitHub Stars: 18148 \u00b7 Authors: CAMEL-AI. org, Guohao Li, Wendong Fan</summary>
+    <summary type="text">While research on multi-agent systems has shown their potential to handle increasingly complex tasks, we aim to provide a research infrastructure for finding the scaling laws of agents, which we hypot... \u00b7 Upvotes: 42 \u00b7 GitHub Stars: 18155 \u00b7 Authors: CAMEL-AI. org, Guohao Li, Wendong Fan</summary>
     <category term="research"/>
     <category term="paper"/>
   </entry>
   <entry>
-    <title>OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics</title>
-    <link href="https://arxiv.org/abs/2612.18501"/>
-    <id>6b7b8edf3145ada7579c4a5c0f4ebe88</id>
+    <title>CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery</title>
+    <link href="https://arxiv.org/abs/2612.18102"/>
+    <id>ff3469545e76ca0c80bd07b0babc702f</id>
     <published>2026-12-10T19:00:00.000Z</published>
     <updated>2026-12-10T19:00:00.000Z</updated>
-    <summary type="text">Can autonomous AI agents make verifiable advances on open problems in physics? Answering this question requires measuring scientific progress when the optimal solution is unknown. We introduce OpenPhy... \u00b7 Upvotes: 158 \u00b7 GitHub Stars: 13 \u00b7 Authors: Yixiong Chen, Yue Ma, Shujia Liang</summary>
+    <summary type="text">LLM agents are increasingly used to audit software repositories, yet benchmarking agentic vulnerability discovery is limited by its data sources: evaluations on known CVEs risk pre-training contaminat... \u00b7 Upvotes: 166 \u00b7 GitHub Stars: 53 \u00b7 Authors: Yiyang Chen, Longfei Chen, Junjie Li</summary>
     <category term="research"/>
     <category term="paper"/>
   </entry>
@@ -61,7 +71,7 @@
     <id>65b0b89ab75dac2ad9e76368161babf1</id>
     <published>2026-12-08T19:00:00.000Z</published>
     <updated>2026-12-08T19:00:00.000Z</updated>
-    <summary type="text">Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform. Of these representations, only language has explicit sema... \u00b7 Upvotes: 97 \u00b7 GitHub Stars: 3779 \u00b7 Authors: Zekai Zhang, Yanran Zhang, Shengming Yin</summary>
+    <summary type="text">Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform. Of these representations, only language has explicit sema... \u00b7 Upvotes: 97 \u00b7 GitHub Stars: 3829 \u00b7 Authors: Zekai Zhang, Yanran Zhang, Shengming Yin</summary>
     <category term="research"/>
     <category term="paper"/>
   </entry>
@@ -71,7 +81,7 @@
     <id>d58f260f3e821801c3fb131183efb71a</id>
     <published>2026-12-02T19:00:00.000Z</published>
     <updated>2026-12-02T19:00:00.000Z</updated>
-    <summary type="text">We present Vidu S3, a family of models for character interaction, video editing, and code-driven gaming. Each uses a large mixture-of-experts backbone and outputs 1080p video in real time on consumer ... \u00b7 Upvotes: 181 \u00b7 GitHub Stars: 2338 \u00b7 Authors: Jintao Zhang, Kai Jiang, Jintao Chen</summary>
+    <summary type="text">We present Vidu S3, a family of models for character interaction, video editing, and code-driven gaming. Each uses a large mixture-of-experts backbone and outputs 1080p video in real time on consumer ... \u00b7 Upvotes: 181 \u00b7 GitHub Stars: 2492 \u00b7 Authors: Jintao Zhang, Kai Jiang, Jintao Chen</summary>
     <category term="research"/>
     <category term="paper"/>
   </entry>
@@ -81,17 +91,7 @@
     <id>1995917c3a03cdbb4e228aedf1abce78</id>
     <published>2026-12-01T19:00:00.000Z</published>
     <updated>2026-12-01T19:00:00.000Z</updated>
-    <summary type="text">PaddleOCR-VL-1.8 keeps the two-stage design and the 0.9B recognition model of the PaddleOCR-VL series and targets the errors that remain: layout mistakes on photographed and deformed pages, and long-t... \u00b7 Upvotes: 20 \u00b7 GitHub Stars: 94791 \u00b7 Authors: Cheng Cui, Zhichao Liu, Yubo Zhang</summary>
-    <category term="research"/>
-    <category term="paper"/>
-  </entry>
-  <entry>
-    <title>Recurloop Transformer: Superposition Across Depth and Tokens</title>
-    <link href="https://arxiv.org/abs/2612.03907"/>
-    <id>f5209d49d3237dda226d9e4825716d07</id>
-    <published>2026-12-01T19:00:00.000Z</published>
-    <updated>2026-12-01T19:00:00.000Z</updated>
-    <summary type="text">Scaling large language models has relied on growing parameters, data, and compute together, leaving open how far efficiency can be pushed at fixed parameter count, in both finite-data and fresh-data r... \u00b7 Upvotes: 147 \u00b7 GitHub Stars: 115 \u00b7 Authors: Wenjun Feng, Yifei Shen, Hao Liu</summary>
+    <summary type="text">PaddleOCR-VL-1.8 keeps the two-stage design and the 0.9B recognition model of the PaddleOCR-VL series and targets the errors that remain: layout mistakes on photographed and deformed pages, and long-t... \u00b7 Upvotes: 20 \u00b7 GitHub Stars: 94847 \u00b7 Authors: Cheng Cui, Zhichao Liu, Yubo Zhang</summary>
     <category term="research"/>
     <category term="paper"/>
   </entry>
@@ -101,7 +101,7 @@
     <id>0c14a73ff5971729b6318559025fd2bf</id>
     <published>2026-11-30T19:00:00.000Z</published>
     <updated>2026-11-30T19:00:00.000Z</updated>
-    <summary type="text">The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general methods. We show that this lesson has now come to agent harnesses. Mainstream harne... \u00b7 Upvotes: 117 \u00b7 GitHub Stars: 14043 \u00b7 Authors: Zezi Zeng, Yuke Zhao, Muzhao Tian</summary>
+    <summary type="text">The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general methods. We show that this lesson has now come to agent harnesses. Mainstream harne... \u00b7 Upvotes: 118 \u00b7 GitHub Stars: 14199 \u00b7 Authors: Zezi Zeng, Yuke Zhao, Muzhao Tian</summary>
     <category term="research"/>
     <category term="paper"/>
   </entry>
@@ -111,7 +111,7 @@
     <id>8b356a1bf7c4b5dcc40d2609d98129de</id>
     <published>2026-11-22T19:00:00.000Z</published>
     <updated>2026-11-22T19:00:00.000Z</updated>
-    <summary type="text">Long-horizon, real-time controllable motion generation is essential for interactive animation and humanoid robotics, where an agent must respond to changing instructions and spatial goals while moving... \u00b7 Upvotes: 235 \u00b7 GitHub Stars: 61 \u00b7 Authors: Yue Huang, Tianshan Zhang, Zeyu Zhang</summary>
+    <summary type="text">Long-horizon, real-time controllable motion generation is essential for interactive animation and humanoid robotics, where an agent must respond to changing instructions and spatial goals while moving... \u00b7 Upvotes: 236 \u00b7 GitHub Stars: 61 \u00b7 Authors: Yue Huang, Tianshan Zhang, Zeyu Zhang</summary>
     <category term="research"/>
     <category term="paper"/>
   </entry>

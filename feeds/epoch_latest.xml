@@ -4,10 +4,28 @@
   <icon>https://epoch.ai/favicon.svg</icon>
   <link href="https://epoch.ai/latest"/>
   <id>https://epoch.ai/latest</id>
-  <updated>2026-12-18T00:00:00+00:00</updated>
+  <updated>2026-12-22T00:00:00+00:00</updated>
   <author>
     <name>Epoch AI</name>
   </author>
+  <entry>
+    <title>Frontier AI performance arrives in laptop-sized open models approximately 11 months later</title>
+    <link href="https://epoch.ai/data-insights/laptop-open-models-eci-gap"/>
+    <id>2c8711a4fab750dac25e97a5e865d6ab</id>
+    <published>2026-12-22T00:00:00+00:00</published>
+    <updated>2026-12-22T00:00:00+00:00</updated>
+    <summary type="text">Open-weight models under 40 billion parameters match frontier capability an average of 11.2 months later on the Epoch Capabilities Index.</summary>
+    <category term="Data Insight"/>
+  </entry>
+  <entry>
+    <title>Nvidia’s AI chips are taking up a growing share of the world’s EUV chip-printing capacity</title>
+    <link href="https://epoch.ai/data-insights/nvidia-euv-capacity-share"/>
+    <id>96bc2aafc05121a63a64c1ef89b3687c</id>
+    <published>2026-12-22T00:00:00+00:00</published>
+    <updated>2026-12-22T00:00:00+00:00</updated>
+    <summary type="text">Nvidia's AI chips used an estimated 6–9% of the world's extreme ultraviolet (EUV) lithography capacity in 2026, up from about 1% in 2023.</summary>
+    <category term="Data Insight"/>
+  </entry>
   <entry>
     <title>Evidence of distillation in AI models' outputs</title>
     <link href="https://epoch.ai/publications/evidence-of-distillation"/>
@@ -78,24 +96,6 @@
     <published>2026-12-10T00:00:00+00:00</published>
     <updated>2026-12-10T00:00:00+00:00</updated>
     <summary type="text">An analysis of context memory efficiency across 79 models since 2023, and what this means for inference.</summary>
-    <category term="Data Insight"/>
-  </entry>
-  <entry>
-    <title>AI can now learn from practice almost as much as humans on EBR-bench</title>
-    <link href="https://epoch.ai/data-insights/ebr-bench-learning-from-practice"/>
-    <id>a3f4b0b9522a3b7d6e3c86d9e472afa4</id>
-    <published>2026-12-07T00:00:00+00:00</published>
-    <updated>2026-12-07T00:00:00+00:00</updated>
-    <summary type="text">On EBR-bench, Gemini 4 Neon, Gemini 4 Carbon, and Fable 5.2 are the first models to improve substantially over 10 board game playthroughs. Our breakdown of how frontier models learn from practice.</summary>
-    <category term="Data Insight"/>
-  </entry>
-  <entry>
-    <title>People spot AI-generated images from recent models 54% of the time, close to chance</title>
-    <link href="https://epoch.ai/data-insights/ai-image-detection-accuracy"/>
-    <id>e723cb507214e0038c4966661d2b7b8c</id>
-    <published>2026-12-03T00:00:00+00:00</published>
-    <updated>2026-12-03T00:00:00+00:00</updated>
-    <summary type="text">US adults identify AI-generated images from early Midjourney models about 71% of the time, but only 54% of the time for models released since 2025.</summary>
     <category term="Data Insight"/>
   </entry>
 </feed>

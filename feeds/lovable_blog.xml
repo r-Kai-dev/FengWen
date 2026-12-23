@@ -4,17 +4,33 @@
   <icon>https://lovable.dev/favicon.svg</icon>
   <link href="https://lovable.dev/blog"/>
   <id>https://lovable.dev/blog</id>
-  <updated>2026-12-17T14:00:00+00:00</updated>
+  <updated>2026-12-22T12:00:00+00:00</updated>
   <author>
     <name>Lovable</name>
   </author>
+  <entry>
+    <title>Every Lovable preview now runs on OJ</title>
+    <link href="https://lovable.dev/blog/every-preview-runs-on-oj"/>
+    <id>0ab61a2eb4938846bfcabdade5c7d972</id>
+    <published>2026-12-22T12:00:00+00:00</published>
+    <updated>2026-12-22T12:00:00+00:00</updated>
+    <summary type="text">The migration from Vite to OJ is complete. Every Lovable preview is now served by our Rust-native dev server. Here is how the rollout went, and how OJ is built today.</summary>
+  </entry>
+  <entry>
+    <title>How I built my pottery studio's booking system and website with Lovable</title>
+    <link href="https://lovable.dev/blog/pottery-studio-booking-system"/>
+    <id>ed443d395a47a87d957655dce872dd24</id>
+    <published>2026-12-22T08:00:00+00:00</published>
+    <updated>2026-12-22T08:00:00+00:00</updated>
+    <summary type="text">Stories</summary>
+  </entry>
   <entry>
     <title>Create native mobile apps with Lovable</title>
     <link href="https://lovable.dev/blog/native-mobile-apps-in-lovable"/>
     <id>891ac91285c93ec6fc6ee00af7b25a5a</id>
     <published>2026-12-17T14:00:00+00:00</published>
     <updated>2026-12-17T14:00:00+00:00</updated>
-    <summary type="text">Create iOS and Android apps by chatting with Lovable, test them in cloud device previews or on your own phone, and send them to the App Store and Google Play.</summary>
+    <summary type="text">Announcements</summary>
   </entry>
   <entry>
     <title>Lovable’s first tender offer: sharing the value our team has built</title>
