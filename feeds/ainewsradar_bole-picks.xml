@@ -4,28 +4,61 @@
   <icon>https://learnprompt.github.io/ai-news-radar/assets/logo.svg</icon>
   <link href="https://learnprompt.github.io/ai-news-radar/data/daily-brief.json"/>
   <id>https://learnprompt.github.io/ai-news-radar/data/daily-brief.json</id>
-  <updated>2026-12-22T21:02:33+00:00</updated>
+  <updated>2026-12-23T20:23:10+00:00</updated>
   <author>
     <name>AI News Radar</name>
   </author>
   <entry>
-    <title>AI对气候的影响比此前所知的更糟 / AI is worse for the climate than previously known</title>
-    <link href="https://skepticalscience.com/ai-worse-for-climate.html"/>
-    <id>8c97d9cd2e94400e32b50ea7a5dffed7</id>
-    <published>2026-12-22T21:02:33+00:00</published>
-    <updated>2026-12-22T21:02:33+00:00</updated>
-    <summary type="text">Score: 0.568\nSources: 3 (Zeli)\nImportance: 多源热议</summary>
+    <title>Anthropic的AI Agent“影子公司”揭示了未来职场能有多离奇 / Anthropic's &quot;shadow company&quot; of AI agents shows just how weird the future of work could get</title>
+    <link href="https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get"/>
+    <id>cf50b5bd656700c242835f43cff6380b</id>
+    <published>2026-12-23T20:23:10+00:00</published>
+    <updated>2026-12-23T20:23:10+00:00</updated>
+    <summary type="text">Score: 0.657\nSources: 2 (Curated Media)\nImportance: 值得关注</summary>
+    <category term="值得关注"/>
+    <category term="multi_source"/>
+    <category term="watch"/>
+  </entry>
+  <entry>
+    <title>Firecracker 对比 GVisor：AI Agent 沙箱 / Firecracker vs. GVisor for AI Agent Sandboxes</title>
+    <link href="https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes"/>
+    <id>8d28d7445c3467ddffa91d417a70cad6</id>
+    <published>2026-12-23T19:56:25+00:00</published>
+    <updated>2026-12-23T19:56:25+00:00</updated>
+    <summary type="text">Score: 0.541\nSources: 2 (TechURLs)\nImportance: 值得关注</summary>
+    <category term="值得关注"/>
+    <category term="multi_source"/>
+    <category term="watch"/>
+  </entry>
+  <entry>
+    <title>Tell HN: 即使有了 Daybreak，OpenAI 也在削弱其模型</title>
+    <link href="https://news.ycombinator.com/item?id=51027707"/>
+    <id>5609ccc665093ecd9d6c9a8384ba5e7a</id>
+    <published>2026-12-23T19:26:21+00:00</published>
+    <updated>2026-12-23T19:26:21+00:00</updated>
+    <summary type="text">Score: 0.545\nSources: 2 (Buzzing)\nImportance: 值得关注</summary>
+    <category term="值得关注"/>
+    <category term="multi_source"/>
+    <category term="watch"/>
+  </entry>
+  <entry>
+    <title>审计人员得以一窥 Anthropic 内部情况，出来后心有余悸</title>
+    <link href="https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943"/>
+    <id>11b29dd3dcea67b5db599b670e13cd17</id>
+    <published>2026-12-23T19:02:35+00:00</published>
+    <updated>2026-12-23T19:02:35+00:00</updated>
+    <summary type="text">Score: 0.568\nSources: 3 (Buzzing)\nImportance: 多源热议</summary>
     <category term="多源热议"/>
     <category term="multi_source"/>
     <category term="multi_source"/>
   </entry>
   <entry>
-    <title>新版金融服务专用 ChatGPT 借助 GPT-6.3 Astra 变得更智能 / The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra</title>
-    <link href="https://openai.com/index/chatgpt-financial-services-updates"/>
-    <id>3294965b138b2872d0b2b1b68043965d</id>
-    <published>2026-12-22T19:00:00+00:00</published>
-    <updated>2026-12-22T19:00:00+00:00</updated>
-    <summary type="text">Score: 0.852\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
+    <title>密钥扫描新增 CrowdStrike 和 GoDaddy 检测器 / Secret scanning adds CrowdStrike and GoDaddy detectors</title>
+    <link href="https://blog.github.com/changelog/2026-12-23-secret-scanning-adds-crowdstrike-and-godaddy-detectors"/>
+    <id>cc5bbcd948a9fcd551fe94758aa05e97</id>
+    <published>2026-12-23T18:35:45+00:00</published>
+    <updated>2026-12-23T18:35:45+00:00</updated>
+    <summary type="text">Score: 0.836\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
     <category term="官方更新"/>
     <category term="official_source"/>
     <category term="high_ai_relevance"/>
@@ -33,175 +66,154 @@
     <category term="official"/>
   </entry>
   <entry>
-    <title>Rattle，Anthropic 的新语言：70% 来自开源，新增代码不到 6%？</title>
-    <link href="https://www.garygitton.com/notes/rattle-lineage-audit"/>
-    <id>7dbb01a1bad0621a741caeb0b99d1906</id>
-    <published>2026-12-22T17:56:45+00:00</published>
-    <updated>2026-12-22T17:56:45+00:00</updated>
-    <summary type="text">Score: 0.563\nSources: 3 (Buzzing)\nImportance: 多源热议</summary>
+    <title>Show HN: 追踪 HN 对 AI 实验室及其模型的情绪倾向</title>
+    <link href="https://www.adriankrebs.ch/hn-lab-sentiment"/>
+    <id>000c926c5fde16e1c0835e9fc8356add</id>
+    <published>2026-12-23T17:46:50+00:00</published>
+    <updated>2026-12-23T17:46:50+00:00</updated>
+    <summary type="text">Score: 0.565\nSources: 3 (Buzzing)\nImportance: 多源热议</summary>
     <category term="多源热议"/>
     <category term="multi_source"/>
     <category term="multi_source"/>
   </entry>
   <entry>
-    <title>Secret scanning 新增针对 Confluent 的检测器 / Secret scanning adds a detector for Confluent</title>
-    <link href="https://blog.github.com/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent"/>
-    <id>45c61229c5e3062cc5ee90843f9a70b2</id>
-    <published>2026-12-22T17:07:53+00:00</published>
-    <updated>2026-12-22T17:07:53+00:00</updated>
-    <summary type="text">Score: 0.832\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
-    <category term="官方更新"/>
-    <category term="official_source"/>
-    <category term="high_ai_relevance"/>
-    <category term="high_importance"/>
-    <category term="official"/>
+    <title>Show HN: Inferrax——Rust 和 Metal 4.1 LLM 引擎，在 23 GiB 内存中运行 95B MoE</title>
+    <link href="https://github.com/erfanzar/inferrex"/>
+    <id>37ae7b915eaf1b779eada473b9b3c5b9</id>
+    <published>2026-12-23T13:43:24+00:00</published>
+    <updated>2026-12-23T13:43:24+00:00</updated>
+    <summary type="text">Score: 0.556\nSources: 3 (Buzzing)\nImportance: 多源热议</summary>
+    <category term="多源热议"/>
+    <category term="multi_source"/>
+    <category term="multi_source"/>
   </entry>
   <entry>
-    <title>公共监控新增通用模式告警 / Public monitoring adds alerts for generic patterns</title>
-    <link href="https://blog.github.com/changelog/2026-12-22-public-monitoring-adds-alerts-for-generic-patterns"/>
-    <id>fec4453930ad6613b9f3419f648dacc3</id>
-    <published>2026-12-22T17:03:34+00:00</published>
-    <updated>2026-12-22T17:03:34+00:00</updated>
-    <summary type="text">Score: 0.832\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
-    <category term="官方更新"/>
-    <category term="official_source"/>
-    <category term="high_ai_relevance"/>
-    <category term="high_importance"/>
-    <category term="official"/>
+    <title>Claude 5.6 取消了 JSON 输出保证，失败时还向你收费</title>
+    <link href="https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html"/>
+    <id>44a0c2d48e11e0caf3686e3160156996</id>
+    <published>2026-12-23T13:19:20+00:00</published>
+    <updated>2026-12-23T13:19:20+00:00</updated>
+    <summary type="text">Score: 0.554\nSources: 3 (Buzzing)\nImportance: 多源热议</summary>
+    <category term="多源热议"/>
+    <category term="multi_source"/>
+    <category term="multi_source"/>
   </entry>
   <entry>
-    <title>如果你的数据分析 Agent 能在请求间隙学习，会怎样？ / What if your data analytics agent can learn in between requests?</title>
-    <link href="https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream"/>
-    <id>c93ccb78dfd8d599fb413d85dd936529</id>
-    <published>2026-12-22T16:00:00+00:00</published>
-    <updated>2026-12-22T16:00:00+00:00</updated>
-    <summary type="text">Score: 0.829\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
-    <category term="官方更新"/>
-    <category term="official_source"/>
-    <category term="high_ai_relevance"/>
-    <category term="high_importance"/>
-    <category term="official"/>
+    <title>解读 Anthropic 抛售加密货币</title>
+    <link href="https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump"/>
+    <id>19ea108d0c60f2c8a53dd4e014eff206</id>
+    <published>2026-12-23T12:58:14+00:00</published>
+    <updated>2026-12-23T12:58:14+00:00</updated>
+    <summary type="text">Score: 0.567\nSources: 3 (Buzzing)\nImportance: 多源热议</summary>
+    <category term="多源热议"/>
+    <category term="multi_source"/>
+    <category term="multi_source"/>
   </entry>
   <entry>
-    <title>为 AI Agent 带来实时安全监管 / Bringing real-time security oversight to AI agents</title>
-    <link href="https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents"/>
-    <id>851f8b073e30580789b48dd59fb52c8e</id>
-    <published>2026-12-22T14:02:46+00:00</published>
-    <updated>2026-12-22T14:02:46+00:00</updated>
-    <summary type="text">Score: 0.825\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
-    <category term="官方更新"/>
-    <category term="official_source"/>
-    <category term="high_ai_relevance"/>
-    <category term="high_importance"/>
-    <category term="official"/>
+    <title>Axiom MCP——Agent 原生的机器数据可观测性 / Axiom MCP — Agent-native machine data observability</title>
+    <link href="https://www.producthunt.com/products/axiomhq"/>
+    <id>4f21bf219af091f3014f4e79026523ec</id>
+    <published>2026-12-23T12:22:33.872000+00:00</published>
+    <updated>2026-12-23T12:22:33.872000+00:00</updated>
+    <summary type="text">Score: 0.590\nSources: 2 (Product Hunt)\nImportance: 值得关注</summary>
+    <category term="值得关注"/>
+    <category term="multi_source"/>
+    <category term="watch"/>
   </entry>
   <entry>
-    <title>Tinct AI——同样的广告，更高的转化。Tinct 负责搭建页面。 / Tinct AI — Same ads, more conversions. Tinct builds the pages.</title>
-    <link href="https://www.producthunt.com/products/tinct-ai"/>
-    <id>8deb7de2e771c071faa686cf2eca3ca9</id>
-    <published>2026-12-22T12:45:52.715000+00:00</published>
-    <updated>2026-12-22T12:45:52.715000+00:00</updated>
+    <title>Things MCP — 让你的 AI 助手在 Things 里安排待办事项 / Things MCP — Let your AI assistant organize your to-dos in Things</title>
+    <link href="https://www.producthunt.com/products/things"/>
+    <id>ca1d9b0fa442c2369192e79cfa21c496</id>
+    <published>2026-12-23T12:22:33.872000+00:00</published>
+    <updated>2026-12-23T12:22:33.872000+00:00</updated>
     <summary type="text">Score: 0.594\nSources: 2 (Product Hunt)\nImportance: 值得关注</summary>
     <category term="值得关注"/>
     <category term="multi_source"/>
     <category term="watch"/>
   </entry>
   <entry>
-    <title>Claude 3D Builds — 描述一个物体，就能得到可直接打印的 3D 模型 / Claude 3D Builds — Describe an object and get a 3D model you can print</title>
-    <link href="https://www.producthunt.com/products/claude"/>
-    <id>92516cf88f20f165f43a924530ff3a66</id>
-    <published>2026-12-22T12:42:20+00:00</published>
-    <updated>2026-12-22T12:42:20+00:00</updated>
-    <summary type="text">Score: 0.622\nSources: 4 (Product Hunt)\nImportance: 多源热议</summary>
-    <category term="多源热议"/>
-    <category term="multi_source"/>
-    <category term="multi_source"/>
-  </entry>
-  <entry>
-    <title>AI 助攻黑客翻倍！欧洲央行喊话备点现金防断网</title>
-    <link href="https://www.aibase.com/news/33045"/>
-    <id>c0a238f4040dc7bf03af777f8484ee06</id>
-    <published>2026-12-22T12:42:09.060421+00:00</published>
-    <updated>2026-12-22T12:42:09.060421+00:00</updated>
-    <summary type="text">Score: 0.745\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
+    <title>ChatGPT Dots 能跟会了：不进会场录音转写，还能顺手起草报价单</title>
+    <link href="https://www.aibase.com/news/33071"/>
+    <id>d5683e92e193fd5c4496699bd0a61e8c</id>
+    <published>2026-12-23T12:19:00.231397+00:00</published>
+    <updated>2026-12-23T12:19:00.231397+00:00</updated>
+    <summary type="text">Score: 0.744\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
     <category term="行业动态"/>
     <category term="high_ai_relevance"/>
     <category term="industry"/>
   </entry>
   <entry>
-    <title>AI 抢饭碗后税谁交？英国酝酿对 Token 征税，近半数民众赞成</title>
-    <link href="https://www.aibase.com/news/33049"/>
-    <id>04e34832b7e3d52ce73a855e1ca0f0bd</id>
-    <published>2026-12-22T12:42:09.060421+00:00</published>
-    <updated>2026-12-22T12:42:09.060421+00:00</updated>
-    <summary type="text">Score: 0.745\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
+    <title>Copilot 迎进 Claude 5.6 双雄，办公套件多模型混战升级</title>
+    <link href="https://www.aibase.com/news/33070"/>
+    <id>1519fd39183f4e682eba7ec81d1e5fa4</id>
+    <published>2026-12-23T12:19:00.231397+00:00</published>
+    <updated>2026-12-23T12:19:00.231397+00:00</updated>
+    <summary type="text">Score: 0.744\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
     <category term="行业动态"/>
     <category term="high_ai_relevance"/>
     <category term="industry"/>
   </entry>
   <entry>
-    <title>Gamehaus披露Anamana运营数据:AI短剧发行超240部，11月流水破180万美元</title>
-    <link href="https://www.aibase.com/news/33046"/>
-    <id>c6bee9574eec10daa4d8df25bd41721d</id>
-    <published>2026-12-22T12:42:09.060421+00:00</published>
-    <updated>2026-12-22T12:42:09.060421+00:00</updated>
-    <summary type="text">Score: 0.745\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
+    <title>Kimi 给全体会员重置周额度，百万上下文模型敞开用</title>
+    <link href="https://www.aibase.com/news/33068"/>
+    <id>56a60479641fb85c90f57dfc19c8ba1d</id>
+    <published>2026-12-23T12:19:00.231397+00:00</published>
+    <updated>2026-12-23T12:19:00.231397+00:00</updated>
+    <summary type="text">Score: 0.744\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
     <category term="行业动态"/>
     <category term="high_ai_relevance"/>
     <category term="industry"/>
   </entry>
   <entry>
-    <title>杀回榜首！昆仑万维 Mureka V9.6 再夺 AI 音乐人声第一</title>
-    <link href="https://www.aibase.com/news/33047"/>
-    <id>17c0c8d26708b1f4a84ce3d558e51b8b</id>
-    <published>2026-12-22T12:42:09.060421+00:00</published>
-    <updated>2026-12-22T12:42:09.060421+00:00</updated>
-    <summary type="text">Score: 0.745\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
+    <title>WhatsApp 封禁第三方 AI 引反垄断调查，Meta 在印度陷入口之争</title>
+    <link href="https://www.aibase.com/news/33073"/>
+    <id>754530893d7c00a80676a746ccdc4ac3</id>
+    <published>2026-12-23T12:19:00.231397+00:00</published>
+    <updated>2026-12-23T12:19:00.231397+00:00</updated>
+    <summary type="text">Score: 0.744\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
     <category term="行业动态"/>
     <category term="high_ai_relevance"/>
     <category term="industry"/>
   </entry>
   <entry>
-    <title>郑钦文投资具身智能赛道 中科第五纪连融两轮</title>
-    <link href="https://www.aibase.com/news/33050"/>
-    <id>c0a2a039a5a9ac3b22a64ccd8f0673b5</id>
-    <published>2026-12-22T12:42:09.060421+00:00</published>
-    <updated>2026-12-22T12:42:09.060421+00:00</updated>
-    <summary type="text">Score: 0.745\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
+    <title>微软 Copilot 接入 Anthropic Claude Opus5.6与 Sonnet5.6，覆盖 Office 核心组件</title>
+    <link href="https://www.aibase.com/news/33069"/>
+    <id>0788e3a5bf842a708f292876d14645c2</id>
+    <published>2026-12-23T12:19:00.231397+00:00</published>
+    <updated>2026-12-23T12:19:00.231397+00:00</updated>
+    <summary type="text">Score: 0.744\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
     <category term="行业动态"/>
     <category term="high_ai_relevance"/>
     <category term="industry"/>
   </entry>
   <entry>
-    <title>OpenAI 安全案例方法的最新进展 / An update on OpenAI’s approach to safety cases</title>
-    <link href="https://openai.com/index/openai-safety-cases-update"/>
-    <id>a050da1c8adcd1bef9ada3cffaa32dd1</id>
-    <published>2026-12-22T12:00:00+00:00</published>
-    <updated>2026-12-22T12:00:00+00:00</updated>
-    <summary type="text">Score: 0.828\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
-    <category term="官方更新"/>
-    <category term="official_source"/>
-    <category term="high_ai_relevance"/>
-    <category term="high_importance"/>
-    <category term="official"/>
-  </entry>
-  <entry>
-    <title>AI 替你约饭局！Meta 上线 Muse Network 打通好友助手</title>
-    <link href="https://www.aibase.com/news/33042"/>
-    <id>bc262127fbb86c5ba1f34e13107b7fb6</id>
-    <published>2026-12-22T07:36:36.572825+00:00</published>
-    <updated>2026-12-22T07:36:36.572825+00:00</updated>
-    <summary type="text">Score: 0.734\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
+    <title>百万上下文上新次日，Kimi 给会员“加餐”推 K3.2Flash</title>
+    <link href="https://www.aibase.com/news/33066"/>
+    <id>6e76e92fe1cb9ac7510b96fe809aeea3</id>
+    <published>2026-12-23T12:19:00.231397+00:00</published>
+    <updated>2026-12-23T12:19:00.231397+00:00</updated>
+    <summary type="text">Score: 0.744\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
     <category term="行业动态"/>
     <category term="high_ai_relevance"/>
     <category term="industry"/>
   </entry>
   <entry>
-    <title>OpenAI在加拿大开设办公室 / Opening an OpenAI Office in Canada</title>
-    <link href="https://openai.com/index/opening-an-openai-office-in-canada"/>
-    <id>863e002d82331a62bfafe01bb90bfc34</id>
-    <published>2026-12-22T00:00:00+00:00</published>
-    <updated>2026-12-22T00:00:00+00:00</updated>
+    <title>纳入纳指 100 后连跌两日，Anthropic 累跌 11% 创上市最差表现</title>
+    <link href="https://www.aibase.com/news/33067"/>
+    <id>4fadda51850874d976f665deca2ee5e3</id>
+    <published>2026-12-23T12:19:00.231397+00:00</published>
+    <updated>2026-12-23T12:19:00.231397+00:00</updated>
+    <summary type="text">Score: 0.744\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
+    <category term="行业动态"/>
+    <category term="high_ai_relevance"/>
+    <category term="industry"/>
+  </entry>
+  <entry>
+    <title>Animating worlds</title>
+    <link href="https://openai.com/index/animating-worlds"/>
+    <id>2d1c7356a7777dea3b5fad20d1e7c2a1</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
     <summary type="text">Score: 0.803\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
     <category term="官方更新"/>
     <category term="official_source"/>
@@ -210,36 +222,12 @@
     <category term="official"/>
   </entry>
   <entry>
-    <title>Claude 5.6 Sonnet 和 Opus，前提是 Anthropic 允许它们为你工作 / Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you</title>
-    <link href="https://simonwillison.net/2026/Dec/21/claude-5-6"/>
-    <id>3a41572b5f1537a59fde591e1a48ff56</id>
-    <published>2026-12-21T23:47:39+00:00</published>
-    <updated>2026-12-21T23:47:39+00:00</updated>
-    <summary type="text">Score: 0.603\nSources: 3 (OPML RSS)\nImportance: 多源热议</summary>
-    <category term="多源热议"/>
-    <category term="multi_source"/>
-    <category term="multi_source"/>
-  </entry>
-  <entry>
-    <title>github.com 的邮件通知问题已修复 / Email notification fixes on github.com</title>
-    <link href="https://blog.github.com/changelog/2026-12-21-email-notification-fixes-on-github-com"/>
-    <id>52a494d72174951e2d1fd440188afa8a</id>
-    <published>2026-12-21T22:29:48+00:00</published>
-    <updated>2026-12-21T22:29:48+00:00</updated>
-    <summary type="text">Score: 0.792\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
-    <category term="官方更新"/>
-    <category term="official_source"/>
-    <category term="high_ai_relevance"/>
-    <category term="high_importance"/>
-    <category term="official"/>
-  </entry>
-  <entry>
-    <title>GitHub Copilot 现已上线 Claude Opus 5.6 和 Claude Sonnet 5.6 / Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot</title>
-    <link href="https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot"/>
-    <id>f67c8a6480a77c76cd2796414534dc04</id>
-    <published>2026-12-21T22:00:36+00:00</published>
-    <updated>2026-12-21T22:00:36+00:00</updated>
-    <summary type="text">Score: 0.807\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
+    <title>Codex CLI 0.180.0</title>
+    <link href="https://developers.openai.com/codex/changelog"/>
+    <id>8a5eead420bffeba7dec8235b327c0b3</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary type="text">Score: 0.817\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
     <category term="官方更新"/>
     <category term="official_source"/>
     <category term="high_ai_relevance"/>

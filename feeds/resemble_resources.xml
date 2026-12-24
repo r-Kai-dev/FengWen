@@ -4,10 +4,19 @@
   <icon>https://cdn.prod.website-files.com/69bc3de63d285e297507b3ef/69c2960ee70ed6776049e2fe_favicon.jpg</icon>
   <link href="https://www.resemble.ai/resources"/>
   <id>https://www.resemble.ai/resources</id>
-  <updated>2026-12-22T00:00:00+00:00</updated>
+  <updated>2026-12-23T00:00:00+00:00</updated>
   <author>
     <name>Resemble AI</name>
   </author>
+  <entry>
+    <title>Is It AI? Now What?</title>
+    <link href="https://www.resemble.ai/resources/is-it-ai-now-what"/>
+    <id>0cc372cb4bef9194d2b8cbb90cd241c9</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary type="text">Our Q4 work answered two questions: is it AI, and what do you do about it? Here is what we shipped, where it runs, and what happened when it reached the real world.</summary>
+    <category term="Blog"/>
+  </entry>
   <entry>
     <title>Deepfake Detection Methods in Webex Meetings</title>
     <link href="https://www.resemble.ai/resources/deepfake-detection-methods-in-webex-meetings"/>
@@ -106,14 +115,5 @@
     <updated>2026-12-07T00:00:00+00:00</updated>
     <summary type="text">Deepfake detection can trigger GDPR before a fake is even found. Learn what security, legal, and procurement teams must verify before deployment.</summary>
     <category term="Blog"/>
-  </entry>
-  <entry>
-    <title>Contact Center Fraud Explained</title>
-    <link href="https://www.resemble.ai/resources/contact-center-fraud-explained"/>
-    <id>f01352e24da6ba66d55214eaa177796e</id>
-    <published>2026-12-04T00:00:00+00:00</published>
-    <updated>2026-12-04T00:00:00+00:00</updated>
-    <summary type="text">See how Resemble AI detects cloned voices, verifies caller identity and flags account takeover patterns during live contact center calls.</summary>
-    <category term="Video"/>
   </entry>
 </feed>

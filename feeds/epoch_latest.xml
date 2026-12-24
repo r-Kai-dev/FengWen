@@ -4,10 +4,28 @@
   <icon>https://epoch.ai/favicon.svg</icon>
   <link href="https://epoch.ai/latest"/>
   <id>https://epoch.ai/latest</id>
-  <updated>2026-12-22T00:00:00+00:00</updated>
+  <updated>2026-12-23T00:00:00+00:00</updated>
   <author>
     <name>Epoch AI</name>
   </author>
+  <entry>
+    <title>How US adults used AI for the 2026 midterms</title>
+    <link href="https://epoch.ai/publications/how-us-adults-used-ai-2026-midterms"/>
+    <id>39fefb0786e5782b11eec1cf495bd2c7</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary type="text">Half of voters who used AI to research the 2026 midterms say it likely changed how they voted, per a new Epoch AI/PF Global survey of 2,114 US adults.</summary>
+    <category term="Report"/>
+  </entry>
+  <entry>
+    <title>Will Nvidia’s Rubin accelerate the AI compute buildout?</title>
+    <link href="https://epoch.ai/latest/nvidia-rubin-ai-compute-buildout"/>
+    <id>936055001cf649b03ab224c2f1c0e210</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary type="text">Epoch AI estimates Nvidia shipped around 200,000 Rubin GPUs in its first quarter on sale through October 2026, worth almost 1.8 million H100 equivalents, though benchmarks suggest Rubin could fall short of its on-paper edge over the GB300.</summary>
+    <category term="Update"/>
+  </entry>
   <entry>
     <title>Frontier AI performance arrives in laptop-sized open models approximately 11 months later</title>
     <link href="https://epoch.ai/data-insights/laptop-open-models-eci-gap"/>
@@ -78,24 +96,6 @@
     <published>2026-12-14T00:00:00+00:00</published>
     <updated>2026-12-14T00:00:00+00:00</updated>
     <summary type="text">AI data centers take a median of 31 months to reach 100 MW of IT power, but our data spreads from 4 months of construction to nearly five years. Our breakdown of the build time of 65 sites.</summary>
-    <category term="Data Insight"/>
-  </entry>
-  <entry>
-    <title>Anthropic’s life sciences job postings have grown 6× since March</title>
-    <link href="https://epoch.ai/data-insights/anthropic-life-sciences-hiring"/>
-    <id>90c7deee47b42f2a936a40486ded7742</id>
-    <published>2026-12-11T00:00:00+00:00</published>
-    <updated>2026-12-11T00:00:00+00:00</updated>
-    <summary type="text">Anthropic’s open roles in life sciences, healthcare, and biosecurity more than tripled from March to December 2026, led by life sciences, passing OpenAI’s.</summary>
-    <category term="Data Insight"/>
-  </entry>
-  <entry>
-    <title>Open-weight models store 2.3× more context tokens per GB of memory per layer each year</title>
-    <link href="https://epoch.ai/data-insights/context-cache-efficiency-open-models"/>
-    <id>8508190eb2b7d1a05208e15d680aed05</id>
-    <published>2026-12-10T00:00:00+00:00</published>
-    <updated>2026-12-10T00:00:00+00:00</updated>
-    <summary type="text">An analysis of context memory efficiency across 79 models since 2023, and what this means for inference.</summary>
     <category term="Data Insight"/>
   </entry>
 </feed>

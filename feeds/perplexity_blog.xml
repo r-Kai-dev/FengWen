@@ -4,10 +4,17 @@
   <icon>https://www.perplexity.ai/favicon.ico</icon>
   <link href="https://www.perplexity.ai/hub/blog"/>
   <id>https://www.perplexity.ai/hub/blog</id>
-  <updated>2026-12-21T00:00:00+00:00</updated>
+  <updated>2026-12-23T00:00:00+00:00</updated>
   <author>
     <name>Perplexity AI</name>
   </author>
+  <entry>
+    <title>Perplexity engineers and Teammates cut in-app session loads on web with smarter data fetching and leaner rendering</title>
+    <link href="https://www.perplexity.ai/hub/blog/how-perplexity-made-sessions-faster"/>
+    <id>f058c1bcf534e09a3ace0431a5947a6a</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+  </entry>
   <entry>
     <title>Improving the Perplexity Search API</title>
     <link href="https://www.perplexity.ai/hub/blog/improving-perplexity-search-api"/>
@@ -72,13 +79,6 @@
     <id>97201532ab96eb30e240c94d58b26c88</id>
     <published>2026-12-10T00:00:00+00:00</published>
     <updated>2026-12-10T00:00:00+00:00</updated>
-  </entry>
-  <entry>
-    <title>Bring colleagues and multiple Perplexity Teammates into one shared Project to edit deliverables and move work forward.</title>
-    <link href="https://www.perplexity.ai/hub/blog/multiplayer-teammates"/>
-    <id>48dd5c916eefd2d322fdf6982a266251</id>
-    <published>2026-12-09T00:00:00+00:00</published>
-    <updated>2026-12-09T00:00:00+00:00</updated>
   </entry>
   <entry>
     <title>Code Mode in the Agent API replaces tool-call round-trips with one parallel script, raising WANDR scores at lower cost.</title>

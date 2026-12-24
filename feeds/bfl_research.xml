@@ -4,10 +4,18 @@
   <icon>https://bfl.ai/favicon.ico</icon>
   <link href="https://bfl.ai/research"/>
   <id>https://bfl.ai/research</id>
-  <updated>2026-12-03</updated>
+  <updated>2026-12-23</updated>
   <author>
     <name>Black Forest Labs</name>
   </author>
+  <entry>
+    <title>Narrow Kernels: Why We Don't Wait for Kernel Libraries</title>
+    <link href="https://bfl.ai/research/narrow-kernels"/>
+    <id>889985b651dde848bc626bd5b00818cb</id>
+    <published>2026-12-23</published>
+    <updated>2026-12-23</updated>
+    <summary type="text">Coding agents write a GPU kernel for every chip, dtype and shape we run, so FLUX runs up to 1.7× faster on B200 in FP8 than under torch.compile.</summary>
+  </entry>
   <entry>
     <title>FLUNG: Towards Training Your Language Flow Model from Scratch</title>
     <link href="https://bfl.ai/research/flung"/>

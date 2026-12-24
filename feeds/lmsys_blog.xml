@@ -4,10 +4,19 @@
   <icon>https://www.lmsys.org/images/logo-v2.png</icon>
   <link href="https://lmsys.org/blog"/>
   <id>https://lmsys.org/blog</id>
-  <updated>2026-12-16T00:00:00+00:00</updated>
+  <updated>2026-12-23T00:00:00+00:00</updated>
   <author>
     <name>LMSYS</name>
   </author>
+  <entry>
+    <title>Optimizing DeepSeek-V4.1-Flash on H200 with SGLang PD Disaggregation â Part II</title>
+    <link href="https://lmsys.org/blog/2026-12-23-deepseek-v41-flash-h200-1p1d"/>
+    <id>fad5106d40edb17aee071180c30d1bec</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary type="text">SGLang base commit fba287ba3613bb3d0d997b1c655bcaddd6f1e2d6 Â· Checkpoint DeepSeek-V4.1-Flash-1017 Â· Hardware 8 Ã NVIDIA H200</summary>
+    <category term="blog"/>
+  </entry>
   <entry>
     <title>Efficient GLM-5.3-Flash-MXFP4 Serving on H200: Turning Memory Savings into Throughput</title>
     <link href="https://lmsys.org/blog/2026-12-16-glm53-mxfp4-h200"/>
