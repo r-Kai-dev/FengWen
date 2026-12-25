@@ -4,10 +4,41 @@
   <icon>https://labs.scale.com/images/favicon.svg</icon>
   <link href="https://labs.scale.com/blog"/>
   <id>https://labs.scale.com/blog</id>
-  <updated>2026-12-16</updated>
+  <updated>2026-12-22</updated>
   <author>
     <name>Scale Labs</name>
   </author>
+  <entry>
+    <title> Introducing Agentic Co: Evaluating AI Agents for Real-World Enterprise Deployment</title>
+    <link href="https://labs.scale.com/blog/agentic-co"/>
+    <id>5748fb906858b621f76b57e3cba8def9</id>
+    <published>2026-12-22</published>
+    <updated>2026-12-22</updated>
+    <summary type="text">The majority of todayâs enterprise benchmarks are built from synthetic workspaces. But is that truly reflective of real life?
+Real enterprise work is not a clean chain of API calls. In most companies, answers to critical questions may be buried several replies deep in a comment thread. Or in the case where a  spreadsheet was wrong last quarter, the person who knew the policy left in March, sources disagree, and someone still has to track down ground truth. 
+ — By Christina Ba*, Tu Trinh, Minglai Yang , Yuan (Emily) Xue</summary>
+    <category term="Evaluation and Alignment"/>
+    <category term="Agents"/>
+  </entry>
+  <entry>
+    <title>An Enterprise Guide to Agentic Customer Lifecycle Management</title>
+    <link href="https://labs.scale.com/blog/enterprise-guide-to-agentic-clm"/>
+    <id>b8c591e7b34c5c9e1280b42318318bc5</id>
+    <published>2026-12-17</published>
+    <updated>2026-12-17</updated>
+    <summary type="text">Banks, retailers and streaming services spend heavily on retention and upsell offers, yet few can say whether an offer changed anyone's behavior or just paid customers who would have stayed anyway. This post describes a multi-agent system for Customer Lifecycle Management. Agents propose and set up many policies at once. Off-policy evaluation and controlled live tests then measure their true uplift. People approve what runs and what ships, and every decision is auditable. — By Kashish Kharbanda, Raviteja Yelamanchili, Sara Bolouki </summary>
+    <category term="Agents"/>
+    <category term="Enterprise"/>
+  </entry>
+  <entry>
+    <title>Introducing PSI Bench: Can AI Survive Real Life (Without Inviting Your Ex)? </title>
+    <link href="https://labs.scale.com/blog/psi-bench"/>
+    <id>f9bc5a92d854dfc37e3f37eb4c303c52</id>
+    <published>2026-12-17</published>
+    <updated>2026-12-17</updated>
+    <summary type="text">Today we're releasing PSI Bench, the Personal Superintelligence Benchmark, which evaluates AI assistants on long-running personal tasks inside working replicas of real people's digital lives. — By Advait Gosai, Sarah Chitty, Anisha Gunjal, Yuan (Emily) Xue, Pavit Singh, Paavnee Chauhan, Yzabelle Go </summary>
+    <category term="Agents"/>
+  </entry>
   <entry>
     <title>FEAL: The First Exam for Agentic Laboratories</title>
     <link href="https://labs.scale.com/blog/feal-the-first-exam-for-agentic-laboratories"/>
@@ -234,7 +265,7 @@ However, we know that benchmarks built on open source GitHub issues have real li
     <id>f00a0714e78143aea8afca0fb5bec264</id>
     <published>2026-07-08</published>
     <updated>2026-07-08</updated>
-    <summary type="text">CLI isn't a better default than MCP for AI agents. We ran a controlled 50-task comparison on identical backends across four frontier models. Interface choice matters, but less than you'd think, and the gap closes fast as models improve. — By Sunjie Hou, Razvan-Gabriel Dumitru, Edgar Arakelyan, Daniel Yue Zhang, Chenguang Wang, Helen Li, Chetan Rane</summary>
+    <summary type="text">CLI isn't a better default than MCP for AI agents. We ran a controlled 50-task comparison on identical backends across four frontier models. Interface choice matters, but less than you'd think, and the gap closes fast as models improve. — By Sunjie Hou, Razvan-Gabriel Dumitru, Edgar Arakelyan, Daniel Yue Zhang, Chenguang Wang, Helen Li*, Chetan Rane</summary>
     <category term="Agents"/>
     <category term="Evaluation and Alignment"/>
     <category term="Enterprise"/>

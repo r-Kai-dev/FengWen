@@ -4,18 +4,72 @@
   <icon>https://epoch.ai/favicon.svg</icon>
   <link href="https://epoch.ai/latest"/>
   <id>https://epoch.ai/latest</id>
-  <updated>2026-12-16T21:10:58.127797+00:00</updated>
+  <updated>2026-12-23T00:00:00+00:00</updated>
   <author>
     <name>Epoch AI</name>
   </author>
   <entry>
-    <title>Nov. 18, 2026</title>
-    <link href="https://epoch.ai/publications/chips-topic-overview"/>
-    <id>bdb7b7160e38783eefc8ca833fcef3c8</id>
-    <published>2026-12-16T21:10:58.127797+00:00</published>
-    <updated>2026-12-16T21:10:58.127797+00:00</updated>
-    <summary type="text">A look at the specialized hardware driving modern AI — why chips cost tens of thousands of dollars each, and why demand continues to outstrip supply.</summary>
-    <category term="Topic Overview"/>
+    <title>How US adults used AI for the 2026 midterms</title>
+    <link href="https://epoch.ai/publications/how-us-adults-used-ai-2026-midterms"/>
+    <id>39fefb0786e5782b11eec1cf495bd2c7</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary type="text">Half of voters who used AI to research the 2026 midterms say it likely changed how they voted, per a new Epoch AI/PF Global survey of 2,114 US adults.</summary>
+    <category term="Report"/>
+  </entry>
+  <entry>
+    <title>Will Nvidia’s Rubin accelerate the AI compute buildout?</title>
+    <link href="https://epoch.ai/latest/nvidia-rubin-ai-compute-buildout"/>
+    <id>936055001cf649b03ab224c2f1c0e210</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary type="text">Epoch AI estimates Nvidia shipped around 200,000 Rubin GPUs in its first quarter on sale through October 2026, worth almost 1.8 million H100 equivalents, though benchmarks suggest Rubin could fall short of its on-paper edge over the GB300.</summary>
+    <category term="Update"/>
+  </entry>
+  <entry>
+    <title>Frontier AI performance arrives in laptop-sized open models approximately 11 months later</title>
+    <link href="https://epoch.ai/data-insights/laptop-open-models-eci-gap"/>
+    <id>2c8711a4fab750dac25e97a5e865d6ab</id>
+    <published>2026-12-22T00:00:00+00:00</published>
+    <updated>2026-12-22T00:00:00+00:00</updated>
+    <summary type="text">Open-weight models under 40 billion parameters match frontier capability an average of 11.2 months later on the Epoch Capabilities Index.</summary>
+    <category term="Data Insight"/>
+  </entry>
+  <entry>
+    <title>Nvidia’s AI chips are taking up a growing share of the world’s EUV chip-printing capacity</title>
+    <link href="https://epoch.ai/data-insights/nvidia-euv-capacity-share"/>
+    <id>96bc2aafc05121a63a64c1ef89b3687c</id>
+    <published>2026-12-22T00:00:00+00:00</published>
+    <updated>2026-12-22T00:00:00+00:00</updated>
+    <summary type="text">Nvidia's AI chips used an estimated 6–9% of the world's extreme ultraviolet (EUV) lithography capacity in 2026, up from about 1% in 2023.</summary>
+    <category term="Data Insight"/>
+  </entry>
+  <entry>
+    <title>Evidence of distillation in AI models' outputs</title>
+    <link href="https://epoch.ai/publications/evidence-of-distillation"/>
+    <id>8ff52e8eeaefb3706bb2ebe089ff2cb8</id>
+    <published>2026-12-18T00:00:00+00:00</published>
+    <updated>2026-12-18T00:00:00+00:00</updated>
+    <summary type="text">Across 131 models, Kimi K3 and GLM-5.3 write most like Claude Fable 5, while ByteDance models resemble only each other in writing.</summary>
+    <category term="Report"/>
+  </entry>
+  <entry>
+    <title>GPT-6.3 Astra beats average human players in Slay the Spire 2's Dread Mode, but trails the top human</title>
+    <link href="https://epoch.ai/data-insights/slay-the-spire-2-dread-mode"/>
+    <id>6414042fe62d7fcf7f69a11bc59368b6</id>
+    <published>2026-12-17T00:00:00+00:00</published>
+    <updated>2026-12-17T00:00:00+00:00</updated>
+    <summary type="text">GPT-6.3 Astra wins 17% of Dread Mode runs, against 35% for the best human player we found and 6.1% for a broader human sample. We break down AI and human play on Slay the Spire 2's hardest mode.</summary>
+    <category term="Data Insight"/>
+  </entry>
+  <entry>
+    <title>Testing the limits of inference scaling for research mathematics</title>
+    <link href="https://epoch.ai/publications/inference-scaling-research-mathematics"/>
+    <id>716985c8eac451c193a16d7eb9376823</id>
+    <published>2026-12-16T00:00:00+00:00</published>
+    <updated>2026-12-16T00:00:00+00:00</updated>
+    <summary type="text">We scaled inference budgets in three ways — more attempts, longer trajectories, and more agents working together — to test whether math capability gains would plateau. With longer trajectories and more agents, they did not.</summary>
+    <category term="Report"/>
   </entry>
   <entry>
     <title>Chips smuggled to China are a shrinking share of global compute after peaking in early 2025</title>
@@ -42,60 +96,6 @@
     <published>2026-12-14T00:00:00+00:00</published>
     <updated>2026-12-14T00:00:00+00:00</updated>
     <summary type="text">AI data centers take a median of 31 months to reach 100 MW of IT power, but our data spreads from 4 months of construction to nearly five years. Our breakdown of the build time of 65 sites.</summary>
-    <category term="Data Insight"/>
-  </entry>
-  <entry>
-    <title>Anthropic’s life sciences job postings have grown 6× since March</title>
-    <link href="https://epoch.ai/data-insights/anthropic-life-sciences-hiring"/>
-    <id>90c7deee47b42f2a936a40486ded7742</id>
-    <published>2026-12-11T00:00:00+00:00</published>
-    <updated>2026-12-11T00:00:00+00:00</updated>
-    <summary type="text">Anthropic’s open roles in life sciences, healthcare, and biosecurity more than tripled from March to December 2026, led by life sciences, passing OpenAI’s.</summary>
-    <category term="Data Insight"/>
-  </entry>
-  <entry>
-    <title>Open-weight models store 2.3× more context tokens per GB of memory per layer each year</title>
-    <link href="https://epoch.ai/data-insights/context-cache-efficiency-open-models"/>
-    <id>8508190eb2b7d1a05208e15d680aed05</id>
-    <published>2026-12-10T00:00:00+00:00</published>
-    <updated>2026-12-10T00:00:00+00:00</updated>
-    <summary type="text">An analysis of context memory efficiency across 79 models since 2023, and what this means for inference.</summary>
-    <category term="Data Insight"/>
-  </entry>
-  <entry>
-    <title>AI can now learn from practice almost as much as humans on EBR-bench</title>
-    <link href="https://epoch.ai/data-insights/ebr-bench-learning-from-practice"/>
-    <id>a3f4b0b9522a3b7d6e3c86d9e472afa4</id>
-    <published>2026-12-07T00:00:00+00:00</published>
-    <updated>2026-12-07T00:00:00+00:00</updated>
-    <summary type="text">On EBR-bench, Gemini 4 Neon, Gemini 4 Carbon, and Fable 5.2 are the first models to improve substantially over 10 board game playthroughs. Our breakdown of how frontier models learn from practice.</summary>
-    <category term="Data Insight"/>
-  </entry>
-  <entry>
-    <title>People spot AI-generated images from recent models 54% of the time, close to chance</title>
-    <link href="https://epoch.ai/data-insights/ai-image-detection-accuracy"/>
-    <id>e723cb507214e0038c4966661d2b7b8c</id>
-    <published>2026-12-03T00:00:00+00:00</published>
-    <updated>2026-12-03T00:00:00+00:00</updated>
-    <summary type="text">US adults identify AI-generated images from early Midjourney models about 71% of the time, but only 54% of the time for models released since 2025.</summary>
-    <category term="Data Insight"/>
-  </entry>
-  <entry>
-    <title>Agentic inference capacity grew 4.6× in a year, versus 2.6× for compute capacity</title>
-    <link href="https://epoch.ai/data-insights/agentic-inference-capacity-growth"/>
-    <id>2c4aef9840305586e34cfe9461edd1c9</id>
-    <published>2026-11-18T00:00:00+00:00</published>
-    <updated>2026-11-18T00:00:00+00:00</updated>
-    <summary type="text">Our Inference Performance Index and chip sales data show agentic inference capacity grew nearly twice as much as 8-bit compute.</summary>
-    <category term="Data Insight"/>
-  </entry>
-  <entry>
-    <title>Anthropic’s compute spending is increasing by 4x per year, outpacing OpenAI’s 3x</title>
-    <link href="https://epoch.ai/data-insights/anthropic-openai-compute-spend-growth"/>
-    <id>def4c89c2bc3b26d806da6490f9df74d</id>
-    <published>2026-11-18T00:00:00+00:00</published>
-    <updated>2026-11-18T00:00:00+00:00</updated>
-    <summary type="text">Anthropic spent nearly $10 billion on compute and infrastructure in the third quarter of 2026, or close to $40 billion on an annualized basis, up from just $433 million in 2023.</summary>
     <category term="Data Insight"/>
   </entry>
 </feed>

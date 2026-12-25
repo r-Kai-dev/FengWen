@@ -4,69 +4,149 @@
   <icon>https://huggingface.co/favicon.ico</icon>
   <link href="https://huggingface.co/models"/>
   <id>https://huggingface.co/models</id>
-  <updated>2026-12-16T10:00:54.000Z</updated>
+  <updated>2026-12-24T08:57:09.000Z</updated>
   <entry>
-    <title>ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF</title>
-    <link href="https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF"/>
-    <id>f568523e2683f1c38da86717f8d55edf</id>
-    <published>2026-12-16T10:00:54.000Z</published>
-    <updated>2026-12-16T10:00:54.000Z</updated>
-    <summary type="text">Type: image-text-to-text \u00b7 Downloads: 5,044,120 \u00b7 Likes: 2345</summary>
+    <title>FermionResearch/Neutrino-2</title>
+    <link href="https://huggingface.co/FermionResearch/Neutrino-2"/>
+    <id>b5585ce81c0f5171223dc33cab09400d</id>
+    <published>2026-12-24T08:57:09.000Z</published>
+    <updated>2026-12-24T08:57:09.000Z</updated>
+    <summary type="text">Type: text-generation \u00b7 Downloads: 802 \u00b7 Likes: 277</summary>
+    <category term="text-generation"/>
+  </entry>
+  <entry>
+    <title>tencent/Hy4.1-flash</title>
+    <link href="https://huggingface.co/tencent/Hy4.1-flash"/>
+    <id>ce2af10c66cfd265418745c7b12bb0f5</id>
+    <published>2026-12-24T08:06:30.000Z</published>
+    <updated>2026-12-24T08:06:30.000Z</updated>
+    <summary type="text">Type: image-text-to-text \u00b7 Downloads: 167 \u00b7 Likes: 289</summary>
     <category term="image-text-to-text"/>
   </entry>
   <entry>
-    <title>baidu/Unlimited-SVG</title>
-    <link href="https://huggingface.co/baidu/Unlimited-SVG"/>
-    <id>d5e229b6490e0c8dc8c041ed9a2b8b18</id>
-    <published>2026-12-16T07:41:30.000Z</published>
-    <updated>2026-12-16T07:41:30.000Z</updated>
-    <summary type="text">Type: image-text-to-text \u00b7 Downloads: 47,014 \u00b7 Likes: 3424</summary>
+    <title>nvidia/Nemotron-Labs-Cascade-3-30B-A3B</title>
+    <link href="https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B"/>
+    <id>925392aa660d83a25add0fc830429bde</id>
+    <published>2026-12-23T22:19:24.000Z</published>
+    <updated>2026-12-23T22:19:24.000Z</updated>
+    <summary type="text">Type: text-generation \u00b7 Downloads: 16,410 \u00b7 Likes: 1026</summary>
+    <category term="text-generation"/>
+  </entry>
+  <entry>
+    <title>zai-org/GLM-5.4</title>
+    <link href="https://huggingface.co/zai-org/GLM-5.4"/>
+    <id>7a7cdfa2d57a4877564383fba995615a</id>
+    <published>2026-12-23T15:32:13.000Z</published>
+    <updated>2026-12-23T15:32:13.000Z</updated>
+    <summary type="text">Type: text-generation \u00b7 Downloads: 4,275 \u00b7 Likes: 783</summary>
+    <category term="text-generation"/>
+  </entry>
+  <entry>
+    <title>ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF</title>
+    <link href="https://huggingface.co/ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF"/>
+    <id>c13d525b60360cbd50f0fbe9bcf04044</id>
+    <published>2026-12-23T06:16:05.000Z</published>
+    <updated>2026-12-23T06:16:05.000Z</updated>
+    <summary type="text">Type: image-text-to-text \u00b7 Downloads: 538,169 \u00b7 Likes: 424</summary>
     <category term="image-text-to-text"/>
   </entry>
   <entry>
-    <title>SC117/Qwen4-35B-A3B-abliterated-UD-GGUF</title>
-    <link href="https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF"/>
-    <id>3568464f651e602c205ea1f685f0a644</id>
-    <published>2026-12-16T04:30:40.000Z</published>
-    <updated>2026-12-16T04:30:40.000Z</updated>
-    <summary type="text">Type: image-text-to-text \u00b7 Downloads: 7,272,867 \u00b7 Likes: 1389</summary>
-    <category term="image-text-to-text"/>
-  </entry>
-  <entry>
-    <title>OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored</title>
-    <link href="https://huggingface.co/OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored"/>
-    <id>78cc5facf090512e16a5d824e5c16307</id>
-    <published>2026-12-15T16:28:24.000Z</published>
-    <updated>2026-12-15T16:28:24.000Z</updated>
-    <summary type="text">Type: image-text-to-text \u00b7 Downloads: 4,032 \u00b7 Likes: 468</summary>
-    <category term="image-text-to-text"/>
-  </entry>
-  <entry>
-    <title>unsloth/DeepSeek-V4.1-Flash-1214-GGUF</title>
-    <link href="https://huggingface.co/unsloth/DeepSeek-V4.1-Flash-1214-GGUF"/>
-    <id>ae276bfde70e7ba87dae44d46d72b047</id>
-    <published>2026-12-15T02:03:48.000Z</published>
-    <updated>2026-12-15T02:03:48.000Z</updated>
-    <summary type="text">Type: image-text-to-text \u00b7 Downloads: 550,650 \u00b7 Likes: 314</summary>
+    <title>AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF</title>
+    <link href="https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF"/>
+    <id>3ca1bbdcfec70297f273bfa7291f84fe</id>
+    <published>2026-12-21T19:47:19.000Z</published>
+    <updated>2026-12-21T19:47:19.000Z</updated>
+    <summary type="text">Type: image-text-to-text \u00b7 Downloads: 3,311,434 \u00b7 Likes: 1029</summary>
     <category term="image-text-to-text"/>
   </entry>
   <entry>
     <title>AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF</title>
     <link href="https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF"/>
     <id>058f66dec67bf025f7ea894ce51aa8cd</id>
-    <published>2026-12-14T18:06:28.000Z</published>
-    <updated>2026-12-14T18:06:28.000Z</updated>
-    <summary type="text">Type: image-text-to-text \u00b7 Downloads: 13,017,502 \u00b7 Likes: 3995</summary>
+    <published>2026-12-21T19:47:18.000Z</published>
+    <updated>2026-12-21T19:47:18.000Z</updated>
+    <summary type="text">Type: image-text-to-text \u00b7 Downloads: 18,367,321 \u00b7 Likes: 4926</summary>
     <category term="image-text-to-text"/>
   </entry>
   <entry>
-    <title>CohereLabs/cohere-transcribe-2.0</title>
-    <link href="https://huggingface.co/CohereLabs/cohere-transcribe-2.0"/>
-    <id>c9150a87e3c949f312549c288a81fea6</id>
-    <published>2026-12-14T16:53:16.000Z</published>
-    <updated>2026-12-14T16:53:16.000Z</updated>
-    <summary type="text">Type: automatic-speech-recognition \u00b7 Downloads: 36,710 \u00b7 Likes: 1131</summary>
-    <category term="automatic-speech-recognition"/>
+    <title>apple/FLiTo</title>
+    <link href="https://huggingface.co/apple/FLiTo"/>
+    <id>3636fd06d06dd28a8f5728ef0c7d80a5</id>
+    <published>2026-12-21T18:18:47.000Z</published>
+    <updated>2026-12-21T18:18:47.000Z</updated>
+    <summary type="text">Type: image-to-3d \u00b7 Downloads: 83,371 \u00b7 Likes: 993</summary>
+    <category term="image-to-3d"/>
+  </entry>
+  <entry>
+    <title>GeneralReasoning/Relic-Y2K-20B-Chat</title>
+    <link href="https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat"/>
+    <id>d33909f801a211d8184156af401ad7ce</id>
+    <published>2026-12-21T14:37:39.000Z</published>
+    <updated>2026-12-21T14:37:39.000Z</updated>
+    <summary type="text">Type: text-generation \u00b7 Downloads: 3,951 \u00b7 Likes: 516</summary>
+    <category term="text-generation"/>
+  </entry>
+  <entry>
+    <title>mistralai/NemoChonk-Nano-95B-A7B-Preview</title>
+    <link href="https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"/>
+    <id>eeed38f2aa5b7d6582f34d3daa4dba1b</id>
+    <published>2026-12-21T09:41:08.000Z</published>
+    <updated>2026-12-21T09:41:08.000Z</updated>
+    <summary type="text">Type: image-text-to-text \u00b7 Downloads: 38,728 \u00b7 Likes: 2691</summary>
+    <category term="image-text-to-text"/>
+  </entry>
+  <entry>
+    <title>unsloth/Muse-Glimmer-1.5-30B-GGUF</title>
+    <link href="https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF"/>
+    <id>216186bf55408326e4247916bdb8c1c5</id>
+    <published>2026-12-21T00:34:32.000Z</published>
+    <updated>2026-12-21T00:34:32.000Z</updated>
+    <summary type="text">Type: image-text-to-text \u00b7 Downloads: 2,784,389 \u00b7 Likes: 910</summary>
+    <category term="image-text-to-text"/>
+  </entry>
+  <entry>
+    <title>unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF</title>
+    <link href="https://huggingface.co/unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF"/>
+    <id>cbd4a6670d28d53d7b5ccd0b8d9fc12b</id>
+    <published>2026-12-19T11:15:38.000Z</published>
+    <updated>2026-12-19T11:15:38.000Z</updated>
+    <summary type="text">Downloads: 3,033,715 \u00b7 Likes: 570</summary>
+  </entry>
+  <entry>
+    <title>meta-models/Muse-Glimmer-1.5-30B-GGUF</title>
+    <link href="https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B-GGUF"/>
+    <id>3cb4fda67fe1858d6ab7516447cf5528</id>
+    <published>2026-12-18T21:19:48.000Z</published>
+    <updated>2026-12-18T21:19:48.000Z</updated>
+    <summary type="text">Type: image-text-to-text \u00b7 Downloads: 1,573,580 \u00b7 Likes: 490</summary>
+    <category term="image-text-to-text"/>
+  </entry>
+  <entry>
+    <title>meta-models/Muse-Glimmer-1.5-30B</title>
+    <link href="https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"/>
+    <id>d7784e4053feda8544bb82fc354c0e12</id>
+    <published>2026-12-18T21:19:44.000Z</published>
+    <updated>2026-12-18T21:19:44.000Z</updated>
+    <summary type="text">Type: image-text-to-text \u00b7 Downloads: 54,301 \u00b7 Likes: 1795</summary>
+    <category term="image-text-to-text"/>
+  </entry>
+  <entry>
+    <title>mistralai/NemoChonk-Flash-422B-A24B-Preview</title>
+    <link href="https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview"/>
+    <id>66e76d2e962c86bf208041c68c1d1743</id>
+    <published>2026-12-18T17:04:41.000Z</published>
+    <updated>2026-12-18T17:04:41.000Z</updated>
+    <summary type="text">Type: image-text-to-text \u00b7 Downloads: 9,847 \u00b7 Likes: 970</summary>
+    <category term="image-text-to-text"/>
+  </entry>
+  <entry>
+    <title>LoyalAI/loyal-6gb</title>
+    <link href="https://huggingface.co/LoyalAI/loyal-6gb"/>
+    <id>c379c3d17ebe0268f0ea30ac1b58e205</id>
+    <published>2026-12-18T14:37:42.000Z</published>
+    <updated>2026-12-18T14:37:42.000Z</updated>
+    <summary type="text">Type: text-generation \u00b7 Downloads: 432,159 \u00b7 Likes: 963</summary>
+    <category term="text-generation"/>
   </entry>
   <entry>
     <title>deepseek-ai/DeepSeek-V4.1-Flash-1214</title>
@@ -74,89 +154,8 @@
     <id>8f4095d5848711d605c887252ba3c26f</id>
     <published>2026-12-14T15:00:11.000Z</published>
     <updated>2026-12-14T15:00:11.000Z</updated>
-    <summary type="text">Type: image-text-to-text \u00b7 Downloads: 44,508 \u00b7 Likes: 3202</summary>
+    <summary type="text">Type: image-text-to-text \u00b7 Downloads: 195,267 \u00b7 Likes: 5010</summary>
     <category term="image-text-to-text"/>
-  </entry>
-  <entry>
-    <title>ACE-Music/ACE-Music-V1-Flash</title>
-    <link href="https://huggingface.co/ACE-Music/ACE-Music-V1-Flash"/>
-    <id>077f0ba269bd785909d7e26c402c9dc9</id>
-    <published>2026-12-12T09:15:05.000Z</published>
-    <updated>2026-12-12T09:15:05.000Z</updated>
-    <summary type="text">Type: text-to-audio \u00b7 Downloads: 7,849 \u00b7 Likes: 952</summary>
-    <category term="text-to-audio"/>
-  </entry>
-  <entry>
-    <title>ukisai/Swift-Qwen4-35B-A3B</title>
-    <link href="https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B"/>
-    <id>04b15e77475d5365f9293d71025bf65f</id>
-    <published>2026-12-11T19:23:10.000Z</published>
-    <updated>2026-12-11T19:23:10.000Z</updated>
-    <summary type="text">Type: image-text-to-text \u00b7 Downloads: 4,901 \u00b7 Likes: 608</summary>
-    <category term="image-text-to-text"/>
-  </entry>
-  <entry>
-    <title>thinkingmachines/Inkling-2-Mini-Base</title>
-    <link href="https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base"/>
-    <id>bbea102f12362f652c36d37034130ef0</id>
-    <published>2026-12-11T18:16:53.000Z</published>
-    <updated>2026-12-11T18:16:53.000Z</updated>
-    <summary type="text">Type: image-text-to-text \u00b7 Downloads: 7,124 \u00b7 Likes: 484</summary>
-    <category term="image-text-to-text"/>
-  </entry>
-  <entry>
-    <title>SteelmanLabs/Dexter-1-0.8B</title>
-    <link href="https://huggingface.co/SteelmanLabs/Dexter-1-0.8B"/>
-    <id>1949a4f013e6a05be2c424a142089a1a</id>
-    <published>2026-12-11T17:20:31.000Z</published>
-    <updated>2026-12-11T17:20:31.000Z</updated>
-    <summary type="text">Type: robotics \u00b7 Downloads: 2,962 \u00b7 Likes: 550</summary>
-    <category term="robotics"/>
-  </entry>
-  <entry>
-    <title>BILGEM-AI/Bilge-9B-base</title>
-    <link href="https://huggingface.co/BILGEM-AI/Bilge-9B-base"/>
-    <id>9721be628676a470b1cdd09d70b65eb1</id>
-    <published>2026-12-11T07:30:51.000Z</published>
-    <updated>2026-12-11T07:30:51.000Z</updated>
-    <summary type="text">Type: text-generation \u00b7 Downloads: 6,670 \u00b7 Likes: 581</summary>
-    <category term="text-generation"/>
-  </entry>
-  <entry>
-    <title>Cloudflare/clef-2</title>
-    <link href="https://huggingface.co/Cloudflare/clef-2"/>
-    <id>4db3dcb66300155c79a3855e073007f3</id>
-    <published>2026-12-11T06:42:07.000Z</published>
-    <updated>2026-12-11T06:42:07.000Z</updated>
-    <summary type="text">Type: image-text-to-text \u00b7 Downloads: 2,855 \u00b7 Likes: 445</summary>
-    <category term="image-text-to-text"/>
-  </entry>
-  <entry>
-    <title>Nanbeige/Nanbeige4.3-3B</title>
-    <link href="https://huggingface.co/Nanbeige/Nanbeige4.3-3B"/>
-    <id>778aeb6326093f8758875c7cc2f11b41</id>
-    <published>2026-12-11T05:36:43.000Z</published>
-    <updated>2026-12-11T05:36:43.000Z</updated>
-    <summary type="text">Type: text-generation \u00b7 Downloads: 16,770 \u00b7 Likes: 1634</summary>
-    <category term="text-generation"/>
-  </entry>
-  <entry>
-    <title>ideogram-ai/Ideogram-4.6-dev</title>
-    <link href="https://huggingface.co/ideogram-ai/Ideogram-4.6-dev"/>
-    <id>98030bef1ca3326d4b5b144570269724</id>
-    <published>2026-12-09T18:25:56.000Z</published>
-    <updated>2026-12-09T18:25:56.000Z</updated>
-    <summary type="text">Type: image-to-image \u00b7 Downloads: 8,624 \u00b7 Likes: 1287</summary>
-    <category term="image-to-image"/>
-  </entry>
-  <entry>
-    <title>ideogram-ai/Ideogram-4.6-dev-Comfy</title>
-    <link href="https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy"/>
-    <id>22ee7758ba0e7064dbd83090cb1e785e</id>
-    <published>2026-12-09T18:20:53.000Z</published>
-    <updated>2026-12-09T18:20:53.000Z</updated>
-    <summary type="text">Type: image-to-image \u00b7 Downloads: 409,761 \u00b7 Likes: 1117</summary>
-    <category term="image-to-image"/>
   </entry>
   <entry>
     <title>unsloth/Qwen4-35B-A3B-GGUF</title>
@@ -164,7 +163,7 @@
     <id>25c377a18a0aa30657838db5902e132a</id>
     <published>2026-12-09T11:43:14.000Z</published>
     <updated>2026-12-09T11:43:14.000Z</updated>
-    <summary type="text">Type: image-text-to-text \u00b7 Downloads: 33,426,285 \u00b7 Likes: 4114</summary>
+    <summary type="text">Type: image-text-to-text \u00b7 Downloads: 43,338,531 \u00b7 Likes: 4771</summary>
     <category term="image-text-to-text"/>
   </entry>
   <entry>
@@ -173,7 +172,7 @@
     <id>bde2d6c7ad19de6c577ca67d4f5cda54</id>
     <published>2026-12-08T06:25:25.000Z</published>
     <updated>2026-12-08T06:25:25.000Z</updated>
-    <summary type="text">Type: image-text-to-text \u00b7 Downloads: 355,962 \u00b7 Likes: 10131</summary>
+    <summary type="text">Type: image-text-to-text \u00b7 Downloads: 516,189 \u00b7 Likes: 11618</summary>
     <category term="image-text-to-text"/>
   </entry>
   <entry>
@@ -182,7 +181,7 @@
     <id>ad1ed3b785225533b61ac0d0743b44dd</id>
     <published>2026-11-26T10:57:37.000Z</published>
     <updated>2026-11-26T10:57:37.000Z</updated>
-    <summary type="text">Type: image-to-video \u00b7 Downloads: 3,327,061 \u00b7 Likes: 15929</summary>
+    <summary type="text">Type: image-to-video \u00b7 Downloads: 3,709,219 \u00b7 Likes: 17147</summary>
     <category term="image-to-video"/>
   </entry>
 </feed>

@@ -4,7 +4,57 @@
   <icon>https://fireworks.ai/favicon.ico</icon>
   <link href="https://fireworks.ai/blog"/>
   <id>https://fireworks.ai/blog</id>
-  <updated>2026-12-15T00:00:00+00:00</updated>
+  <updated>2026-12-23T00:00:00+00:00</updated>
+  <entry>
+    <title>Open models are rapidly changing the economics of building AI agents</title>
+    <link href="https://fireworks.ai/blog/open-models-are-rapidly-changing-the-economics-of-building-ai-agents"/>
+    <id>dca7475d0f158c7989ac8f1351158828</id>
+    <published>2026-12-23T00:00:00+00:00</published>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <summary type="text">On some agentic tasks, DeepSeek V4.1 Flash 1214 now rivals frontier models at 98% lower inference cost.</summary>
+    <content type="html">&lt;img src=&quot;https://cdn.sanity.io/images/pv37i0yn/horizon/a6525c95b545bef5e295edfcb2793b347772d837-2400x1440.png&quot; alt=&quot;Open models are rapidly changing the economics of building AI agents&quot; /&gt;
+&lt;p&gt;On some agentic tasks, DeepSeek V4.1 Flash 1214 now rivals frontier models at 98% lower inference cost.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Making always-on intelligence affordable with Flex and Spot inference, now generally available</title>
+    <link href="https://fireworks.ai/blog/flex-spot-generally-available"/>
+    <id>735fa8791d3e3dc105f436740c61a8b1</id>
+    <published>2026-12-22T00:00:00+00:00</published>
+    <updated>2026-12-22T00:00:00+00:00</updated>
+    <summary type="text">Introducing Flex and Spot, two new ways to run agents on Fireworks at up to 75% lower cost, with free cached input on DeepSeek V4.1 Flash 1214 Flex.</summary>
+    <content type="html">&lt;img src=&quot;https://cdn.sanity.io/images/pv37i0yn/horizon/6b54028f3e803808aedcc3b7e5a1a00333554d38-1200x675.png&quot; alt=&quot;Making always-on intelligence affordable with Flex and Spot inference, now generally available&quot; /&gt;
+&lt;p&gt;Introducing Flex and Spot, two new ways to run agents on Fireworks at up to 75% lower cost, with free cached input on DeepSeek V4.1 Flash 1214 Flex.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>MiniMax M4 follows through on tasks other models leave unfinished</title>
+    <link href="https://fireworks.ai/blog/minimax-m4-agent-performance-and-cost"/>
+    <id>2a612f62eaf1274d896140f649563f6d</id>
+    <published>2026-12-21T00:00:00+00:00</published>
+    <updated>2026-12-21T00:00:00+00:00</updated>
+    <summary type="text">This study was co-authored with practitioners who built evaluations around their own work: Abundant Labs, Intelligence, and Macroscope.</summary>
+    <content type="html">&lt;img src=&quot;https://cdn.sanity.io/images/pv37i0yn/horizon/ba4c0a7de76ca3457088f9414ce065569f6324a0-1200x630.png&quot; alt=&quot;MiniMax M4 follows through on tasks other models leave unfinished&quot; /&gt;
+&lt;p&gt;This study was co-authored with practitioners who built evaluations around their own work: Abundant Labs, Intelligence, and Macroscope.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Data Retention Controls &amp; Inference and Dedicated Training Location</title>
+    <link href="https://fireworks.ai/blog/data-retention-controls-and-inference-and-dedicated-training-location"/>
+    <id>378657a6cfb76b669ad195e0ddf6a519</id>
+    <published>2026-12-18T00:00:00+00:00</published>
+    <updated>2026-12-18T00:00:00+00:00</updated>
+    <summary type="text">Enforce data retention and processing location policies across your Fireworks account.</summary>
+    <content type="html">&lt;img src=&quot;https://cdn.sanity.io/images/pv37i0yn/horizon/d783d1e71ee5862215c38e1f5e78bcb2fcd26696-2400x1440.png&quot; alt=&quot;Data Retention Controls &amp; Inference and Dedicated Training Location&quot; /&gt;
+&lt;p&gt;Enforce data retention and processing location policies across your Fireworks account.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>MiniMax M4 brings strong price-performance for professional work to Fireworks</title>
+    <link href="https://fireworks.ai/blog/minimax-m4-fireworks"/>
+    <id>8368af4e27f4fb40f081261714f98413</id>
+    <published>2026-12-16T00:00:00+00:00</published>
+    <updated>2026-12-16T00:00:00+00:00</updated>
+    <summary type="text">MiniMax’s flagship multimodal model pairs a 1M-token context window with strong results in legal drafting, customer support, and enterprise knowledge work.</summary>
+    <content type="html">&lt;img src=&quot;https://cdn.sanity.io/images/pv37i0yn/horizon/4fae7f32e7c9f57cb790a03a066ad04f86fd0acd-1600x901.png&quot; alt=&quot;MiniMax M4 brings strong price-performance for professional work to Fireworks&quot; /&gt;
+&lt;p&gt;MiniMax’s flagship multimodal model pairs a 1M-token context window with strong results in legal drafting, customer support, and enterprise knowledge work.&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>Stronger protection for API access: IP Allowlist and Workload Identity Federation</title>
     <link href="https://fireworks.ai/blog/stronger-protection-for-api-access-ip-allowlist-and-workload-identity-federation"/>
@@ -136,14 +186,14 @@
 &lt;p&gt;Kimi K3.1 Pro from Moonshot AI is live on Fireworks: more intelligence per dollar, delivered fast. It ranks first of 19 on Sierra’s τ³-Banking in our Specialized Intelligence Index, 8.7 points ahead of Claude Opus 5.5.&lt;/p&gt;</content>
   </entry>
   <entry>
-    <title>Fireworks unveils new products at Forge to help companies build specialized intelligence</title>
+    <title>Fireworks unveils new products at Fireworks Forge to help companies build specialized intelligence</title>
     <link href="https://fireworks.ai/blog/fireworks-unveils-new-products-at-forge-to-help-companies-build-specialized-intelligence"/>
-    <id>46cf436604ef4909da68f7115ca7dac2</id>
+    <id>fc47db3e3703a77ac8bbe83c6c055215</id>
     <published>2026-11-03T00:00:00+00:00</published>
     <updated>2026-11-03T00:00:00+00:00</updated>
-    <summary type="text">At Forge, Fireworks unveiled new products to help companies build AI around their own expertise, data, and tasks, with faster inference, more model choice, new evaluation and serving capabilities, and greater enterprise control.</summary>
-    <content type="html">&lt;img src=&quot;https://cdn.sanity.io/images/pv37i0yn/horizon/2f7643b534fd6cb6c53165416a9e3b2efc78fe26-1600x900.png&quot; alt=&quot;Fireworks unveils new products at Forge to help companies build specialized intelligence&quot; /&gt;
-&lt;p&gt;At Forge, Fireworks unveiled new products to help companies build AI around their own expertise, data, and tasks, with faster inference, more model choice, new evaluation and serving capabilities, and greater enterprise control.&lt;/p&gt;</content>
+    <summary type="text">At Fireworks Forge, we unveiled new products to help companies build AI around their own expertise, data, and tasks, with faster inference, more model choice, new evaluation and serving capabilities, and greater enterprise control.</summary>
+    <content type="html">&lt;img src=&quot;https://cdn.sanity.io/images/pv37i0yn/horizon/2f7643b534fd6cb6c53165416a9e3b2efc78fe26-1600x900.png&quot; alt=&quot;Fireworks unveils new products at Fireworks Forge to help companies build specialized intelligence&quot; /&gt;
+&lt;p&gt;At Fireworks Forge, we unveiled new products to help companies build AI around their own expertise, data, and tasks, with faster inference, more model choice, new evaluation and serving capabilities, and greater enterprise control.&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>Muse Spark Open on Fireworks: Meta’s open weights model, available on US serverless</title>
@@ -445,51 +495,5 @@
     <summary type="text">Run NVIDIA Nemotron 3 Ultra today. Optimize autonomous agents with 1M context and frontier reasoning. Day-zero support on the fastest infrastructure.</summary>
     <content type="html">&lt;img src=&quot;https://cdn.sanity.io/images/pv37i0yn/horizon/3a82c2c96adb81cc2621a29a0dc5cb47575eea8a-1400x788.png&quot; alt=&quot;NVIDIA Nemotron 3 Ultra is live on Fireworks, day zero&quot; /&gt;
 &lt;p&gt;Run NVIDIA Nemotron 3 Ultra today. Optimize autonomous agents with 1M context and frontier reasoning. Day-zero support on the fastest infrastructure.&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Agents don't fail on intelligence. They fail on execution.</title>
-    <link href="https://fireworks.ai/blog/agent-execution-tax-browser-agent-benchmark"/>
-    <id>7235ec637c536904570a786ad6093843</id>
-    <published>2026-05-20T00:00:00+00:00</published>
-    <updated>2026-05-20T00:00:00+00:00</updated>
-    <summary type="text">Agents don't fail on intelligence. They fail on execution.</summary>
-    <content type="html">&lt;img src=&quot;https://cdn.sanity.io/images/pv37i0yn/horizon/521daa2841c42b765f5000a3902d7be24310d2e6-1400x788.png&quot; alt=&quot;Agents don't fail on intelligence. They fail on execution.&quot; /&gt;</content>
-  </entry>
-  <entry>
-    <title>Best open source LLMs of May 2026: we reviewed 7 models</title>
-    <link href="https://fireworks.ai/blog/best-open-source-llms-compared"/>
-    <id>4384095625a8bef84a02547081d690fe</id>
-    <published>2026-05-19T00:00:00+00:00</published>
-    <updated>2026-05-19T00:00:00+00:00</updated>
-    <summary type="text">Best open source LLMs of May 2026: we reviewed 7 models</summary>
-    <content type="html">&lt;img src=&quot;https://cdn.sanity.io/images/pv37i0yn/horizon/ccfe9862d679b3edf05a1f19ea3d8a27591d6907-1400x788.png&quot; alt=&quot;Best open source LLMs of May 2026: we reviewed 7 models&quot; /&gt;</content>
-  </entry>
-  <entry>
-    <title>DeepSeek V4 Pro: validating frontier models for production</title>
-    <link href="https://fireworks.ai/blog/deepseek-v4-pro-production-validation"/>
-    <id>574ea8b25cc23967aacde3c97e33c968</id>
-    <published>2026-04-27T00:00:00+00:00</published>
-    <updated>2026-04-27T00:00:00+00:00</updated>
-    <summary type="text">DeepSeek V4 Pro: validating frontier models for production</summary>
-    <content type="html">&lt;img src=&quot;https://cdn.sanity.io/images/pv37i0yn/horizon/2f1994904135e3c48f8b01aa1e608c01d352dd95-1400x788.png&quot; alt=&quot;DeepSeek V4 Pro: validating frontier models for production&quot; /&gt;</content>
-  </entry>
-  <entry>
-    <title>How we fixed prompt injection for all models on Fireworks</title>
-    <link href="https://fireworks.ai/blog/prevent-prompt-injection-safe-tokenization"/>
-    <id>ae868c36d1be17437df1ffc0873154c6</id>
-    <published>2026-04-24T00:00:00+00:00</published>
-    <updated>2026-04-24T00:00:00+00:00</updated>
-    <summary type="text">How we fixed prompt injection for all models on Fireworks</summary>
-    <content type="html">&lt;img src=&quot;https://cdn.sanity.io/images/pv37i0yn/horizon/15d20fa17dc8f319203e98c27901c0105de7ff67-1400x788.png&quot; alt=&quot;How we fixed prompt injection for all models on Fireworks&quot; /&gt;</content>
-  </entry>
-  <entry>
-    <title>Claude Code pricing: plans, API costs, and how to lower your bill</title>
-    <link href="https://fireworks.ai/blog/claude-code-pricing"/>
-    <id>bfe14ada814efe31ba1a3a8225955617</id>
-    <published>2026-04-23T00:00:00+00:00</published>
-    <updated>2026-04-23T00:00:00+00:00</updated>
-    <summary type="text">Compare Claude Code costs across Pro, Max, Team, Enterprise, and API usage, then learn how Fireworks can lower model costs for supported workflows.</summary>
-    <content type="html">&lt;img src=&quot;https://cdn.sanity.io/images/pv37i0yn/horizon/c35ee266fc62f682ab96682d1ee992d3620b0c2a-1400x788.png&quot; alt=&quot;Claude Code pricing: plans, API costs, and how to lower your bill&quot; /&gt;
-&lt;p&gt;Compare Claude Code costs across Pro, Max, Team, Enterprise, and API usage, then learn how Fireworks can lower model costs for supported workflows.&lt;/p&gt;</content>
   </entry>
 </feed>

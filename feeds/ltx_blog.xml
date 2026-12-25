@@ -4,10 +4,73 @@
   <icon>https://ltx.io/favicon.ico</icon>
   <link href="https://ltx.io/blog"/>
   <id>https://ltx.io/blog</id>
-  <updated>2026-12-14T00:00:00+00:00</updated>
+  <updated>2026-12-22T00:00:00+00:00</updated>
   <author>
     <name>LTX</name>
   </author>
+  <entry>
+    <title>How to Maintain Character Consistency in AI Video Production</title>
+    <link href="https://ltx.io/blog/how-to-maintain-character-consistency-in-ai-video"/>
+    <id>3b5e56788fa98ab992664046174474aa</id>
+    <published>2026-12-22T00:00:00+00:00</published>
+    <updated>2026-12-22T00:00:00+00:00</updated>
+    <summary type="text">Keep characters consistent in AI video with LTX-2.5: native multi-shot, reference images, the Ingredients IC-LoRA, character LoRAs and prompt blocks.</summary>
+    <category term="Tutorials"/>
+  </entry>
+  <entry>
+    <title>LTX Closes The Gap Between AI &amp; Production With 16-Bit HDR Output</title>
+    <link href="https://ltx.io/blog/ltx-closes-the-gap-between-ai-production-with-16-bit-hdr-output"/>
+    <id>b9385aa9f9b0d35201ead536f400576f</id>
+    <published>2026-12-21T00:00:00+00:00</published>
+    <updated>2026-12-21T00:00:00+00:00</updated>
+    <summary type="text">LTX HDR outputs 16-bit half-float EXR and a BT.2020/HLG master from AI or SDR video. How Asteria, Gear Productions and Magnopus use it, and how to run it in LTX-2.5.</summary>
+    <category term="Product Updates"/>
+  </entry>
+  <entry>
+    <title>Leveraging Open-Source World Models For Physical AI Simulation</title>
+    <link href="https://ltx.io/blog/open-source-world-models-for-physical-ai-simulation"/>
+    <id>f6736f763e291ce96194b0b8df165556</id>
+    <published>2026-12-20T00:00:00+00:00</published>
+    <updated>2026-12-20T00:00:00+00:00</updated>
+    <summary type="text">Open-source world models for robotics and physical AI in 2026: how LTX-2.5's Pre-Trained checkpoint is fine-tuned on robot, vehicle and sensor data and self-hosted.</summary>
+    <category term="Physical AI"/>
+  </entry>
+  <entry>
+    <title>Video Generation Model Trends In 2026: What's Actually Changing</title>
+    <link href="https://ltx.io/blog/video-generation-model-trends"/>
+    <id>3cef07fe6427e832f80541d0785b18ab</id>
+    <published>2026-12-19T00:00:00+00:00</published>
+    <updated>2026-12-19T00:00:00+00:00</updated>
+    <summary type="text">Video generation model trends in 2026: native audio, multi-shot, 4K, open weights like LTX-2.5 vs Veo 3.1 and Kling 4.0, and Sora's shutdown.</summary>
+    <category term="Production"/>
+  </entry>
+  <entry>
+    <title>AI Video Resolution Guide: HDR, 4K, 1080p &amp; More</title>
+    <link href="https://ltx.io/blog/ai-video-resolution-guide"/>
+    <id>bedbcc5bb1ff20ff82974b479b1ec500</id>
+    <published>2026-12-18T00:00:00+00:00</published>
+    <updated>2026-12-18T00:00:00+00:00</updated>
+    <summary type="text">AI video resolution guide: native vs upscaled 4K, 4K vs 1080p cost, HDR vs resolution, and LTX-2.5 frame-size rules (3840x2160 on the API, 3840x2176 locally).</summary>
+    <category term="Production"/>
+  </entry>
+  <entry>
+    <title>Which AI Video Model Should You Use in 2026? A Model-by-Model Guide</title>
+    <link href="https://ltx.io/blog/how-to-choose-the-right-model"/>
+    <id>b9d0ff77022959e023a91a54164aeb79</id>
+    <published>2026-12-17T00:00:00+00:00</published>
+    <updated>2026-12-17T00:00:00+00:00</updated>
+    <summary type="text">Which AI video model to use in 2026: why LTX-2.5 comes first, and how Kling 4.0, Seedance 2.5 and Veo 3.1 compare on audio, multi-shot, 4K and self-hosting.</summary>
+    <category term="Tutorials"/>
+  </entry>
+  <entry>
+    <title>Best 6 Text To Video AI Generators (2026)</title>
+    <link href="https://ltx.io/blog/best-text-to-video-ai"/>
+    <id>cf93f7f05674fb77fc5610374181db84</id>
+    <published>2026-12-16T00:00:00+00:00</published>
+    <updated>2026-12-16T00:00:00+00:00</updated>
+    <summary type="text">The 6 best text to video AI tools in 2026, including LTX-2.5, Synthesia, Pictory, Fliki, Runway Gen-4.5 and InVideo AI: features, limits and prices.</summary>
+    <category term="Production"/>
+  </entry>
   <entry>
     <title>Best Filmmaking Software of 2026: Top AI Models</title>
     <link href="https://ltx.io/blog/best-filmmaking-software-of-2025"/>
@@ -151,6 +214,15 @@
     <updated>2026-11-30T00:00:00+00:00</updated>
     <summary type="text">LTX Desktop setup guide: GPU, VRAM and RAM requirements, what 10GB to 32GB cards can run, install steps and your first local LTX-2.5 video.</summary>
     <category term="Tutorials"/>
+  </entry>
+  <entry>
+    <title>Integrating AI Video Generation Into A VFX Pipeline</title>
+    <link href="https://ltx.io/blog/integrating-ai-video-into-vfx-pipeline"/>
+    <id>41a1779e7eb32bab216047937bf53468</id>
+    <published>2026-11-29T00:00:00+00:00</published>
+    <updated>2026-11-29T00:00:00+00:00</updated>
+    <summary type="text">A practical guide to integrating AI video generation into a VFX pipeline with LTX-2.5: where it fits, which pipeline to use, and how to move the frames.</summary>
+    <category term="Production"/>
   </entry>
   <entry>
     <title>Hardware Guide for AI Video Models: LTX-2.5 VRAM and GPU Requirements</title>
@@ -360,15 +432,6 @@
     <category term="Prompting Guides"/>
   </entry>
   <entry>
-    <title>Video Generation Model Trends In 2026: What's Actually Changing</title>
-    <link href="https://ltx.io/blog/video-generation-model-trends"/>
-    <id>3cef07fe6427e832f80541d0785b18ab</id>
-    <published>2026-10-30T00:00:00+00:00</published>
-    <updated>2026-10-30T00:00:00+00:00</updated>
-    <summary type="text">Video generation model trends in 2026: native audio, multi-shot, 4K, open weights like LTX-2.5 vs Veo 3.1 and Kling 4.0, and Sora's shutdown.</summary>
-    <category term="Production"/>
-  </entry>
-  <entry>
     <title>World Models For Game Environment Generation</title>
     <link href="https://ltx.io/blog/world-models-game-environments"/>
     <id>9097748db9e63c7f417239d535a2ffed</id>
@@ -376,68 +439,5 @@
     <updated>2026-10-29T00:00:00+00:00</updated>
     <summary type="text">Build world models for game environment generation by fine-tuning LTX-2.5: pick a training mode, turn engine footage into data, and render long traversals.</summary>
     <category term="Physical AI"/>
-  </entry>
-  <entry>
-    <title>Which AI Video Model Should You Use in 2026? A Model-by-Model Guide</title>
-    <link href="https://ltx.io/blog/how-to-choose-the-right-model"/>
-    <id>b9d0ff77022959e023a91a54164aeb79</id>
-    <published>2026-10-28T00:00:00+00:00</published>
-    <updated>2026-10-28T00:00:00+00:00</updated>
-    <summary type="text">Which AI video or image model to use in 2026: LTX-2.5, Kling 4.0, Seedance 2.5, Veo 3.1, Nano Banana 2, FLUX.2 Pro and more, compared by use case.</summary>
-    <category term="Tutorials"/>
-  </entry>
-  <entry>
-    <title>How To Deblur A Video With AI: Fix Out-Of-Focus Footage</title>
-    <link href="https://ltx.io/blog/deblur-video"/>
-    <id>21790a364b3c12a4b525ed50ee11e53f</id>
-    <published>2026-10-27T00:00:00+00:00</published>
-    <updated>2026-10-27T00:00:00+00:00</updated>
-    <summary type="text">Learn how to deblur a video with AI. Fix out-of-focus footage with the LTX-2.5 Deblur IC-LoRA, with prompts, starting settings, and troubleshooting tips.</summary>
-    <category term="Tutorials"/>
-  </entry>
-  <entry>
-    <title>LTX’s Latest VFX Tools: Built for the Production Pipeline</title>
-    <link href="https://ltx.io/blog/ltxs-latest-vfx-tools-built-for-the-production-pipeline"/>
-    <id>e0db9c16598d5c800bca352664ef3fe3</id>
-    <published>2026-10-26T00:00:00+00:00</published>
-    <updated>2026-10-26T00:00:00+00:00</updated>
-    <summary type="text">LTX’s latest VFX launch brings new tools for the work that happens between an idea and a finished shot. In a conversation with compositor Doug Hogan, Mohamed Oumoumad walks through the updates and shows how they fit into real production workflows.</summary>
-    <category term="Tutorials"/>
-  </entry>
-  <entry>
-    <title>7 Best Kling AI Alternatives (Updated 2026)</title>
-    <link href="https://ltx.io/blog/best-kling-ai-alternatives"/>
-    <id>6ee56a3c9cdf316df29428e70b88ab62</id>
-    <published>2026-10-25T00:00:00+00:00</published>
-    <updated>2026-10-25T00:00:00+00:00</updated>
-    <summary type="text">Best Kling AI alternatives, November 2026: LTX-2.5, Veo 3.1, Runway Gen-4.5, Seedance 2.0, Hailuo H3, Luma Ray 3.2 and Pika 2.5 compared on quality and price.</summary>
-    <category term="Production"/>
-  </entry>
-  <entry>
-    <title>LoRA Training Problems For Video Models</title>
-    <link href="https://ltx.io/blog/lora-training-problems"/>
-    <id>82d23a515c96fb90d9e6703a426ab2d7</id>
-    <published>2026-10-25T00:00:00+00:00</published>
-    <updated>2026-10-25T00:00:00+00:00</updated>
-    <summary type="text">Fix the most common LoRA training problems on LTX-2.5: CUDA out of memory, frame count errors, Gemma mismatches, bad validation samples and slow runs.</summary>
-    <category term="Production"/>
-  </entry>
-  <entry>
-    <title>AI Video Resolution Guide: HDR, 4K, 1080p &amp; More</title>
-    <link href="https://ltx.io/blog/ai-video-resolution-guide"/>
-    <id>bedbcc5bb1ff20ff82974b479b1ec500</id>
-    <published>2026-10-23T00:00:00+00:00</published>
-    <updated>2026-10-23T00:00:00+00:00</updated>
-    <summary type="text">AI video resolution guide: native vs upscaled 4K, 4K vs 1080p costs, HDR vs resolution, and frame-size rules for LTX-2.5 (3840x2176 UHD).</summary>
-    <category term="Production"/>
-  </entry>
-  <entry>
-    <title>How to Run LTX-2.5 in Docker</title>
-    <link href="https://ltx.io/blog/ltx-2-5-docker"/>
-    <id>772c8dfc59fb442f1f6a30df1735bd0a</id>
-    <published>2026-10-22T00:00:00+00:00</published>
-    <updated>2026-10-22T00:00:00+00:00</updated>
-    <summary type="text">Run LTX-2.5 in Docker with GPU access: NVIDIA Container Toolkit setup, a Dockerfile for ltx-pipelines, mounted model weights, and a ComfyUI Docker option.</summary>
-    <category term="Tutorials"/>
   </entry>
 </feed>

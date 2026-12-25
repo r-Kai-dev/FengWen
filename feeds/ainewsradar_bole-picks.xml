@@ -4,247 +4,28 @@
   <icon>https://learnprompt.github.io/ai-news-radar/assets/logo.svg</icon>
   <link href="https://learnprompt.github.io/ai-news-radar/data/daily-brief.json"/>
   <id>https://learnprompt.github.io/ai-news-radar/data/daily-brief.json</id>
-  <updated>2026-12-16T14:49:35+00:00</updated>
+  <updated>2026-12-24T20:02:13+00:00</updated>
   <author>
     <name>AI News Radar</name>
   </author>
   <entry>
-    <title>通过 REST API 下载 GitHub Enterprise Server 许可证 / Download GitHub Enterprise Server licenses with the REST API</title>
-    <link href="https://blog.github.com/changelog/2026-12-16-ghes-metered-license-apis-ga"/>
-    <id>bc11d1c4f09ffe76313ab311f99ae567</id>
-    <published>2026-12-16T14:49:35+00:00</published>
-    <updated>2026-12-16T14:49:35+00:00</updated>
-    <summary type="text">Score: 0.841\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
-    <category term="官方更新"/>
-    <category term="official_source"/>
-    <category term="high_ai_relevance"/>
-    <category term="high_importance"/>
-    <category term="official"/>
-  </entry>
-  <entry>
-    <title>国内首个!WorkBuddy 企业版上线 AICC（机密计算）模型，为高敏数据办公提供安全保障</title>
-    <link href="https://www.aibase.com/news/32939"/>
-    <id>9e0cc228b5e19a13b172780213b9753d</id>
-    <published>2026-12-16T12:29:16.729441+00:00</published>
-    <updated>2026-12-16T12:29:16.729441+00:00</updated>
-    <summary type="text">Score: 0.759\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
-    <category term="行业动态"/>
-    <category term="high_ai_relevance"/>
-    <category term="high_importance"/>
-    <category term="industry"/>
-  </entry>
-  <entry>
-    <title>明文密钥躺本地，AI 智能体跑出 40 美元账单</title>
-    <link href="https://www.aibase.com/news/32940"/>
-    <id>ff12ed4eef26ceff670190fabba6529c</id>
-    <published>2026-12-16T12:29:16.729441+00:00</published>
-    <updated>2026-12-16T12:29:16.729441+00:00</updated>
-    <summary type="text">Score: 0.759\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
-    <category term="行业动态"/>
-    <category term="high_ai_relevance"/>
-    <category term="high_importance"/>
-    <category term="industry"/>
-  </entry>
-  <entry>
-    <title>索尼公开两项 AI 光追专利，画质与帧率有望双兼顾</title>
-    <link href="https://www.aibase.com/news/32941"/>
-    <id>5fdd6c14eee1f1aeddf75d9693abb2e6</id>
-    <published>2026-12-16T12:29:16.729441+00:00</published>
-    <updated>2026-12-16T12:29:16.729441+00:00</updated>
-    <summary type="text">Score: 0.759\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
-    <category term="行业动态"/>
-    <category term="high_ai_relevance"/>
-    <category term="high_importance"/>
-    <category term="industry"/>
-  </entry>
-  <entry>
-    <title>Hugging Face Memo Series</title>
-    <link href="https://huggingface.co/blog/huggingface/hugging-face-memo-series-security"/>
-    <id>174d82cf0b3a7089e984a370b4ceb3bf</id>
-    <published>2026-12-16T12:20:44+00:00</published>
-    <updated>2026-12-16T12:20:44+00:00</updated>
-    <summary type="text">Score: 0.851\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
-    <category term="官方更新"/>
-    <category term="official_source"/>
-    <category term="high_ai_relevance"/>
-    <category term="high_importance"/>
-    <category term="official"/>
-  </entry>
-  <entry>
-    <title>代码仓库每周定时 AI 扫描 / Weekly scheduled AI scans for repositories</title>
-    <link href="https://blog.github.com/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview"/>
-    <id>c53f66deb71fa47aa396c4788f2b5cf6</id>
-    <published>2026-12-16T11:50:25+00:00</published>
-    <updated>2026-12-16T11:50:25+00:00</updated>
-    <summary type="text">Score: 0.834\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
-    <category term="官方更新"/>
-    <category term="official_source"/>
-    <category term="high_ai_relevance"/>
-    <category term="high_importance"/>
-    <category term="official"/>
-  </entry>
-  <entry>
-    <title>20 分钟拼回碎纸文件，GPT-6.3 Astra 再秀惊人能力</title>
-    <link href="https://www.aibase.com/news/32933"/>
-    <id>1279f9b75c3c4b2a68c94cda1396c98b</id>
-    <published>2026-12-16T08:04:29.701895+00:00</published>
-    <updated>2026-12-16T08:04:29.701895+00:00</updated>
-    <summary type="text">Score: 0.748\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
-    <category term="行业动态"/>
-    <category term="high_ai_relevance"/>
-    <category term="industry"/>
-  </entry>
-  <entry>
-    <title>密钥扫描新增 Datadog 和 Siemens 检测器 / Secret scanning adds detectors for Datadog and Siemens</title>
-    <link href="https://blog.github.com/changelog/2026-12-15-new-secret-scanning-alerts-for-datadog-and-siemens-ga"/>
-    <id>242bd4c02c1272b166f9f4c8db863cd7</id>
-    <published>2026-12-16T02:20:04+00:00</published>
-    <updated>2026-12-16T02:20:04+00:00</updated>
-    <summary type="text">Score: 0.812\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
-    <category term="官方更新"/>
-    <category term="official_source"/>
-    <category term="high_ai_relevance"/>
-    <category term="high_importance"/>
-    <category term="official"/>
-  </entry>
-  <entry>
-    <title>按需密钥扫描功能扩展至 VS Code Chat / On-demand secret scanning expands to VS Code Chat</title>
-    <link href="https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat"/>
-    <id>05cea9bf612097b22900082e61f114bc</id>
-    <published>2026-12-16T02:12:13+00:00</published>
-    <updated>2026-12-16T02:12:13+00:00</updated>
-    <summary type="text">Score: 0.811\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
-    <category term="官方更新"/>
-    <category term="official_source"/>
-    <category term="high_ai_relevance"/>
-    <category term="high_importance"/>
-    <category term="official"/>
-  </entry>
-  <entry>
-    <title>Deutsche Telekom如何将对话转化为连接 / How Deutsche Telekom turns conversation into connection</title>
-    <link href="https://openai.com/business/customer-stories/deutsche-telekom-iaw"/>
-    <id>344aa284953e3c68ea8c58fd4f51e105</id>
-    <published>2026-12-16T00:00:00+00:00</published>
-    <updated>2026-12-16T00:00:00+00:00</updated>
-    <summary type="text">Score: 0.815\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
-    <category term="官方更新"/>
-    <category term="official_source"/>
-    <category term="high_ai_relevance"/>
-    <category term="high_importance"/>
-    <category term="official"/>
-  </entry>
-  <entry>
-    <title>tokenizers v1.0.0：更快、更准、全覆盖。 / tokenizers v1.0.0: Faster. Correct. Everywhere.</title>
-    <link href="https://huggingface.co/blog/tokenizers-v1-release"/>
-    <id>99739f1d519a82b479a7110596a9c120</id>
-    <published>2026-12-16T00:00:00+00:00</published>
-    <updated>2026-12-16T00:00:00+00:00</updated>
-    <summary type="text">Score: 0.823\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
-    <category term="官方更新"/>
-    <category term="official_source"/>
-    <category term="high_ai_relevance"/>
-    <category term="high_importance"/>
-    <category term="official"/>
-  </entry>
-  <entry>
-    <title>GitHub Copilot 模型将于 2026 年 12 月 14 日弃用 / GitHub Copilot models deprecated on December 14, 2026</title>
-    <link href="https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026"/>
-    <id>a10438ba002b60c64b2df40b22417c84</id>
-    <published>2026-12-15T21:59:30+00:00</published>
-    <updated>2026-12-15T21:59:30+00:00</updated>
-    <summary type="text">Score: 0.811\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
-    <category term="官方更新"/>
-    <category term="official_source"/>
-    <category term="high_ai_relevance"/>
-    <category term="high_importance"/>
-    <category term="official"/>
-  </entry>
-  <entry>
-    <title>Kimi K3.1 Pro 现已在 GitHub Copilot 上线 / Kimi K3.1 Pro is now available in GitHub Copilot</title>
-    <link href="https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot"/>
-    <id>bd7349e5730e148ae69d5591701365db</id>
-    <published>2026-12-15T21:31:11+00:00</published>
-    <updated>2026-12-15T21:31:11+00:00</updated>
-    <summary type="text">Score: 0.810\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
-    <category term="官方更新"/>
-    <category term="official_source"/>
-    <category term="high_ai_relevance"/>
-    <category term="high_importance"/>
-    <category term="official"/>
-  </entry>
-  <entry>
-    <title>Lyria 4：让音乐生成进化为共创 / Lyria 4: Evolving music generation into co-production</title>
-    <link href="https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production"/>
-    <id>89096e592fbab24a5cf3a0caa1489ed1</id>
-    <published>2026-12-15T18:01:30+00:00</published>
-    <updated>2026-12-15T18:01:30+00:00</updated>
-    <summary type="text">Score: 0.795\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
-    <category term="官方更新"/>
-    <category term="official_source"/>
-    <category term="high_ai_relevance"/>
-    <category term="high_importance"/>
-    <category term="official"/>
-  </entry>
-  <entry>
-    <title>NVIDIA Kumo-Labs Tabular Language Prediction Model 让 LLM 具备表格上下文学习能力 / NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs</title>
-    <link href="https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model"/>
-    <id>808a35c75b1e33d04340a73f40e57780</id>
-    <published>2026-12-15T18:00:53+00:00</published>
-    <updated>2026-12-15T18:00:53+00:00</updated>
-    <summary type="text">Score: 0.821\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
-    <category term="官方更新"/>
-    <category term="official_source"/>
-    <category term="high_ai_relevance"/>
-    <category term="high_importance"/>
-    <category term="official"/>
-  </entry>
-  <entry>
-    <title>Google Flow 中更实用的创作 Agent / A more helpful creative agent in Google Flow</title>
-    <link href="https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview"/>
-    <id>9c9a12ef9393db7004e03f4447a244a5</id>
-    <published>2026-12-15T18:00:00+00:00</published>
-    <updated>2026-12-15T18:00:00+00:00</updated>
-    <summary type="text">Score: 0.795\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
-    <category term="官方更新"/>
-    <category term="official_source"/>
-    <category term="high_ai_relevance"/>
-    <category term="high_importance"/>
-    <category term="official"/>
-  </entry>
-  <entry>
-    <title>The judgement bubble</title>
-    <link href="https://openai.com/index/the-judgement-bubble"/>
-    <id>667770e3022561b1e4ca5498050744c6</id>
-    <published>2026-12-15T18:00:00+00:00</published>
-    <updated>2026-12-15T18:00:00+00:00</updated>
-    <summary type="text">Score: 0.803\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
-    <category term="官方更新"/>
-    <category term="official_source"/>
-    <category term="high_ai_relevance"/>
-    <category term="high_importance"/>
-    <category term="official"/>
-  </entry>
-  <entry>
-    <title>动态 Weird Machine 编程 / Dynamic Weird Machine Programming</title>
-    <link href="https://openai.com/index/dynamic-weird-machine-programming"/>
-    <id>2d9141efd92346e3ae3996ff358af4d1</id>
-    <published>2026-12-15T18:00:00+00:00</published>
-    <updated>2026-12-15T18:00:00+00:00</updated>
-    <summary type="text">Score: 0.828\nSources: 2 (Official AI Updates)\nImportance: 官方更新</summary>
-    <category term="官方更新"/>
-    <category term="official_source"/>
+    <title>OpenAI Codex 现在拒绝通过 MIDI、乐谱和代码创作原创音乐</title>
+    <link href="https://github.com/openai/codex/issues/70477"/>
+    <id>3f865d677e9386c15743f0d5f4732ce5</id>
+    <published>2026-12-24T20:02:13+00:00</published>
+    <updated>2026-12-24T20:02:13+00:00</updated>
+    <summary type="text">Score: 0.569\nSources: 3 (Buzzing)\nImportance: 多源热议</summary>
+    <category term="多源热议"/>
     <category term="multi_source"/>
-    <category term="high_ai_relevance"/>
-    <category term="high_importance"/>
-    <category term="official"/>
+    <category term="multi_source"/>
   </entry>
   <entry>
-    <title>Gemini 4 如何帮助科学家加速研究 / How Gemini 4 is helping scientists accelerate their research</title>
-    <link href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science"/>
-    <id>680417f611f38b904f9fa8b7717eee63</id>
-    <published>2026-12-15T17:30:00+00:00</published>
-    <updated>2026-12-15T17:30:00+00:00</updated>
-    <summary type="text">Score: 0.802\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
+    <title>JetBrains版Copilot新增Automations cron触发器及更多功能 / Automations cron trigger and more in Copilot for JetBrains</title>
+    <link href="https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains"/>
+    <id>7dc7a3217faf06e7d62d4b3b46f28985</id>
+    <published>2026-12-24T19:35:18+00:00</published>
+    <updated>2026-12-24T19:35:18+00:00</updated>
+    <summary type="text">Score: 0.846\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
     <category term="官方更新"/>
     <category term="official_source"/>
     <category term="high_ai_relevance"/>
@@ -252,16 +33,201 @@
     <category term="official"/>
   </entry>
   <entry>
-    <title>GitHub Copilot Fusion 如何在编码 Agent 任务中节省能耗 / How GitHub Copilot Fusion can save energy on coding agent tasks</title>
-    <link href="https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks"/>
-    <id>3589942897aff5831a01af7f2655d8ca</id>
-    <published>2026-12-15T16:00:00+00:00</published>
-    <updated>2026-12-15T16:00:00+00:00</updated>
-    <summary type="text">Score: 0.799\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
-    <category term="官方更新"/>
-    <category term="official_source"/>
+    <title>Ask HN: 租用配备 256GB RAM 的 Apple Studio M5 Ultra，是最好的 AI 订阅服务吗？</title>
+    <link href="https://news.ycombinator.com/item?id=51039208"/>
+    <id>41e03dbe03a42adf562428ecc28fd3c0</id>
+    <published>2026-12-24T15:58:39+00:00</published>
+    <updated>2026-12-24T15:58:39+00:00</updated>
+    <summary type="text">Score: 0.538\nSources: 2 (Buzzing)\nImportance: 值得关注</summary>
+    <category term="值得关注"/>
+    <category term="multi_source"/>
+    <category term="watch"/>
+  </entry>
+  <entry>
+    <title>Loyal Puli 1.5发布：基于Muse Glimmer 1.5 30B的6.9GB三进制模型</title>
+    <link href="https://loyal.ai/puli1.5"/>
+    <id>5c003eea7da8d81efd3508d31bea1067</id>
+    <published>2026-12-24T13:33:24+00:00</published>
+    <updated>2026-12-24T13:33:24+00:00</updated>
+    <summary type="text">Score: 0.532\nSources: 2 (Buzzing)\nImportance: 值得关注</summary>
+    <category term="值得关注"/>
+    <category term="multi_source"/>
+    <category term="watch"/>
+  </entry>
+  <entry>
+    <title>OpenAI 已禁止在 Codex 中创作音乐</title>
+    <link href="https://www.reddit.com/r/codex/s/Tgrc4tzo4a"/>
+    <id>a2a7b13267cc3b3aba786b721311164a</id>
+    <published>2026-12-24T12:47:51+00:00</published>
+    <updated>2026-12-24T12:47:51+00:00</updated>
+    <summary type="text">Score: 0.553\nSources: 3 (Buzzing)\nImportance: 多源热议</summary>
+    <category term="多源热议"/>
+    <category term="multi_source"/>
+    <category term="multi_source"/>
+  </entry>
+  <entry>
+    <title>Figure发布真实世界强化学习设施The Loop，400台Figure03机器人5分钟闭环迭代</title>
+    <link href="https://www.aibase.com/news/33098"/>
+    <id>db39e1c02a62f811642e8f180d377502</id>
+    <published>2026-12-24T12:27:50.784751+00:00</published>
+    <updated>2026-12-24T12:27:50.784751+00:00</updated>
+    <summary type="text">Score: 0.745\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
+    <category term="行业动态"/>
     <category term="high_ai_relevance"/>
-    <category term="high_importance"/>
-    <category term="official"/>
+    <category term="industry"/>
+  </entry>
+  <entry>
+    <title>成本砍掉 98%！DeepSeek V4.1 Flash 逼近前沿闭源模型</title>
+    <link href="https://www.aibase.com/news/33096"/>
+    <id>30a72b63bc0c8773a64a0e655b537fa3</id>
+    <published>2026-12-24T12:27:50.784751+00:00</published>
+    <updated>2026-12-24T12:27:50.784751+00:00</updated>
+    <summary type="text">Score: 0.745\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
+    <category term="行业动态"/>
+    <category term="high_ai_relevance"/>
+    <category term="industry"/>
+  </entry>
+  <entry>
+    <title>艾维操刀 AI 硬件要进实体店！OpenAI 筹备自主体验空间</title>
+    <link href="https://www.aibase.com/news/33099"/>
+    <id>1221555e2276fc286940d53b50e7ba94</id>
+    <published>2026-12-24T12:27:50.784751+00:00</published>
+    <updated>2026-12-24T12:27:50.784751+00:00</updated>
+    <summary type="text">Score: 0.745\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
+    <category term="行业动态"/>
+    <category term="high_ai_relevance"/>
+    <category term="industry"/>
+  </entry>
+  <entry>
+    <title>ChatGPT Dot for Meetings——一款能帮你落实下一步行动的 AI 会议助手 / ChatGPT Dot for Meetings — An AI meeting assistant that acts on your next steps</title>
+    <link href="https://www.producthunt.com/products/openai"/>
+    <id>b47e2d52a1366e3724e0df3ad1db0eab</id>
+    <published>2026-12-24T12:02:03.542000+00:00</published>
+    <updated>2026-12-24T12:02:03.542000+00:00</updated>
+    <summary type="text">Score: 0.594\nSources: 2 (Product Hunt)\nImportance: 值得关注</summary>
+    <category term="值得关注"/>
+    <category term="multi_source"/>
+    <category term="watch"/>
+  </entry>
+  <entry>
+    <title>BerriAI/litellm — The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]</title>
+    <link href="https://github.com/BerriAI/litellm"/>
+    <id>42a45f66004d38a17595580b64b26bf5</id>
+    <published>2026-12-24T12:01:59.238000+00:00</published>
+    <updated>2026-12-24T12:01:59.238000+00:00</updated>
+    <summary type="text">Score: 0.571\nSources: 2 (GitHub Trending)\nImportance: 值得关注</summary>
+    <category term="值得关注"/>
+    <category term="multi_source"/>
+    <category term="watch"/>
+  </entry>
+  <entry>
+    <title>anthropics/sandbox-runtime — A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.</title>
+    <link href="https://github.com/anthropics/sandbox-runtime"/>
+    <id>75b4871106f31ce6b434624fb989eb8c</id>
+    <published>2026-12-24T12:01:59.238000+00:00</published>
+    <updated>2026-12-24T12:01:59.238000+00:00</updated>
+    <summary type="text">Score: 0.571\nSources: 2 (GitHub Trending)\nImportance: 值得关注</summary>
+    <category term="值得关注"/>
+    <category term="multi_source"/>
+    <category term="watch"/>
+  </entry>
+  <entry>
+    <title>anthropics/skills — Agent Skills 的公开仓库 / anthropics/skills — Public repository for Agent Skills</title>
+    <link href="https://github.com/anthropics/skills"/>
+    <id>e36848e24ff57bddc3c64742007bd537</id>
+    <published>2026-12-24T12:01:59.238000+00:00</published>
+    <updated>2026-12-24T12:01:59.238000+00:00</updated>
+    <summary type="text">Score: 0.571\nSources: 2 (GitHub Trending)\nImportance: 值得关注</summary>
+    <category term="值得关注"/>
+    <category term="multi_source"/>
+    <category term="watch"/>
+  </entry>
+  <entry>
+    <title>黄仁勋表示，英伟达如今将成为一家前沿人工智能模型公司</title>
+    <link href="https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda"/>
+    <id>919c21e29d7ba71d20b1661e75703fbb</id>
+    <published>2026-12-24T11:33:09+00:00</published>
+    <updated>2026-12-24T11:33:09+00:00</updated>
+    <summary type="text">Score: 0.548\nSources: 3 (Buzzing)\nImportance: 多源热议</summary>
+    <category term="多源热议"/>
+    <category term="multi_source"/>
+    <category term="multi_source"/>
+  </entry>
+  <entry>
+    <title>Claude Code上线跨项目互发消息，Beta版面向Pro/Max/Ultra开放</title>
+    <link href="https://www.aibase.com/news/33093"/>
+    <id>2028b8dc190f4bd10ea0520443d12027</id>
+    <published>2026-12-24T07:29:06.712236+00:00</published>
+    <updated>2026-12-24T07:29:06.712236+00:00</updated>
+    <summary type="text">Score: 0.734\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
+    <category term="行业动态"/>
+    <category term="high_ai_relevance"/>
+    <category term="industry"/>
+  </entry>
+  <entry>
+    <title>上海推出OPC专项扶持政策，每家企业每月最高获5000元Token补贴</title>
+    <link href="https://www.aibase.com/news/33095"/>
+    <id>6c2d34d92c1a199dc60fa88215c13def</id>
+    <published>2026-12-24T07:29:06.712236+00:00</published>
+    <updated>2026-12-24T07:29:06.712236+00:00</updated>
+    <summary type="text">Score: 0.734\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
+    <category term="行业动态"/>
+    <category term="high_ai_relevance"/>
+    <category term="industry"/>
+  </entry>
+  <entry>
+    <title>写代码搭 3D 世界！OpenAI 用 GPT-Ada 做出可拆解修改的动画</title>
+    <link href="https://www.aibase.com/news/33094"/>
+    <id>60c1810c700740f57f00e161a7c540e0</id>
+    <published>2026-12-24T07:29:06.712236+00:00</published>
+    <updated>2026-12-24T07:29:06.712236+00:00</updated>
+    <summary type="text">Score: 0.734\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
+    <category term="行业动态"/>
+    <category term="high_ai_relevance"/>
+    <category term="industry"/>
+  </entry>
+  <entry>
+    <title>明年算力账单至少 900 亿美元，OpenAI 被曝催着上市</title>
+    <link href="https://www.aibase.com/news/33089"/>
+    <id>85cf1d18e1d15a0790fdbb0871e8f5df</id>
+    <published>2026-12-24T07:29:06.712236+00:00</published>
+    <updated>2026-12-24T07:29:06.712236+00:00</updated>
+    <summary type="text">Score: 0.734\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
+    <category term="行业动态"/>
+    <category term="high_ai_relevance"/>
+    <category term="industry"/>
+  </entry>
+  <entry>
+    <title>灵光PayTI走红:十年账单一测，网友测出「大器快成者」</title>
+    <link href="https://www.aibase.com/news/33090"/>
+    <id>391b58954f4689761556da58c0d9a66e</id>
+    <published>2026-12-24T07:29:06.712236+00:00</published>
+    <updated>2026-12-24T07:29:06.712236+00:00</updated>
+    <summary type="text">Score: 0.734\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
+    <category term="行业动态"/>
+    <category term="high_ai_relevance"/>
+    <category term="industry"/>
+  </entry>
+  <entry>
+    <title>OpenAI 刚刚禁止 Codex 通过代码创作音乐了吗？</title>
+    <link href="https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music"/>
+    <id>87cb1be2f0289c9a664086e31142fe48</id>
+    <published>2026-12-24T05:23:39+00:00</published>
+    <updated>2026-12-24T05:23:39+00:00</updated>
+    <summary type="text">Score: 0.567\nSources: 4 (Buzzing)\nImportance: 多源热议</summary>
+    <category term="多源热议"/>
+    <category term="multi_source"/>
+    <category term="multi_source"/>
+  </entry>
+  <entry>
+    <title>意识的难题与任何事物都不相关</title>
+    <link href="https://www.astralcodexten.com/p/the-hard-problem-of-consciousness"/>
+    <id>db25d028f4013ccc000e80196da67f51</id>
+    <published>2026-12-23T23:50:16+00:00</published>
+    <updated>2026-12-23T23:50:16+00:00</updated>
+    <summary type="text">Score: 0.545\nSources: 2 (Buzzing)\nImportance: 值得关注</summary>
+    <category term="值得关注"/>
+    <category term="multi_source"/>
+    <category term="watch"/>
   </entry>
 </feed>

@@ -4,17 +4,41 @@
   <icon>https://lovable.dev/favicon.svg</icon>
   <link href="https://lovable.dev/blog"/>
   <id>https://lovable.dev/blog</id>
-  <updated>2026-12-16T10:00:00+00:00</updated>
+  <updated>2026-12-22T12:00:00+00:00</updated>
   <author>
     <name>Lovable</name>
   </author>
+  <entry>
+    <title>Every Lovable preview now runs on OJ</title>
+    <link href="https://lovable.dev/blog/every-preview-runs-on-oj"/>
+    <id>0ab61a2eb4938846bfcabdade5c7d972</id>
+    <published>2026-12-22T12:00:00+00:00</published>
+    <updated>2026-12-22T12:00:00+00:00</updated>
+    <summary type="text">The migration from Vite to OJ is complete. Every Lovable preview is now served by our Rust-native dev server. Here is how the rollout went, and how OJ is built today.</summary>
+  </entry>
+  <entry>
+    <title>How I built my pottery studio's booking system and website with Lovable</title>
+    <link href="https://lovable.dev/blog/pottery-studio-booking-system"/>
+    <id>ed443d395a47a87d957655dce872dd24</id>
+    <published>2026-12-22T08:00:00+00:00</published>
+    <updated>2026-12-22T08:00:00+00:00</updated>
+    <summary type="text">Stories</summary>
+  </entry>
+  <entry>
+    <title>Create native mobile apps with Lovable</title>
+    <link href="https://lovable.dev/blog/native-mobile-apps-in-lovable"/>
+    <id>891ac91285c93ec6fc6ee00af7b25a5a</id>
+    <published>2026-12-17T14:00:00+00:00</published>
+    <updated>2026-12-17T14:00:00+00:00</updated>
+    <summary type="text">Announcements</summary>
+  </entry>
   <entry>
     <title>Lovable’s first tender offer: sharing the value our team has built</title>
     <link href="https://lovable.dev/blog/first-tender-offer"/>
     <id>7833ec804efad3ff6f23c42542b71739</id>
     <published>2026-12-16T10:00:00+00:00</published>
     <updated>2026-12-16T10:00:00+00:00</updated>
-    <summary type="text">Lovable has completed its first tender offer. Existing investors increased their stake, and eligible team members, including alumni, could sell part of their vested equity at our Series C share price.</summary>
+    <summary type="text">Announcements</summary>
   </entry>
   <entry>
     <title>Lovable + Databricks: From governed data to a working app, inside Databricks</title>
