@@ -4,7 +4,27 @@
   <icon>https://huggingface.co/favicon.ico</icon>
   <link href="https://huggingface.co/papers"/>
   <id>https://huggingface.co/papers</id>
-  <updated>2026-12-20T19:00:00.000Z</updated>
+  <updated>2026-12-22T19:00:00.000Z</updated>
+  <entry>
+    <title>WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?</title>
+    <link href="https://arxiv.org/abs/2612.39766"/>
+    <id>a7358c0aa0875a1c2bc0cdca2e857073</id>
+    <published>2026-12-22T19:00:00.000Z</published>
+    <updated>2026-12-22T19:00:00.000Z</updated>
+    <summary type="text">Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to ex... \u00b7 Upvotes: 196 \u00b7 GitHub Stars: 1202 \u00b7 Authors: Yuxuan Zhang, Yiwen Xie, Haoxiang Cao</summary>
+    <category term="research"/>
+    <category term="paper"/>
+  </entry>
+  <entry>
+    <title>Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents</title>
+    <link href="https://arxiv.org/abs/2612.37536"/>
+    <id>149faae347c5cbbdc2b8d05f86e747fb</id>
+    <published>2026-12-21T19:00:00.000Z</published>
+    <updated>2026-12-21T19:00:00.000Z</updated>
+    <summary type="text">Long-term memory systems depend on memory writers to extract and organize important information from interaction history, yet a general-purpose LLM guided by prompts alone struggles to simultaneously ... \u00b7 Upvotes: 183 \u00b7 Authors: Heng You, Jinyi Liu, Haoran Li</summary>
+    <category term="research"/>
+    <category term="paper"/>
+  </entry>
   <entry>
     <title>Self-Managing Agent Teams Achieve Collective Intelligence</title>
     <link href="https://arxiv.org/abs/2612.34628"/>
@@ -21,7 +41,7 @@
     <id>0135044c592ea83b9f666db7726a8229</id>
     <published>2026-12-14T19:00:00.000Z</published>
     <updated>2026-12-14T19:00:00.000Z</updated>
-    <summary type="text">We introduce Unlimited SVG, a 3B Mixture-of-Experts (MoE) model with 0.5B active parameters that projects complex visual worlds into structured SVG representations. To achieve this, our approach deliv... \u00b7 Upvotes: 11 \u00b7 GitHub Stars: 6012 \u00b7 Authors: Fanfan Liu, Youyang Yin, Mingxin Huang</summary>
+    <summary type="text">We introduce Unlimited SVG, a 3B Mixture-of-Experts (MoE) model with 0.5B active parameters that projects complex visual worlds into structured SVG representations. To achieve this, our approach deliv... \u00b7 Upvotes: 10 \u00b7 GitHub Stars: 6070 \u00b7 Authors: Fanfan Liu, Youyang Yin, Mingxin Huang</summary>
     <category term="research"/>
     <category term="paper"/>
   </entry>
@@ -31,17 +51,17 @@
     <id>00f06011ca2dc953a32e9bcb6d0ed619</id>
     <published>2026-12-13T19:00:00.000Z</published>
     <updated>2026-12-13T19:00:00.000Z</updated>
-    <summary type="text">Can plain pretrained visual encoders master 360^circ panoramic geometry through latent prediction alone? On a sphere, 3D camera rotation neither occludes surfaces nor depends on scene depth: every vie... \u00b7 Upvotes: 287 \u00b7 GitHub Stars: 1280 \u00b7 Authors: Yao Zhang, Shijie Lian, Bin Yu</summary>
+    <summary type="text">Can plain pretrained visual encoders master 360^circ panoramic geometry through latent prediction alone? On a sphere, 3D camera rotation neither occludes surfaces nor depends on scene depth: every vie... \u00b7 Upvotes: 289 \u00b7 GitHub Stars: 1286 \u00b7 Authors: Yao Zhang, Shijie Lian, Bin Yu</summary>
     <category term="research"/>
     <category term="paper"/>
   </entry>
   <entry>
-    <title>Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI</title>
-    <link href="https://arxiv.org/abs/2612.21936"/>
-    <id>e3930ee00382174171aa96690939f495</id>
+    <title>AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks</title>
+    <link href="https://arxiv.org/abs/2612.23279"/>
+    <id>2a152a143109e2a1cada70dc1d6919ac</id>
     <published>2026-12-13T19:00:00.000Z</published>
     <updated>2026-12-13T19:00:00.000Z</updated>
-    <summary type="text">As Embodied AI advances in perception, prediction, and control, safety evaluation becomes increasingly critical before real-world deployment. Yet existing safety evaluations primarily emphasize machin... \u00b7 Upvotes: 263 \u00b7 Authors: Chaozhuo Li, Xin Yao, Yuhui Wang</summary>
+    <summary type="text">Speech deepfake detectors that look solved on their own benchmark break down on audio from new generators, languages and channels, which is exactly where they are needed. We present AASIST4, a speech ... \u00b7 Upvotes: 162 \u00b7 GitHub Stars: 10 \u00b7 Authors: Kirill Borodin, Maxim Maslov, Vasilii Kudryavtsev</summary>
     <category term="research"/>
     <category term="paper"/>
   </entry>
@@ -51,17 +71,7 @@
     <id>eacb455bc2bed6971019bca2ee96b3c5</id>
     <published>2026-12-10T19:00:00.000Z</published>
     <updated>2026-12-10T19:00:00.000Z</updated>
-    <summary type="text">While research on multi-agent systems has shown their potential to handle increasingly complex tasks, we aim to provide a research infrastructure for finding the scaling laws of agents, which we hypot... \u00b7 Upvotes: 42 \u00b7 GitHub Stars: 18159 \u00b7 Authors: CAMEL-AI. org, Guohao Li, Wendong Fan</summary>
-    <category term="research"/>
-    <category term="paper"/>
-  </entry>
-  <entry>
-    <title>CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery</title>
-    <link href="https://arxiv.org/abs/2612.18102"/>
-    <id>ff3469545e76ca0c80bd07b0babc702f</id>
-    <published>2026-12-10T19:00:00.000Z</published>
-    <updated>2026-12-10T19:00:00.000Z</updated>
-    <summary type="text">LLM agents are increasingly used to audit software repositories, yet benchmarking agentic vulnerability discovery is limited by its data sources: evaluations on known CVEs risk pre-training contaminat... \u00b7 Upvotes: 166 \u00b7 GitHub Stars: 82 \u00b7 Authors: Yiyang Chen, Longfei Chen, Junjie Li</summary>
+    <summary type="text">While research on multi-agent systems has shown their potential to handle increasingly complex tasks, we aim to provide a research infrastructure for finding the scaling laws of agents, which we hypot... \u00b7 Upvotes: 42 \u00b7 GitHub Stars: 18164 \u00b7 Authors: CAMEL-AI. org, Guohao Li, Wendong Fan</summary>
     <category term="research"/>
     <category term="paper"/>
   </entry>
@@ -71,7 +81,7 @@
     <id>65b0b89ab75dac2ad9e76368161babf1</id>
     <published>2026-12-08T19:00:00.000Z</published>
     <updated>2026-12-08T19:00:00.000Z</updated>
-    <summary type="text">Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform. Of these representations, only language has explicit sema... \u00b7 Upvotes: 97 \u00b7 GitHub Stars: 3872 \u00b7 Authors: Zekai Zhang, Yanran Zhang, Shengming Yin</summary>
+    <summary type="text">Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform. Of these representations, only language has explicit sema... \u00b7 Upvotes: 97 \u00b7 GitHub Stars: 3905 \u00b7 Authors: Zekai Zhang, Yanran Zhang, Shengming Yin</summary>
     <category term="research"/>
     <category term="paper"/>
   </entry>
@@ -81,7 +91,7 @@
     <id>d58f260f3e821801c3fb131183efb71a</id>
     <published>2026-12-02T19:00:00.000Z</published>
     <updated>2026-12-02T19:00:00.000Z</updated>
-    <summary type="text">We present Vidu S3, a family of models for character interaction, video editing, and code-driven gaming. Each uses a large mixture-of-experts backbone and outputs 1080p video in real time on consumer ... \u00b7 Upvotes: 181 \u00b7 GitHub Stars: 2552 \u00b7 Authors: Jintao Zhang, Kai Jiang, Jintao Chen</summary>
+    <summary type="text">We present Vidu S3, a family of models for character interaction, video editing, and code-driven gaming. Each uses a large mixture-of-experts backbone and outputs 1080p video in real time on consumer ... \u00b7 Upvotes: 180 \u00b7 GitHub Stars: 2577 \u00b7 Authors: Jintao Zhang, Kai Jiang, Jintao Chen</summary>
     <category term="research"/>
     <category term="paper"/>
   </entry>
@@ -91,7 +101,7 @@
     <id>1995917c3a03cdbb4e228aedf1abce78</id>
     <published>2026-12-01T19:00:00.000Z</published>
     <updated>2026-12-01T19:00:00.000Z</updated>
-    <summary type="text">PaddleOCR-VL-1.8 keeps the two-stage design and the 0.9B recognition model of the PaddleOCR-VL series and targets the errors that remain: layout mistakes on photographed and deformed pages, and long-t... \u00b7 Upvotes: 21 \u00b7 GitHub Stars: 94892 \u00b7 Authors: Cheng Cui, Zhichao Liu, Yubo Zhang</summary>
+    <summary type="text">PaddleOCR-VL-1.8 keeps the two-stage design and the 0.9B recognition model of the PaddleOCR-VL series and targets the errors that remain: layout mistakes on photographed and deformed pages, and long-t... \u00b7 Upvotes: 21 \u00b7 GitHub Stars: 94939 \u00b7 Authors: Cheng Cui, Zhichao Liu, Yubo Zhang</summary>
     <category term="research"/>
     <category term="paper"/>
   </entry>
@@ -101,17 +111,7 @@
     <id>0c14a73ff5971729b6318559025fd2bf</id>
     <published>2026-11-30T19:00:00.000Z</published>
     <updated>2026-11-30T19:00:00.000Z</updated>
-    <summary type="text">The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general methods. We show that this lesson has now come to agent harnesses. Mainstream harne... \u00b7 Upvotes: 120 \u00b7 GitHub Stars: 14387 \u00b7 Authors: Zezi Zeng, Yuke Zhao, Muzhao Tian</summary>
-    <category term="research"/>
-    <category term="paper"/>
-  </entry>
-  <entry>
-    <title>Motion Mamba 2.0: Autoregressive Diffusion Mamba for Long-Horizon Humanoid Control</title>
-    <link href="https://arxiv.org/abs/2611.29897"/>
-    <id>8b356a1bf7c4b5dcc40d2609d98129de</id>
-    <published>2026-11-22T19:00:00.000Z</published>
-    <updated>2026-11-22T19:00:00.000Z</updated>
-    <summary type="text">Long-horizon, real-time controllable motion generation is essential for interactive animation and humanoid robotics, where an agent must respond to changing instructions and spatial goals while moving... \u00b7 Upvotes: 236 \u00b7 GitHub Stars: 61 \u00b7 Authors: Yue Huang, Tianshan Zhang, Zeyu Zhang</summary>
+    <summary type="text">The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general methods. We show that this lesson has now come to agent harnesses. Mainstream harne... \u00b7 Upvotes: 120 \u00b7 GitHub Stars: 14484 \u00b7 Authors: Zezi Zeng, Yuke Zhao, Muzhao Tian</summary>
     <category term="research"/>
     <category term="paper"/>
   </entry>
@@ -121,7 +121,7 @@
     <id>4291a0897ead8ce81b3ba9b18c45912a</id>
     <published>2026-08-10T20:00:00.000Z</published>
     <updated>2026-08-10T20:00:00.000Z</updated>
-    <summary type="text">Fine-tuning trillion-parameter Mixture-of-Experts (MoE) models locally is essential for privacy-sensitive adaptation, but existing GPU-CPU offloading systems are bottlenecked by PCIe bandwidth and mem... \u00b7 Upvotes: 21 \u00b7 GitHub Stars: 19811 \u00b7 Authors: Peilin Li, Xingxing Hao, Hongtao Chen</summary>
+    <summary type="text">Fine-tuning trillion-parameter Mixture-of-Experts (MoE) models locally is essential for privacy-sensitive adaptation, but existing GPU-CPU offloading systems are bottlenecked by PCIe bandwidth and mem... \u00b7 Upvotes: 21 \u00b7 GitHub Stars: 19814 \u00b7 Authors: Peilin Li, Xingxing Hao, Hongtao Chen</summary>
     <category term="research"/>
     <category term="paper"/>
   </entry>
