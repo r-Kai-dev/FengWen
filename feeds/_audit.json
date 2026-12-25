@@ -967,22 +967,6 @@
       "page_url": "https://agents-last-exam.org/blogs",
       "org_key": "agentslastexam"
     },
-    "vals_news.xml": {
-      "output_file": "vals_news.xml",
-      "entry_count": 238,
-      "newest_date": "2026-12-11",
-      "oldest_date": "2024-04-11",
-      "age_days": 5,
-      "issues": [],
-      "status": "healthy",
-      "name": "Vals AI",
-      "strategy": "scrape",
-      "category": "Eval",
-      "page_key": "news",
-      "page_label": "Vals AI News",
-      "page_url": "https://www.vals.ai/news",
-      "org_key": "vals"
-    },
     "higgsfield_blog.xml": {
       "output_file": "higgsfield_blog.xml",
       "entry_count": 51,
@@ -2058,13 +2042,28 @@
       "issues": [
         "unchecked_official"
       ]
+    },
+    "Vals AI Research": {
+      "output_file": null,
+      "name": "Vals AI Research",
+      "xml_url": "https://www.vals.ai/blogs/rss.xml",
+      "html_url": "https://www.vals.ai/research",
+      "category": "Eval",
+      "status": "unchecked",
+      "entry_count": null,
+      "newest_date": null,
+      "oldest_date": null,
+      "age_days": null,
+      "issues": [
+        "unchecked_official"
+      ]
     }
   },
   "summary": {
     "total": 130,
-    "healthy": 51,
+    "healthy": 50,
     "warning": 19,
     "error": 0,
-    "unchecked": 60
+    "unchecked": 61
   }
 }

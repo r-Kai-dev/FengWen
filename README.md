@@ -61,11 +61,11 @@ Each created link is a Github raw xml file URL. You can import them directly in 
 |------------------|------|------|
 | [Artificial Analysis Articles](https://artificialanalysis.ai/articles) | [artificial_analysis_articles.xml](https://raw.githubusercontent.com/r-Kai-dev/FengWen/refs/heads/main/feeds/artificial_analysis_articles.xml) | Created |
 | [Agents' Last Exam Blog](https://agents-last-exam.org/blogs) | [agentslastexam_blogs.xml](https://raw.githubusercontent.com/r-Kai-dev/FengWen/refs/heads/main/feeds/agentslastexam_blogs.xml) | Created |
-| [Vals AI News](https://www.vals.ai/news) | [vals_news.xml](https://raw.githubusercontent.com/r-Kai-dev/FengWen/refs/heads/main/feeds/vals_news.xml) | Created |
 | [Scale Labs Blog](https://labs.scale.com/blog) | [scalelabs_blog.xml](https://raw.githubusercontent.com/r-Kai-dev/FengWen/refs/heads/main/feeds/scalelabs_blog.xml) | Created |
 | [Scale Labs Papers](https://labs.scale.com/papers) | [scalelabs_papers.xml](https://raw.githubusercontent.com/r-Kai-dev/FengWen/refs/heads/main/feeds/scalelabs_papers.xml) | Created |
 | [Arc Prize Blog](https://arcprize.org/blog) | [Arc Prize Blog Feed](https://arcprize.org/feed.xml) | Official |
 | [Arena AI Blog](https://arena.ai/blog/) | [Arena AI Blog Feed](https://arena.ai/blog/rss/) | Official |
+| [Vals AI Research](https://www.vals.ai/research) | [Vals AI Research Feed](https://www.vals.ai/blogs/rss.xml) | Official |
 
 
 ## Hourly

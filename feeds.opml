@@ -2,7 +2,7 @@
 <opml version="2.0" xmlns:fw="https://github.com/r-Kai-dev/FengWen">
   <head>
     <title>Feng Wen (风闻) — AI/Tech News Feeds</title>
-    <dateCreated>2026-12-16T21:26:51Z</dateCreated>
+    <dateCreated>2026-12-25T17:16:00Z</dateCreated>
     <ownerName>Feng Wen</ownerName>
   </head>
   <body>
@@ -47,11 +47,11 @@
     <outline text="Eval" title="Eval">
       <outline text="Artificial Analysis Articles" title="Artificial Analysis Articles" type="rss" xmlUrl="https://raw.githubusercontent.com/r-Kai-dev/FengWen/refs/heads/main/feeds/artificial_analysis_articles.xml" htmlUrl="https://artificialanalysis.ai/articles" fw:type="created"/>
       <outline text="Agents' Last Exam Blog" title="Agents' Last Exam Blog" type="rss" xmlUrl="https://raw.githubusercontent.com/r-Kai-dev/FengWen/refs/heads/main/feeds/agentslastexam_blogs.xml" htmlUrl="https://agents-last-exam.org/blogs" fw:type="created"/>
-      <outline text="Vals AI News" title="Vals AI News" type="rss" xmlUrl="https://raw.githubusercontent.com/r-Kai-dev/FengWen/refs/heads/main/feeds/vals_news.xml" htmlUrl="https://www.vals.ai/news" fw:type="created"/>
       <outline text="Scale Labs Blog" title="Scale Labs Blog" type="rss" xmlUrl="https://raw.githubusercontent.com/r-Kai-dev/FengWen/refs/heads/main/feeds/scalelabs_blog.xml" htmlUrl="https://labs.scale.com/blog" fw:type="created"/>
       <outline text="Scale Labs Papers" title="Scale Labs Papers" type="rss" xmlUrl="https://raw.githubusercontent.com/r-Kai-dev/FengWen/refs/heads/main/feeds/scalelabs_papers.xml" htmlUrl="https://labs.scale.com/papers" fw:type="created"/>
       <outline text="Arc Prize Blog" title="Arc Prize Blog" type="rss" xmlUrl="https://arcprize.org/feed.xml" htmlUrl="https://arcprize.org/blog" fw:type="official"/>
       <outline text="Arena AI Blog" title="Arena AI Blog" type="rss" xmlUrl="https://arena.ai/blog/rss/" htmlUrl="https://arena.ai/blog/" fw:type="official"/>
+      <outline text="Vals AI Research" title="Vals AI Research" type="rss" xmlUrl="https://www.vals.ai/blogs/rss.xml" htmlUrl="https://www.vals.ai/research" fw:type="official"/>
     </outline>
     <outline text="Hourly" title="Hourly">
       <outline text="AlphaSignal News" title="AlphaSignal News" type="rss" xmlUrl="https://raw.githubusercontent.com/r-Kai-dev/FengWen/refs/heads/main/feeds/alphasignal_news.xml" htmlUrl="https://alphasignal.ai/" fw:type="created"/>
