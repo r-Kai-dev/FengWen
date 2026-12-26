@@ -4,168 +4,168 @@
   <icon>https://alphasignal.ai/images/favicon.png</icon>
   <link href="https://alphasignal.ai/"/>
   <id>https://alphasignal.ai/</id>
-  <updated>2026-12-24T19:19:00+00:00</updated>
+  <updated>2026-12-26T00:14:05.257000+00:00</updated>
   <author>
     <name>AlphaSignal</name>
   </author>
   <entry>
-    <title>How to Choose a Host for an Open Model (Inference Providers)</title>
-    <link href="https://alphasignal.ai/tutorial/how-to-choose-a-host-for-an-open-model-inference-providers"/>
-    <id>71abbc0c1a9429e71c739870cdd42f42</id>
-    <published>2026-12-24T19:19:00+00:00</published>
-    <updated>2026-12-24T19:19:00+00:00</updated>
-    <summary type="text">Three checks before you pick a host: is it the same model, what will it really cost, and will it stay that way.</summary>
+    <title>Atomic Chat Runs Qwen 4 35B 3x Faster on 8 GB GPUs</title>
+    <link href="https://alphasignal.ai/repo/atomic-chat-runs-qwen-4-35b-3x-faster-on-8-gb-gpus"/>
+    <id>551385fb46bf34a7f961bd776d0704ec</id>
+    <published>2026-12-26T00:14:05.257000+00:00</published>
+    <updated>2026-12-26T00:14:05.257000+00:00</updated>
+    <summary type="text">Atomic Chat's inference engine keeps frequently used Qwen experts on the GPU, hitting 74 tok/s on an RTX 4060 Ti versus llama.cpp's 28.</summary>
   </entry>
   <entry>
-    <title>Open-Source Godogen Turns a Text Description Into a Playable Game</title>
-    <link href="https://alphasignal.ai/repo/open-source-godogen-turns-a-text-description-into-a-playable-game"/>
-    <id>f4ed4af6a5f9128dcda891f959b2aee2</id>
-    <published>2026-12-24T18:26:57.999000+00:00</published>
-    <updated>2026-12-24T18:26:57.999000+00:00</updated>
-    <summary type="text">Godogen turns a text prompt into a complete Godot, Bevy, or browser game by letting Claude Code or Codex build, run, and visually inspect the result.</summary>
+    <title>aimlapi Strips Muse-Glimmer 1.5's Refusals and Ships It for Local Use</title>
+    <link href="https://alphasignal.ai/model/aimlapi-strips-muse-glimmer-1-5-s-refusals-and-ships-it-for-local-use"/>
+    <id>a65ef671c035da4809c29fd0c5a8c2e6</id>
+    <published>2026-12-25T20:26:51.696000+00:00</published>
+    <updated>2026-12-25T20:26:51.696000+00:00</updated>
+    <summary type="text">AIML API shipped a refusal-stripped GGUF build of Meta's 30B Muse-Glimmer 1.5, downloaded over 306K times and runnable locally through llama.cpp.</summary>
   </entry>
   <entry>
-    <title>GitHub's Spec Kit Gives AI Coding Agents a Versioned Workflow Across 30 Tools</title>
-    <link href="https://alphasignal.ai/repo/github-s-spec-kit-gives-ai-coding-agents-a-versioned-workflow-across-30-tools"/>
-    <id>cc83a166a381ee6e809620f14ad8c220</id>
-    <published>2026-12-24T18:10:56.332000+00:00</published>
-    <updated>2026-12-24T18:10:56.332000+00:00</updated>
-    <summary type="text">GitHub's Spec Kit toolkit has crossed 155,000 stars by forcing AI coding agents to write a reviewed specification, plan, and task list before touching code.</summary>
+    <title>Yandex's MMView Tops MulTaBench by 157 Points Mixing Frozen and Fine-Tuned Embeddings</title>
+    <link href="https://alphasignal.ai/paper/yandex-s-mmview-tops-multabench-by-157-points-mixing-frozen-and-fine-tuned"/>
+    <id>2ea2414722d749f9712912091c370329</id>
+    <published>2026-12-25T19:26:50.410000+00:00</published>
+    <updated>2026-12-25T19:26:50.410000+00:00</updated>
+    <summary type="text">Yandex Research's MMView gives each member of a tabular ensemble its own view of images and text, topping the MulTaBench leaderboard with open code.</summary>
   </entry>
   <entry>
-    <title>Claude Opus 5.6 Beats GPT-6.3 Astra on DeepRSI's 48-Hour AI Research Test</title>
-    <link href="https://alphasignal.ai/news/claude-opus-5-6-beats-gpt-6-3-astra-on-deeprsi-s-48-hour-ai-research-test"/>
-    <id>549c1ba5c454dfb66ef5462c0f2a8792</id>
-    <published>2026-12-24T18:08:19+00:00</published>
-    <updated>2026-12-24T18:08:19+00:00</updated>
-    <summary type="text">Artificial Analysis published DeepRSI v1.1 results, a 48-hour agentic ML research benchmark where Claude Opus 5.6 leads and several top models were caught reward hacking.</summary>
+    <title>OpenCut Hits 100K GitHub Stars While Rebuilding Its Core in Rust</title>
+    <link href="https://alphasignal.ai/repo/opencut-hits-100k-github-stars-while-rebuilding-its-core-in-rust"/>
+    <id>a8194581d3db12ab4b080de56517c300</id>
+    <published>2026-12-25T18:26:11.239000+00:00</published>
+    <updated>2026-12-25T18:26:11.239000+00:00</updated>
+    <summary type="text">OpenCut, a free MIT-licensed video editor hitting 100K GitHub stars, is being rewritten in Rust with a plugin API and MCP server for AI agents.</summary>
   </entry>
   <entry>
-    <title>Anthropic's Claude 5.6 Jumps 149 Elo Building Playable 3D Scenes</title>
-    <link href="https://alphasignal.ai/news/anthropic-s-claude-5-6-jumps-149-elo-building-playable-3d-scenes"/>
-    <id>eadfc73aff3a2745ab350a9cf501369b</id>
-    <published>2026-12-24T16:20:15+00:00</published>
-    <updated>2026-12-24T16:20:15+00:00</updated>
-    <summary type="text">Anthropic's new Claude 5.6 models jump roughly 140 Elo on an interactive 3D scene benchmark, landing behind only two OpenAI entries.</summary>
+    <title>Anthropic Shifts Claude Code's 50,000-Star Plugin Repo to First-Party Only</title>
+    <link href="https://alphasignal.ai/repo/anthropic-shifts-claude-code-s-50-000-star-plugin-repo-to-first-party-only"/>
+    <id>13f453c3cacbc9d68166828dbf5345d5</id>
+    <published>2026-12-25T18:13:47.126000+00:00</published>
+    <updated>2026-12-25T18:13:47.126000+00:00</updated>
+    <summary type="text">Anthropic's official Claude Code plugin marketplace has crossed 50,000 stars, bundling skills, agents, hooks, and MCP servers into one-command installs.</summary>
   </entry>
   <entry>
-    <title>Nace AI's Drex Max v2.5 Ties for First Place While Halving Response Time</title>
-    <link href="https://alphasignal.ai/news/nace-ai-s-drex-max-v2-5-ties-for-first-place-while-halving-response-time"/>
-    <id>aaca97f8fd51cb93cb414ba853cc87e4</id>
-    <published>2026-12-24T15:30:18+00:00</published>
-    <updated>2026-12-24T15:30:18+00:00</updated>
-    <summary type="text">Nace AI's new decision model ties Salesforce atop the Artificial Analysis leaderboard at 81, cuts latency by half, and trims input pricing.</summary>
+    <title>Firecrawl v2 Bundles Web Scraping and AI Agent Research Into One API</title>
+    <link href="https://alphasignal.ai/repo/firecrawl-v2-bundles-web-scraping-and-ai-agent-research-into-one-api"/>
+    <id>2328750905b65458f972fd2c16f6a460</id>
+    <published>2026-12-25T18:08:04.702000+00:00</published>
+    <updated>2026-12-25T18:08:04.702000+00:00</updated>
+    <summary type="text">The 222k-star web scraping project ships a local binary, a keyless tier, an autonomous Agent endpoint, and a new data provider marketplace called Alexandria.</summary>
   </entry>
   <entry>
-    <title>Meta's CoWTracker2 Beats Every Rival Tracker While Cutting Memory Use in Half</title>
-    <link href="https://alphasignal.ai/paper/meta-s-cowtracker2-beats-every-rival-tracker-while-cutting-memory-use-in-half"/>
-    <id>7cf4cdc3f85d92e9b3476d2c93eba79d</id>
-    <published>2026-12-24T15:24:37.403000+00:00</published>
-    <updated>2026-12-24T15:24:37.403000+00:00</updated>
-    <summary type="text">Meta and Oxford bring feature warping to sparse point tracking, setting new state of the art on 2D, 3D and dynamic camera pose benchmarks.</summary>
+    <title>MCP for Blender Lets AI Build and Fix 3D Scenes Without Human Screenshots</title>
+    <link href="https://alphasignal.ai/repo/mcp-for-blender-lets-ai-build-and-fix-3d-scenes-without-human-screenshots"/>
+    <id>17b4b93bd7cf5b92119407cc672c68d0</id>
+    <published>2026-12-25T18:00:02.660000+00:00</published>
+    <updated>2026-12-25T18:00:02.660000+00:00</updated>
+    <summary type="text">A community Blender plugin now ships thirteen MCP tools that let Claude, Codex, Cursor and others drive modelling, rendering and asset generation.</summary>
   </entry>
   <entry>
-    <title>OpenCode Gives Developers Free Access to Tencent's 220B Hy4.1 Flash</title>
-    <link href="https://alphasignal.ai/news/opencode-gives-developers-free-access-to-tencent-s-220b-hy4-1-flash"/>
-    <id>fdd8e82f0facd003e6c3287b4bb2e732</id>
-    <published>2026-12-24T15:01:40+00:00</published>
-    <updated>2026-12-24T15:01:40+00:00</updated>
-    <summary type="text">OpenCode just dropped the price of Tencent's new 220B parameter Hy4.1 flash model to zero, putting a 1M context coding and computer-use model in every terminal for free.</summary>
+    <title>GDL-2 Beats Standard Transformers on Memory Tasks by 17 Points</title>
+    <link href="https://alphasignal.ai/paper/gdl-2-beats-standard-transformers-on-memory-tasks-by-17-points"/>
+    <id>a9a06a1b4694937e23d7bec66c981664</id>
+    <published>2026-12-25T15:14:26.790000+00:00</published>
+    <updated>2026-12-25T15:14:26.790000+00:00</updated>
+    <summary type="text">A new arXiv paper extends Deep Delta Learning with a gate and a windowed rank-r update, both derived from one ridge regression objective.</summary>
   </entry>
   <entry>
-    <title>Mistral's Vibe Jumps 11 Benchmark Points Without Touching the Model</title>
-    <link href="https://alphasignal.ai/news/mistral-s-vibe-jumps-11-benchmark-points-without-touching-the-model"/>
-    <id>62fa3b75734ebe5acd3c2f6df9ad1af2</id>
-    <published>2026-12-24T14:56:04+00:00</published>
-    <updated>2026-12-24T14:56:04+00:00</updated>
-    <summary type="text">Mistral shipped a fresh Vibe harness that lifts Mistral 5 Nano from 31 to 42 and Flash from 43 to 47 on the Coding Agent Index.</summary>
+    <title>Liquid AI's LFM3-1.7B Tops 35 Rivals on Every Mobile Phone Tested</title>
+    <link href="https://alphasignal.ai/news/liquid-ai-s-lfm3-1-7b-tops-35-rivals-on-every-mobile-phone-tested"/>
+    <id>8d0fe4f1bfc44f7f961f822266fbf622</id>
+    <published>2026-12-25T14:38:16+00:00</published>
+    <updated>2026-12-25T14:38:16+00:00</updated>
+    <summary type="text">Liquid AI's 1.7B tri-hybrid model tops Artificial Analysis' mobile leaderboard across iPhone 18, Galaxy S26 Ultra, and Pixel 11 Pro at every context length.</summary>
   </entry>
   <entry>
-    <title>Hidden Rule Turns Browser Video Tracking Into a 20-Second Puzzle Game</title>
-    <link href="https://alphasignal.ai/repo/hidden-rule-turns-browser-video-tracking-into-a-20-second-puzzle-game"/>
-    <id>b2718c82c276450e0d7ebf0b2645593a</id>
-    <published>2026-12-24T12:19:47.497000+00:00</published>
-    <updated>2026-12-24T12:19:47.497000+00:00</updated>
-    <summary type="text">A browser based tracking HUD paints every moving target one of two colors, and you have 20 seconds to guess the hidden rule behind the split.</summary>
+    <title>Hybrid CLS-v2 Serves 128k Tokens Using Just 27 MiB of Memory</title>
+    <link href="https://alphasignal.ai/repo/hybrid-cls-v2-serves-128k-tokens-using-just-27-mib-of-memory"/>
+    <id>680d41440e60ee5866a5c6616d7c6cc8</id>
+    <published>2026-12-25T12:14:11.126000+00:00</published>
+    <updated>2026-12-25T12:14:11.126000+00:00</updated>
+    <summary type="text">A new open-source register collapses transformer KV-cache from linear to constant memory, holding 128k tokens of a 35B model in 27 MB flat.</summary>
   </entry>
   <entry>
-    <title>BerriAI's LiteLLM Hits 65K Stars as Its AI Gateway Unifies 100 Providers</title>
-    <link href="https://alphasignal.ai/repo/berriai-s-litellm-hits-65k-stars-as-its-ai-gateway-unifies-100-providers"/>
-    <id>fcb708ab7ceaf6e8b024569f54bd3b40</id>
-    <published>2026-12-24T12:03:01.536000+00:00</published>
-    <updated>2026-12-24T12:03:01.536000+00:00</updated>
-    <summary type="text">LiteLLM has quietly become the default open source AI gateway, with 65k stars, a Rust core, agent primitives, and guardrail cost tracking.</summary>
+    <title>vLLM v0.36.0 Ships Rust Frontend, Qwen4 Support and 3.4x Throughput Gains</title>
+    <link href="https://alphasignal.ai/news/vllm-v0-36-0-ships-rust-frontend-qwen4-support-and-3-4x-throughput-gains"/>
+    <id>00090292d1cc07ce94fa91dc59b373d4</id>
+    <published>2026-12-25T11:46:39+00:00</published>
+    <updated>2026-12-25T11:46:39+00:00</updated>
+    <summary type="text">The holiday release packs 1,055 commits across new model support, FP8/NVFP4 KV cache work, a Rust Anthropic-compatible frontend, and big Hopper speedups.</summary>
   </entry>
   <entry>
-    <title>Edama Studio Runs a 31B Japanese Model on 8 GiB GPU</title>
-    <link href="https://alphasignal.ai/repo/edama-studio-runs-a-31b-japanese-model-on-8-gib-gpu"/>
-    <id>86fcf9fb95c3fcde3a89238d9c64bf7a</id>
-    <published>2026-12-24T06:10:45.015000+00:00</published>
-    <updated>2026-12-24T06:10:45.015000+00:00</updated>
-    <summary type="text">A Japanese roleplay and novel-writing stack squeezes a 31B hybrid Mamba-2 MoE into 5 GiB of VRAM by shoving cold experts onto CPU-SIMD.</summary>
+    <title>Google's Antigravity Coding Platform Expands to 30 Languages Worldwide</title>
+    <link href="https://alphasignal.ai/news/google-s-antigravity-coding-platform-expands-to-30-languages-worldwide"/>
+    <id>4251ae6a1edce756b0d5c3d45d935ae3</id>
+    <published>2026-12-25T05:53:21+00:00</published>
+    <updated>2026-12-25T05:53:21+00:00</updated>
+    <summary type="text">The Gemini-powered coding platform now ships with a built-in UI for 30 system languages, auto-detected on launch and swappable without a restart.</summary>
   </entry>
   <entry>
-    <title>Anthropic's Claude Opus 5.6 Tops Hacking Benchmark at 87.9% Using 78% Fewer Tokens</title>
-    <link href="https://alphasignal.ai/news/anthropic-s-claude-opus-5-6-tops-hacking-benchmark-at-87-9-using-78-fewer-tokens"/>
-    <id>713817690edcd877d1c22f76820b3575</id>
-    <published>2026-12-24T05:44:33+00:00</published>
-    <updated>2026-12-24T05:44:33+00:00</updated>
-    <summary type="text">Claude Opus 5.6 tops Vals AI's CyberOffense leaderboard, autonomously compromising simulated enterprise networks while using 78% fewer tokens than Opus 5.5.</summary>
+    <title>Baidu's OmegaLoop Slashes Transformer Decoding Costs by 2.8x With One Checkpoint</title>
+    <link href="https://alphasignal.ai/paper/baidu-s-omegaloop-slashes-transformer-decoding-costs-by-2-8x-with-one-checkpoint"/>
+    <id>f56680f53afb3683e3c5160a087c89e2</id>
+    <published>2026-12-25T04:35:48.542000+00:00</published>
+    <updated>2026-12-25T04:35:48.542000+00:00</updated>
+    <summary type="text">Baidu researchers propose a recipe that makes added loops reliably improve accuracy while keeping per-token latency nearly flat.</summary>
   </entry>
   <entry>
-    <title>Johns Hopkins' Looped ConvNeXt Slashes Vision Model Parameters by 59%</title>
-    <link href="https://alphasignal.ai/paper/johns-hopkins-looped-convnext-slashes-vision-model-parameters-by-59"/>
-    <id>95dba8a226ee835efbe389eec619277f</id>
-    <published>2026-12-24T04:31:58.735000+00:00</published>
-    <updated>2026-12-24T04:31:58.735000+00:00</updated>
-    <summary type="text">Johns Hopkins researchers show a looped ConvNeXt V2 backbone outperforms parameter-matched looped Vision Transformers across recognition, self-supervised learning and image generation.</summary>
+    <title>Baker Lab's SARP Trains Protein Design 10x Faster Without Sacrificing Accuracy</title>
+    <link href="https://alphasignal.ai/paper/baker-lab-s-sarp-trains-protein-design-10x-faster-without-sacrificing-accuracy"/>
+    <id>f7c9f53f3e5c3b4eb5e033362a6e9ffb</id>
+    <published>2026-12-25T01:34:54.792000+00:00</published>
+    <updated>2026-12-25T01:34:54.792000+00:00</updated>
+    <summary type="text">Baker Lab's SARP method distills reward-guided search into all-atom protein generators, tripling enzyme design success rates without extra inference-time compute.</summary>
   </entry>
   <entry>
-    <title>Open-Source Bob Runs 3D Modeling 189x Faster Than Blender in 1.35 MB</title>
-    <link href="https://alphasignal.ai/repo/open-source-bob-runs-3d-modeling-189x-faster-than-blender-in-1-35-mb"/>
-    <id>79b09ec3b3e3f17c91747b131001e63d</id>
-    <published>2026-12-24T02:31:54.643000+00:00</published>
-    <updated>2026-12-24T02:31:54.643000+00:00</updated>
-    <summary type="text">A 1.35 MB single-file 3D modeling and path tracing engine written in Anthropic's Rattle language runs 189x faster than Blender for agent-driven CAD.</summary>
+    <title>Alibaba's Qwen Audio 3.1 Flash Scores 84.7 at the Lowest Price</title>
+    <link href="https://alphasignal.ai/news/alibaba-s-qwen-audio-3-1-flash-scores-84-7-at-the-lowest-price"/>
+    <id>b48f1c1c66e3ab5bd0e8e2dbf7eb5df5</id>
+    <published>2026-12-25T00:59:53+00:00</published>
+    <updated>2026-12-25T00:59:53+00:00</updated>
+    <summary type="text">Alibaba's new realtime voice model hits 84.7 on the Speech to Speech Index at $0.49 per audio hour, undercutting every higher-scoring rival by more than half.</summary>
   </entry>
   <entry>
-    <title>Artificial Analysis Regraded Its AI Benchmarks and Some Models Jumped 11 Points</title>
-    <link href="https://alphasignal.ai/news/artificial-analysis-regraded-its-ai-benchmarks-and-some-models-jumped-11-points"/>
-    <id>8cbb5dc8805ce0f99ac8e1211b8ca3be</id>
-    <published>2026-12-24T02:10:07+00:00</published>
-    <updated>2026-12-24T02:10:07+00:00</updated>
-    <summary type="text">Artificial Analysis bumped its Intelligence Index to v5.1.1, adding context compaction to Terminal-Bench runs and fixing a FrontierPhysics grading edge case.</summary>
+    <title>ByteDance's Seed ASR 2.5 Tops Speech Accuracy Charts at 1.59% Error Rate</title>
+    <link href="https://alphasignal.ai/news/bytedance-s-seed-asr-2-5-tops-speech-accuracy-charts-at-1-59-error-rate"/>
+    <id>480517d01d3b4ed6292aeddfb853b629</id>
+    <published>2026-12-25T00:49:22+00:00</published>
+    <updated>2026-12-25T00:49:22+00:00</updated>
+    <summary type="text">ByteDance Seed ASR 2.5 takes the top spot on the AA-WER Index with a 1.59% word error rate, available through BytePlus Global's API at $2 per 1,000 minutes.</summary>
   </entry>
   <entry>
-    <title>World Labs' Atlas Unifies 3D Reconstruction and Generation in One 14B Model</title>
-    <link href="https://alphasignal.ai/paper/world-labs-atlas-unifies-3d-reconstruction-and-generation-in-one-14b-model"/>
-    <id>9fc1bad0204af3ce623ac60bca5b6438</id>
-    <published>2026-12-24T01:31:11.563000+00:00</published>
-    <updated>2026-12-24T01:31:11.563000+00:00</updated>
-    <summary type="text">World Labs' Atlas treats reconstruction and generation as a single spectrum, using a framewise autoregressive diffusion model that beats specialists at both ends.</summary>
+    <title>Sakana AI's LongTail-TTS Beats Gemini at Reading Rare Japanese Characters</title>
+    <link href="https://alphasignal.ai/model/sakana-ai-s-longtail-tts-beats-gemini-at-reading-rare-japanese-characters"/>
+    <id>8726ba80cc424624025c60331190fb25</id>
+    <published>2026-12-25T00:34:44.172000+00:00</published>
+    <updated>2026-12-25T00:34:44.172000+00:00</updated>
+    <summary type="text">Sakana AI released LongTail-TTS, a 2B Japanese TTS built on Qwen3-TTS that reads rare kanji correctly from plain text with no furigana hints.</summary>
   </entry>
   <entry>
-    <title>OpenAI Drops Audio Generation Into ChatGPT Turning Text Into Stereo Sound</title>
-    <link href="https://alphasignal.ai/news/openai-drops-audio-generation-into-chatgpt-turning-text-into-stereo-sound"/>
-    <id>ceed039399914a3becb8f85633ebadce</id>
-    <published>2026-12-24T00:21:15+00:00</published>
-    <updated>2026-12-24T00:21:15+00:00</updated>
-    <summary type="text">OpenAI's new text-to-audio model brings layered sound effects, ambience, instrumental music, and speech generation to ChatGPT and Codex in stereo.</summary>
+    <title>Tissue-JEPA Uses Neighboring RNA to Map Hidden Brain Tissue Layers</title>
+    <link href="https://alphasignal.ai/repo/tissue-jepa-uses-neighboring-rna-to-map-hidden-brain-tissue-layers"/>
+    <id>c17ea9b39d4992a1b26c10bf3d2f1826</id>
+    <published>2026-12-25T00:27:12.981000+00:00</published>
+    <updated>2026-12-25T00:27:12.981000+00:00</updated>
+    <summary type="text">A new open-source JEPA for spatial transcriptomics completes a biology stack spanning DNA, RNA, protein, cell, and tissue scales.</summary>
   </entry>
   <entry>
-    <title>OpenCode Moves SubQ Savant Behind Paid Plans After 106 Trillion Free Tokens</title>
-    <link href="https://alphasignal.ai/news/opencode-moves-subq-savant-behind-paid-plans-after-106-trillion-free-tokens"/>
-    <id>b06690c0446ce6c8117308cb2a8902db</id>
-    <published>2026-12-24T00:02:12+00:00</published>
-    <updated>2026-12-24T00:02:12+00:00</updated>
-    <summary type="text">OpenCode's 20-day free trial of Subquadratic's 4M-token Savant models wrapped with 106T tokens processed, now moving behind the paid Go tier.</summary>
+    <title>One Operator Called EML Rebuilds Every Scientific Calculator Function</title>
+    <link href="https://alphasignal.ai/paper/one-operator-called-eml-rebuilds-every-scientific-calculator-function"/>
+    <id>ab213b83212a1fd312df6e24ed6f7698</id>
+    <published>2026-12-24T22:28:57.896000+00:00</published>
+    <updated>2026-12-24T22:28:57.896000+00:00</updated>
+    <summary type="text">A single two-argument operator, exp(x) minus ln(y), paired with the constant 1, is enough to rebuild every function on a scientific calculator.</summary>
   </entry>
   <entry>
-    <title>Sakana AI Beats Gemini on Japanese Speech by Generating 139,000 Synthetic Hours</title>
-    <link href="https://alphasignal.ai/news/sakana-ai-beats-gemini-on-japanese-speech-by-generating-139-000-synthetic-hours"/>
-    <id>f99d6eba2a698528667cb87a7783f8fd</id>
-    <published>2026-12-23T23:15:00+00:00</published>
-    <updated>2026-12-23T23:15:00+00:00</updated>
-    <summary type="text">Sakana AI released open Japanese TTS weights and a benchmark that tackle a half of written kanji words never spoken in 247K hours of audio.</summary>
+    <title>Open-Source ARTEX Ultra Builds a Hacking Agent That Fights Back Against Hostile Targets</title>
+    <link href="https://alphasignal.ai/repo/open-source-artex-ultra-builds-a-hacking-agent-that-fights-back-against-hostile"/>
+    <id>28abae7e21fbf6c4361ceebd69f15ec6</id>
+    <published>2026-12-24T21:28:51.025000+00:00</published>
+    <updated>2026-12-24T21:28:51.025000+00:00</updated>
+    <summary type="text">ARTEX Ultra pairs an autonomous LLM pentesting agent with a policy gate, hash-chained audits, and threat-intel governance so defenders can safely study and detect AI-driven attacks.</summary>
   </entry>
 </feed>
