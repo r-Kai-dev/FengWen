@@ -4,10 +4,20 @@
   <icon>https://news.aibase.com/favicon.ico</icon>
   <link href="https://news.aibase.com/zh/daily"/>
   <id>https://news.aibase.com/zh/daily</id>
-  <updated>2026-12-24T00:00:00+00:00</updated>
+  <updated>2026-12-25T00:00:00+00:00</updated>
   <author>
     <name>AIBase</name>
   </author>
+  <entry>
+    <title>AI日报：智谱开源GLM-5.4；蚂蚁灵光上线“AI许愿”；OpenAI 要建 AI 转型学院</title>
+    <link href="https://news.aibase.com/zh/daily/33121"/>
+    <id>200617cd51bc3553c68e9a6cbe2a3923</id>
+    <published>2026-12-25T00:00:00+00:00</published>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <summary type="text">1、智谱开源GLM-5.4，拥有7540亿参数智谱开放GLM-5.4完整权重，降低前沿模型获取门槛，循环架构与稀疏注意力设计具备对标更大参数模型的潜力，但过度思考与Token消耗偏高仍需社区协同优化。共享权重以较小参数扩展有效深度，有望提升推理能效，但循环计算会放大延迟与收敛风险，测试版表现是验证关键。</summary>
+    <category term="AI Daily"/>
+    <category term="人工智能"/>
+  </entry>
   <entry>
     <title>AI日报：Seedance2.6上线即梦；腾讯混元开源 Hy4.1flash；ChatGPT 与 Codex 上线原生声音生成功能</title>
     <link href="https://news.aibase.com/zh/daily/33097"/>
@@ -195,16 +205,6 @@
     <published>2026-11-27T00:00:00+00:00</published>
     <updated>2026-11-27T00:00:00+00:00</updated>
     <summary type="text">1、豆包独家接入剪映，用“对话式交互”重塑视频创作工作流文章切中人工智能生成与专业剪辑工具割裂的行业痛点，豆包独家接入剪映官方插件，以自然语言指令驱动剪辑时间轴，并通过对话微调与多轨草稿保留创作者精细控制权，具有实际提效与范式重构价值。DeepSeek灰度测试“消耗额度”，把账单摊在你面前DeepSeek将免费对话的隐性算力成本显性化，按缓存命中、未命中与输出三档计价展示，并同步提示上下文占用，兼顾用户知情与资源预期管理，是AI服务透明度的一次务实尝试。</summary>
-    <category term="AI Daily"/>
-    <category term="人工智能"/>
-  </entry>
-  <entry>
-    <title>AI日报：蚂蚁百灵开源Ling-3.2-air；上海AI Lab开源Sage-Interaction；知乎 CEO 周源回应间接投资 DeepSeek</title>
-    <link href="https://news.aibase.com/zh/daily/32552"/>
-    <id>b780a3d51dc318ebe1528656732e3acb</id>
-    <published>2026-11-26T00:00:00+00:00</published>
-    <updated>2026-11-26T00:00:00+00:00</updated>
-    <summary type="text">1、蚂蚁百灵开源Ling-3.2-air，用55亿激活参数击穿复杂工作流落地瓶颈蚂蚁百灵开源的Ling-3.2-air以1240亿总参数、55亿激活的MoE架构，在代码仓库与自动化工作流基准上实现跨越式提升，兼顾性能与成本，直击多模态Agent落地痛点，是当前开源社区中极具性价比的工程化模型。谷歌开源评估框架与数据集值得肯定，但用户需警惕AI的认同可能只是自我回声。</summary>
     <category term="AI Daily"/>
     <category term="人工智能"/>
   </entry>
