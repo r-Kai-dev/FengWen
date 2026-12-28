@@ -4,168 +4,168 @@
   <icon>https://alphasignal.ai/images/favicon.png</icon>
   <link href="https://alphasignal.ai/"/>
   <id>https://alphasignal.ai/</id>
-  <updated>2026-12-26T23:13:02.090000+00:00</updated>
+  <updated>2026-12-27T21:56:34+00:00</updated>
   <author>
     <name>AlphaSignal</name>
   </author>
   <entry>
-    <title>ISTA DASLab Shrinks NemoChonk Nano 95B to 26 GB While Keeping 99.8% Accuracy</title>
-    <link href="https://alphasignal.ai/model/ista-daslab-shrinks-nemochonk-nano-95b-to-26-gb-while-keeping-99-8-accuracy"/>
-    <id>b615307f708e8159ada5aca3e393797a</id>
-    <published>2026-12-26T23:13:02.090000+00:00</published>
-    <updated>2026-12-26T23:13:02.090000+00:00</updated>
-    <summary type="text">ISTA DASLab shipped five non-uniform GGUF builds of Mistral's 95B MoE that recover up to 99.9% of base accuracy while fitting a single 48GB GPU.</summary>
+    <title>Perplexity Drops Fees for DeepSeek V4.1 Flash and Ergo Coding Agents</title>
+    <link href="https://alphasignal.ai/news/perplexity-drops-fees-for-deepseek-v4-1-flash-and-ergo-coding-agents"/>
+    <id>58be9581bcafc55ba84e3b8a3d477aa1</id>
+    <published>2026-12-27T21:56:34+00:00</published>
+    <updated>2026-12-27T21:56:34+00:00</updated>
+    <summary type="text">Perplexity drops token charges on two open-weight models inside its coding tools, letting Pro and Enterprise users run agents at zero cost through January.</summary>
   </entry>
   <entry>
-    <title>Google Cloud's Knowledge Compiler Gives Coding Agents Persistent Memory Across Sessions</title>
-    <link href="https://alphasignal.ai/repo/google-cloud-s-knowledge-compiler-gives-coding-agents-persistent-memory-across"/>
-    <id>91f0ccf94b2fcee96622f8bab976e772</id>
-    <published>2026-12-26T21:12:49.046000+00:00</published>
-    <updated>2026-12-26T21:12:49.046000+00:00</updated>
-    <summary type="text">Google Cloud's Knowledge Compiler turns slide decks, PDFs, and agent chats into a local-first OKF v0.3 knowledge graph with a 3D WebGL workbench.</summary>
+    <title>OpenAI Ships an SDK Putting Live API Voice on $30 ESP32 Chips</title>
+    <link href="https://alphasignal.ai/repo/openai-ships-an-sdk-putting-live-api-voice-on-30-esp32-chips"/>
+    <id>73693fc4ae16a1da15af449b627cfb3a</id>
+    <published>2026-12-27T21:01:01.940000+00:00</published>
+    <updated>2026-12-27T21:01:01.940000+00:00</updated>
+    <summary type="text">OpenAI quietly published an experimental Live API SDK for ESP32-S3 boards, bringing low-latency voice assistants to sub-$50 microcontrollers.</summary>
   </entry>
   <entry>
-    <title>Flatee Turns Any 3D Mesh Into Cut-Ready Fabric Patterns Instantly</title>
-    <link href="https://alphasignal.ai/repo/flatee-turns-any-3d-mesh-into-cut-ready-fabric-patterns-instantly"/>
-    <id>10249f9c868f59afba6e6f236a5bc2ed</id>
-    <published>2026-12-26T18:12:23.250000+00:00</published>
-    <updated>2026-12-26T18:12:23.250000+00:00</updated>
-    <summary type="text">Flatee unwraps 3D meshes into sewable 3- and 4-sided garment patterns, with an LSCM algorithm, a Claude agent skill, and a browser viewer.</summary>
+    <title>Brown University's LeJEPA-WM Beats Trading AI Using a Quarter of the Compute</title>
+    <link href="https://alphasignal.ai/paper/brown-university-s-lejepa-wm-beats-trading-ai-using-a-quarter-of-the-compute"/>
+    <id>cae8574f8ce59017975e70c8fa65bec3</id>
+    <published>2026-12-27T20:01:01.787000+00:00</published>
+    <updated>2026-12-27T20:01:01.787000+00:00</updated>
+    <summary type="text">A new study argues that in noisy financial markets, predicting market representations before training a trading policy beats direct supervision at a fraction of the compute.</summary>
   </entry>
   <entry>
-    <title>Fermion Research Squeezes a 26B Reasoner Into 4.80 GB With Neutrino-2</title>
-    <link href="https://alphasignal.ai/model/fermion-research-squeezes-a-26b-reasoner-into-4-80-gb-with-neutrino-2"/>
-    <id>155c4bb0c25717320fb3bffcb0b7d8cf</id>
-    <published>2026-12-26T18:00:58.785000+00:00</published>
-    <updated>2026-12-26T18:00:58.785000+00:00</updated>
-    <summary type="text">Fermion Research squeezed a 26.4B looped reasoning model down to 4.8 GB with 98.8% accuracy retention, hitting 102 tok/s on a fanless MacBook Air.</summary>
+    <title>Higgsfield Brings Anime, 3D and Roblox Generation Directly Into Claude</title>
+    <link href="https://alphasignal.ai/news/higgsfield-brings-anime-3d-and-roblox-generation-directly-into-claude"/>
+    <id>8a4003d229686a211b37cdc7a5b1ff8c</id>
+    <published>2026-12-27T18:02:36+00:00</published>
+    <updated>2026-12-27T18:02:36+00:00</updated>
+    <summary type="text">Higgsfield's MCP 3.0 plugs anime, 3D, Roblox, and sound effects directly into Claude chat, turning a prompt into a rendered asset without leaving the conversation.</summary>
   </entry>
   <entry>
-    <title>Google's Antigravity Apps Turns One Prompt Into a Live Web App</title>
-    <link href="https://alphasignal.ai/news/google-s-antigravity-apps-turns-one-prompt-into-a-live-web-app"/>
-    <id>a21bcf8631119caed1381fdd57a4f1f4</id>
-    <published>2026-12-26T17:11:55+00:00</published>
-    <updated>2026-12-26T17:11:55+00:00</updated>
-    <summary type="text">Google Antigravity now ships full-stack web apps straight to a live .cloud.run URL with Cloud Run hosting, Firestore, and Google Sign-In wired up automatically.</summary>
+    <title>Datawhale's Happy-LLM Teaches AI Training from Scratch and Hits 34K Stars</title>
+    <link href="https://alphasignal.ai/repo/datawhale-s-happy-llm-teaches-ai-training-from-scratch-and-hits-34k-stars"/>
+    <id>d05f5fd3d211c1cf6e0ca48f7e7b6f74</id>
+    <published>2026-12-27T18:00:44.411000+00:00</published>
+    <updated>2026-12-27T18:00:44.411000+00:00</updated>
+    <summary type="text">Datawhale's open-source course for building an LLM from scratch has crossed 34.5k GitHub stars and added a new Agentic RL chapter.</summary>
   </entry>
   <entry>
-    <title>Open Skydive Lets Developers Control Their Mac Using Any AI Model</title>
-    <link href="https://alphasignal.ai/repo/open-skydive-lets-developers-control-their-mac-using-any-ai-model"/>
-    <id>792048dc112e668be4629f943707d3d8</id>
-    <published>2026-12-26T17:00:57.430000+00:00</published>
-    <updated>2026-12-26T17:00:57.430000+00:00</updated>
-    <summary type="text">A new MIT-licensed macOS agent watches your screen, listens to voice commands, and drives your mouse using your existing ChatGPT or Claude plan.</summary>
+    <title>Deslopper Cuts AI-Writing Scores in Half Without Changing Your Meaning</title>
+    <link href="https://alphasignal.ai/paper/deslopper-cuts-ai-writing-scores-in-half-without-changing-your-meaning"/>
+    <id>e39845ecd61f6b26cc8a13879acfae24</id>
+    <published>2026-12-27T17:00:43.446000+00:00</published>
+    <updated>2026-12-27T17:00:43.446000+00:00</updated>
+    <summary type="text">A new framework measures AI slop against a domain reference corpus instead of a black-box score, then rewrites passages pass by pass.</summary>
   </entry>
   <entry>
-    <title>Balanced GPU Splits Make Qwen3 Async Training 1.92x Faster</title>
-    <link href="https://alphasignal.ai/paper/balanced-gpu-splits-make-qwen3-async-training-1-92x-faster"/>
-    <id>2ad355a3f418ac146151ea4ed0321f79</id>
-    <published>2026-12-26T15:34:34.237000+00:00</published>
-    <updated>2026-12-26T15:34:34.237000+00:00</updated>
-    <summary type="text">A 59-run study on asynchronous RL post-training shows how splitting GPU nodes between trainers and rollout workers matters more than the usual staleness cap.</summary>
+    <title>Studio Yebisu's Edama-Petit Drops to Zero Refusals for Japanese Roleplay</title>
+    <link href="https://alphasignal.ai/model/studio-yebisu-s-edama-petit-drops-to-zero-refusals-for-japanese-roleplay"/>
+    <id>86a510849f8aea8e3a3aa925678b585b</id>
+    <published>2026-12-27T15:26:14.377000+00:00</published>
+    <updated>2026-12-27T15:26:14.377000+00:00</updated>
+    <summary type="text">Studio Yebisu's edama-petit 31B Japanese roleplay and novel models get a stronger abliteration pass, cutting OR-Bench refusals from 34 to zero.</summary>
   </entry>
   <entry>
-    <title>MiniMax H3 Gains Two Swappable Animation Styles for Local Video Pipelines</title>
-    <link href="https://alphasignal.ai/model/minimax-h3-gains-two-swappable-animation-styles-for-local-video-pipelines"/>
-    <id>a1faff3ca11e8139203b4e89cbcb9c17</id>
-    <published>2026-12-26T12:34:11.876000+00:00</published>
-    <updated>2026-12-26T12:34:11.876000+00:00</updated>
-    <summary type="text">A community creator released two attention only motion LoRAs that bolt classic 2D animation and AnimateDiff morph dynamics onto MiniMax H3 video generation.</summary>
+    <title>Why 2027 can be the breakout year for local AI</title>
+    <link href="https://alphasignal.ai/deep_dive/why-2027-can-be-the-breakout-year-for-local-ai"/>
+    <id>e8e29ec9ed33de62887aabc2048ebb44</id>
+    <published>2026-12-27T14:48:08.525000+00:00</published>
+    <updated>2026-12-27T14:48:08.525000+00:00</updated>
+    <summary type="text">Inkling 2 Mini, an open model with just 26.4 billion parameters, edges past GPT-5 on Epoch's Capabilities Index, a sign that laptop-sized AI has caught up with last year's frontier</summary>
   </entry>
   <entry>
-    <title>Tsinghua's A²-JEPA Triples Robot Planning Success by Adding Noise to Expert Data</title>
-    <link href="https://alphasignal.ai/paper/tsinghua-s-a2-jepa-triples-robot-planning-success-by-adding-noise-to-expert-data"/>
-    <id>7babced11aa8448c9af5b2e17c679eb9</id>
-    <published>2026-12-26T12:13:49.964000+00:00</published>
-    <updated>2026-12-26T12:13:49.964000+00:00</updated>
-    <summary type="text">A²-JEPA shows that perturbing expert demonstrations during data collection lifts shifted-goal planning success on Meta-World from 23.9% to 71.9%.</summary>
+    <title>OpenHack 2.1 Ships Sandboxed AI Pentesting With Signed macOS Builds</title>
+    <link href="https://alphasignal.ai/repo/openhack-2-1-ships-sandboxed-ai-pentesting-with-signed-macos-builds"/>
+    <id>07aa5d68cf40cd65c6abc0d15a7dd187</id>
+    <published>2026-12-27T12:26:09.272000+00:00</published>
+    <updated>2026-12-27T12:26:09.272000+00:00</updated>
+    <summary type="text">OpenHack v2.1.0 ships a local AI security scanner that reviews source code and pentests running web apps inside a Docker sandbox.</summary>
   </entry>
   <entry>
-    <title>Tsinghua's Multi-Agent CAD Turns Text Briefs Into Editable 3D Parts for 13x Less</title>
-    <link href="https://alphasignal.ai/repo/tsinghua-s-multi-agent-cad-turns-text-briefs-into-editable-3d-parts-for-13x-less"/>
-    <id>20803a2b1c09018b6469d5bf541be4b0</id>
-    <published>2026-12-26T06:12:50.032000+00:00</published>
-    <updated>2026-12-26T06:12:50.032000+00:00</updated>
-    <summary type="text">A Tsinghua lab open sourced MAC, a decoupled multi-agent text-to-CAD pipeline that generates editable parts and assemblies at roughly $0.15 each.</summary>
+    <title>Gemma 4 Study Finds the Last AI Agent's Persona Drives Creative Output</title>
+    <link href="https://alphasignal.ai/paper/gemma-4-study-finds-the-last-ai-agent-s-persona-drives-creative-output"/>
+    <id>1a1535d5b8f40e6b91c501d3fa7c6dae</id>
+    <published>2026-12-27T12:01:56.794000+00:00</published>
+    <updated>2026-12-27T12:01:56.794000+00:00</updated>
+    <summary type="text">A persona search across 1,024 Big Five pairings finds that the agent giving the final answer is what actually drives creativity scores.</summary>
   </entry>
   <entry>
-    <title>Open-Source Kazusa Drops a Persistent World Where AI Characters Live and Remember</title>
-    <link href="https://alphasignal.ai/repo/open-source-kazusa-drops-a-persistent-world-where-ai-characters-live-and"/>
-    <id>9eabe572ee416c5af0ceaf03153dff70</id>
-    <published>2026-12-26T06:10:22.235000+00:00</published>
-    <updated>2026-12-26T06:10:22.235000+00:00</updated>
-    <summary type="text">Kazusa is an open source sandbox that keeps dozens of AI characters living, chatting, and traveling in one simulated world around the clock.</summary>
+    <title>Telegram's TinyASR Beats Apple and Google at On-Device Speech in 75 Languages</title>
+    <link href="https://alphasignal.ai/model/telegram-s-tinyasr-beats-apple-and-google-at-on-device-speech-in-75-languages"/>
+    <id>0635f35e3fe7952766e4406e62eef00d</id>
+    <published>2026-12-27T09:37:40.665000+00:00</published>
+    <updated>2026-12-27T09:37:40.665000+00:00</updated>
+    <summary type="text">Telegram open-sourced a 30-38MB speech recognition model covering 75 languages that runs 39x realtime on phones and beats Whisper on most non-English benchmarks.</summary>
   </entry>
   <entry>
-    <title>gakonst's Open-Source Nanocode Unifies Claude, Codex, and Antigravity Agents</title>
-    <link href="https://alphasignal.ai/repo/gakonst-s-open-source-nanocode-unifies-claude-codex-and-antigravity-agents"/>
-    <id>1abb4324d0e3763f7ddfe68c62cedcf7</id>
-    <published>2026-12-26T06:08:56.893000+00:00</published>
-    <updated>2026-12-26T06:08:56.893000+00:00</updated>
-    <summary type="text">Nanocode is a Rust SDK from gakonst that wraps Codex, Claude, and Antigravity into one durable runtime for embedded coding agents.</summary>
+    <title>OrcaRouter Lets Developers Deploy 3,497 Private AI Models in Two Clicks</title>
+    <link href="https://alphasignal.ai/news/orcarouter-lets-developers-deploy-3-497-private-ai-models-in-two-clicks"/>
+    <id>a7786092c8389cc77b44e857e9eabe86</id>
+    <published>2026-12-27T09:25:02+00:00</published>
+    <updated>2026-12-27T09:25:02+00:00</updated>
+    <summary type="text">OrcaRouter now lets you deploy any of 3,497 open-weight models onto a dedicated GPU, with OpenAI-compatible endpoints billed by the minute.</summary>
   </entry>
   <entry>
-    <title>NVIDIA's NOCA Lets AI Agents Run Real Desktops Hitting 90.8% on OSWorld</title>
-    <link href="https://alphasignal.ai/paper/nvidia-s-noca-lets-ai-agents-run-real-desktops-hitting-90-8-on-osworld"/>
-    <id>06cfa50d90ce33878a10c53c39342c56</id>
-    <published>2026-12-26T04:33:28.356000+00:00</published>
-    <updated>2026-12-26T04:33:28.356000+00:00</updated>
-    <summary type="text">NVIDIA open-sourced a computer-use agent framework that puts authority, approvals, and completion checks in deterministic code outside the model.</summary>
+    <title>Agent-Reach Gives AI Agents Read Access to 14 Web Platforms at Once</title>
+    <link href="https://alphasignal.ai/repo/agent-reach-gives-ai-agents-read-access-to-14-web-platforms-at-once"/>
+    <id>81fc5a81b515e41f4560bbf4161b5035</id>
+    <published>2026-12-27T06:37:12.243000+00:00</published>
+    <updated>2026-12-27T06:37:12.243000+00:00</updated>
+    <summary type="text">Agent-Reach is a 123k-star open-source CLI that gives AI agents read-only access to 14 platforms with no API keys or fees.</summary>
   </entry>
   <entry>
-    <title>Isichan Ships Muse-Glimmer Unlock, a 28B Vision Model Running 4.4x Faster Locally</title>
-    <link href="https://alphasignal.ai/model/isichan-ships-muse-glimmer-unlock-a-28b-vision-model-running-4-4x-faster-locally"/>
-    <id>20a8d6638c9b05825789718ad32e47c7</id>
-    <published>2026-12-26T03:33:19.185000+00:00</published>
-    <updated>2026-12-26T03:33:19.185000+00:00</updated>
-    <summary type="text">A fine-tuned, uncensored variant of Muse-Glimmer 1.5 30B ships as GGUF files with DFlash 2 speculative decoding and a 10-axis benchmark against nine rival jailbreaks.</summary>
+    <title>Princeton's Infinigen Generates Unlimited Robot Training Data From Procedural Worlds</title>
+    <link href="https://alphasignal.ai/repo/princeton-s-infinigen-generates-unlimited-robot-training-data-from-procedural"/>
+    <id>e119690c285af4adb3a8830396efc422</id>
+    <published>2026-12-27T06:19:44.957000+00:00</published>
+    <updated>2026-12-27T06:19:44.957000+00:00</updated>
+    <summary type="text">Princeton's open-source engine builds endless 3D worlds from math alone, giving vision and robotics teams unlimited labeled training data.</summary>
   </entry>
   <entry>
-    <title>Skyfall Runs a Private AI Computer Agent Entirely on Your Mac</title>
-    <link href="https://alphasignal.ai/repo/skyfall-runs-a-private-ai-computer-agent-entirely-on-your-mac"/>
-    <id>43329530230099c91bb730f682167be8</id>
-    <published>2026-12-26T02:33:03.150000+00:00</published>
-    <updated>2026-12-26T02:33:03.150000+00:00</updated>
-    <summary type="text">Skyfall is an open source menu bar agent that reads your Mac screen, plans with a local Gemma model, and clicks only when you approve.</summary>
+    <title>A $6 ESP32-C6 Secretly Decodes Starlink Satellites Through a Window</title>
+    <link href="https://alphasignal.ai/repo/a-6-esp32-c6-secretly-decodes-starlink-satellites-through-a-window"/>
+    <id>5f41cecc8985193583d91888aec3606a</id>
+    <published>2026-12-27T06:13:25.943000+00:00</published>
+    <updated>2026-12-27T06:13:25.943000+00:00</updated>
+    <summary type="text">A $6 ESP32-C6 chip and a sticker antenna can decode Starlink Direct-to-Cell broadcasts, LTE, 5G NR, and satellite radio from a window.</summary>
   </entry>
   <entry>
-    <title>Singapore Researchers Prove Waiting for a Better AI Model Beats Starting Now</title>
-    <link href="https://alphasignal.ai/paper/singapore-researchers-prove-waiting-for-a-better-ai-model-beats-starting-now"/>
-    <id>e5f9c8fb795f001c029893b4e3e68998</id>
-    <published>2026-12-26T01:33:02.612000+00:00</published>
-    <updated>2026-12-26T01:33:02.612000+00:00</updated>
-    <summary type="text">A new paper turns the 'just wait for better AI' meme into a theorem, and finds the right wake-up signal is project size, not a date.</summary>
+    <title>MBZUAI Writes a 20,000-Weight Transformer That Solves Mazes Gradient Descent Cannot</title>
+    <link href="https://alphasignal.ai/paper/mbzuai-writes-a-20-000-weight-transformer-that-solves-mazes-gradient-descent"/>
+    <id>720ee50a2a9c041413886e967d746a65</id>
+    <published>2026-12-27T04:19:27.064000+00:00</published>
+    <updated>2026-12-27T04:19:27.064000+00:00</updated>
+    <summary type="text">MBZUAI researchers show an LLM can directly write transformer weights that solve algorithmic tasks a looped transformer trained by gradient descent cannot.</summary>
   </entry>
   <entry>
-    <title>Ant Group's Ling-3.3-flash Packs 560B Parameters Into a 1M-Token Open Model</title>
-    <link href="https://alphasignal.ai/model/ant-group-s-ling-3-3-flash-packs-560b-parameters-into-a-1m-token-open-model"/>
-    <id>c79e9b9dd71b1c70eed8a1490a8a4efc</id>
-    <published>2026-12-26T00:32:13.741000+00:00</published>
-    <updated>2026-12-26T00:32:13.741000+00:00</updated>
-    <summary type="text">Ant Group's inclusionAI open-sources a native multimodal MoE with a 1M-token window, posting sharp gains in science reasoning and agentic coding.</summary>
+    <title>OpenAI Rebuilds Its Python SDK Around Responses API and Amazon Bedrock</title>
+    <link href="https://alphasignal.ai/repo/openai-rebuilds-its-python-sdk-around-responses-api-and-amazon-bedrock"/>
+    <id>4e256b3ed045efadb23d0e8a59acef03</id>
+    <published>2026-12-27T02:19:04.540000+00:00</published>
+    <updated>2026-12-27T02:19:04.540000+00:00</updated>
+    <summary type="text">OpenAI's Python SDK moves to HTTPX2, adds a new Responses API, workload identity auth, and native Amazon Bedrock support.</summary>
   </entry>
   <entry>
-    <title>Atomic Chat Runs Qwen 4 35B 3x Faster on 8 GB GPUs</title>
-    <link href="https://alphasignal.ai/repo/atomic-chat-runs-qwen-4-35b-3x-faster-on-8-gb-gpus"/>
-    <id>551385fb46bf34a7f961bd776d0704ec</id>
-    <published>2026-12-26T00:14:05.257000+00:00</published>
-    <updated>2026-12-26T00:14:05.257000+00:00</updated>
-    <summary type="text">Atomic Chat's inference engine keeps frequently used Qwen experts on the GPU, hitting 74 tok/s on an RTX 4060 Ti versus llama.cpp's 28.</summary>
+    <title>Liquid AI's LFM3 Beats 9B Rivals Running Fully on Your Phone</title>
+    <link href="https://alphasignal.ai/paper/liquid-ai-s-lfm3-beats-9b-rivals-running-fully-on-your-phone"/>
+    <id>0f61a1ee161b8e9b060a37b632967711</id>
+    <published>2026-12-27T01:18:17.472000+00:00</published>
+    <updated>2026-12-27T01:18:17.472000+00:00</updated>
+    <summary type="text">Liquid AI's third-generation foundation models pack text, vision, audio and omni-modal variants into 2B-class checkpoints tuned for phones, laptops and robots.</summary>
   </entry>
   <entry>
-    <title>InclusionAI Opens Ling-Harness to Keep Coding Agents Stable for Hours</title>
-    <link href="https://alphasignal.ai/repo/inclusionai-opens-ling-harness-to-keep-coding-agents-stable-for-hours"/>
-    <id>8d63cc7434142baa26efbb7e97f95bc3</id>
-    <published>2026-12-26T00:09:53.187000+00:00</published>
-    <updated>2026-12-26T00:09:53.187000+00:00</updated>
-    <summary type="text">inclusionAI open-sourced Ling-Harness, a terminal coding agent built for autonomous runs that span hours, many files, and multiple context compactions.</summary>
+    <title>Inkling-2-Mini-Thinkingless Cuts Reasoning Tokens 35% While Boosting Accuracy</title>
+    <link href="https://alphasignal.ai/model/inkling-2-mini-thinkingless-cuts-reasoning-tokens-35-while-boosting-accuracy"/>
+    <id>f77ce7a083c836e842e61ca55796a11a</id>
+    <published>2026-12-27T00:32:11.241000+00:00</published>
+    <updated>2026-12-27T00:32:11.241000+00:00</updated>
+    <summary type="text">A zero-training rank-1 weight edit cuts Inkling-2-Mini's reasoning tokens by up to 35% while matching or beating the original across all effort levels.</summary>
   </entry>
   <entry>
-    <title>OpenAI's Whisper Turbo Runs 8x Faster by Slashing 28 Decoder Layers</title>
-    <link href="https://alphasignal.ai/repo/openai-s-whisper-turbo-runs-8x-faster-by-slashing-28-decoder-layers"/>
-    <id>18c3c306cab200fe56a989d90bde2a9e</id>
-    <published>2026-12-26T00:08:29.569000+00:00</published>
-    <updated>2026-12-26T00:08:29.569000+00:00</updated>
-    <summary type="text">OpenAI's open-source Whisper repo hits 115K stars as the turbo model delivers 8x faster transcription with near large-v3 accuracy.</summary>
+    <title>Impeccable Gives Coding Agents 63 Design Rules to Stop Generic UI</title>
+    <link href="https://alphasignal.ai/repo/impeccable-gives-coding-agents-63-design-rules-to-stop-generic-ui"/>
+    <id>d39f3606caf567a4eb4488fdebb2300f</id>
+    <published>2026-12-27T00:20:57.517000+00:00</published>
+    <updated>2026-12-27T00:20:57.517000+00:00</updated>
+    <summary type="text">A free, open-source agent skill gives coding assistants a 24-command design vocabulary and 63 deterministic rules to catch generic AI output before it ships.</summary>
   </entry>
 </feed>

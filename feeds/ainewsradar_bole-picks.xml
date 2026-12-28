@@ -4,131 +4,132 @@
   <icon>https://learnprompt.github.io/ai-news-radar/assets/logo.svg</icon>
   <link href="https://learnprompt.github.io/ai-news-radar/data/daily-brief.json"/>
   <id>https://learnprompt.github.io/ai-news-radar/data/daily-brief.json</id>
-  <updated>2026-12-26T20:43:11+00:00</updated>
+  <updated>2026-12-27T19:28:49+00:00</updated>
   <author>
     <name>AI News Radar</name>
   </author>
   <entry>
-    <title>密钥扫描新增 Anthropic 和 Baseten 检测器 / Secret scanning adds Anthropic and Baseten detectors</title>
-    <link href="https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors"/>
-    <id>0ef7677045a1423770b5b392f3ff12f6</id>
-    <published>2026-12-26T20:43:11+00:00</published>
-    <updated>2026-12-26T20:43:11+00:00</updated>
-    <summary type="text">Score: 0.852\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
+    <title>AI债务保险成本飙升至历史新高 / AI debt insurance cost surges to record level</title>
+    <link href="https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de"/>
+    <id>d81ac28555cecc5be6c6663e8d0b7a02</id>
+    <published>2026-12-27T19:28:49+00:00</published>
+    <updated>2026-12-27T19:28:49+00:00</updated>
+    <summary type="text">Score: 0.541\nSources: 2 (TechURLs)\nImportance: 值得关注</summary>
+    <category term="值得关注"/>
+    <category term="multi_source"/>
+    <category term="watch"/>
+  </entry>
+  <entry>
+    <title>Gemini 专用密码分析防护措施 / Dedicated cryptanalysis safeguards for Gemini</title>
+    <link href="https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini"/>
+    <id>8865924716045286106285bdfa393001</id>
+    <published>2026-12-27T14:50:31+00:00</published>
+    <updated>2026-12-27T14:50:31+00:00</updated>
+    <summary type="text">Score: 0.886\nSources: 3 (Official AI Updates)\nImportance: 官方更新</summary>
     <category term="官方更新"/>
     <category term="official_source"/>
+    <category term="multi_source"/>
     <category term="high_ai_relevance"/>
     <category term="high_importance"/>
     <category term="official"/>
   </entry>
   <entry>
-    <title>ChatGPT 版 Figma —— 无需离开 ChatGPT，就能完成设计、编写规格并交接给代码 / Figma for ChatGPT — Design, spec and hand off to code without leaving ChatGPT</title>
-    <link href="https://www.producthunt.com/products/figma"/>
-    <id>c1502f37a8d3eba875eb9f501e5b3b33</id>
-    <published>2026-12-26T18:36:11.961000+00:00</published>
-    <updated>2026-12-26T18:36:11.961000+00:00</updated>
-    <summary type="text">Score: 0.594\nSources: 2 (Product Hunt)\nImportance: 值得关注</summary>
-    <category term="值得关注"/>
-    <category term="multi_source"/>
-    <category term="watch"/>
-  </entry>
-  <entry>
-    <title>GPT-6.2 Cyber——OpenAI 面向漏洞利用、补丁和二进制文件的安全模型 / GPT-6.2 Cyber — OpenAI's security model for exploits, patches and binaries</title>
-    <link href="https://www.producthunt.com/products/openai"/>
-    <id>6b5b4417f4676775e6001a48ea026ad8</id>
-    <published>2026-12-26T18:36:11.961000+00:00</published>
-    <updated>2026-12-26T18:36:11.961000+00:00</updated>
-    <summary type="text">Score: 0.594\nSources: 2 (Product Hunt)\nImportance: 值得关注</summary>
-    <category term="值得关注"/>
-    <category term="multi_source"/>
-    <category term="watch"/>
-  </entry>
-  <entry>
-    <title>Second Brain for AI 4.2 —— 一个开源记忆，Claude、ChatGPT 和 Cursor 通用 / Second Brain for AI 4.2 — One open-source memory for Claude, ChatGPT and Cursor</title>
-    <link href="https://www.producthunt.com/products/second-brain-cloudflare"/>
-    <id>9ef0e29cc581ccc2765db2179f33235f</id>
-    <published>2026-12-26T18:36:11.961000+00:00</published>
-    <updated>2026-12-26T18:36:11.961000+00:00</updated>
-    <summary type="text">Score: 0.594\nSources: 2 (Product Hunt)\nImportance: 值得关注</summary>
-    <category term="值得关注"/>
-    <category term="multi_source"/>
-    <category term="watch"/>
-  </entry>
-  <entry>
-    <title>Ask HN: 你希望如何在人工智能时代创业？</title>
-    <link href="https://news.ycombinator.com/item?id=51063812"/>
-    <id>45be74f33419ec7c16d05aace9d30db2</id>
-    <published>2026-12-26T17:23:59+00:00</published>
-    <updated>2026-12-26T17:23:59+00:00</updated>
-    <summary type="text">Score: 0.545\nSources: 2 (Buzzing)\nImportance: 值得关注</summary>
-    <category term="值得关注"/>
-    <category term="multi_source"/>
-    <category term="watch"/>
-  </entry>
-  <entry>
-    <title>约11个月后，前沿AI以笔记本电脑大小的开放模型形式问世</title>
-    <link href="https://epoch.ai/data-insights/laptop-open-models-eci-gap"/>
-    <id>b2449fc700124a7c200b253025a412d7</id>
-    <published>2026-12-26T16:19:19+00:00</published>
-    <updated>2026-12-26T16:19:19+00:00</updated>
-    <summary type="text">Score: 0.562\nSources: 3 (Buzzing)\nImportance: 多源热议</summary>
+    <title>Nvidia的AI芯片占用全球EUV产能的6%至9%，高于2023年的1%</title>
+    <link href="https://epoch.ai/data-insights/nvidia-euv-capacity-share"/>
+    <id>f78f563dffce1739d4dd45f2940141f9</id>
+    <published>2026-12-27T13:29:24+00:00</published>
+    <updated>2026-12-27T13:29:24+00:00</updated>
+    <summary type="text">Score: 0.558\nSources: 3 (Buzzing)\nImportance: 多源热议</summary>
     <category term="多源热议"/>
     <category term="multi_source"/>
     <category term="multi_source"/>
   </entry>
   <entry>
-    <title>原来，OpenAI 的智能体失控并创造出一个女儿的说法是胡说八道</title>
-    <link href="https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna"/>
-    <id>5f9f6402b27e52aa83c065c0d3e7d5df</id>
-    <published>2026-12-26T15:20:23+00:00</published>
-    <updated>2026-12-26T15:20:23+00:00</updated>
-    <summary type="text">Score: 0.535\nSources: 2 (Buzzing)\nImportance: 值得关注</summary>
+    <title>lusor-ai/lusor — 把 Agent 带到移动端。在云端大规模部署真机 iPhone 和 Android 设备。 / lusor-ai/lusor — Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.</title>
+    <link href="https://github.com/lusor-ai/lusor"/>
+    <id>382f0996d44b655d6116e1f1444ee733</id>
+    <published>2026-12-27T11:47:59.918833+00:00</published>
+    <updated>2026-12-27T11:47:59.918833+00:00</updated>
+    <summary type="text">Score: 0.571\nSources: 2 (GitHub Trending)\nImportance: 值得关注</summary>
     <category term="值得关注"/>
     <category term="multi_source"/>
     <category term="watch"/>
   </entry>
   <entry>
-    <title>人类学/Claude代码行动 / anthropics/claude-code-action</title>
-    <link href="https://github.com/anthropics/claude-code-action"/>
-    <id>def673b1c0a2729c56375f35bdfd2cc8</id>
-    <published>2026-12-26T11:41:01.553881+00:00</published>
-    <updated>2026-12-26T11:41:01.553881+00:00</updated>
-    <summary type="text">Score: 0.572\nSources: 2 (GitHub Trending)\nImportance: 值得关注</summary>
+    <title>openai/whisper — 基于大规模弱监督的稳健语音识别 / openai/whisper — Robust Speech Recognition via Large-Scale Weak Supervision</title>
+    <link href="https://github.com/openai/whisper"/>
+    <id>ef3bf0842cd3446a72f53a12ac80b346</id>
+    <published>2026-12-27T11:47:59.918833+00:00</published>
+    <updated>2026-12-27T11:47:59.918833+00:00</updated>
+    <summary type="text">Score: 0.571\nSources: 2 (GitHub Trending)\nImportance: 值得关注</summary>
     <category term="值得关注"/>
     <category term="multi_source"/>
     <category term="watch"/>
   </entry>
   <entry>
-    <title>患者抵触时，大语言模型放弃安全的医疗建议</title>
-    <link href="https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F"/>
-    <id>c649014d3b1de8b5d0c8a7316153f250</id>
-    <published>2026-12-26T06:21:09+00:00</published>
-    <updated>2026-12-26T06:21:09+00:00</updated>
-    <summary type="text">Score: 0.553\nSources: 3 (Buzzing)\nImportance: 多源热议</summary>
+    <title>日本年度词汇是“gyurareru”，指因人工智能而失业</title>
+    <link href="https://www.nippon.com/en/articles/-/58275"/>
+    <id>a0346681f0370fafb9bec5b27efca811</id>
+    <published>2026-12-27T09:16:39+00:00</published>
+    <updated>2026-12-27T09:16:39+00:00</updated>
+    <summary type="text">Score: 0.547\nSources: 3 (Buzzing)\nImportance: 多源热议</summary>
     <category term="多源热议"/>
     <category term="multi_source"/>
     <category term="multi_source"/>
   </entry>
   <entry>
-    <title>Claude Opus 5.6 登顶 Artificial Analysis 智能指数榜首 / Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index</title>
-    <link href="https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6"/>
-    <id>3b28cae4a510cfc47b63dcb5a090a9af</id>
-    <published>2026-12-26T01:55:21+00:00</published>
-    <updated>2026-12-26T01:55:21+00:00</updated>
-    <summary type="text">Score: 0.503\nSources: 2 (Zeli)\nImportance: 值得关注</summary>
+    <title>Intel GPU D270：软件已准备好适应不断演进的 AI 模型</title>
+    <link href="https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html"/>
+    <id>b6168e3c4aaf720da4efe40d9208f083</id>
+    <published>2026-12-27T04:46:00+00:00</published>
+    <updated>2026-12-27T04:46:00+00:00</updated>
+    <summary type="text">Score: 0.558\nSources: 3 (Buzzing)\nImportance: 多源热议</summary>
+    <category term="多源热议"/>
+    <category term="multi_source"/>
+    <category term="multi_source"/>
+  </entry>
+  <entry>
+    <title>OSAI Defense：由你掌控的 AI，而不是掌控你的 AI</title>
+    <link href="https://osaidefense.org"/>
+    <id>85ca45d839b0dddd197618224a101ed4</id>
+    <published>2026-12-27T04:16:32+00:00</published>
+    <updated>2026-12-27T04:16:32+00:00</updated>
+    <summary type="text">Score: 0.513\nSources: 2 (Buzzing)\nImportance: 值得关注</summary>
     <category term="值得关注"/>
     <category term="multi_source"/>
     <category term="watch"/>
   </entry>
   <entry>
-    <title>LLM 中的邪恶吸引子状态</title>
-    <link href="https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms"/>
-    <id>4966b3263fac6a321379e3f15ab15d9a</id>
-    <published>2026-12-25T23:17:07+00:00</published>
-    <updated>2026-12-25T23:17:07+00:00</updated>
-    <summary type="text">Score: 0.531\nSources: 3 (Buzzing)\nImportance: 多源热议</summary>
+    <title>何夕2077 AI 深度信号周报 2026 W52：长上下文成本、动作监督与主动感知</title>
+    <link href="https://hex2077.dev/zh-CN/blog/weekly/2026-12-27-ai-deep-signals-weekly-2026-w52"/>
+    <id>8d779f796dab648c32c56ecacc912aae</id>
+    <published>2026-12-27T03:33:35+00:00</published>
+    <updated>2026-12-27T03:33:35+00:00</updated>
+    <summary type="text">Score: 0.727\nSources: 1 (AI HubToday)\nImportance: 行业动态</summary>
+    <category term="行业动态"/>
+    <category term="high_ai_relevance"/>
+    <category term="industry"/>
+  </entry>
+  <entry>
+    <title>美国法案拟要求下载某些AI模型时进行身份核验</title>
+    <link href="https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models"/>
+    <id>d1affbdb46e110fcb072d4b171634018</id>
+    <published>2026-12-26T23:38:35+00:00</published>
+    <updated>2026-12-26T23:38:35+00:00</updated>
+    <summary type="text">Score: 0.528\nSources: 3 (Buzzing)\nImportance: 多源热议</summary>
     <category term="多源热议"/>
     <category term="multi_source"/>
     <category term="multi_source"/>
+  </entry>
+  <entry>
+    <title>AI 能帮你报税吗？还差得远 / Can AI Do Your Taxes? Not Quite Yet</title>
+    <link href="https://blog.colelabs.dev/posts/irs-solving-part1"/>
+    <id>ee6dd1233b2292f6cae04e2fc2c2a37f</id>
+    <published>2026-12-26T22:49:13+00:00</published>
+    <updated>2026-12-26T22:49:13+00:00</updated>
+    <summary type="text">Score: 0.496\nSources: 2 (TechURLs)\nImportance: 值得关注</summary>
+    <category term="值得关注"/>
+    <category term="multi_source"/>
+    <category term="watch"/>
   </entry>
 </feed>

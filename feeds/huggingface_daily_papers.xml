@@ -6,12 +6,22 @@
   <id>https://huggingface.co/papers</id>
   <updated>2026-12-23T19:00:00.000Z</updated>
   <entry>
+    <title>3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements</title>
+    <link href="https://arxiv.org/abs/2612.41291"/>
+    <id>5683fabae62c0380d1678db148c6ff88</id>
+    <published>2026-12-23T19:00:00.000Z</published>
+    <updated>2026-12-23T19:00:00.000Z</updated>
+    <summary type="text">Coding agents can now turn natural language descriptions into playable 3D games. Over many turns of dialogue, users add new requirements and revise or withdraw earlier ones. Testing the latest request... \u00b7 Upvotes: 229 \u00b7 GitHub Stars: 37 \u00b7 Authors: Yuanhang Xiao, Weijia Zhang, Qiyi Wang</summary>
+    <category term="research"/>
+    <category term="paper"/>
+  </entry>
+  <entry>
     <title>RSIBench: Can AI Agents Improve Their Own Harnesses?</title>
     <link href="https://arxiv.org/abs/2612.41450"/>
     <id>ce55c42551585c795df7c9d3aa74df49</id>
     <published>2026-12-23T19:00:00.000Z</published>
     <updated>2026-12-23T19:00:00.000Z</updated>
-    <summary type="text">Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use conte... \u00b7 Upvotes: 180 \u00b7 GitHub Stars: 32 \u00b7 Authors: Yuxuan Zhang, Haoxiang Cao, Weicheng Gu</summary>
+    <summary type="text">Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use conte... \u00b7 Upvotes: 186 \u00b7 GitHub Stars: 62 \u00b7 Authors: Yuxuan Zhang, Haoxiang Cao, Weicheng Gu</summary>
     <category term="research"/>
     <category term="paper"/>
   </entry>
@@ -21,7 +31,7 @@
     <id>a7358c0aa0875a1c2bc0cdca2e857073</id>
     <published>2026-12-22T19:00:00.000Z</published>
     <updated>2026-12-22T19:00:00.000Z</updated>
-    <summary type="text">Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to ex... \u00b7 Upvotes: 232 \u00b7 GitHub Stars: 1251 \u00b7 Authors: Yuxuan Zhang, Yiwen Xie, Haoxiang Cao</summary>
+    <summary type="text">Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to ex... \u00b7 Upvotes: 234 \u00b7 GitHub Stars: 1252 \u00b7 Authors: Yuxuan Zhang, Yiwen Xie, Haoxiang Cao</summary>
     <category term="research"/>
     <category term="paper"/>
   </entry>
@@ -41,7 +51,7 @@
     <id>171ad4371bba2eba42365175a1069f46</id>
     <published>2026-12-20T19:00:00.000Z</published>
     <updated>2026-12-20T19:00:00.000Z</updated>
-    <summary type="text">Teams of language model agents promise Collective Intelligence: achieving together what independent agents cannot at the same cost. For a team, intelligence lies as much in organizing the work as in d... \u00b7 Upvotes: 203 \u00b7 Authors: Xinglang Zhang, Hang Li, Donglin Bai</summary>
+    <summary type="text">Teams of language model agents promise Collective Intelligence: achieving together what independent agents cannot at the same cost. For a team, intelligence lies as much in organizing the work as in d... \u00b7 Upvotes: 204 \u00b7 Authors: Xinglang Zhang, Hang Li, Donglin Bai</summary>
     <category term="research"/>
     <category term="paper"/>
   </entry>
@@ -51,7 +61,7 @@
     <id>0135044c592ea83b9f666db7726a8229</id>
     <published>2026-12-14T19:00:00.000Z</published>
     <updated>2026-12-14T19:00:00.000Z</updated>
-    <summary type="text">We introduce Unlimited SVG, a 3B Mixture-of-Experts (MoE) model with 0.5B active parameters that projects complex visual worlds into structured SVG representations. To achieve this, our approach deliv... \u00b7 Upvotes: 10 \u00b7 GitHub Stars: 6173 \u00b7 Authors: Fanfan Liu, Youyang Yin, Mingxin Huang</summary>
+    <summary type="text">We introduce Unlimited SVG, a 3B Mixture-of-Experts (MoE) model with 0.5B active parameters that projects complex visual worlds into structured SVG representations. To achieve this, our approach deliv... \u00b7 Upvotes: 10 \u00b7 GitHub Stars: 6233 \u00b7 Authors: Fanfan Liu, Youyang Yin, Mingxin Huang</summary>
     <category term="research"/>
     <category term="paper"/>
   </entry>
@@ -61,7 +71,7 @@
     <id>00f06011ca2dc953a32e9bcb6d0ed619</id>
     <published>2026-12-13T19:00:00.000Z</published>
     <updated>2026-12-13T19:00:00.000Z</updated>
-    <summary type="text">Can plain pretrained visual encoders master 360^circ panoramic geometry through latent prediction alone? On a sphere, 3D camera rotation neither occludes surfaces nor depends on scene depth: every vie... \u00b7 Upvotes: 290 \u00b7 GitHub Stars: 1296 \u00b7 Authors: Yao Zhang, Shijie Lian, Bin Yu</summary>
+    <summary type="text">Can plain pretrained visual encoders master 360^circ panoramic geometry through latent prediction alone? On a sphere, 3D camera rotation neither occludes surfaces nor depends on scene depth: every vie... \u00b7 Upvotes: 290 \u00b7 GitHub Stars: 1299 \u00b7 Authors: Yao Zhang, Shijie Lian, Bin Yu</summary>
     <category term="research"/>
     <category term="paper"/>
   </entry>
@@ -71,27 +81,17 @@
     <id>eacb455bc2bed6971019bca2ee96b3c5</id>
     <published>2026-12-10T19:00:00.000Z</published>
     <updated>2026-12-10T19:00:00.000Z</updated>
-    <summary type="text">While research on multi-agent systems has shown their potential to handle increasingly complex tasks, we aim to provide a research infrastructure for finding the scaling laws of agents, which we hypot... \u00b7 Upvotes: 42 \u00b7 GitHub Stars: 18167 \u00b7 Authors: CAMEL-AI. org, Guohao Li, Wendong Fan</summary>
+    <summary type="text">While research on multi-agent systems has shown their potential to handle increasingly complex tasks, we aim to provide a research infrastructure for finding the scaling laws of agents, which we hypot... \u00b7 Upvotes: 42 \u00b7 GitHub Stars: 18168 \u00b7 Authors: CAMEL-AI. org, Guohao Li, Wendong Fan</summary>
     <category term="research"/>
     <category term="paper"/>
   </entry>
   <entry>
-    <title>Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation</title>
-    <link href="https://arxiv.org/abs/2612.15631"/>
-    <id>65b0b89ab75dac2ad9e76368161babf1</id>
-    <published>2026-12-08T19:00:00.000Z</published>
-    <updated>2026-12-08T19:00:00.000Z</updated>
-    <summary type="text">Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform. Of these representations, only language has explicit sema... \u00b7 Upvotes: 98 \u00b7 GitHub Stars: 3939 \u00b7 Authors: Zekai Zhang, Yanran Zhang, Shengming Yin</summary>
-    <category term="research"/>
-    <category term="paper"/>
-  </entry>
-  <entry>
-    <title>Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming</title>
-    <link href="https://arxiv.org/abs/2612.05429"/>
-    <id>d58f260f3e821801c3fb131183efb71a</id>
-    <published>2026-12-02T19:00:00.000Z</published>
-    <updated>2026-12-02T19:00:00.000Z</updated>
-    <summary type="text">We present Vidu S3, a family of models for character interaction, video editing, and code-driven gaming. Each uses a large mixture-of-experts backbone and outputs 1080p video in real time on consumer ... \u00b7 Upvotes: 180 \u00b7 GitHub Stars: 2602 \u00b7 Authors: Jintao Zhang, Kai Jiang, Jintao Chen</summary>
+    <title>Nanolize Code with Agents</title>
+    <link href="https://arxiv.org/abs/2612.10354"/>
+    <id>1d4e32488ab7d99de2159019d03e9e94</id>
+    <published>2026-12-06T19:00:00.000Z</published>
+    <updated>2026-12-06T19:00:00.000Z</updated>
+    <summary type="text">Modern open-source libraries accumulate years of optional features, compatibility layers and scattered abstractions, and agent-written code accelerates this growth. This bloat raises cognitive load, l... \u00b7 Upvotes: 30 \u00b7 GitHub Stars: 3958 \u00b7 Authors: Yukang Chen, Weian Mao, Yi Ge</summary>
     <category term="research"/>
     <category term="paper"/>
   </entry>
@@ -101,7 +101,7 @@
     <id>1995917c3a03cdbb4e228aedf1abce78</id>
     <published>2026-12-01T19:00:00.000Z</published>
     <updated>2026-12-01T19:00:00.000Z</updated>
-    <summary type="text">PaddleOCR-VL-1.8 keeps the two-stage design and the 0.9B recognition model of the PaddleOCR-VL series and targets the errors that remain: layout mistakes on photographed and deformed pages, and long-t... \u00b7 Upvotes: 21 \u00b7 GitHub Stars: 95009 \u00b7 Authors: Cheng Cui, Zhichao Liu, Yubo Zhang</summary>
+    <summary type="text">PaddleOCR-VL-1.8 keeps the two-stage design and the 0.9B recognition model of the PaddleOCR-VL series and targets the errors that remain: layout mistakes on photographed and deformed pages, and long-t... \u00b7 Upvotes: 22 \u00b7 GitHub Stars: 95046 \u00b7 Authors: Cheng Cui, Zhichao Liu, Yubo Zhang</summary>
     <category term="research"/>
     <category term="paper"/>
   </entry>
@@ -111,7 +111,7 @@
     <id>0c14a73ff5971729b6318559025fd2bf</id>
     <published>2026-11-30T19:00:00.000Z</published>
     <updated>2026-11-30T19:00:00.000Z</updated>
-    <summary type="text">The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general methods. We show that this lesson has now come to agent harnesses. Mainstream harne... \u00b7 Upvotes: 120 \u00b7 GitHub Stars: 14762 \u00b7 Authors: Zezi Zeng, Yuke Zhao, Muzhao Tian</summary>
+    <summary type="text">The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general methods. We show that this lesson has now come to agent harnesses. Mainstream harne... \u00b7 Upvotes: 122 \u00b7 GitHub Stars: 14858 \u00b7 Authors: Zezi Zeng, Yuke Zhao, Muzhao Tian</summary>
     <category term="research"/>
     <category term="paper"/>
   </entry>
@@ -121,7 +121,7 @@
     <id>4291a0897ead8ce81b3ba9b18c45912a</id>
     <published>2026-08-10T20:00:00.000Z</published>
     <updated>2026-08-10T20:00:00.000Z</updated>
-    <summary type="text">Fine-tuning trillion-parameter Mixture-of-Experts (MoE) models locally is essential for privacy-sensitive adaptation, but existing GPU-CPU offloading systems are bottlenecked by PCIe bandwidth and mem... \u00b7 Upvotes: 21 \u00b7 GitHub Stars: 19821 \u00b7 Authors: Peilin Li, Xingxing Hao, Hongtao Chen</summary>
+    <summary type="text">Fine-tuning trillion-parameter Mixture-of-Experts (MoE) models locally is essential for privacy-sensitive adaptation, but existing GPU-CPU offloading systems are bottlenecked by PCIe bandwidth and mem... \u00b7 Upvotes: 21 \u00b7 GitHub Stars: 19825 \u00b7 Authors: Peilin Li, Xingxing Hao, Hongtao Chen</summary>
     <category term="research"/>
     <category term="paper"/>
   </entry>
