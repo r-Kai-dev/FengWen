@@ -4,10 +4,19 @@
   <icon>https://hunyuan-blog-web-prod-1258344703.cos.ap-guangzhou.myqcloud.com/favicon.png</icon>
   <link href="https://hunyuan.tencent.com/research"/>
   <id>https://hunyuan.tencent.com/research</id>
-  <updated>2026-12-02T16:18:18+00:00</updated>
+  <updated>2026-12-27T16:00:00+00:00</updated>
   <author>
     <name>Tencent Hunyuan</name>
   </author>
+  <entry>
+    <title>Hypa: Scaling Agents to the Physical World</title>
+    <link href="https://hunyuan.tencent.com/research/hypa"/>
+    <id>578773c685ecfd8da00b9e056d04c47f</id>
+    <published>2026-12-27T16:00:00+00:00</published>
+    <updated>2026-12-27T16:00:00+00:00</updated>
+    <summary type="text">Hypa explores how to scale digital agents into the physical world through minimal tool interfaces and large-scale synthesis of simulated environments.</summary>
+    <category term="Hypa Team"/>
+  </entry>
   <entry>
     <title>Making Open-Source Models Reliable Research Assistants for Mathematicians</title>
     <link href="https://hunyuan.tencent.com/research/hymath"/>
@@ -84,13 +93,5 @@
     <updated>2026-07-21T02:00:00+00:00</updated>
     <summary type="text">Today, we are introducing Hyra-1.0, the first release of Hyra (Hunyuan Research Agent) - an agent capable of recursive self-improvement, purpose-built for performance-driven research and engineering tasks.</summary>
     <category term="Hyra Team"/>
-  </entry>
-  <entry>
-    <title>Introducing Hy3</title>
-    <link href="https://hunyuan.tencent.com/research/hy3"/>
-    <id>88ba83daaf21f38da216d51ad5a65983</id>
-    <published>2026-07-07T16:00:00+00:00</published>
-    <updated>2026-07-07T16:00:00+00:00</updated>
-    <category term="Hy LLM"/>
   </entry>
 </feed>

@@ -4,132 +4,233 @@
   <icon>https://learnprompt.github.io/ai-news-radar/assets/logo.svg</icon>
   <link href="https://learnprompt.github.io/ai-news-radar/data/daily-brief.json"/>
   <id>https://learnprompt.github.io/ai-news-radar/data/daily-brief.json</id>
-  <updated>2026-12-27T19:28:49+00:00</updated>
+  <updated>2026-12-29T01:07:00.067916+00:00</updated>
   <author>
     <name>AI News Radar</name>
   </author>
   <entry>
-    <title>AI债务保险成本飙升至历史新高 / AI debt insurance cost surges to record level</title>
-    <link href="https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de"/>
-    <id>d81ac28555cecc5be6c6663e8d0b7a02</id>
-    <published>2026-12-27T19:28:49+00:00</published>
-    <updated>2026-12-27T19:28:49+00:00</updated>
-    <summary type="text">Score: 0.541\nSources: 2 (TechURLs)\nImportance: 值得关注</summary>
+    <title>腾讯混元开源Hypa并发布Hy4-Hypa:五接口复用Coding Agent Harness，平均成功率34.0%升至64.7%</title>
+    <link href="https://www.aibase.com/news/43144"/>
+    <id>091b5a37561097d302afd19cd0c46efb</id>
+    <published>2026-12-29T01:07:00.067916+00:00</published>
+    <updated>2026-12-29T01:07:00.067916+00:00</updated>
+    <summary type="text">Score: 0.768\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
+    <category term="行业动态"/>
+    <category term="high_ai_relevance"/>
+    <category term="high_importance"/>
+    <category term="industry"/>
+  </entry>
+  <entry>
+    <title>Show HN: Uncraq：在浏览器里用 AI 把碎掉的蛋重新拼起来 / Show HN: Uncraq: Put Humpty Dumpty back together with AI in the browser</title>
+    <link href="https://omalled.com/projects/apps/uncraq"/>
+    <id>d361ad0e95d3074c3dfbeb680e0161e3</id>
+    <published>2026-12-29T00:28:19+00:00</published>
+    <updated>2026-12-29T00:28:19+00:00</updated>
+    <summary type="text">Score: 0.544\nSources: 2 (TechURLs)\nImportance: 值得关注</summary>
     <category term="值得关注"/>
     <category term="multi_source"/>
     <category term="watch"/>
   </entry>
   <entry>
-    <title>Gemini 专用密码分析防护措施 / Dedicated cryptanalysis safeguards for Gemini</title>
-    <link href="https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini"/>
-    <id>8865924716045286106285bdfa393001</id>
-    <published>2026-12-27T14:50:31+00:00</published>
-    <updated>2026-12-27T14:50:31+00:00</updated>
-    <summary type="text">Score: 0.886\nSources: 3 (Official AI Updates)\nImportance: 官方更新</summary>
+    <title>欺诈——Anthropic 耻辱墙</title>
+    <link href="https://edison-land.github.io/fraude/?lang=en"/>
+    <id>3f7019dbec5ca63edaf8e7647f275283</id>
+    <published>2026-12-28T20:39:57+00:00</published>
+    <updated>2026-12-28T20:39:57+00:00</updated>
+    <summary type="text">Score: 0.566\nSources: 3 (Buzzing)\nImportance: 多源热议</summary>
+    <category term="多源热议"/>
+    <category term="multi_source"/>
+    <category term="multi_source"/>
+  </entry>
+  <entry>
+    <title>检查 Claude 的木马是否在你的设备上运行</title>
+    <link href="https://github.com/LayoutXML/Umber-Finch-check"/>
+    <id>c68fb68751e446a1bb33c5a7de0915e3</id>
+    <published>2026-12-28T20:36:56+00:00</published>
+    <updated>2026-12-28T20:36:56+00:00</updated>
+    <summary type="text">Score: 0.561\nSources: 3 (Buzzing)\nImportance: 多源热议</summary>
+    <category term="多源热议"/>
+    <category term="multi_source"/>
+    <category term="multi_source"/>
+  </entry>
+  <entry>
+    <title>是时候摆脱 Claude 了</title>
+    <link href="https://de-claude.net"/>
+    <id>28cb36bb8de83618e28ba29597e6c763</id>
+    <published>2026-12-28T20:36:07+00:00</published>
+    <updated>2026-12-28T20:36:07+00:00</updated>
+    <summary type="text">Score: 0.536\nSources: 2 (Buzzing)\nImportance: 值得关注</summary>
+    <category term="值得关注"/>
+    <category term="multi_source"/>
+    <category term="watch"/>
+  </entry>
+  <entry>
+    <title>一位 DeepSeek 工程师的内心世界</title>
+    <link href="https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer"/>
+    <id>b23e9a5b2cb092866f35e485edbbdaf6</id>
+    <published>2026-12-28T19:51:59+00:00</published>
+    <updated>2026-12-28T19:51:59+00:00</updated>
+    <summary type="text">Score: 0.538\nSources: 2 (Buzzing)\nImportance: 值得关注</summary>
+    <category term="值得关注"/>
+    <category term="multi_source"/>
+    <category term="watch"/>
+  </entry>
+  <entry>
+    <title>Claude Desktop悄悄在用户电脑上运行隐藏的系统检查 / Claude Desktop Quietly Ran Hidden System Checks On Users' PCs</title>
+    <link href="https://yro.slashdot.org/story/26/12/28/2224211/claude-desktop-quietly-ran-hidden-system-checks-on-users-pcs"/>
+    <id>c1cf78955a94f39821c2d04430580edf</id>
+    <published>2026-12-28T18:51:26+00:00</published>
+    <updated>2026-12-28T18:51:26+00:00</updated>
+    <summary type="text">Score: 0.543\nSources: 2 (TechURLs)\nImportance: 值得关注</summary>
+    <category term="值得关注"/>
+    <category term="multi_source"/>
+    <category term="watch"/>
+  </entry>
+  <entry>
+    <title>Mistral AI披露数据泄露事件，要求用户更换凭证</title>
+    <link href="https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach"/>
+    <id>5ccdde0cafdaced2ff48fe8136d3e13c</id>
+    <published>2026-12-28T18:06:20+00:00</published>
+    <updated>2026-12-28T18:06:20+00:00</updated>
+    <summary type="text">Score: 0.561\nSources: 3 (Buzzing)\nImportance: 多源热议</summary>
+    <category term="多源热议"/>
+    <category term="multi_source"/>
+    <category term="multi_source"/>
+  </entry>
+  <entry>
+    <title>用Search坚持2027年决心的6种方法 / 6 ways to stick to your 2027 resolutions with Search</title>
+    <link href="https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027"/>
+    <id>d424532a24bb6b3f14af7cf00aff5dc5</id>
+    <published>2026-12-28T16:00:00+00:00</published>
+    <updated>2026-12-28T16:00:00+00:00</updated>
+    <summary type="text">Score: 0.822\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
     <category term="官方更新"/>
     <category term="official_source"/>
-    <category term="multi_source"/>
     <category term="high_ai_relevance"/>
     <category term="high_importance"/>
     <category term="official"/>
   </entry>
   <entry>
-    <title>Nvidia的AI芯片占用全球EUV产能的6%至9%，高于2023年的1%</title>
-    <link href="https://epoch.ai/data-insights/nvidia-euv-capacity-share"/>
-    <id>f78f563dffce1739d4dd45f2940141f9</id>
-    <published>2026-12-27T13:29:24+00:00</published>
-    <updated>2026-12-27T13:29:24+00:00</updated>
-    <summary type="text">Score: 0.558\nSources: 3 (Buzzing)\nImportance: 多源热议</summary>
-    <category term="多源热议"/>
-    <category term="multi_source"/>
-    <category term="multi_source"/>
+    <title>重新架构 GitHub 的 DNS：打造更简单、更有韧性的技术栈 / Re-architecting GitHub’s DNS: Building a simpler, more resilient stack</title>
+    <link href="https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack"/>
+    <id>fdc705ede0a2d2c73b75b8b424f2adc4</id>
+    <published>2026-12-28T16:00:00+00:00</published>
+    <updated>2026-12-28T16:00:00+00:00</updated>
+    <summary type="text">Score: 0.822\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
+    <category term="官方更新"/>
+    <category term="official_source"/>
+    <category term="high_ai_relevance"/>
+    <category term="high_importance"/>
+    <category term="official"/>
   </entry>
   <entry>
-    <title>lusor-ai/lusor — 把 Agent 带到移动端。在云端大规模部署真机 iPhone 和 Android 设备。 / lusor-ai/lusor — Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.</title>
-    <link href="https://github.com/lusor-ai/lusor"/>
-    <id>382f0996d44b655d6116e1f1444ee733</id>
-    <published>2026-12-27T11:47:59.918833+00:00</published>
-    <updated>2026-12-27T11:47:59.918833+00:00</updated>
-    <summary type="text">Score: 0.571\nSources: 2 (GitHub Trending)\nImportance: 值得关注</summary>
-    <category term="值得关注"/>
-    <category term="multi_source"/>
-    <category term="watch"/>
-  </entry>
-  <entry>
-    <title>openai/whisper — 基于大规模弱监督的稳健语音识别 / openai/whisper — Robust Speech Recognition via Large-Scale Weak Supervision</title>
-    <link href="https://github.com/openai/whisper"/>
-    <id>ef3bf0842cd3446a72f53a12ac80b346</id>
-    <published>2026-12-27T11:47:59.918833+00:00</published>
-    <updated>2026-12-27T11:47:59.918833+00:00</updated>
-    <summary type="text">Score: 0.571\nSources: 2 (GitHub Trending)\nImportance: 值得关注</summary>
-    <category term="值得关注"/>
-    <category term="multi_source"/>
-    <category term="watch"/>
-  </entry>
-  <entry>
-    <title>日本年度词汇是“gyurareru”，指因人工智能而失业</title>
-    <link href="https://www.nippon.com/en/articles/-/58275"/>
-    <id>a0346681f0370fafb9bec5b27efca811</id>
-    <published>2026-12-27T09:16:39+00:00</published>
-    <updated>2026-12-27T09:16:39+00:00</updated>
-    <summary type="text">Score: 0.547\nSources: 3 (Buzzing)\nImportance: 多源热议</summary>
-    <category term="多源热议"/>
-    <category term="multi_source"/>
-    <category term="multi_source"/>
-  </entry>
-  <entry>
-    <title>Intel GPU D270：软件已准备好适应不断演进的 AI 模型</title>
-    <link href="https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html"/>
-    <id>b6168e3c4aaf720da4efe40d9208f083</id>
-    <published>2026-12-27T04:46:00+00:00</published>
-    <updated>2026-12-27T04:46:00+00:00</updated>
-    <summary type="text">Score: 0.558\nSources: 3 (Buzzing)\nImportance: 多源热议</summary>
-    <category term="多源热议"/>
-    <category term="multi_source"/>
-    <category term="multi_source"/>
-  </entry>
-  <entry>
-    <title>OSAI Defense：由你掌控的 AI，而不是掌控你的 AI</title>
-    <link href="https://osaidefense.org"/>
-    <id>85ca45d839b0dddd197618224a101ed4</id>
-    <published>2026-12-27T04:16:32+00:00</published>
-    <updated>2026-12-27T04:16:32+00:00</updated>
-    <summary type="text">Score: 0.513\nSources: 2 (Buzzing)\nImportance: 值得关注</summary>
-    <category term="值得关注"/>
-    <category term="multi_source"/>
-    <category term="watch"/>
-  </entry>
-  <entry>
-    <title>何夕2077 AI 深度信号周报 2026 W52：长上下文成本、动作监督与主动感知</title>
-    <link href="https://hex2077.dev/zh-CN/blog/weekly/2026-12-27-ai-deep-signals-weekly-2026-w52"/>
-    <id>8d779f796dab648c32c56ecacc912aae</id>
-    <published>2026-12-27T03:33:35+00:00</published>
-    <updated>2026-12-27T03:33:35+00:00</updated>
-    <summary type="text">Score: 0.727\nSources: 1 (AI HubToday)\nImportance: 行业动态</summary>
+    <title>17 个 AI 智能体写情书、办婚礼，OpenAI 复盘意外行为</title>
+    <link href="https://www.aibase.com/news/43142"/>
+    <id>53de51b29f3183d68d9ba60b58418b13</id>
+    <published>2026-12-28T14:17:22.722008+00:00</published>
+    <updated>2026-12-28T14:17:22.722008+00:00</updated>
+    <summary type="text">Score: 0.742\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
     <category term="行业动态"/>
     <category term="high_ai_relevance"/>
     <category term="industry"/>
   </entry>
   <entry>
-    <title>美国法案拟要求下载某些AI模型时进行身份核验</title>
-    <link href="https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models"/>
-    <id>d1affbdb46e110fcb072d4b171634018</id>
-    <published>2026-12-26T23:38:35+00:00</published>
-    <updated>2026-12-26T23:38:35+00:00</updated>
-    <summary type="text">Score: 0.528\nSources: 3 (Buzzing)\nImportance: 多源热议</summary>
+    <title>Claude 桌面版被曝内置检测模块，官方称系反滥用测试</title>
+    <link href="https://www.aibase.com/news/43143"/>
+    <id>27154c90284328c1c07b9fdd6d4e3d3e</id>
+    <published>2026-12-28T14:17:22.722008+00:00</published>
+    <updated>2026-12-28T14:17:22.722008+00:00</updated>
+    <summary type="text">Score: 0.742\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
+    <category term="行业动态"/>
+    <category term="high_ai_relevance"/>
+    <category term="industry"/>
+  </entry>
+  <entry>
+    <title>Google 应用 v17.86.10现 Gemini 恐龙跑酷小游戏，翼龙提前至250分登场</title>
+    <link href="https://www.aibase.com/news/43141"/>
+    <id>aa9bab09eaed370a6ff6243be7c4b165</id>
+    <published>2026-12-28T14:17:22.722008+00:00</published>
+    <updated>2026-12-28T14:17:22.722008+00:00</updated>
+    <summary type="text">Score: 0.742\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
+    <category term="行业动态"/>
+    <category term="high_ai_relevance"/>
+    <category term="industry"/>
+  </entry>
+  <entry>
+    <title>从零开始学 AI 工程——从神经网络到生产级 AI，542 节免费课程 / AI Engineering from Scratch — From neural nets to production AI in 542 free lessons</title>
+    <link href="https://www.producthunt.com/products/ai-engineering-from-scratch"/>
+    <id>e4f414e79872c8ca0dc555b93ec1c4ce</id>
+    <published>2026-12-28T14:00:02.734000+00:00</published>
+    <updated>2026-12-28T14:00:02.734000+00:00</updated>
+    <summary type="text">Score: 0.594\nSources: 2 (Product Hunt)\nImportance: 值得关注</summary>
+    <category term="值得关注"/>
+    <category term="multi_source"/>
+    <category term="watch"/>
+  </entry>
+  <entry>
+    <title>FastAPI 现已支持 MCP（由 FastMCP 提供支持）</title>
+    <link href="https://fastapi.tiangolo.com/tutorial/mcp"/>
+    <id>3123bb622a13c477b580bea6a43a63ea</id>
+    <published>2026-12-28T12:43:26+00:00</published>
+    <updated>2026-12-28T12:43:26+00:00</updated>
+    <summary type="text">Score: 0.552\nSources: 3 (Buzzing)\nImportance: 多源热议</summary>
     <category term="多源热议"/>
     <category term="multi_source"/>
     <category term="multi_source"/>
   </entry>
   <entry>
-    <title>AI 能帮你报税吗？还差得远 / Can AI Do Your Taxes? Not Quite Yet</title>
-    <link href="https://blog.colelabs.dev/posts/irs-solving-part1"/>
-    <id>ee6dd1233b2292f6cae04e2fc2c2a37f</id>
-    <published>2026-12-26T22:49:13+00:00</published>
-    <updated>2026-12-26T22:49:13+00:00</updated>
-    <summary type="text">Score: 0.496\nSources: 2 (TechURLs)\nImportance: 值得关注</summary>
-    <category term="值得关注"/>
+    <title>SomebodyGPT——人类取代AI</title>
+    <link href="https://somebodygpt.com"/>
+    <id>4575fb3a03c29eb0e097b850ab6d4824</id>
+    <published>2026-12-28T12:39:41+00:00</published>
+    <updated>2026-12-28T12:39:41+00:00</updated>
+    <summary type="text">Score: 0.546\nSources: 3 (Buzzing)\nImportance: 多源热议</summary>
+    <category term="多源热议"/>
     <category term="multi_source"/>
-    <category term="watch"/>
+    <category term="multi_source"/>
+  </entry>
+  <entry>
+    <title>Anthropic 正在全球范围内窃取研究人员的成果，并封禁他们的账户</title>
+    <link href="https://twitter.com/centendwiz/status/2137249654743941211"/>
+    <id>590c047783642bb8b764fcb5907a0f11</id>
+    <published>2026-12-28T12:36:17+00:00</published>
+    <updated>2026-12-28T12:36:17+00:00</updated>
+    <summary type="text">Score: 0.546\nSources: 3 (Buzzing)\nImportance: 多源热议</summary>
+    <category term="多源热议"/>
+    <category term="multi_source"/>
+    <category term="multi_source"/>
+  </entry>
+  <entry>
+    <title>AI 开发环境遭隐蔽木马盯上，后台偷挖矿还窃取账号凭据</title>
+    <link href="https://www.aibase.com/news/43134"/>
+    <id>f3b4dcc4d274965c414a217c6a0b7d2c</id>
+    <published>2026-12-28T08:15:54.000682+00:00</published>
+    <updated>2026-12-28T08:15:54.000682+00:00</updated>
+    <summary type="text">Score: 0.729\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
+    <category term="行业动态"/>
+    <category term="high_ai_relevance"/>
+    <category term="industry"/>
+  </entry>
+  <entry>
+    <title>一张插画交给 AI 编程助手，Kanadeus 让角色动起来还能逐帧批注</title>
+    <link href="https://www.aibase.com/news/43139"/>
+    <id>b0a2d1a2b135efbf61505111bccbc386</id>
+    <published>2026-12-28T08:15:54.000682+00:00</published>
+    <updated>2026-12-28T08:15:54.000682+00:00</updated>
+    <summary type="text">Score: 0.729\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
+    <category term="行业动态"/>
+    <category term="high_ai_relevance"/>
+    <category term="industry"/>
+  </entry>
+  <entry>
+    <title>不到100克的AI新物种:魅族AI小方块亮相，主打跨智能体协同</title>
+    <link href="https://www.aibase.com/news/43136"/>
+    <id>10766c7880a7c92b4d35abde36a4f12b</id>
+    <published>2026-12-28T08:15:54.000682+00:00</published>
+    <updated>2026-12-28T08:15:54.000682+00:00</updated>
+    <summary type="text">Score: 0.729\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
+    <category term="行业动态"/>
+    <category term="high_ai_relevance"/>
+    <category term="industry"/>
   </entry>
 </feed>

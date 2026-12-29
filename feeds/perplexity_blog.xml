@@ -4,94 +4,43 @@
   <icon>https://www.perplexity.ai/favicon.ico</icon>
   <link href="https://www.perplexity.ai/hub/blog"/>
   <id>https://www.perplexity.ai/hub/blog</id>
-  <updated>2026-12-23T00:00:00+00:00</updated>
+  <updated>2026-12-28T00:00:00+00:00</updated>
   <author>
     <name>Perplexity AI</name>
   </author>
   <entry>
-    <title>Perplexity engineers and Teammates cut in-app session loads on web with smarter data fetching and leaner rendering</title>
-    <link href="https://www.perplexity.ai/hub/blog/how-perplexity-made-sessions-faster"/>
-    <id>f058c1bcf534e09a3ace0431a5947a6a</id>
-    <published>2026-12-23T00:00:00+00:00</published>
-    <updated>2026-12-23T00:00:00+00:00</updated>
+    <title>·</title>
+    <link href="https://www.perplexity.ai/hub/blog/perplexity-academy-practical-ai-skills-a-few-minutes-at-a-time"/>
+    <id>fc0212e47ab193c732465f1c69d63fb8</id>
+    <published>2026-12-28T00:00:00+00:00</published>
+    <updated>2026-12-28T00:00:00+00:00</updated>
   </entry>
   <entry>
-    <title>Improving the Perplexity Search API</title>
+    <title>·</title>
     <link href="https://www.perplexity.ai/hub/blog/improving-perplexity-search-api"/>
     <id>959ba0201aa8a263dbddd81bf45e208e</id>
     <published>2026-12-21T00:00:00+00:00</published>
     <updated>2026-12-21T00:00:00+00:00</updated>
-    <summary type="text">Our fastest and most accurate web search API yet, pushing the frontier across quality, latency, and cost.</summary>
   </entry>
   <entry>
-    <title>Pre-built Teammates review pull requests, watch production, and prepare tested fixes in a team's existing tools.</title>
+    <title>·</title>
     <link href="https://www.perplexity.ai/hub/blog/engineering-teammates-take-on-everyday-work"/>
     <id>49b05300e1fd79eb7a7241815aa81199</id>
     <published>2026-12-18T00:00:00+00:00</published>
     <updated>2026-12-18T00:00:00+00:00</updated>
   </entry>
   <entry>
-    <title>Architectural lessons for the next generation of agent harnesses.</title>
-    <link href="https://www.perplexity.ai/hub/blog/intelligence-architecture"/>
-    <id>94bb511c16d82f38a5246e42646f5b59</id>
-    <published>2026-12-17T00:00:00+00:00</published>
-    <updated>2026-12-17T00:00:00+00:00</updated>
-  </entry>
-  <entry>
-    <title>Introducing Perplexity for Engineering</title>
+    <title>·</title>
     <link href="https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering"/>
     <id>b99fa45b89b6cc657410d52e9a5f5d63</id>
     <published>2026-12-17T00:00:00+00:00</published>
     <updated>2026-12-17T00:00:00+00:00</updated>
-    <summary type="text">A coding agent that switches frontier models mid-task, runs on any machine, and keeps working after the laptop closes.</summary>
   </entry>
   <entry>
-    <title>How we train, evaluate, and use a specialized decision model for security detection and agent monitoring.</title>
-    <link href="https://www.perplexity.ai/hub/blog/perplexity-guardian-1-decider-for-cybersecurity"/>
-    <id>0fe370d5de8c8fa342b82f53a0c27c14</id>
-    <published>2026-12-16T00:00:00+00:00</published>
-    <updated>2026-12-16T00:00:00+00:00</updated>
-  </entry>
-  <entry>
-    <title>Run a CrowdStrike Falcon sensor inside Perplexity Computer sandboxes and review each agent session in the Falcon console your security team already uses.</title>
-    <link href="https://www.perplexity.ai/hub/blog/crowdstrike-falcon-adds-sandbox-visibility"/>
-    <id>cda9904b2801b33eeb74d481f5d10d5a</id>
-    <published>2026-12-16T00:00:00+00:00</published>
-    <updated>2026-12-16T00:00:00+00:00</updated>
-  </entry>
-  <entry>
-    <title>Training multi-agent systems for open-ended research on the live web</title>
-    <link href="https://www.perplexity.ai/hub/blog/hydra-multi-agent-rl-for-research"/>
-    <id>6c7879166d32f64c8d27a57ffe1fd421</id>
-    <published>2026-12-16T00:00:00+00:00</published>
-    <updated>2026-12-16T00:00:00+00:00</updated>
-  </entry>
-  <entry>
-    <title>On agentic tasks, a strong model that hands simpler subtasks to an efficient model can score higher at lower cost than a router picking between the same two models.</title>
-    <link href="https://www.perplexity.ai/hub/blog/collaboration-beats-routing"/>
-    <id>c06d9e230dff42dfd464dd3a5eaf4f57</id>
-    <published>2026-12-14T00:00:00+00:00</published>
-    <updated>2026-12-14T00:00:00+00:00</updated>
-  </entry>
-  <entry>
-    <title>Agents in the Agent API can now use a Chromium browser to reach pages that search and fetch can't, reading them as text.</title>
-    <link href="https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api"/>
-    <id>97201532ab96eb30e240c94d58b26c88</id>
-    <published>2026-12-10T00:00:00+00:00</published>
-    <updated>2026-12-10T00:00:00+00:00</updated>
-  </entry>
-  <entry>
-    <title>Code Mode in the Agent API replaces tool-call round-trips with one parallel script, raising WANDR scores at lower cost.</title>
+    <title>·</title>
     <link href="https://www.perplexity.ai/hub/blog/introducing-code-mode-in-the-agent-api"/>
     <id>cfc7583bf5a081f23e7a6cdc3e43744c</id>
     <published>2026-12-03T00:00:00+00:00</published>
     <updated>2026-12-03T00:00:00+00:00</updated>
-  </entry>
-  <entry>
-    <title>Perplexity Max subscribers can call teammates to assign tasks, review findings, and change priorities from their phones.</title>
-    <link href="https://www.perplexity.ai/hub/blog/work-with-teammates-on-mobile-with-voice-mode"/>
-    <id>5242e6d9e3507c299c2df1754b7e2713</id>
-    <published>2026-11-18T00:00:00+00:00</published>
-    <updated>2026-11-18T00:00:00+00:00</updated>
   </entry>
 </feed>
