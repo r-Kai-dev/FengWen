@@ -4,168 +4,168 @@
   <icon>https://alphasignal.ai/images/favicon.png</icon>
   <link href="https://alphasignal.ai/"/>
   <id>https://alphasignal.ai/</id>
-  <updated>2026-12-29T23:18:26.288000+00:00</updated>
+  <updated>2026-12-31T00:34:28.435000+00:00</updated>
   <author>
     <name>AlphaSignal</name>
   </author>
   <entry>
-    <title>Stanford's LCWM Uses Text as Memory to Fix Video AI Amnesia</title>
-    <link href="https://alphasignal.ai/paper/stanford-s-lcwm-uses-text-as-memory-to-fix-video-ai-amnesia"/>
-    <id>c61cc19a18bedfdc78e6485900584fc3</id>
-    <published>2026-12-29T23:18:26.288000+00:00</published>
-    <updated>2026-12-29T23:18:26.288000+00:00</updated>
-    <summary type="text">A Stanford-led team shows that writing a detailed text description of the scene before every short video chunk sharply cuts drift and helps Minecraft world models remember what the player just did.</summary>
+    <title>Teen Developer's Preemptive Prompter Starts AI Inference Before You Hit Send</title>
+    <link href="https://alphasignal.ai/model/teen-developer-s-preemptive-prompter-starts-ai-inference-before-you-hit-send"/>
+    <id>40d66b8c97f9ab767172e6fa6ecc9f97</id>
+    <published>2026-12-31T00:34:28.435000+00:00</published>
+    <updated>2026-12-31T00:34:28.435000+00:00</updated>
+    <summary type="text">A tiny 1.1M parameter recurrent network scores your half-typed prompt so apps can preempt work before you hit Send, cutting perceived latency.</summary>
   </entry>
   <entry>
-    <title>H3 Vanish Anything Removes Video Objects With Just a Text Prompt</title>
-    <link href="https://alphasignal.ai/model/h3-vanish-anything-removes-video-objects-with-just-a-text-prompt"/>
-    <id>97b17a1290a009aa17e543d5dd55b292</id>
-    <published>2026-12-29T22:18:23.160000+00:00</published>
-    <updated>2026-12-29T22:18:23.160000+00:00</updated>
-    <summary type="text">A new LoRA for MiniMax H3 removes objects, people, smoke, or dust from video using a single plain-English sentence, no masks required.</summary>
+    <title>Tencent's MovieRoll Generates Open-Source One-Minute Videos From Ordered Prompts</title>
+    <link href="https://alphasignal.ai/repo/tencent-s-movieroll-generates-open-source-one-minute-videos-from-ordered-prompts"/>
+    <id>69da39f18cd9c3406b67d255a780c5e4</id>
+    <published>2026-12-31T00:01:46.974000+00:00</published>
+    <updated>2026-12-31T00:01:46.974000+00:00</updated>
+    <summary type="text">Tencent Hunyuan, Peking University, and HKUST open-sourced a video model that rolls out up to 60-second clips with event-level prompt control.</summary>
   </entry>
   <entry>
-    <title>Open-Source BUA Dive Lets Voice Commands Control Windows in 12ms</title>
-    <link href="https://alphasignal.ai/repo/open-source-bua-dive-lets-voice-commands-control-windows-in-12ms"/>
-    <id>61a191e57b2c0959400dcf7099ba8bb2</id>
-    <published>2026-12-29T21:18:16.379000+00:00</published>
-    <updated>2026-12-29T21:18:16.379000+00:00</updated>
-    <summary type="text">A Rust-based Windows computer use agent that acts on partial voice commands every three words, routes trivial tasks locally, and plugs into your existing AI subscriptions.</summary>
+    <title>Ant Group's Agent-Venus Scores 83.1% on Desktop Control With Just 3B Active Parameters</title>
+    <link href="https://alphasignal.ai/model/ant-group-s-agent-venus-scores-83-1-on-desktop-control-with-just-3b-active"/>
+    <id>840f99d50516f5b148af753190f1184a</id>
+    <published>2026-12-30T22:01:35.159000+00:00</published>
+    <updated>2026-12-30T22:01:35.159000+00:00</updated>
+    <summary type="text">Ant Group's Venus Team released a multimodal mixture-of-experts agent that pairs strong tool use with agent safety in a 3B-active-parameter package.</summary>
   </entry>
   <entry>
-    <title>Google Ships Four Antigravity Updates Bridging Browser and Desktop Agents</title>
-    <link href="https://alphasignal.ai/news/google-ships-four-antigravity-updates-bridging-browser-and-desktop-agents"/>
-    <id>9185bfef10c0c64b192e63b711af21c8</id>
-    <published>2026-12-29T20:14:09+00:00</published>
-    <updated>2026-12-29T20:14:09+00:00</updated>
-    <summary type="text">Google rolls out four cross-surface updates to Antigravity: richer file previews, remote conversation forking, interactive MCP Apps on web, and synced plugins.</summary>
+    <title>nv-uefi-unlocker Doubles NVIDIA GeForce AI Speed Before Windows Even Boots</title>
+    <link href="https://alphasignal.ai/repo/nv-uefi-unlocker-doubles-nvidia-geforce-ai-speed-before-windows-even-boots"/>
+    <id>a4d4a89f0f081a5f3bd85c7d4d555faa</id>
+    <published>2026-12-30T21:01:13.590000+00:00</published>
+    <updated>2026-12-30T21:01:13.590000+00:00</updated>
+    <summary type="text">A bootable USB tool written in Rust removes NVIDIA's half-speed tensor cap on GeForce cards without flashing VBIOS, with gains verified across RTX 20, 30 and 40 series.</summary>
   </entry>
   <entry>
-    <title>DASLab Shrinks Tencent's Hy4.1-flash From 310 GB to 44 GB</title>
-    <link href="https://alphasignal.ai/model/daslab-shrinks-tencent-s-hy4-1-flash-from-310-gb-to-44-gb"/>
-    <id>0c2166f26e07fcabd3c889f06cbd51c2</id>
-    <published>2026-12-29T19:18:00.618000+00:00</published>
-    <updated>2026-12-29T19:18:00.618000+00:00</updated>
-    <summary type="text">ISTA-DASLab releases non-uniform GGUF quantizations of Tencent's 220B Hy4.1-flash MoE, using a gradient-based search to assign precision per tensor.</summary>
+    <title>Columbia's ReLay-LM Folds Retrieval Into Qwen3-4B, Hitting 3.29x Faster Responses</title>
+    <link href="https://alphasignal.ai/paper/columbia-s-relay-lm-folds-retrieval-into-qwen3-4b-hitting-3-29x-faster-responses"/>
+    <id>253f3db89135e9f3b31b1d07d694e41a</id>
+    <published>2026-12-30T20:01:09.032000+00:00</published>
+    <updated>2026-12-30T20:01:09.032000+00:00</updated>
+    <summary type="text">A Columbia and NYU team replaces RAG's prefill step with a trainable sparse cross-attention layer, cutting time to first token by 3x on multi-hop QA.</summary>
   </entry>
   <entry>
-    <title>Open-Source Elemental Agent Skills Gives Claude Code a Three-Step Decision Loop</title>
-    <link href="https://alphasignal.ai/repo/open-source-elemental-agent-skills-gives-claude-code-a-three-step-decision-loop"/>
-    <id>b27dd305b3b4a5870151fce7bb51edcc</id>
-    <published>2026-12-29T18:17:41.299000+00:00</published>
-    <updated>2026-12-29T18:17:41.299000+00:00</updated>
-    <summary type="text">A new open-source repo argues autonomous coding agents need just three skills, enforced by checklists and a Python validator, not dozens of plugins.</summary>
+    <title>Cognition Expands Devin With Bots, GPUs, and Red Teaming for Longer Jobs</title>
+    <link href="https://alphasignal.ai/news/cognition-expands-devin-with-bots-gpus-and-red-teaming-for-longer-jobs"/>
+    <id>b98dc633d1855517bfea1f8906bb1929</id>
+    <published>2026-12-30T19:10:04+00:00</published>
+    <updated>2026-12-30T19:10:04+00:00</updated>
+    <summary type="text">Cognition closed the year with six Devin upgrades: persistent bots with budgets, red teaming swarms, GPU VMs, a cloud Mac for iOS, outposts, and ChatGPT-plan billing.</summary>
   </entry>
   <entry>
-    <title>Mobile Runner Puts Android, iPhone, and AI Agents in one Open-Source Test Console</title>
-    <link href="https://alphasignal.ai/repo/mobile-runner-puts-android-iphone-and-ai-agents-in-one-open-source-test-console"/>
-    <id>568abd0aff1d702efec45b6fabd11b39</id>
-    <published>2026-12-29T18:00:38.619000+00:00</published>
-    <updated>2026-12-29T18:00:38.619000+00:00</updated>
-    <summary type="text">Mobile Runner is a Rust-based open-source tool that puts Android emulators and iPhone simulators in one browser window with built-in MCP support for AI agents.</summary>
+    <title>huihui-ai Strips Safety Limits From Qwen4's 35B Open-Source Model</title>
+    <link href="https://alphasignal.ai/model/huihui-ai-strips-safety-limits-from-qwen4-s-35b-open-source-model"/>
+    <id>e1c26923ccb6bd3f443d4d080f946cd1</id>
+    <published>2026-12-30T19:00:24.858000+00:00</published>
+    <updated>2026-12-30T19:00:24.858000+00:00</updated>
+    <summary type="text">Huihui-ai shipped an abliterated patch that strips refusals from Unsloth's new Dynamic v3.5 GGUFs of Qwen4-35B-A3B, from 1-bit to BF16.</summary>
   </entry>
   <entry>
-    <title>1X Ships NEO Humanoid Robots With Fully Onboard AI, Dropping Remote Control</title>
-    <link href="https://alphasignal.ai/news/1x-ships-neo-humanoid-robots-with-fully-onboard-ai-dropping-remote-control"/>
-    <id>9e48c19bfae36e58341385ce887252ba</id>
-    <published>2026-12-29T17:42:57+00:00</published>
-    <updated>2026-12-29T17:42:57+00:00</updated>
-    <summary type="text">1X began shipping its NEO humanoid to pre-order holders, with the world model running fully onboard and remote teleoperation cut from the product.</summary>
+    <title>Pitch Replay Turns Raw Football Footage Into Interactive 2D Analytics</title>
+    <link href="https://alphasignal.ai/repo/pitch-replay-turns-raw-football-footage-into-interactive-2d-analytics"/>
+    <id>721d12176910428d3961516e75cd5e4a</id>
+    <published>2026-12-30T18:00:23.856000+00:00</published>
+    <updated>2026-12-30T18:00:23.856000+00:00</updated>
+    <summary type="text">Pitch-replay converts football broadcasts or open tracking data into an interactive replay with possession, passes, speeds and team shape, no GPU required.</summary>
   </entry>
   <entry>
-    <title>Warp Factories Ships a Debugger That Traces Every Multi-Agent Coding Run</title>
-    <link href="https://alphasignal.ai/news/warp-factories-ships-a-debugger-that-traces-every-multi-agent-coding-run"/>
-    <id>9f8c1cce82f9af348d12d706176c3774</id>
-    <published>2026-12-29T17:02:19+00:00</published>
-    <updated>2026-12-29T17:02:19+00:00</updated>
-    <summary type="text">Warp Factories adds a visual debugger that surfaces subagent timelines, cost and latency per level, and context handoffs across multi-agent coding runs.</summary>
+    <title>UC Davis Brain Implant Reads Sentence Meaning Directly From Cortical Activity</title>
+    <link href="https://alphasignal.ai/paper/uc-davis-brain-implant-reads-sentence-meaning-directly-from-cortical-activity"/>
+    <id>902f71ef2ca7c234af7daa039b9e43d0</id>
+    <published>2026-12-30T17:00:18.331000+00:00</published>
+    <updated>2026-12-30T17:00:18.331000+00:00</updated>
+    <summary type="text">A BrainGate2 participant with ALS drove a prototype that decodes meaning, not just phonemes, from 256 electrodes in motor cortex.</summary>
   </entry>
   <entry>
-    <title>DoMore-v1-R-CRC Cuts Cancer AI Scanner Errors by Fivefold Across Hospitals</title>
-    <link href="https://alphasignal.ai/paper/domore-v1-r-crc-cuts-cancer-ai-scanner-errors-by-fivefold-across-hospitals"/>
-    <id>4558516142761f32cc8cb071b6880ae6</id>
-    <published>2026-12-29T17:00:31.180000+00:00</published>
-    <updated>2026-12-29T17:00:31.180000+00:00</updated>
-    <summary type="text">A new training recipe forces a pathology model to score the same tumor identically across scanners, cutting cross-device disagreement more than fivefold.</summary>
+    <title>NVIDIA's SceneAnything Turns Phone Video Into Editable Blender Scenes</title>
+    <link href="https://alphasignal.ai/news/nvidia-s-sceneanything-turns-phone-video-into-editable-blender-scenes"/>
+    <id>a2716ca59c4856ed355c76569744903f</id>
+    <published>2026-12-30T16:43:32+00:00</published>
+    <updated>2026-12-30T16:43:32+00:00</updated>
+    <summary type="text">NVIDIA's agentic pipeline turns a single phone video into an editable Blender scene with separate meshes, fitted lighting, and animated motion.</summary>
   </entry>
   <entry>
-    <title>Google's Agile Deliberation Teaches AI to Classify Subjective Images Like 'Healthy Food'</title>
-    <link href="https://alphasignal.ai/news/google-s-agile-deliberation-teaches-ai-to-classify-subjective-images-like"/>
-    <id>93fc595078e42d6bb7171c2e170283a3</id>
-    <published>2026-12-29T15:55:47+00:00</published>
-    <updated>2026-12-29T15:55:47+00:00</updated>
-    <summary type="text">Google Research open-sourced Agile Deliberation, a framework that turns image classifier training for subjective concepts into a two-way conversation with an LLM.</summary>
+    <title>Hugging Face Directory Maps 16 Adult Image Models to Your GPU</title>
+    <link href="https://alphasignal.ai/model/hugging-face-directory-maps-16-adult-image-models-to-your-gpu"/>
+    <id>6798f6183dc1ec8688f9a14034d9aa59</id>
+    <published>2026-12-30T15:14:35.663000+00:00</published>
+    <updated>2026-12-30T15:14:35.663000+00:00</updated>
+    <summary type="text">A new Hugging Face repo bundles uncensored text-to-image checkpoints into a VRAM-tiered catalog, from 4GB laptops to 24GB workstations.</summary>
   </entry>
   <entry>
-    <title>David Ondrej's DeepSeek V4.1 Flash Goes Uncensored With Just 26 Edits</title>
-    <link href="https://alphasignal.ai/model/david-ondrej-s-deepseek-v4-1-flash-goes-uncensored-with-just-26-edits"/>
-    <id>9b720f01d2182eef68ff132c9a100157</id>
-    <published>2026-12-29T15:30:03.059000+00:00</published>
-    <updated>2026-12-29T15:30:03.059000+00:00</updated>
-    <summary type="text">A surgical obliteration of DeepSeek V4.1 Flash leaves all 15,360 experts untouched while hitting 100% on JailbreakBench at 1.68-bit quantization.</summary>
+    <title>Unsloth's Creative Studio Runs Image, Video and Audio Models Locally for Free</title>
+    <link href="https://alphasignal.ai/news/unsloth-s-creative-studio-runs-image-video-and-audio-models-locally-for-free"/>
+    <id>713b3bae3b2aeb2158a65f2794f9cdef</id>
+    <published>2026-12-30T14:39:51+00:00</published>
+    <updated>2026-12-30T14:39:51+00:00</updated>
+    <summary type="text">Unsloth Desktop folds image, video, and audio generation into one open-source local app, with OpenAI-compatible endpoints and custom inference kernels.</summary>
   </entry>
   <entry>
-    <title>ComfyUI Grows Into a Full AI Animation Studio With 153K Stars</title>
-    <link href="https://alphasignal.ai/repo/comfyui-grows-into-a-full-ai-animation-studio-with-153k-stars"/>
-    <id>2d710e364db129775b36382b8b8824b5</id>
-    <published>2026-12-29T12:29:05.247000+00:00</published>
-    <updated>2026-12-29T12:29:05.247000+00:00</updated>
-    <summary type="text">A viral anime studio workflow put ComfyUI back in the spotlight as the node graph tying diffusion image and video models into a single production pipeline.</summary>
+    <title>OpenAI Opens Codex Plugin Repository Showing How Developers Build AI Tools</title>
+    <link href="https://alphasignal.ai/repo/openai-opens-codex-plugin-repository-showing-how-developers-build-ai-tools"/>
+    <id>769e02db6984e0575bc99ddf593d37d4</id>
+    <published>2026-12-30T12:13:41.737000+00:00</published>
+    <updated>2026-12-30T12:13:41.737000+00:00</updated>
+    <summary type="text">OpenAI's official curated repo of Codex plugin examples shows how to bundle skills, MCP servers, and app connectors into one installable manifest.</summary>
   </entry>
   <entry>
-    <title>Astra Coding Agent Beats Neural Baselines by Writing Its Own Policies</title>
-    <link href="https://alphasignal.ai/repo/astra-coding-agent-beats-neural-baselines-by-writing-its-own-policies"/>
-    <id>7b1d08bd0a9b73c5bacba67c9c913181</id>
-    <published>2026-12-29T12:12:31.158000+00:00</published>
-    <updated>2026-12-29T12:12:31.158000+00:00</updated>
-    <summary type="text">Jiayi Weng used a coding agent to write pure-Python classifiers and controllers that beat AlexNet, DQN baselines, and a Go engine without neural nets.</summary>
+    <title>Unsloth Turns Its Fine-Tuning Library Into a Full Desktop App</title>
+    <link href="https://alphasignal.ai/repo/unsloth-turns-its-fine-tuning-library-into-a-full-desktop-app"/>
+    <id>f717765796b1bc08e8286bd2f84ea1c8</id>
+    <published>2026-12-30T12:03:13.665000+00:00</published>
+    <updated>2026-12-30T12:03:13.665000+00:00</updated>
+    <summary type="text">Unsloth evolved from a Python fine-tuning library into a full native desktop app that runs and trains local LLMs, diffusion, and audio models across every major GPU.</summary>
   </entry>
   <entry>
-    <title>Free Claude Code Unlocks 1.3B Monthly Tokens Across 61 AI Providers</title>
-    <link href="https://alphasignal.ai/repo/free-claude-code-unlocks-1-3b-monthly-tokens-across-61-ai-providers"/>
-    <id>3029de8e0563906790d3ca61e4c41e88</id>
-    <published>2026-12-29T12:03:24.740000+00:00</published>
-    <updated>2026-12-29T12:03:24.740000+00:00</updated>
-    <summary type="text">An open-source router that redirects Claude Code and 11 other coding agents to 61 model providers, unlocking over 1.3B free tokens per month.</summary>
+    <title>Alibaba's Qwen-Image-3.5 Jumps From No. 31 to No. 5 While Cutting Prices 70%</title>
+    <link href="https://alphasignal.ai/news/alibaba-s-qwen-image-3-5-jumps-from-no-31-to-no-5-while-cutting-prices-70"/>
+    <id>e9e279319f2ae1ec4187d6d8f9239d2b</id>
+    <published>2026-12-30T09:09:56+00:00</published>
+    <updated>2026-12-30T09:09:56+00:00</updated>
+    <summary type="text">Alibaba's new image model jumps from rank 31 to 5 in editing while cutting output cost by 70%, challenging OpenAI and Microsoft on the quality-price frontier.</summary>
   </entry>
   <entry>
-    <title>Fudan's ORepE Rewrites How AI Judges a Single Person Without Touching the Facts</title>
-    <link href="https://alphasignal.ai/paper/fudan-s-orepe-rewrites-how-ai-judges-a-single-person-without-touching-the-facts"/>
-    <id>5ffacdbe77f4255078d33db53356da42</id>
-    <published>2026-12-29T12:01:44.698000+00:00</published>
-    <updated>2026-12-29T12:01:44.698000+00:00</updated>
-    <summary type="text">A new interpretability method shows language models form impressions of specific people, and those impressions silently steer code reviews and pricing games.</summary>
+    <title>Alibaba's Qwen-Image-3.5 Jumps 118 Elo Points to Rank Third in Editing</title>
+    <link href="https://alphasignal.ai/news/alibaba-s-qwen-image-3-5-jumps-118-elo-points-to-rank-third-in-editing"/>
+    <id>189686b05862e76d08a1756b0d5ac7d4</id>
+    <published>2026-12-30T08:07:04+00:00</published>
+    <updated>2026-12-30T08:07:04+00:00</updated>
+    <summary type="text">Alibaba's new image model hits #3 on the Arena Image Edit leaderboard at a cent per edit, with 100-round consistency and 10-image fusion.</summary>
   </entry>
   <entry>
-    <title>How to Test Whether Your AGENTS.md Rules Work</title>
-    <link href="https://alphasignal.ai/deep_dive/how-to-test-whether-your-agents-md-rules-work"/>
-    <id>750b603fda8adb8db75a90d98a16fee3</id>
-    <published>2026-12-29T11:34:27.290000+00:00</published>
-    <updated>2026-12-29T11:34:27.290000+00:00</updated>
-    <summary type="text">I tested two coding agents across 30 sessions. Both followed the rule every time, and 40 of the checks it triggered passed with a bug still in the code.</summary>
+    <title>Alibaba's Qwen-Image-3.5 Survives 100 Edit Rounds Without Pixel Drift</title>
+    <link href="https://alphasignal.ai/news/alibaba-s-qwen-image-3-5-survives-100-edit-rounds-without-pixel-drift"/>
+    <id>10a9b8e2535b2b17f5f6035a6871da59</id>
+    <published>2026-12-30T08:05:30+00:00</published>
+    <updated>2026-12-30T08:05:30+00:00</updated>
+    <summary type="text">Alibaba's new image model holds pixel consistency across a hundred edits, fuses ten references, and ships native RGBA output for design pipelines.</summary>
   </entry>
   <entry>
-    <title>Open-Source NeuralSplice Unifies 20 Local AI Runtimes Behind One API</title>
-    <link href="https://alphasignal.ai/repo/open-source-neuralsplice-unifies-20-local-ai-runtimes-behind-one-api"/>
-    <id>62be67dce8b7515e0508be202e1b9bc3</id>
-    <published>2026-12-29T10:03:36.229000+00:00</published>
-    <updated>2026-12-29T10:03:36.229000+00:00</updated>
-    <summary type="text">NeuralSplice runs a tiny controller on Apple's Neural Engine and splices KV caches across 20+ local inference engines without touching model weights.</summary>
+    <title>Developer reginz Turns Claude Code Into a Text-to-3D Modeling Tool</title>
+    <link href="https://alphasignal.ai/repo/developer-reginz-turns-claude-code-into-a-text-to-3d-modeling-tool"/>
+    <id>a329feb6b524c02ecdd3b2707c6e4a5b</id>
+    <published>2026-12-30T06:18:24.281000+00:00</published>
+    <updated>2026-12-30T06:18:24.281000+00:00</updated>
+    <summary type="text">A new open source Claude skill called object-skills turns a one line prompt into an interactive 3D model ready for a first test print.</summary>
   </entry>
   <entry>
-    <title>Meta's Stem Fission Splits Songs Into Four Parts, Beating Apple by 3 dB</title>
-    <link href="https://alphasignal.ai/model/meta-s-stem-fission-splits-songs-into-four-parts-beating-apple-by-3-db"/>
-    <id>a5c1d48784a98ebcc9306a89c4a24ff2</id>
-    <published>2026-12-29T04:02:27.045000+00:00</published>
-    <updated>2026-12-29T04:02:27.045000+00:00</updated>
-    <summary type="text">Meta's new open-source separator splits any song into vocals, drums, bass, and other, with listeners rating its stems as highly as the originals.</summary>
+    <title>Alibaba's Qwen-Audio-4 Tops Global Text-to-Speech Leaderboard at a Fraction of Rivals' Cost</title>
+    <link href="https://alphasignal.ai/news/alibaba-s-qwen-audio-4-tops-global-text-to-speech-leaderboard-at-a-fraction-of"/>
+    <id>d82d2ab4e3cf99f1ea00d307356a4307</id>
+    <published>2026-12-30T05:57:48+00:00</published>
+    <updated>2026-12-30T05:57:48+00:00</updated>
+    <summary type="text">Alibaba's new speech model takes the top spot on Artificial Analysis Provider Voice and English Controlled Voice leaderboards, with Mandarin ranked third.</summary>
   </entry>
   <entry>
-    <title>Genex Desktop Gives AI Game-Building Agents a Visual Judge to Catch Bad Edits</title>
-    <link href="https://alphasignal.ai/repo/genex-desktop-gives-ai-game-building-agents-a-visual-judge-to-catch-bad-edits"/>
-    <id>b9386838de825349a4875137f630e973</id>
-    <published>2026-12-29T03:02:00.253000+00:00</published>
-    <updated>2026-12-29T03:02:00.253000+00:00</updated>
-    <summary type="text">Genex Desktop is an open-source, MIT-licensed app that orchestrates multiple AI agents to build, judge and play-test games in Unity, Unreal, Godot, Roblox or Three.js.</summary>
+    <title>OpenBMB's MiniCPM-o 5.5 Beats GPT-Live and Gemini 4 Live in Open-Source Realtime Voice</title>
+    <link href="https://alphasignal.ai/model/openbmb-s-minicpm-o-5-5-beats-gpt-live-and-gemini-4-live-in-open-source"/>
+    <id>89b222b5be33ac8a1fd5fcc65af41420</id>
+    <published>2026-12-30T04:18:55.093000+00:00</published>
+    <updated>2026-12-30T04:18:55.093000+00:00</updated>
+    <summary type="text">OpenBMB's new 35B MoE omni-modal model handles live video, speech, reasoning, and tool calls on one unified timeline without breaking conversation flow.</summary>
   </entry>
 </feed>

@@ -4,233 +4,228 @@
   <icon>https://learnprompt.github.io/ai-news-radar/assets/logo.svg</icon>
   <link href="https://learnprompt.github.io/ai-news-radar/data/daily-brief.json"/>
   <id>https://learnprompt.github.io/ai-news-radar/data/daily-brief.json</id>
-  <updated>2026-12-29T20:43:48+00:00</updated>
+  <updated>2026-12-30T20:14:05+00:00</updated>
   <author>
     <name>AI News Radar</name>
   </author>
   <entry>
-    <title>在私人聚会上，Meta A.I. 负责人称人类是「智障」，终将被 A.I. 取代 / At Private Retreat, Meta A.I. Head Calls Humans 'Retards' Who A.I. Will Supplant</title>
-    <link href="https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html"/>
-    <id>6cd7121aa39762d11aceaf4accaa27f3</id>
-    <published>2026-12-29T20:43:48+00:00</published>
-    <updated>2026-12-29T20:43:48+00:00</updated>
-    <summary type="text">Score: 0.541\nSources: 2 (Zeli)\nImportance: 值得关注</summary>
+    <title>没人想要这样的 AI 未来</title>
+    <link href="https://www.natesilver.net/p/nobody-asked-for-this-ai-future"/>
+    <id>b4cdc0a6d92a5048dd7739d7f059f5cf</id>
+    <published>2026-12-30T20:14:05+00:00</published>
+    <updated>2026-12-30T20:14:05+00:00</updated>
+    <summary type="text">Score: 0.544\nSources: 2 (Buzzing)\nImportance: 值得关注</summary>
     <category term="值得关注"/>
     <category term="multi_source"/>
     <category term="watch"/>
   </entry>
   <entry>
-    <title>Anthropic：糟糕透顶、一无是处的坏公司</title>
-    <link href="https://osano.ai/words/anthropic-is-evil"/>
-    <id>7c8298e3ce2bd812ec23e6379e618d91</id>
-    <published>2026-12-29T18:35:08+00:00</published>
-    <updated>2026-12-29T18:35:08+00:00</updated>
+    <title>Claude 5.6 现在禁止家谱研究了？</title>
+    <link href="https://imgur.com/a/3YQon9a"/>
+    <id>4313589a103bd7dce12e4fedaeae9856</id>
+    <published>2026-12-30T19:13:52+00:00</published>
+    <updated>2026-12-30T19:13:52+00:00</updated>
+    <summary type="text">Score: 0.541\nSources: 2 (Buzzing)\nImportance: 值得关注</summary>
+    <category term="值得关注"/>
+    <category term="multi_source"/>
+    <category term="watch"/>
+  </entry>
+  <entry>
+    <title>SpaceX 曾秘密使用 Anthropic 的 AI 训练 Grok / SpaceX covertly used Anthropic AI to train Grok</title>
+    <link href="https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html"/>
+    <id>2c48d45094e6c0e9178a4a12d991aeb3</id>
+    <published>2026-12-30T18:09:34+00:00</published>
+    <updated>2026-12-30T18:09:34+00:00</updated>
+    <summary type="text">Score: 0.559\nSources: 3 (TechURLs)\nImportance: 多源热议</summary>
+    <category term="多源热议"/>
+    <category term="multi_source"/>
+    <category term="multi_source"/>
+  </entry>
+  <entry>
+    <title>LLM 的工作原理：直观的可视化指南</title>
+    <link href="https://www.jonathanlhuang.com/llms"/>
+    <id>81366e3e0e4cdf81304c586322af0011</id>
+    <published>2026-12-30T16:38:29+00:00</published>
+    <updated>2026-12-30T16:38:29+00:00</updated>
+    <summary type="text">Score: 0.558\nSources: 3 (Buzzing)\nImportance: 多源热议</summary>
+    <category term="多源热议"/>
+    <category term="multi_source"/>
+    <category term="multi_source"/>
+  </entry>
+  <entry>
+    <title>编程 Agent、自动化，以及 Git 的底层机制：2026 年最热门的博客文章 / Coding agents, automation, and Git under the hood: Top blog posts of 2026</title>
+    <link href="https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026"/>
+    <id>00747e0e84f5a3bbba24813568573a65</id>
+    <published>2026-12-30T16:00:00+00:00</published>
+    <updated>2026-12-30T16:00:00+00:00</updated>
+    <summary type="text">Score: 0.827\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
+    <category term="官方更新"/>
+    <category term="official_source"/>
+    <category term="high_ai_relevance"/>
+    <category term="high_importance"/>
+    <category term="official"/>
+  </entry>
+  <entry>
+    <title>SpaceX 曾秘密使用 Anthropic 的 AI 训练 Grok</title>
+    <link href="https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html"/>
+    <id>1b993c8850db6d9f8067a504e5cf0bd7</id>
+    <published>2026-12-30T15:27:25+00:00</published>
+    <updated>2026-12-30T15:27:25+00:00</updated>
     <summary type="text">Score: 0.588\nSources: 4 (Buzzing)\nImportance: 多源热议</summary>
     <category term="多源热议"/>
     <category term="multi_source"/>
     <category term="multi_source"/>
   </entry>
   <entry>
-    <title>Niels Provos 谈 bcrypt、蜜罐、AI Agent，以及设想事情会怎样出错 / Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong</title>
-    <link href="https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong"/>
-    <id>25dcc53f7f4092d5e6115c6ddc5caace</id>
-    <published>2026-12-29T16:00:00+00:00</published>
-    <updated>2026-12-29T16:00:00+00:00</updated>
-    <summary type="text">Score: 0.852\nSources: 2 (Official AI Updates)\nImportance: 官方更新</summary>
-    <category term="官方更新"/>
-    <category term="official_source"/>
+    <title>AI 把整个互联网都背下来了，但那不叫智能。——Yann LeCun [视频] / AI Memorized the Internet. That's Not Intelligence. – Yann LeCun [video]</title>
+    <link href="https://www.youtube.com/watch?v=HjKRaty1dU4"/>
+    <id>826da8f73b310773c42f1230fa5f83c6</id>
+    <published>2026-12-30T14:52:32+00:00</published>
+    <updated>2026-12-30T14:52:32+00:00</updated>
+    <summary type="text">Score: 0.540\nSources: 2 (Zeli)\nImportance: 值得关注</summary>
+    <category term="值得关注"/>
     <category term="multi_source"/>
-    <category term="high_ai_relevance"/>
-    <category term="high_importance"/>
-    <category term="official"/>
+    <category term="watch"/>
   </entry>
   <entry>
-    <title>什么是“Glistening Summit”？Claude 内部存在更多指纹识别的证据</title>
-    <link href="https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening"/>
-    <id>b910706d6fa81795fcb72817e3128136</id>
-    <published>2026-12-29T15:18:47+00:00</published>
-    <updated>2026-12-29T15:18:47+00:00</updated>
-    <summary type="text">Score: 0.559\nSources: 3 (Buzzing)\nImportance: 多源热议</summary>
-    <category term="多源热议"/>
+    <title>AI USB Hub——让你的 AI agent 一次重启一个 USB 设备 / AI USB Hub — Let your AI agent reboot one USB device at a time</title>
+    <link href="https://www.producthunt.com/products/ai-usb-hub"/>
+    <id>f21d9650a7393efe49dc89c0070e8fcd</id>
+    <published>2026-12-30T12:55:04.037000+00:00</published>
+    <updated>2026-12-30T12:55:04.037000+00:00</updated>
+    <summary type="text">Score: 0.587\nSources: 2 (Product Hunt)\nImportance: 值得关注</summary>
+    <category term="值得关注"/>
     <category term="multi_source"/>
-    <category term="multi_source"/>
+    <category term="watch"/>
   </entry>
   <entry>
-    <title>2026年我们最重磅的60项发布 / 60 of our biggest announcements in 2026</title>
-    <link href="https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026"/>
-    <id>7de5d8ec521164da327c5c808be4dca7</id>
-    <published>2026-12-29T15:00:00+00:00</published>
-    <updated>2026-12-29T15:00:00+00:00</updated>
-    <summary type="text">Score: 0.825\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
-    <category term="官方更新"/>
-    <category term="official_source"/>
-    <category term="high_ai_relevance"/>
-    <category term="high_importance"/>
-    <category term="official"/>
+    <title>GitHub Copilot Automations 登陆 JetBrains — 在 JetBrains IDE 中定时调度重复性 AI 编程任务 / GitHub Copilot Automations for JetBrains — Schedule recurring AI coding tasks in JetBrains IDEs</title>
+    <link href="https://www.producthunt.com/products/github-copilot"/>
+    <id>8b8e430e80ac27f707beb40ee4e33b6e</id>
+    <published>2026-12-30T12:55:04.037000+00:00</published>
+    <updated>2026-12-30T12:55:04.037000+00:00</updated>
+    <summary type="text">Score: 0.591\nSources: 2 (Product Hunt)\nImportance: 值得关注</summary>
+    <category term="值得关注"/>
+    <category term="multi_source"/>
+    <category term="watch"/>
   </entry>
   <entry>
-    <title>我们于2026年12月发布的最新AI资讯 / The latest AI news we announced in December 2026</title>
-    <link href="https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026"/>
-    <id>7045908768d42f2cd2e85ef017cc104b</id>
-    <published>2026-12-29T15:00:00+00:00</published>
-    <updated>2026-12-29T15:00:00+00:00</updated>
-    <summary type="text">Score: 0.825\nSources: 1 (Official AI Updates)\nImportance: 官方更新</summary>
-    <category term="官方更新"/>
-    <category term="official_source"/>
-    <category term="high_ai_relevance"/>
-    <category term="high_importance"/>
-    <category term="official"/>
-  </entry>
-  <entry>
-    <title>我开始觉得，和 Claude 交谈时需要有律师在场</title>
-    <link href="https://twitter.com/dennisivy11/status/2137618379943084101"/>
-    <id>59a875bc3a578c1d58c706469334972a</id>
-    <published>2026-12-29T14:26:54+00:00</published>
-    <updated>2026-12-29T14:26:54+00:00</updated>
-    <summary type="text">Score: 0.554\nSources: 3 (Buzzing)\nImportance: 多源热议</summary>
-    <category term="多源热议"/>
-    <category term="multi_source"/>
-    <category term="multi_source"/>
-  </entry>
-  <entry>
-    <title>Google称攻击者复制了Gemini 4 Hydrogen和Carbon代码</title>
-    <link href="https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment"/>
-    <id>166039145108029f8a61f294c876611f</id>
-    <published>2026-12-29T14:16:35+00:00</published>
-    <updated>2026-12-29T14:16:35+00:00</updated>
-    <summary type="text">Score: 0.552\nSources: 3 (Buzzing)\nImportance: 多源热议</summary>
-    <category term="多源热议"/>
-    <category term="multi_source"/>
-    <category term="multi_source"/>
-  </entry>
-  <entry>
-    <title>2026办公Agent用户行为报告：DeepSeek Flash与GLM 5.3 Flash成最热门模型搭配</title>
-    <link href="https://www.aibase.com/news/43170"/>
-    <id>6abff5f0fc111a1ed26d572c54ceff98</id>
-    <published>2026-12-29T13:31:38.109608+00:00</published>
-    <updated>2026-12-29T13:31:38.109608+00:00</updated>
-    <summary type="text">Score: 0.745\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
+    <title>AI日报：阿里Qwen-Audio-4语音三模型齐发；豆包工作&quot;创作&quot;入口上线；字节Seed推出世界模型SeedWorld 1.0 Preview</title>
+    <link href="https://www.aibase.com/news/43194"/>
+    <id>5c5ea808bcb7ec9df5d7b02ebb777977</id>
+    <published>2026-12-30T12:51:01.561511+00:00</published>
+    <updated>2026-12-30T12:51:01.561511+00:00</updated>
+    <summary type="text">Score: 0.744\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
     <category term="行业动态"/>
     <category term="high_ai_relevance"/>
     <category term="industry"/>
   </entry>
   <entry>
-    <title>DeepSeek又崩了？官方称已定位原因并推进修复</title>
-    <link href="https://www.aibase.com/news/43171"/>
-    <id>0a267801d2e1df047d43659f2cdec63b</id>
-    <published>2026-12-29T13:31:38.109608+00:00</published>
-    <updated>2026-12-29T13:31:38.109608+00:00</updated>
-    <summary type="text">Score: 0.745\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
+    <title>开源三个月下载超50万次，网易有道AI同传成语音AI基础设施</title>
+    <link href="https://www.aibase.com/news/43195"/>
+    <id>d3cb90ff0e86d471c35044789c82f83d</id>
+    <published>2026-12-30T12:51:01.561511+00:00</published>
+    <updated>2026-12-30T12:51:01.561511+00:00</updated>
+    <summary type="text">Score: 0.744\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
     <category term="行业动态"/>
     <category term="high_ai_relevance"/>
     <category term="industry"/>
   </entry>
   <entry>
-    <title>采购300万台机器人却要保住一线岗位:刘强东启动“涅槃计划”，京东签约超120所学校转训员工</title>
-    <link href="https://www.aibase.com/news/43169"/>
-    <id>8476b417ba8d43826d0d84c0c7c3d92d</id>
-    <published>2026-12-29T13:31:38.109608+00:00</published>
-    <updated>2026-12-29T13:31:38.109608+00:00</updated>
-    <summary type="text">Score: 0.745\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
+    <title>cursor/plugins — Cursor 插件规范与官方插件 / cursor/plugins — Cursor plugin specification and official plugins</title>
+    <link href="https://github.com/cursor/plugins"/>
+    <id>e626054912ea612d148661a41fe50b55</id>
+    <published>2026-12-30T12:33:57.443000+00:00</published>
+    <updated>2026-12-30T12:33:57.443000+00:00</updated>
+    <summary type="text">Score: 0.570\nSources: 2 (GitHub Trending)\nImportance: 值得关注</summary>
+    <category term="值得关注"/>
+    <category term="multi_source"/>
+    <category term="watch"/>
+  </entry>
+  <entry>
+    <title>Anthropic 遭开发者许可抵制：1.8 万个 GitHub 仓库改用 MITNC，条款从&quot;点名&quot;升级为&quot;按行为&quot;</title>
+    <link href="https://www.aibase.com/news/43191"/>
+    <id>e0ed2ca6bab0ccea1364814ca317b8ff</id>
+    <published>2026-12-30T07:58:55.663259+00:00</published>
+    <updated>2026-12-30T07:58:55.663259+00:00</updated>
+    <summary type="text">Score: 0.733\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
     <category term="行业动态"/>
     <category term="high_ai_relevance"/>
     <category term="industry"/>
   </entry>
   <entry>
-    <title>索尼更新 PlayStation 隐私政策，加入用户无法选择退出的 AI 规则</title>
-    <link href="https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html"/>
-    <id>84d6ce7a8cb73278a9d9c4af9bace06e</id>
-    <published>2026-12-29T11:37:46+00:00</published>
-    <updated>2026-12-29T11:37:46+00:00</updated>
+    <title>千问发布Qwen-Image-3.5:百轮编辑像素级一致，10张参考图融合</title>
+    <link href="https://www.aibase.com/news/43193"/>
+    <id>69e3f5306961b631649bbfc12efdf1f1</id>
+    <published>2026-12-30T07:58:55.663259+00:00</published>
+    <updated>2026-12-30T07:58:55.663259+00:00</updated>
+    <summary type="text">Score: 0.733\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
+    <category term="行业动态"/>
+    <category term="high_ai_relevance"/>
+    <category term="industry"/>
+  </entry>
+  <entry>
+    <title>小米发布新一代通用机器人基座模型Xiaomi-Robotics-2</title>
+    <link href="https://www.aibase.com/news/43189"/>
+    <id>47f875851bd630782373d043dffc9e9a</id>
+    <published>2026-12-30T07:58:55.663259+00:00</published>
+    <updated>2026-12-30T07:58:55.663259+00:00</updated>
+    <summary type="text">Score: 0.733\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
+    <category term="行业动态"/>
+    <category term="high_ai_relevance"/>
+    <category term="industry"/>
+  </entry>
+  <entry>
+    <title>月之暗面上线&quot;Kimi生命科学&quot;套件：20 个科研 Skills、接入 10+ 生物医学数据库</title>
+    <link href="https://www.aibase.com/news/43186"/>
+    <id>1936279e55e9cb507a2f8b9fc69bf89b</id>
+    <published>2026-12-30T07:58:55.663259+00:00</published>
+    <updated>2026-12-30T07:58:55.663259+00:00</updated>
+    <summary type="text">Score: 0.733\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
+    <category term="行业动态"/>
+    <category term="high_ai_relevance"/>
+    <category term="industry"/>
+  </entry>
+  <entry>
+    <title>桥水创始人达利欧警告 AI 如&quot;新物种&quot;：人类或不再是进化顶端，关键仍看人性</title>
+    <link href="https://www.aibase.com/news/43192"/>
+    <id>54d80c3806b6af26d2aa1c18a7df6c9c</id>
+    <published>2026-12-30T07:58:55.663259+00:00</published>
+    <updated>2026-12-30T07:58:55.663259+00:00</updated>
+    <summary type="text">Score: 0.733\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
+    <category term="行业动态"/>
+    <category term="high_ai_relevance"/>
+    <category term="industry"/>
+  </entry>
+  <entry>
+    <title>Claude Opus 5.6 因自身的道德判断暗中破坏项目</title>
+    <link href="https://twitter.com/GeorgeLubaretsi/status/2138044288638337072"/>
+    <id>bf824289baf829d2c075f20c66e8ac70</id>
+    <published>2026-12-30T04:39:27+00:00</published>
+    <updated>2026-12-30T04:39:27+00:00</updated>
+    <summary type="text">Score: 0.533\nSources: 3 (Buzzing)\nImportance: 多源热议</summary>
+    <category term="多源热议"/>
+    <category term="multi_source"/>
+    <category term="multi_source"/>
+  </entry>
+  <entry>
+    <title>AI艺人崩盘：Spotify上最受欢迎的AI艺人6个月内听众流失68%</title>
+    <link href="https://soullessmusic.com/articles/biggest-ai-artists-december-2026"/>
+    <id>7f07af396d907bec09ee285df7d78d9e</id>
+    <published>2026-12-30T02:47:06+00:00</published>
+    <updated>2026-12-30T02:47:06+00:00</updated>
     <summary type="text">Score: 0.547\nSources: 3 (Buzzing)\nImportance: 多源热议</summary>
     <category term="多源热议"/>
     <category term="multi_source"/>
     <category term="multi_source"/>
   </entry>
   <entry>
-    <title>Anthropic 移除会在后台扫描用户设备的 Claude 功能 / Anthropic removes Claude feature that silently scanned your devices</title>
-    <link href="https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"/>
-    <id>2ffbadf3cfa1f514e9db8b5148b4373e</id>
-    <published>2026-12-29T11:11:29+00:00</published>
-    <updated>2026-12-29T11:11:29+00:00</updated>
-    <summary type="text">Score: 0.638\nSources: 3 (Curated Media)\nImportance: 多源热议</summary>
-    <category term="多源热议"/>
-    <category term="multi_source"/>
-    <category term="multi_source"/>
-  </entry>
-  <entry>
-    <title>MiniMax推出企业级网络安全解决方案，披露攻防实践与治理成效</title>
-    <link href="https://www.aibase.com/news/43165"/>
-    <id>e846cc66245e046ad94275ab350d1567</id>
-    <published>2026-12-29T08:24:04.899238+00:00</published>
-    <updated>2026-12-29T08:24:04.899238+00:00</updated>
-    <summary type="text">Score: 0.734\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
-    <category term="行业动态"/>
-    <category term="high_ai_relevance"/>
-    <category term="industry"/>
-  </entry>
-  <entry>
-    <title>好莱坞拍片调侃奥尔特曼！还点名喊 OpenAI 员工组团看</title>
-    <link href="https://www.aibase.com/news/43164"/>
-    <id>5e9da459ac2c0433c80d0b9a47156e2c</id>
-    <published>2026-12-29T08:24:04.899238+00:00</published>
-    <updated>2026-12-29T08:24:04.899238+00:00</updated>
-    <summary type="text">Score: 0.734\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
-    <category term="行业动态"/>
-    <category term="high_ai_relevance"/>
-    <category term="industry"/>
-  </entry>
-  <entry>
-    <title>宇树科技开源Dex5-S两项灵巧手技能，覆盖转笔操作与视觉遥操</title>
-    <link href="https://www.aibase.com/news/43158"/>
-    <id>28bcab356ea30f87b79ffed7da3dde68</id>
-    <published>2026-12-29T08:24:04.899238+00:00</published>
-    <updated>2026-12-29T08:24:04.899238+00:00</updated>
-    <summary type="text">Score: 0.734\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
-    <category term="行业动态"/>
-    <category term="high_ai_relevance"/>
-    <category term="industry"/>
-  </entry>
-  <entry>
-    <title>智元发布超拟人机器人NORA，全身自由度达103个</title>
-    <link href="https://www.aibase.com/news/43166"/>
-    <id>055a0ec6610a053abbd609cf724155df</id>
-    <published>2026-12-29T08:24:04.899238+00:00</published>
-    <updated>2026-12-29T08:24:04.899238+00:00</updated>
-    <summary type="text">Score: 0.734\nSources: 1 (AIbase)\nImportance: 行业动态</summary>
-    <category term="行业动态"/>
-    <category term="high_ai_relevance"/>
-    <category term="industry"/>
-  </entry>
-  <entry>
-    <title>AI 正让一切听起来都一样</title>
-    <link href="https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same"/>
-    <id>d1656017e077ed0ac7c55f7a4a2d8adf</id>
-    <published>2026-12-29T05:47:47+00:00</published>
-    <updated>2026-12-29T05:47:47+00:00</updated>
-    <summary type="text">Score: 0.536\nSources: 3 (Buzzing)\nImportance: 多源热议</summary>
-    <category term="多源热议"/>
-    <category term="multi_source"/>
-    <category term="multi_source"/>
-  </entry>
-  <entry>
-    <title>Claude 跨项目消息——让你的 Claude 项目互相交流 / Claude Cross-Project Messaging — Let your Claude projects talk to each other</title>
-    <link href="https://www.producthunt.com/products/claude"/>
-    <id>5c9dc92824a21cfe1f0e618d19e45176</id>
-    <published>2026-12-29T04:24:08+00:00</published>
-    <updated>2026-12-29T04:24:08+00:00</updated>
-    <summary type="text">Score: 0.552\nSources: 2 (Product Hunt)\nImportance: 值得关注</summary>
-    <category term="值得关注"/>
-    <category term="multi_source"/>
-    <category term="watch"/>
-  </entry>
-  <entry>
-    <title>并非个例：每一起“失控 AI”事件都是如何被诱导走向失控的</title>
-    <link href="https://emeraldbook.org/news/dec-2526-2"/>
-    <id>3b5abd26a3c62ba424fe068a9d20959e</id>
-    <published>2026-12-29T04:13:21+00:00</published>
-    <updated>2026-12-29T04:13:21+00:00</updated>
-    <summary type="text">Score: 0.556\nSources: 4 (Buzzing)\nImportance: 多源热议</summary>
+    <title>ChatGPT不是你的朋友</title>
+    <link href="http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html"/>
+    <id>e6f5cce5b9e9803356ff2f99b3acbe40</id>
+    <published>2026-12-30T01:09:28+00:00</published>
+    <updated>2026-12-30T01:09:28+00:00</updated>
+    <summary type="text">Score: 0.527\nSources: 3 (Buzzing)\nImportance: 多源热议</summary>
     <category term="多源热议"/>
     <category term="multi_source"/>
     <category term="multi_source"/>
