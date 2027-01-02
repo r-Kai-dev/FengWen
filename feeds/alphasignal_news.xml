@@ -4,10 +4,162 @@
   <icon>https://alphasignal.ai/images/favicon.png</icon>
   <link href="https://alphasignal.ai/"/>
   <id>https://alphasignal.ai/</id>
-  <updated>2026-12-31T23:35:46.474000+00:00</updated>
+  <updated>2027-01-02T01:13:38.501000+00:00</updated>
   <author>
     <name>AlphaSignal</name>
   </author>
+  <entry>
+    <title>Agnes AI Ships Agnes 3.1 Pro With 198B Parameters and 1M-Token Context</title>
+    <link href="https://alphasignal.ai/model/agnes-ai-ships-agnes-3-1-pro-with-198b-parameters-and-1m-token-context"/>
+    <id>92ed29221d378e19aeffa3e0d5121a20</id>
+    <published>2027-01-02T01:13:38.501000+00:00</published>
+    <updated>2027-01-02T01:13:38.501000+00:00</updated>
+    <summary type="text">Agnes AI released a 198B-parameter multimodal mixture-of-experts model with a 1M-token context, looped-depth layers, and native 3D generation.</summary>
+  </entry>
+  <entry>
+    <title>Meta's Faiss 1.16.0 Clusters 10 Billion Vectors up to 102x Faster</title>
+    <link href="https://alphasignal.ai/repo/meta-s-faiss-1-16-0-clusters-10-billion-vectors-up-to-102x-faster"/>
+    <id>a8c3eae6b4b9f2d27b09e9c44513d2b0</id>
+    <published>2027-01-02T00:13:27.535000+00:00</published>
+    <updated>2027-01-02T00:13:27.535000+00:00</updated>
+    <summary type="text">Meta FAIR shipped e-means in FAISS 1.16.0, a drop-in mini-batch k-means that matches Lloyd's 25-epoch loss in under three passes.</summary>
+  </entry>
+  <entry>
+    <title>Tinygrad Beats llama.cpp Running Qwen4 by Ditching AMD's Official Driver</title>
+    <link href="https://alphasignal.ai/news/tinygrad-beats-llama-cpp-running-qwen4-by-ditching-amd-s-official-driver"/>
+    <id>9ba588cccb99bcc3e2d261d199aeb5c2</id>
+    <published>2027-01-01T23:25:36+00:00</published>
+    <updated>2027-01-01T23:25:36+00:00</updated>
+    <summary type="text">Tinygrad claims its master branch with SLOP=2 beats llama.cpp and Strata on Qwen4 inference on a single AMD 7900XTX by sidestepping HIP entirely.</summary>
+  </entry>
+  <entry>
+    <title>What Coding Agents Leave Behind After Debugging Shapes Future AI Decisions</title>
+    <link href="https://alphasignal.ai/paper/what-coding-agents-leave-behind-after-debugging-shapes-future-ai-decisions"/>
+    <id>ae99369860179f11a3a5b2b9887fd4f8</id>
+    <published>2027-01-01T23:02:18.396000+00:00</published>
+    <updated>2027-01-01T23:02:18.396000+00:00</updated>
+    <summary type="text">A new study probes what survives when coding agents iteratively fix programs, showing that old rules, groupings, and habits quietly shape future learning.</summary>
+  </entry>
+  <entry>
+    <title>Ajax-9B Brings Local Web Search Agent to Macs and Consumer GPUs</title>
+    <link href="https://alphasignal.ai/model/ajax-9b-brings-local-web-search-agent-to-macs-and-consumer-gpus"/>
+    <id>ab98e12dbcae74cc63a14d17a9c03b56</id>
+    <published>2027-01-01T22:02:14.120000+00:00</published>
+    <updated>2027-01-01T22:02:14.120000+00:00</updated>
+    <summary type="text">Ajax-9B arrives in GGUF form for llama.cpp, packaging a Qwen 3.5 fine-tune tuned for web search and agent workflows into a 5.8 GB download.</summary>
+  </entry>
+  <entry>
+    <title>Ajian Motion Gives Coding Agents an Open-Source Procedural Animation Engine</title>
+    <link href="https://alphasignal.ai/repo/ajian-motion-gives-coding-agents-an-open-source-procedural-animation-engine"/>
+    <id>b9faa249a50fa69b169583b20beda93e</id>
+    <published>2027-01-01T21:01:55.651000+00:00</published>
+    <updated>2027-01-01T21:01:55.651000+00:00</updated>
+    <summary type="text">Ajian Motion ships v6.3.0 as an MIT-licensed engine that generates procedural human animation, reconstructs poses, and plugs into Codex as a Skill.</summary>
+  </entry>
+  <entry>
+    <title>Nous Research's Hermes Marketplace Lets Anyone Install Local AI Agents in One Click</title>
+    <link href="https://alphasignal.ai/news/nous-research-s-hermes-marketplace-lets-anyone-install-local-ai-agents-in-one"/>
+    <id>7012ac59f8826ca3d1794421b4ca5f68</id>
+    <published>2027-01-01T20:07:19+00:00</published>
+    <updated>2027-01-01T20:07:19+00:00</updated>
+    <summary type="text">Nous Research adds a one-click agent catalog to the Hermes Marketplace, with three tiers covering official, partner, and community builds.</summary>
+  </entry>
+  <entry>
+    <title>Researchers Train Qwen3 Without Backpropagation, Matching Its Accuracy</title>
+    <link href="https://alphasignal.ai/paper/researchers-train-qwen3-without-backpropagation-matching-its-accuracy"/>
+    <id>2bfa8b99939dbeae70b1347934956d28</id>
+    <published>2027-01-01T20:01:53.282000+00:00</published>
+    <updated>2027-01-01T20:01:53.282000+00:00</updated>
+    <summary type="text">A brain-inspired learning rule that only uses local signals now trains a 596M-parameter Qwen3 model to the same perplexity as backpropagation.</summary>
+  </entry>
+  <entry>
+    <title>Agnes AI's Agnes 3.1 Flash Activates Only 4.4B of 42B Parameters</title>
+    <link href="https://alphasignal.ai/model/agnes-ai-s-agnes-3-1-flash-activates-only-4-4b-of-42b-parameters"/>
+    <id>a936c06e6dd90d6bb345613d7da46cc9</id>
+    <published>2027-01-01T19:01:40.329000+00:00</published>
+    <updated>2027-01-01T19:01:40.329000+00:00</updated>
+    <summary type="text">Agnes AI dropped a 42B sparse MoE with 4.4B active parameters, 1M context, vision input, and frontier-level scores on reasoning and coding benchmarks.</summary>
+  </entry>
+  <entry>
+    <title>Horizon Pulls Ten News Sources Into One AI-Ranked Briefing</title>
+    <link href="https://alphasignal.ai/repo/horizon-pulls-ten-news-sources-into-one-ai-ranked-briefing"/>
+    <id>94a76d7ae872e7832677896c0287e7c0</id>
+    <published>2027-01-01T18:01:29.165000+00:00</published>
+    <updated>2027-01-01T18:01:29.165000+00:00</updated>
+    <summary type="text">Thysrael's open-source Horizon project pulls Hacker News, Reddit, X, GitHub and RSS into one AI-scored daily briefing with profile-based editorial rules.</summary>
+  </entry>
+  <entry>
+    <title>Arcee Releases Neo-Flash, a 426B Sparse Model That Loops Layers 3 Times</title>
+    <link href="https://alphasignal.ai/news/arcee-releases-neo-flash-a-426b-sparse-model-that-loops-layers-3-times"/>
+    <id>80aa36a9a92f88e36bf5c308d5af39aa</id>
+    <published>2027-01-01T17:19:25+00:00</published>
+    <updated>2027-01-01T17:19:25+00:00</updated>
+    <summary type="text">Arcee open-sourced two sparse MoE base models, including a 426B looped transformer trained on 18T tokens with novel layer looping and extreme expert sparsity.</summary>
+  </entry>
+  <entry>
+    <title>GPT-6.2 Astra Builds Neural Networks Without Gradient Descent, Reaching 67% Accuracy</title>
+    <link href="https://alphasignal.ai/paper/gpt-6-2-astra-builds-neural-networks-without-gradient-descent-reaching-67"/>
+    <id>ff333dd2ba23681a803f54ca3c2c8833</id>
+    <published>2027-01-01T17:00:29.394000+00:00</published>
+    <updated>2027-01-01T17:00:29.394000+00:00</updated>
+    <summary type="text">A new empirical study probes whether a frontier LLM can construct neural network weights directly, and finds the idea works in narrow cases but trails backpropagation almost everywhere.</summary>
+  </entry>
+  <entry>
+    <title>Community Edit Slashes Google's Gemma 4 Refusals from 99 to 11</title>
+    <link href="https://alphasignal.ai/model/community-edit-slashes-google-s-gemma-4-refusals-from-99-to-11"/>
+    <id>9ff43ef6ff93aca4090058a2ab70abfe</id>
+    <published>2027-01-01T15:16:51.734000+00:00</published>
+    <updated>2027-01-01T15:16:51.734000+00:00</updated>
+    <summary type="text">A community release strips refusals out of Google's Gemma 4 12B using the Heretic toolkit, shrinking to 4.83 GB while keeping math and instruction scores intact.</summary>
+  </entry>
+  <entry>
+    <title>Open-Source tiny-handwriting-diffusion Squeezes a Full AI Model Into 3,746 Bytes</title>
+    <link href="https://alphasignal.ai/repo/open-source-tiny-handwriting-diffusion-squeezes-a-full-ai-model-into-3-746-bytes"/>
+    <id>6f867a50cf64667fe71d0dc49e54c093</id>
+    <published>2027-01-01T12:16:01.987000+00:00</published>
+    <updated>2027-01-01T12:16:01.987000+00:00</updated>
+    <summary type="text">A complete handwriting diffusion model fits in 3,746 bytes of Python, generating every letter and digit while matching a user's style from a single character.</summary>
+  </entry>
+  <entry>
+    <title>Meta's Stem Fission Splits Any Song Into Four Clean Tracks at 14.97 dB</title>
+    <link href="https://alphasignal.ai/repo/meta-s-stem-fission-splits-any-song-into-four-clean-tracks-at-14-97-db"/>
+    <id>833f6b591a29319690416b92651c4be5</id>
+    <published>2027-01-01T10:13:44.004000+00:00</published>
+    <updated>2027-01-01T10:13:44.004000+00:00</updated>
+    <summary type="text">Meta's facebookresearch team open-sourced a music source separation model that splits songs into vocals, drums, bass, and other, beating prior state of the art.</summary>
+  </entry>
+  <entry>
+    <title>AI Agents Built Vibe-Attention, a Real Silicon Chip, in Three Days for $50</title>
+    <link href="https://alphasignal.ai/paper/ai-agents-built-vibe-attention-a-real-silicon-chip-in-three-days-for-50"/>
+    <id>a566a352ead45d3d2b1067f577839110</id>
+    <published>2027-01-01T07:13:23.846000+00:00</published>
+    <updated>2027-01-01T07:13:23.846000+00:00</updated>
+    <summary type="text">A research preprint describes how coding agents drove a 28 nm INT8 attention accelerator from spec to tape-out in three days, with silicon that matches bit for bit.</summary>
+  </entry>
+  <entry>
+    <title>River AI's River-1-Base Packs 2.66T Parameters but Runs on Just 52.8B</title>
+    <link href="https://alphasignal.ai/model/river-ai-s-river-1-base-packs-2-66t-parameters-but-runs-on-just-52-8b"/>
+    <id>90b97e0c21e23a7dbb7c7d068474bf34</id>
+    <published>2027-01-01T04:12:51.585000+00:00</published>
+    <updated>2027-01-01T04:12:51.585000+00:00</updated>
+    <summary type="text">River AI, the startup from xAI co-founder Igor Babuschkin, dropped a 2.66T-parameter open-weight MoE base model with a native 1M-token context.</summary>
+  </entry>
+  <entry>
+    <title>CMU's BaratiLab Ships 32 Verified Mechanical Engineering Skills for AI Coding Agents</title>
+    <link href="https://alphasignal.ai/repo/cmu-s-baratilab-ships-32-verified-mechanical-engineering-skills-for-ai-coding"/>
+    <id>a3d156c4738e70582de8d57cd6318ff9</id>
+    <published>2027-01-01T03:12:28.656000+00:00</published>
+    <updated>2027-01-01T03:12:28.656000+00:00</updated>
+    <summary type="text">BaratiLab shipped an open library of 32 agent skills that teach coding assistants to do real mechanical engineering work, with 19 skills packaging peer-reviewed research.</summary>
+  </entry>
+  <entry>
+    <title>Ant Group's KPop Fixes Token Drift That Collapses MoE AI Training</title>
+    <link href="https://alphasignal.ai/paper/ant-group-s-kpop-fixes-token-drift-that-collapses-moe-ai-training"/>
+    <id>93c954e161816b21d3dbd9bf0ba0e82b</id>
+    <published>2027-01-01T02:12:28.151000+00:00</published>
+    <updated>2027-01-01T02:12:28.151000+00:00</updated>
+    <summary type="text">Researchers propose KPop, a symmetric binary KL mask that keeps rare-token gradients alive during decoupled RLVR training on large MoE models.</summary>
+  </entry>
   <entry>
     <title>Agently Labs' OpenFactory Runs Claude Code, Codex and Gemini From One Terminal</title>
     <link href="https://alphasignal.ai/repo/agently-labs-openfactory-runs-claude-code-codex-and-gemini-from-one-terminal"/>
@@ -15,157 +167,5 @@
     <published>2026-12-31T23:35:46.474000+00:00</published>
     <updated>2026-12-31T23:35:46.474000+00:00</updated>
     <summary type="text">Agently Labs released OpenFactory, an MIT-licensed spec and CLI that orchestrates Claude Code, Codex, Grok and other coding agents from one terminal.</summary>
-  </entry>
-  <entry>
-    <title>Independent Researchers Prove Perfect AI Prediction Can Erase the Path That Built It</title>
-    <link href="https://alphasignal.ai/paper/independent-researchers-prove-perfect-ai-prediction-can-erase-the-path-that"/>
-    <id>7f2bf8cf252e1eda0f015548847a9ef6</id>
-    <published>2026-12-31T22:35:41.032000+00:00</published>
-    <updated>2026-12-31T22:35:41.032000+00:00</updated>
-    <summary type="text">A theoretical paper proves that exact future prediction can still lose crucial physical information, and names the topology a latent must keep.</summary>
-  </entry>
-  <entry>
-    <title>LiquidAI's LFM3-Omni-2B Beats Larger Rivals Running Speech and Vision Locally</title>
-    <link href="https://alphasignal.ai/model/liquidai-s-lfm3-omni-2b-beats-larger-rivals-running-speech-and-vision-locally"/>
-    <id>d44e27094eac0640b7dd943cfc36299e</id>
-    <published>2026-12-31T21:35:38.270000+00:00</published>
-    <updated>2026-12-31T21:35:38.270000+00:00</updated>
-    <summary type="text">Liquid AI's 2.17B omni model handles text, images, video, and audio in a single file that runs on a laptop via llama.cpp.</summary>
-  </entry>
-  <entry>
-    <title>xAI's Grok 5 Beats Claude on Agent Work but Doubles Prices Past 256K</title>
-    <link href="https://alphasignal.ai/news/xai-s-grok-5-beats-claude-on-agent-work-but-doubles-prices-past-256k"/>
-    <id>1675950486e0f4da1e301a21309e5237</id>
-    <published>2026-12-31T20:55:58+00:00</published>
-    <updated>2026-12-31T20:55:58+00:00</updated>
-    <summary type="text">xAI's new flagship jumps 25 points on the Intelligence Index, tops agentic knowledge work, and slashes cost per task by more than half versus Grok 4.7.</summary>
-  </entry>
-  <entry>
-    <title>OpenCode Browse Brings AI Agent Control to Firefox's Live Sessions</title>
-    <link href="https://alphasignal.ai/news/opencode-browse-brings-ai-agent-control-to-firefox-s-live-sessions"/>
-    <id>7ca6cd9fb306afca1def90e5316270a2</id>
-    <published>2026-12-31T20:47:06+00:00</published>
-    <updated>2026-12-31T20:47:06+00:00</updated>
-    <summary type="text">The MCP-powered browser agent bridge expands past Chromium, bringing signed-in tab control, screenshots, and form filling to Firefox users.</summary>
-  </entry>
-  <entry>
-    <title>Smarter Tool Formatting Pushes AI Agent Validation to 97.5% Accuracy</title>
-    <link href="https://alphasignal.ai/paper/smarter-tool-formatting-pushes-ai-agent-validation-to-97-5-accuracy"/>
-    <id>485b3e1580901320c94c79773966132d</id>
-    <published>2026-12-31T19:35:26.608000+00:00</published>
-    <updated>2026-12-31T19:35:26.608000+00:00</updated>
-    <summary type="text">A factorial study of 64 tool-result formats finds one change, writing weekdays and local times in plain language, closes almost the entire gap with an LLM judge.</summary>
-  </entry>
-  <entry>
-    <title>Ora Computing Squeezes Meta's Muse-Glimmer-1.5-30B Into 6.6 GB at 97% Accuracy</title>
-    <link href="https://alphasignal.ai/model/ora-computing-squeezes-meta-s-muse-glimmer-1-5-30b-into-6-6-gb-at-97-accuracy"/>
-    <id>aa48b87efb0f400165667f7c8ef1e830</id>
-    <published>2026-12-31T18:34:33.644000+00:00</published>
-    <updated>2026-12-31T18:34:33.644000+00:00</updated>
-    <summary type="text">Ora Computing squeezed Meta's 30B reasoning model into 6.6 GB at 1.9 bits per weight, keeping 97.3% of accuracy across ten benchmarks.</summary>
-  </entry>
-  <entry>
-    <title>Ferrite Strips Coding Agents Down to One Loop and One Model</title>
-    <link href="https://alphasignal.ai/repo/ferrite-strips-coding-agents-down-to-one-loop-and-one-model"/>
-    <id>0ee0cbfc31d482472e2b4da7dcce2f87</id>
-    <published>2026-12-31T18:21:36.049000+00:00</published>
-    <updated>2026-12-31T18:21:36.049000+00:00</updated>
-    <summary type="text">A minimal Python agent harness that runs ChatGPT, Claude, DeepSeek and local models in a single context window, no subagents or skills included</summary>
-  </entry>
-  <entry>
-    <title>Headroom Cuts AI Agent Token Costs by 57% Before Reaching the LLM</title>
-    <link href="https://alphasignal.ai/repo/headroom-cuts-ai-agent-token-costs-by-57-before-reaching-the-llm"/>
-    <id>1610ce52a751f6627d052737f2904263</id>
-    <published>2026-12-31T18:00:40.738000+00:00</published>
-    <updated>2026-12-31T18:00:40.738000+00:00</updated>
-    <summary type="text">Headroom is an open-source compression layer that trims tool outputs, logs, and JSON before they hit the model, cutting input tokens by 20-57% on real agent workloads.</summary>
-  </entry>
-  <entry>
-    <title>Arcee's Taskling Runs Coding Agents in Parallel Git Worktrees</title>
-    <link href="https://alphasignal.ai/news/arcee-s-taskling-runs-coding-agents-in-parallel-git-worktrees"/>
-    <id>1129d609f2c0b1da6a0d9a579c5da900</id>
-    <published>2026-12-31T17:43:05+00:00</published>
-    <updated>2026-12-31T17:43:05+00:00</updated>
-    <summary type="text">Arcee's new macOS and Linux desktop app orchestrates multiple coding agents across isolated Git worktrees, mixing open and frontier models in one session.</summary>
-  </entry>
-  <entry>
-    <title>Alibaba's Qwen3 4B Loses All Refusals and Fits on a Laptop</title>
-    <link href="https://alphasignal.ai/model/alibaba-s-qwen3-4b-loses-all-refusals-and-fits-on-a-laptop"/>
-    <id>d0f619c3bf5567815364c5464fc91023</id>
-    <published>2026-12-31T17:00:36.484000+00:00</published>
-    <updated>2026-12-31T17:00:36.484000+00:00</updated>
-    <summary type="text">An abliterated Qwen3-4B-Instruct-2507 build strips refusal behavior while barely moving benchmarks, and the Q4_K_M quant fits in 2.5 GB.</summary>
-  </entry>
-  <entry>
-    <title>Ora Computing Squeezes a 30B Model Into 6.6 GB With 97% Accuracy</title>
-    <link href="https://alphasignal.ai/repo/ora-computing-squeezes-a-30b-model-into-6-6-gb-with-97-accuracy"/>
-    <id>2f23ba550d6d6dc00a0ac6c68de527dd</id>
-    <published>2026-12-31T12:21:42.447000+00:00</published>
-    <updated>2026-12-31T12:21:42.447000+00:00</updated>
-    <summary type="text">Ora Computing's new vLLM plugin runs ultra-low-bit GGUF and EXL3 checkpoints natively, squeezing a 30B model into 6.6 GB of VRAM.</summary>
-  </entry>
-  <entry>
-    <title>Semantic Router Labs' MOBIUS-1 Flash Beats Claude and GPT-5 at Structured Decisions</title>
-    <link href="https://alphasignal.ai/model/semantic-router-labs-mobius-1-flash-beats-claude-and-gpt-5-at-structured"/>
-    <id>6c156cd2a068437d22c3a05f3b4227f8</id>
-    <published>2026-12-31T10:37:12.172000+00:00</published>
-    <updated>2026-12-31T10:37:12.172000+00:00</updated>
-    <summary type="text">A new 8B Loop Transformer runs its middle layers twice to deliver calibrated decisions, extractions, and bounding boxes across text, images, PDFs, and video.</summary>
-  </entry>
-  <entry>
-    <title>Alibaba's Qwen Audio 4 Live Tops Voice Tool Benchmarks but Costs 5x More</title>
-    <link href="https://alphasignal.ai/news/alibaba-s-qwen-audio-4-live-tops-voice-tool-benchmarks-but-costs-5x-more"/>
-    <id>19d4d36168d3ecb9b69c9ec11dffb802</id>
-    <published>2026-12-31T08:50:53+00:00</published>
-    <updated>2026-12-31T08:50:53+00:00</updated>
-    <summary type="text">Alibaba's new full-duplex voice model jumps to #5 overall and takes the top spot on tool-using customer service calls, but at nearly 5x the cost of its predecessor.</summary>
-  </entry>
-  <entry>
-    <title>Sebastian Raschka's GPT Curriculum Hits 107K Stars Teaching Transformer Internals</title>
-    <link href="https://alphasignal.ai/repo/sebastian-raschka-s-gpt-curriculum-hits-107k-stars-teaching-transformer"/>
-    <id>cbeb15dc8457f3cc872fd83672f2a93e</id>
-    <published>2026-12-31T07:36:36.373000+00:00</published>
-    <updated>2026-12-31T07:36:36.373000+00:00</updated>
-    <summary type="text">Sebastian Raschka's step-by-step PyTorch guide to building a GPT-style model is trending again, now past 107k stars with bonus modules on modern attention variants.</summary>
-  </entry>
-  <entry>
-    <title>Alibaba's Qwen-Audio-4-ASR Tops Speech Recognition Charts With 1.58% Error Rate</title>
-    <link href="https://alphasignal.ai/news/alibaba-s-qwen-audio-4-asr-tops-speech-recognition-charts-with-1-58-error-rate"/>
-    <id>1d95724dd4b6ac9b263229c36fed4331</id>
-    <published>2026-12-31T05:17:18+00:00</published>
-    <updated>2026-12-31T05:17:18+00:00</updated>
-    <summary type="text">Alibaba's newly-released Qwen-Audio-4-ASR tops the Artificial Analysis non-streaming speech-to-text leaderboard with 1.58% word error rate, just ahead of Seed ASR 2.5.</summary>
-  </entry>
-  <entry>
-    <title>Telegram's TinyASR Beats Whisper on Clean Speech but Crashes on Earnings Calls</title>
-    <link href="https://alphasignal.ai/news/telegram-s-tinyasr-beats-whisper-on-clean-speech-but-crashes-on-earnings-calls"/>
-    <id>8bb6cc86aaf22e4f1c3982e636acb916</id>
-    <published>2026-12-31T05:00:14+00:00</published>
-    <updated>2026-12-31T05:00:14+00:00</updated>
-    <summary type="text">Artificial Analysis benchmarked Telegram's ~60M parameter TinyASR, finding it rivals models over ten times larger on parliamentary speech but collapses on earnings calls.</summary>
-  </entry>
-  <entry>
-    <title>Nagoya University's Ruri v3 Beats Larger Japanese Embedding Models on 216M Pairs</title>
-    <link href="https://alphasignal.ai/paper/nagoya-university-s-ruri-v3-beats-larger-japanese-embedding-models-on-216m-pairs"/>
-    <id>0a31f3099065e24795276f32a763fa40</id>
-    <published>2026-12-31T04:35:54.326000+00:00</published>
-    <updated>2026-12-31T04:35:54.326000+00:00</updated>
-    <summary type="text">Nagoya University's Ruri team scaled synthetic Japanese pairs to 216 million and swapped in ModernBERT-Ja to push a 310M embedder to 77.24 on JMTEB.</summary>
-  </entry>
-  <entry>
-    <title>Kujirachan's Dory 2.0 Mod Strips Safety Refusals by Touching Just 16 Tensors</title>
-    <link href="https://alphasignal.ai/model/kujirachan-s-dory-2-0-mod-strips-safety-refusals-by-touching-just-16-tensors"/>
-    <id>2fed24987e55354d2f111a0f6a72e6a5</id>
-    <published>2026-12-31T03:35:45.897000+00:00</published>
-    <updated>2026-12-31T03:35:45.897000+00:00</updated>
-    <summary type="text">A community fork strips refusals from NVIDIA's looped 4B Dory 2.0 by editing only 16 tensors inside the shared recurrent block, preserving benchmark scores.</summary>
-  </entry>
-  <entry>
-    <title>Alibaba's Qwen-Audio-4 Tops Voice Arena and Beats GPT-Live in Real-Time Talk</title>
-    <link href="https://alphasignal.ai/news/alibaba-s-qwen-audio-4-tops-voice-arena-and-beats-gpt-live-in-real-time-talk"/>
-    <id>3df02286eaa71d41095bbd8e4f06ca40</id>
-    <published>2026-12-31T03:00:21+00:00</published>
-    <updated>2026-12-31T03:00:21+00:00</updated>
-    <summary type="text">Alibaba shipped three specialized voice models covering full-duplex conversation, 153-language transcription, and chart-topping speech synthesis, with pricing undercutting frontier rivals.</summary>
   </entry>
 </feed>
